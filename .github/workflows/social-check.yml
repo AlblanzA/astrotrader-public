@@ -1,7 +1,7 @@
 # Controllo in sola lettura di cosa è davvero uscito sui social.
 # Nessuna pubblicazione, nessun token stampato. Si lancia a mano o al push di
 # questo file; gira anche ogni mattina e segnala in rosso se Instagram non ha
-# un post nelle ultime 36 ore.
+# un post nelle ultime 36 ore (o una storia attiva).
 name: Social Check
 on:
   workflow_dispatch:
@@ -30,8 +30,12 @@ jobs:
           echo "== token"
           curl -s "$G/me?fields=username&access_token=$IG_ACCESS_TOKEN" | jq -r '.username // .error.message'
           LAST=$(curl -s "$G/$IG_USER_ID/media?fields=timestamp&limit=1&access_token=$IG_ACCESS_TOKEN" | jq -r '.data[0].timestamp // empty')
-          if [ -z "$LAST" ] || [ $(( $(date +%s) - $(date -d "${LAST/+0000/Z}" +%s) )) -gt 129600 ]; then
-            echo "::error::Instagram: nessun post nelle ultime 36 ore (ultimo: ${LAST:-nessuno})"; exit 1
+          # Dal 12/11/2026 il cielo del giorno esce solo nelle storie (ig/STORIES_ONLY):
+          # il feed puo' restare fermo giorni. Basta un post nelle ultime 36 ore
+          # OPPURE almeno una storia attiva (24 ore).
+          NST=$(curl -s "$G/$IG_USER_ID/stories?fields=timestamp&access_token=$IG_ACCESS_TOKEN" | jq -r '(.data | length) // 0')
+          if { [ -z "$LAST" ] || [ $(( $(date +%s) - $(date -d "${LAST/+0000/Z}" +%s) )) -gt 129600 ]; } && [ "${NST:-0}" -lt 1 ]; then
+            echo "::error::Instagram: nessun post nelle ultime 36 ore e nessuna storia attiva (ultimo post: ${LAST:-nessuno})"; exit 1
           fi
       - name: Facebook — ultimi post della pagina
         if: always()
