@@ -116,6 +116,11 @@ async function main() {
     return;
   }
   const r = await fetch(MANIFEST_URL + '?t=' + Date.now(), { cache: 'no-store' });
+  if (r.status === 404) {
+    // Nessun manifesto LinkedIn pubblicato: non è un guasto, non c'è nulla da postare.
+    console.log(`Manifesto LinkedIn non presente (${MANIFEST_URL} → 404): nessuna pubblicazione.`);
+    return;
+  }
   if (!r.ok) muori(`manifesto ${MANIFEST_URL} → HTTP ${r.status}`);
   const m = await r.json();
   const base = m.base || 'https://astrotraderpro.astrotraderproapp.workers.dev/social/';
@@ -167,6 +172,11 @@ async function main() {
 /* Voce matura più vecchia, o null (e stampa la prossima). */
 async function prossimaVoce() {
   const r = await fetch(MANIFEST_URL + '?t=' + Date.now(), { cache: 'no-store' });
+  if (r.status === 404) {
+    // Nessun manifesto LinkedIn pubblicato: non è un guasto, non c'è nulla da postare.
+    console.log(`Manifesto LinkedIn non presente (${MANIFEST_URL} → 404): nessuna pubblicazione.`);
+    return;
+  }
   if (!r.ok) muori(`manifesto ${MANIFEST_URL} → HTTP ${r.status}`);
   const m = await r.json();
   const base = m.base || 'https://astrotraderpro.astrotraderproapp.workers.dev/social/';
