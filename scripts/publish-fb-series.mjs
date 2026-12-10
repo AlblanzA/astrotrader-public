@@ -47,11 +47,17 @@ if (!DRY && (!PAGE || !TOKEN)) {
 // «→ link in bio (astrotraderpro.com)» in tutte le lingue (enlace en la bio,
 // lien en bio, ссылка в профиле, プロフィールのリンク（…）, ecc.): su Facebook
 // il link è cliccabile, quindi dopo la freccia resta solo l'indirizzo.
+const PLAY = 'https://play.google.com/store/apps/details?id=com.lanzafamea.astrotraderpro';
 function testoFacebook(caption) {
-  return senzaAvvertenza(String(caption)
+  let t = senzaAvvertenza(String(caption)
     .replace(/→[^\n→]*?[(（]\s*astrotraderpro\.com\s*[)）]/g, '→ ' + SITE)
     .replace(/link in bio\s*\(astrotraderpro\.com\)/gi, SITE)
     .replace(/link in bio/gi, SITE));
+  // 10/12/2026 (richiesta utente): ogni post indicizzabile con riferimenti ad AstroTrader Pro,
+  // web app e app mobile + hashtag del marchio (neutri rispetto alla lingua).
+  if (!t.includes(PLAY)) t += `\n\n🌐 ${SITE}  📱 ${PLAY}`;
+  if (!/#AstroTraderPro/i.test(t)) t += '\n#AstroTraderPro #AstroTrader';
+  return t;
 }
 
 function leggiStato() {
