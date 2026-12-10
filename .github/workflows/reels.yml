@@ -34,7 +34,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-freefont-ttf fonts-dejavu-core libraqm0
-          pip install --break-system-packages -q pillow numpy
+          sudo pip install --break-system-packages -q pillow numpy
       - name: Reel
         env:
           ATP_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry && '1' || '' }}
