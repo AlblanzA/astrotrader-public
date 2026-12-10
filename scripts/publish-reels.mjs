@@ -35,6 +35,7 @@ const planetOf = (p) => p.id.split('_')[1].replace(/-[a-z-]+$/, '');
 const order = [...new Set(['giove', ...posts.filter((p) => p.lang === 'en').sort((a, b) => a.at.localeCompare(b.at)).map(planetOf)])];
 
 function pending(lang) {
+  if (lang === 'en' && IG_USER) for (const k of Object.keys(state.posted)) { const s = state.posted[k]; if (k.endsWith('-en') && s.fb && !s.ig) { const [pl, n] = k.split('-'); const post = posts.filter((p) => planetOf(p) === pl && p.lang === 'en').sort((x, y) => y.images.length - x.images.length)[0]; if (post) return { pl, n: Number(n), post, needFb: false, needIg: true }; } }
   for (const pl of order) {
     const post = posts.filter((p) => planetOf(p) === pl && (p.lang === lang || (lang === 'zh' && p.lang === 'zh-tw' && false)))
       .sort((a, b) => b.images.length - a.images.length)[0];
@@ -71,17 +72,25 @@ async function postFb(page, token, file, caption) {
   await j(`${FB}/${page}/video_reels`, { method: 'POST', body: new URLSearchParams({ upload_phase: 'finish', video_id: s.video_id, video_state: 'PUBLISHED', description: caption, access_token: token }) });
   return s.video_id;
 }
-async function postIg(file, caption) {
-  const c = await j(`${IGG}/${IG_USER}/media`, { method: 'POST', body: new URLSearchParams({ media_type: 'REELS', upload_type: 'resumable', caption, share_to_feed: 'true', access_token: IG_TOKEN }) });
-  const buf = readFileSync(file);
-  await j(c.uri, { method: 'POST', headers: { Authorization: `OAuth ${IG_TOKEN}`, offset: '0', file_size: String(buf.length) }, body: buf });
+async function hostVideo(file, key) {
+  const repo = process.env.GITHUB_REPOSITORY, gh = process.env.GH_TOKEN, path = 'reels/' + key + '.mp4';
+  const api = 'https://api.github.com/repos/' + repo + '/contents/' + path;
+  const H = { Authorization: 'Bearer ' + gh, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json', 'User-Agent': 'atp-reels' };
+  let sha; const ex = await fetch(api + '?ref=media', { headers: H }); if (ex.ok) sha = (await ex.json()).sha;
+  await j(api, { method: 'PUT', headers: H, body: JSON.stringify({ message: 'reel ' + key, content: readFileSync(file).toString('base64'), branch: 'media', sha }) });
+  await sleep(10000);
+  return 'https://raw.githubusercontent.com/' + repo + '/media/' + path;
+}
+async function postIg(file, caption, key) {
+  const url = await hostVideo(file, key);
+  const c = await j(IGG + '/' + IG_USER + '/media', { method: 'POST', body: new URLSearchParams({ media_type: 'REELS', video_url: url, caption, share_to_feed: 'true', access_token: IG_TOKEN }) });
   for (let i = 0; i < 40; i++) {
-    const s = await j(`${IGG}/${c.id}?fields=status_code&access_token=${encodeURIComponent(IG_TOKEN)}`);
+    const s = await j(IGG + '/' + c.id + '?fields=status_code&access_token=' + encodeURIComponent(IG_TOKEN));
     if (s.status_code === 'FINISHED') break;
     if (s.status_code === 'ERROR') throw new Error('IG container ERROR');
     await sleep(6000);
   }
-  return (await j(`${IGG}/${IG_USER}/media_publish`, { method: 'POST', body: new URLSearchParams({ creation_id: c.id, access_token: IG_TOKEN }) })).id;
+  return (await j(IGG + '/' + IG_USER + '/media_publish', { method: 'POST', body: new URLSearchParams({ creation_id: c.id, access_token: IG_TOKEN }) })).id;
 }
 
 mkdirSync(WORK, { recursive: true });
@@ -108,7 +117,7 @@ for (const lang of LANGS) {
       console.log(`  FB ok ${id}`);
     }
     if (it.needIg) {
-      const id = await postIg(out, caption);
+      const id = await postIg(out, caption, key);
       state.posted[key].ig = new Date().toISOString(); save(); console.log(`  IG ok ${id}`);
     }
     n++;
