@@ -106,11 +106,11 @@ async function postIg(file, caption, key) {
   return (await j(IGG + '/' + IG_USER + '/media_publish', { method: 'POST', body: new URLSearchParams({ creation_id: c.id, access_token: IG_TOKEN }) })).id;
 }
 
+if (process.env.ATP_PRERENDER === 'LIST') { console.log(JSON.stringify(order.filter((p) => i18n.planets[p]))); process.exit(0); }
 mkdirSync(WORK, { recursive: true });
 execFileSync('bash', ['-c', `[ -f ${WORK}/ambient.m4a ] || (python3 -I ${HERE}/reel/ambient.py ${WORK}/ambient.wav 60 && ffmpeg -y -loglevel error -i ${WORK}/ambient.wav -c:a aac -b:a 160k ${WORK}/ambient.m4a)`], { stdio: 'inherit' });
 
 // Modalità pre-produzione: ATP_PRERENDER=<pianeta> → monta le 12 case × 9 lingue, controlla, carica nella Release reel-<pianeta>.
-if (process.env.ATP_PRERENDER === 'LIST') { console.log(JSON.stringify(order.filter((p) => i18n.planets[p]))); process.exit(0); }
 if (process.env.ATP_PRERENDER) {
   const pl = process.env.ATP_PRERENDER, tag = `reel-${pl}`, REPO_GH = process.env.GITHUB_REPOSITORY;
   const sh = (a, o = {}) => execFileSync('gh', a, { encoding: 'utf8', ...o });
