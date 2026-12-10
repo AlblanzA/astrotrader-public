@@ -1,0 +1,62 @@
+# Pre-produzione dei reel «Pianeta in casa N»: 12 case × 9 lingue per pianeta, caricati nella Release reel-<pianeta>.
+# Il workflow «Reels» usa poi i file già pronti. Ripetibile: salta i file già presenti.
+name: Reels pre-render
+on:
+  workflow_dispatch:
+    inputs:
+      planets:
+        description: 'Pianeti (es. giove,saturno) — vuoto = tutti'
+        required: false
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+jobs:
+  elenco:
+    runs-on: ubuntu-24.04
+    outputs:
+      planets: ${{ steps.l.outputs.planets }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - id: l
+        env:
+          ATP_PRERENDER: LIST
+          FB_PAGE_ID: x
+          IN: ${{ inputs.planets }}
+        run: |
+          ALL=$(node scripts/publish-reels.mjs)
+          if [ -n "$IN" ]; then ALL=$(node -e 'const a=process.argv[1].split(","),s=new Set(JSON.parse(process.argv[2]));console.log(JSON.stringify(a.filter(x=>s.has(x))))' "$IN" "$ALL"); fi
+          echo "planets=$ALL" >> "$GITHUB_OUTPUT"
+  render:
+    needs: elenco
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        planet: ${{ fromJson(needs.elenco.outputs.planets) }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - name: Dipendenze
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-freefont-ttf fonts-dejavu-core libraqm0
+          sudo pip install --break-system-packages -q pillow numpy
+      - name: Pre-render ${{ matrix.planet }}
+        env:
+          ATP_PRERENDER: ${{ matrix.planet }}
+          FB_PAGE_ID: x
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/publish-reels.mjs

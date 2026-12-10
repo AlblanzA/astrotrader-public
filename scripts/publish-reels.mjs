@@ -49,15 +49,28 @@ function pending(lang) {
   return null;
 }
 
-function render(it, lang) {
+function captionOf(it, lang) {
+  const T = i18n.text[lang], P = i18n.planets[it.pl][lang];
+  return `${P} — ${T.h.replace('{N}', it.n)}\n\n${T.q.replace('{P}', P)}\n${T.c}\n\n${T.n.replace(/^[^:：]*[:：]\s*/, 'https://')}\n\n${T.t} #${it.pl}`;
+}
+
+function renderReel(it, lang) {
   const dir = join(WORK, `${it.pl}-${it.n}-${lang}`); mkdirSync(dir, { recursive: true });
   execFileSync('curl', ['-sfL', '-o', join(dir, 'card.jpg'), it.post.images[it.n]]);
-  const T = i18n.text[lang], P = i18n.planets[it.pl][lang];
   execFileSync('python3', ['-I', join(HERE, 'reel', 'frames.py'), join(dir, 'card.jpg'), join(dir, 'f'), lang, it.pl], { stdio: 'inherit' });
   const out = join(dir, 'reel.mp4');
   execFileSync('bash', [join(HERE, 'reel', 'build.sh'), join(dir, 'f'), join(WORK, 'ambient.m4a'), out], { stdio: 'inherit' });
-  const caption = `${P} — ${T.h.replace('{N}', it.n)}\n\n${T.q.replace('{P}', P)}\n${T.c}\n\n${T.n.replace(/^[^:：]*[:：]\s*/, 'https://')}\n\n${T.t} #${it.pl}`;
-  return { out, caption };
+  return out;
+}
+
+// Usa il reel pre-prodotto (Release reel-<pianeta>) se esiste, altrimenti lo monta al volo.
+function render(it, lang) {
+  const caption = captionOf(it, lang);
+  const dir = join(WORK, `${it.pl}-${it.n}-${lang}`); mkdirSync(dir, { recursive: true });
+  const out = join(dir, 'reel.mp4');
+  const url = `https://github.com/${process.env.GITHUB_REPOSITORY}/releases/download/reel-${it.pl}/${it.pl}-${it.n}-${lang}.mp4`;
+  try { execFileSync('curl', ['-sfL', '-o', out, url]); if (statSync(out).size > 500000) { console.log('  reel pre-prodotto'); return { out, caption }; } } catch {}
+  return { out: renderReel(it, lang), caption };
 }
 
 async function j(url, opt) {
@@ -95,6 +108,36 @@ async function postIg(file, caption, key) {
 
 mkdirSync(WORK, { recursive: true });
 execFileSync('bash', ['-c', `[ -f ${WORK}/ambient.m4a ] || (python3 -I ${HERE}/reel/ambient.py ${WORK}/ambient.wav 60 && ffmpeg -y -loglevel error -i ${WORK}/ambient.wav -c:a aac -b:a 160k ${WORK}/ambient.m4a)`], { stdio: 'inherit' });
+
+// Modalità pre-produzione: ATP_PRERENDER=<pianeta> → monta le 12 case × 9 lingue, controlla, carica nella Release reel-<pianeta>.
+if (process.env.ATP_PRERENDER === 'LIST') { console.log(JSON.stringify(order.filter((p) => i18n.planets[p]))); process.exit(0); }
+if (process.env.ATP_PRERENDER) {
+  const pl = process.env.ATP_PRERENDER, tag = `reel-${pl}`, REPO_GH = process.env.GITHUB_REPOSITORY;
+  const sh = (a, o = {}) => execFileSync('gh', a, { encoding: 'utf8', ...o });
+  try { sh(['release', 'view', tag, '-R', REPO_GH]); } catch { sh(['release', 'create', tag, '-R', REPO_GH, '--title', `Reel ${pl}`, '--notes', 'Reel pre-prodotti (non modificare a mano)']); }
+  const have = new Set(JSON.parse(sh(['release', 'view', tag, '-R', REPO_GH, '--json', 'assets']).trim()).assets.map((a) => a.name));
+  const report = []; let bad = 0;
+  for (const lang of LANGS) {
+    const post = posts.filter((p) => planetOf(p) === pl && p.lang === lang).sort((a, b) => b.images.length - a.images.length)[0];
+    if (!post || !i18n.planets[pl]) { report.push(`${pl} ${lang}: nessuna card`); continue; }
+    for (let k = 1; k <= 12; k++) {
+      const name = `${pl}-${k}-${lang}.mp4`;
+      if (have.has(name)) continue;
+      try {
+        const out = renderReel({ pl, n: k, post }, lang);
+        const pr = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration:stream=codec_type', '-of', 'json', out], { encoding: 'utf8' }));
+        const dur = Number(pr.format.duration), kinds = pr.streams.map((s) => s.codec_type).sort().join(','), size = statSync(out).size;
+        if (dur < 58 || dur > 63 || kinds !== 'audio,video' || size < 1e6 || size > 60e6) { bad++; report.push(`SOSPETTO ${name}: ${dur}s ${kinds} ${size}B`); continue; }
+        const f = join(dirname(out), name); execFileSync('cp', [out, f]);
+        sh(['release', 'upload', tag, f, '-R', REPO_GH, '--clobber']);
+        report.push(`ok ${name} ${size}B`);
+      } catch (e) { bad++; report.push(`ERRORE ${name}: ${String(e.message).split('\n')[0]}`); }
+      execFileSync('rm', ['-rf', join(WORK, `${pl}-${k}-${lang}`)]);
+    }
+  }
+  console.log(report.join('\n'));
+  process.exit(bad ? 1 : 0);
+}
 
 let n = 0, failed = 0;
 for (const lang of LANGS) {
