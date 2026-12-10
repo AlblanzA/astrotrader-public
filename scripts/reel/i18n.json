@@ -1,0 +1,232 @@
+{
+ "planets": {
+  "sole": {
+   "en": "Sun",
+   "it": "Sole",
+   "es": "Sol",
+   "pt": "Sol",
+   "fr": "Soleil",
+   "ru": "Солнце",
+   "zh": "太阳",
+   "ja": "太陽",
+   "hi": "सूर्य"
+  },
+  "luna": {
+   "en": "Moon",
+   "it": "Luna",
+   "es": "Luna",
+   "pt": "Lua",
+   "fr": "Lune",
+   "ru": "Луна",
+   "zh": "月亮",
+   "ja": "月",
+   "hi": "चंद्रमा"
+  },
+  "mercurio": {
+   "en": "Mercury",
+   "it": "Mercurio",
+   "es": "Mercurio",
+   "pt": "Mercúrio",
+   "fr": "Mercure",
+   "ru": "Меркурий",
+   "zh": "水星",
+   "ja": "水星",
+   "hi": "बुध"
+  },
+  "venere": {
+   "en": "Venus",
+   "it": "Venere",
+   "es": "Venus",
+   "pt": "Vênus",
+   "fr": "Vénus",
+   "ru": "Венера",
+   "zh": "金星",
+   "ja": "金星",
+   "hi": "शुक्र"
+  },
+  "marte": {
+   "en": "Mars",
+   "it": "Marte",
+   "es": "Marte",
+   "pt": "Marte",
+   "fr": "Mars",
+   "ru": "Марс",
+   "zh": "火星",
+   "ja": "火星",
+   "hi": "मंगल"
+  },
+  "giove": {
+   "en": "Jupiter",
+   "it": "Giove",
+   "es": "Júpiter",
+   "pt": "Júpiter",
+   "fr": "Jupiter",
+   "ru": "Юпитер",
+   "zh": "木星",
+   "ja": "木星",
+   "hi": "गुरु"
+  },
+  "saturno": {
+   "en": "Saturn",
+   "it": "Saturno",
+   "es": "Saturno",
+   "pt": "Saturno",
+   "fr": "Saturne",
+   "ru": "Сатурн",
+   "zh": "土星",
+   "ja": "土星",
+   "hi": "शनि"
+  },
+  "urano": {
+   "en": "Uranus",
+   "it": "Urano",
+   "es": "Urano",
+   "pt": "Urano",
+   "fr": "Uranus",
+   "ru": "Уран",
+   "zh": "天王星",
+   "ja": "天王星",
+   "hi": "अरुण"
+  },
+  "nettuno": {
+   "en": "Neptune",
+   "it": "Nettuno",
+   "es": "Neptuno",
+   "pt": "Netuno",
+   "fr": "Neptune",
+   "ru": "Нептун",
+   "zh": "海王星",
+   "ja": "海王星",
+   "hi": "वरुण"
+  },
+  "plutone": {
+   "en": "Pluto",
+   "it": "Plutone",
+   "es": "Plutón",
+   "pt": "Plutão",
+   "fr": "Pluton",
+   "ru": "Плутон",
+   "zh": "冥王星",
+   "ja": "冥王星",
+   "hi": "यम"
+  },
+  "rahu": {
+   "en": "Rahu",
+   "it": "Rahu",
+   "es": "Rahu",
+   "pt": "Rahu",
+   "fr": "Rahu",
+   "ru": "Раху",
+   "zh": "罗睺",
+   "ja": "ラーフ",
+   "hi": "राहु"
+  },
+  "ketu": {
+   "en": "Ketu",
+   "it": "Ketu",
+   "es": "Ketu",
+   "pt": "Ketu",
+   "fr": "Ketu",
+   "ru": "Кету",
+   "zh": "计都",
+   "ja": "ケートゥ",
+   "hi": "केतु"
+  },
+  "fortuna": {
+   "en": "Part of Fortune",
+   "it": "Parte di Fortuna",
+   "es": "Parte de la Fortuna",
+   "pt": "Parte da Fortuna",
+   "fr": "Part de Fortune",
+   "ru": "Часть Фортуны",
+   "zh": "福点",
+   "ja": "パート・オブ・フォーチュン",
+   "hi": "भाग्य बिंदु"
+  },
+  "lilith": {
+   "en": "Lilith",
+   "it": "Lilith",
+   "es": "Lilith",
+   "pt": "Lilith",
+   "fr": "Lilith",
+   "ru": "Лилит",
+   "zh": "莉莉丝",
+   "ja": "リリス",
+   "hi": "लिलिथ"
+  }
+ },
+ "text": {
+  "en": {
+   "q": "Which house is your {P} in?",
+   "c": "Write the number in the comments",
+   "n": "Free natal chart: astrotraderpro.com",
+   "d": "Generic cards, for entertainment and education.",
+   "h": "House {N}",
+   "t": "#astrology #natalchart #houses #birthchart"
+  },
+  "it": {
+   "q": "{P}: in quale casa?",
+   "c": "Scrivi il numero nei commenti",
+   "n": "Tema natale gratuito: astrotraderpro.com",
+   "d": "Schede generiche, per intrattenimento e formazione.",
+   "h": "Casa {N}",
+   "t": "#astrologia #temanatale #case"
+  },
+  "es": {
+   "q": "{P}: ¿en qué casa?",
+   "c": "Escribe el número en los comentarios",
+   "n": "Carta natal gratis: astrotraderpro.com",
+   "d": "Tarjetas genéricas, con fines de entretenimiento y educación.",
+   "h": "Casa {N}",
+   "t": "#astrología #cartanatal #casas"
+  },
+  "pt": {
+   "q": "{P}: em que casa?",
+   "c": "Escreva o número nos comentários",
+   "n": "Mapa natal grátis: astrotraderpro.com",
+   "d": "Cartões genéricos, para entretenimento e educação.",
+   "h": "Casa {N}",
+   "t": "#astrologia #mapaastral #casas"
+  },
+  "fr": {
+   "q": "{P} : dans quelle maison ?",
+   "c": "Écrivez le numéro en commentaire",
+   "n": "Thème natal gratuit : astrotraderpro.com",
+   "d": "Cartes génériques, à but de divertissement et d'éducation.",
+   "h": "Maison {N}",
+   "t": "#astrologie #thèmenatal #maisons"
+  },
+  "ru": {
+   "q": "{P}: в каком доме?",
+   "c": "Напишите номер в комментариях",
+   "n": "Бесплатная натальная карта: astrotraderpro.com",
+   "d": "Общие карточки — для развлечения и обучения.",
+   "h": "Дом {N}",
+   "t": "#астрология #натальнаякарта #дома"
+  },
+  "zh": {
+   "q": "{P}落在第几宫？",
+   "c": "请在评论中写下宫位数字",
+   "n": "免费星盘：astrotraderpro.com",
+   "d": "通用卡片，仅供娱乐与学习。",
+   "h": "第{N}宫",
+   "t": "#占星 #星盘 #宫位"
+  },
+  "ja": {
+   "q": "{P}は第何ハウス？",
+   "c": "コメントに番号を書いてください",
+   "n": "無料ネイタルチャート：astrotraderpro.com",
+   "d": "一般的なカードです。娯楽と学習のためのものです。",
+   "h": "第{N}ハウス",
+   "t": "#占星術 #ホロスコープ #ハウス"
+  },
+  "hi": {
+   "q": "{P} किस भाव में है?",
+   "c": "कमेंट में भाव की संख्या लिखें",
+   "n": "मुफ़्त जन्म कुंडली: astrotraderpro.com",
+   "d": "सामान्य कार्ड, मनोरंजन और शिक्षा के लिए।",
+   "h": "भाव {N}",
+   "t": "#ज्योतिष #जन्मकुंडली #भाव"
+  }
+ }
+}
