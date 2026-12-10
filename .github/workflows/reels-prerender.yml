@@ -24,6 +24,11 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: '20'
+      - name: Elimina i vecchi reel (versione 1)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for t in $(gh release list -R "$GITHUB_REPOSITORY" --limit 100 --json tagName --jq '.[].tagName' | grep -E '^reel-[a-z]+$' || true); do gh release delete "$t" -R "$GITHUB_REPOSITORY" --cleanup-tag -y; done
       - id: l
         env:
           ATP_PRERENDER: LIST

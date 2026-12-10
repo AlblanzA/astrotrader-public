@@ -68,7 +68,7 @@ function render(it, lang) {
   const caption = captionOf(it, lang);
   const dir = join(WORK, `${it.pl}-${it.n}-${lang}`); mkdirSync(dir, { recursive: true });
   const out = join(dir, 'reel.mp4');
-  const url = `https://github.com/${process.env.GITHUB_REPOSITORY}/releases/download/reel-${it.pl}/${it.pl}-${it.n}-${lang}.mp4`;
+  const url = `https://github.com/${process.env.GITHUB_REPOSITORY}/releases/download/reelv2-${it.pl}/${it.pl}-${it.n}-${lang}.mp4`;
   try { execFileSync('curl', ['-sfL', '-o', out, url]); if (statSync(out).size > 500000) { console.log('  reel pre-prodotto'); return { out, caption }; } } catch {}
   return { out: renderReel(it, lang), caption };
 }
@@ -112,7 +112,7 @@ execFileSync('bash', ['-c', `[ -f ${WORK}/ambient.m4a ] || (python3 -I ${HERE}/r
 
 // Modalità pre-produzione: ATP_PRERENDER=<pianeta> → monta le 12 case × 9 lingue, controlla, carica nella Release reel-<pianeta>.
 if (process.env.ATP_PRERENDER) {
-  const pl = process.env.ATP_PRERENDER, tag = `reel-${pl}`, REPO_GH = process.env.GITHUB_REPOSITORY;
+  const pl = process.env.ATP_PRERENDER, tag = `reelv2-${pl}`, REPO_GH = process.env.GITHUB_REPOSITORY;
   const sh = (a, o = {}) => execFileSync('gh', a, { encoding: 'utf8', ...o });
   try { sh(['release', 'view', tag, '-R', REPO_GH]); } catch { sh(['release', 'create', tag, '-R', REPO_GH, '--title', `Reel ${pl}`, '--notes', 'Reel pre-prodotti (non modificare a mano)']); }
   const have = new Set(JSON.parse(sh(['release', 'view', tag, '-R', REPO_GH, '--json', 'assets']).trim()).assets.map((a) => a.name));
