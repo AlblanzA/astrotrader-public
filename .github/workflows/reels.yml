@@ -1,0 +1,55 @@
+# Reel «Pianeta in casa N»: genera dalle card K (ffmpeg + musica ambient) e pubblica su FB (9 Pagine) e IG (en).
+# Un reel al giorno per Pagina. Stato in reel/state.json.
+name: Reels
+on:
+  schedule:
+    - cron: '20 14,17,20 * * *'
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: 'Prova a secco (renderizza, non pubblica)'
+        type: boolean
+        default: true
+      langs:
+        description: 'Lingue (es. en,it)'
+        required: false
+permissions:
+  contents: write
+concurrency: reels
+defaults:
+  run:
+    shell: bash
+jobs:
+  reels:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - name: Dipendenze (ffmpeg, font, Pillow, numpy)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-freefont-ttf fonts-dejavu-core libraqm0
+          pip install --break-system-packages -q pillow numpy
+      - name: Reel
+        env:
+          ATP_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry && '1' || '' }}
+          ATP_REEL_LANGS: ${{ inputs.langs }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: node scripts/publish-reels.mjs
+      - name: Salva stato
+        if: always()
+        run: |
+          git config user.name 'atp-bot'; git config user.email 'atp-bot@users.noreply.github.com'
+          git add reel/state.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'reel: stato' -q
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
