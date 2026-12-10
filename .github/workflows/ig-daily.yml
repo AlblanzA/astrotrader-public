@@ -64,6 +64,11 @@ jobs:
           if [ "$LAST" = "$TODAY" ] && [ "${{ github.event_name }}" = "schedule" ]; then
             echo "Gia' postato per $TODAY (run schedulato) -> skip."
             echo "skip=true" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "schedule" ] && [ "$(node -p "require('./ig/social.json').date" 2>/dev/null)" != "$TODAY" ]; then
+            # Il carosello di oggi non e' ancora arrivato dal repo privato (Daily Carousel
+            # parte in ritardo): quando fa push di ig/ questo workflow scatta da solo.
+            echo "::notice::social.json non e' di oggi ($TODAY): aspetto il push del Daily Carousel -> skip."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"
           fi
