@@ -2,7 +2,7 @@
 # build.sh <framesdir> <audio.m4a> <out.mp4>
 set -e
 F=$1; A=$2; O=$3
-DUR=(4.0 7.5 6.5 7.5 7.5 8.5 8.5 8.5 5.5)   # durata+0.5 (xfade 0.5)
+DUR=(4.0 6.5 5.5 6.5 6.5 7.5 8.5 8.5 5.5)   # durata+0.5 (xfade 0.5)
 DJ=$(IFS=,; echo "${DUR[*]}")
 X=0.5
 inputs=""; for i in 1 2 3 4 5 6 7 8 9; do inputs="$inputs -loop 1 -t ${DUR[$((i-1))]} -i $F/s$i.png"; done

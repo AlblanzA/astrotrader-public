@@ -127,7 +127,7 @@ if (process.env.ATP_PRERENDER) {
         const out = renderReel({ pl, n: k, post }, lang);
         const pr = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration:stream=codec_type', '-of', 'json', out], { encoding: 'utf8' }));
         const dur = Number(pr.format.duration), kinds = pr.streams.map((s) => s.codec_type).sort().join(','), size = statSync(out).size;
-        if (dur < 58 || dur > 63 || kinds !== 'audio,video' || size < 1e6 || size > 60e6) { bad++; report.push(`SOSPETTO ${name}: ${dur}s ${kinds} ${size}B`); continue; }
+        if (dur < 53 || dur > 58 || kinds !== 'audio,video' || size < 1e6 || size > 60e6) { bad++; report.push(`SOSPETTO ${name}: ${dur}s ${kinds} ${size}B`); continue; }
         const f = join(dirname(out), name); execFileSync('cp', [out, f]);
         sh(['release', 'upload', tag, f, '-R', REPO_GH, '--clobber']);
         report.push(`ok ${name} ${size}B`);
