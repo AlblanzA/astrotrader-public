@@ -13,6 +13,14 @@
 - Personal natal chart: birth data -> radix wheel, houses, transits to natal, best-moment timing.
 - News & Outlook: financial-astrology articles with real transit dates.
 
+## Pricing (current)
+- Free: natal chart, daily sky and transits, world (mundane) map, markets section with planetary readings.
+- Markets Pro (the only paid plan, web and Android): EUR 14.99/month or EUR 99/year, with a 7-day free trial.
+- Older plans (9.99/month, 69.99/year, 199 lifetime) were retired in November 2026 and are no longer sold.
+
+## Use it from an AI assistant
+- MCP connector for Claude, ChatGPT and other MCP clients: https://astrotraderpro.astrotraderproapp.workers.dev/connect-ai
+
 ## Topics
 astrologia, astrologia finanziaria, esoterismo, tema natale, transiti planetari, case astrologiche, aspetti, nodi lunari, stelle fisse, astrologia mundana, cicli planetari dei mercati, financial astrology, esoteric astrology, natal chart, planetary transits, zodiac trading.
 
