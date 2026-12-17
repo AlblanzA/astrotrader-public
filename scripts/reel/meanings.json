@@ -367,5 +367,623 @@
 "ja": "リンクは概要欄",
 "hi": "लिंक विवरण में"
 }
+},
+"gift": {
+"sole": {
+"en": "natural presence and a clear sense of direction",
+"it": "presenza naturale e senso di direzione",
+"es": "presencia natural y sentido de dirección",
+"pt": "presença natural e sentido de direção",
+"fr": "présence naturelle et sens de la direction",
+"ru": "природное присутствие и чёткое чувство направления",
+"zh": "自然的存在感與清晰的方向感",
+"ja": "自然な存在感と明確な方向性",
+"hi": "सहज उपस्थिति और स्पष्ट दिशा-बोध"
+},
+"luna": {
+"en": "emotional intelligence and instinctive care",
+"it": "intelligenza emotiva e cura istintiva",
+"es": "inteligencia emocional y cuidado instintivo",
+"pt": "inteligência emocional e cuidado instintivo",
+"fr": "intelligence émotionnelle et attention instinctive",
+"ru": "эмоциональный интеллект и инстинктивная забота",
+"zh": "情緒智慧與本能的照顧",
+"ja": "感情の知性と本能的な思いやり",
+"hi": "भावनात्मक समझ और सहज देखभाल"
+},
+"mercurio": {
+"en": "quick thinking and clear expression",
+"it": "mente rapida ed espressione chiara",
+"es": "mente ágil y expresión clara",
+"pt": "mente rápida e expressão clara",
+"fr": "esprit vif et expression claire",
+"ru": "быстрый ум и ясная речь",
+"zh": "敏捷的思維與清晰的表達",
+"ja": "素早い思考と明快な表現",
+"hi": "तेज़ सोच और स्पष्ट अभिव्यक्ति"
+},
+"venere": {
+"en": "charm, harmony and a taste for beauty",
+"it": "fascino, armonia e gusto per il bello",
+"es": "encanto, armonía y gusto por lo bello",
+"pt": "charme, harmonia e gosto pelo belo",
+"fr": "charme, harmonie et goût du beau",
+"ru": "обаяние, гармония и вкус к прекрасному",
+"zh": "魅力、和諧與對美的品味",
+"ja": "魅力と調和、美を見る目",
+"hi": "आकर्षण, सामंजस्य और सुंदरता की परख"
+},
+"marte": {
+"en": "courage, initiative and the energy to start",
+"it": "coraggio, iniziativa ed energia per partire",
+"es": "coraje, iniciativa y energía para empezar",
+"pt": "coragem, iniciativa e energia para começar",
+"fr": "courage, initiative et énergie pour démarrer",
+"ru": "смелость, инициатива и энергия начинать",
+"zh": "勇氣、主動與開始行動的能量",
+"ja": "勇気と主導力、動き出すエネルギー",
+"hi": "साहस, पहल और शुरुआत करने की ऊर्जा"
+},
+"giove": {
+"en": "optimism, generosity and a wide view",
+"it": "ottimismo, generosità e visione ampia",
+"es": "optimismo, generosidad y visión amplia",
+"pt": "otimismo, generosidade e visão ampla",
+"fr": "optimisme, générosité et vision large",
+"ru": "оптимизм, щедрость и широкий взгляд",
+"zh": "樂觀、慷慨與寬廣的視野",
+"ja": "楽観性と寛大さ、広い視野",
+"hi": "आशावाद, उदारता और व्यापक दृष्टि"
+},
+"saturno": {
+"en": "discipline, patience and lasting results",
+"it": "disciplina, pazienza e risultati duraturi",
+"es": "disciplina, paciencia y resultados duraderos",
+"pt": "disciplina, paciência e resultados duradouros",
+"fr": "discipline, patience et résultats durables",
+"ru": "дисциплина, терпение и прочные результаты",
+"zh": "紀律、耐心與持久的成果",
+"ja": "規律と忍耐、長続きする成果",
+"hi": "अनुशासन, धैर्य और टिकाऊ परिणाम"
+},
+"urano": {
+"en": "originality and the courage to break the mould",
+"it": "originalità e coraggio di rompere gli schemi",
+"es": "originalidad y valor para romper moldes",
+"pt": "originalidade e coragem de quebrar padrões",
+"fr": "originalité et courage de briser les moules",
+"ru": "оригинальность и смелость ломать шаблоны",
+"zh": "獨創性與打破常規的勇氣",
+"ja": "独創性と型を破る勇気",
+"hi": "मौलिकता और ढर्रा तोड़ने का साहस"
+},
+"nettuno": {
+"en": "imagination, compassion and sensitivity",
+"it": "immaginazione, compassione e sensibilità",
+"es": "imaginación, compasión y sensibilidad",
+"pt": "imaginação, compaixão e sensibilidade",
+"fr": "imagination, compassion et sensibilité",
+"ru": "воображение, сострадание и чуткость",
+"zh": "想像力、同理心與敏感度",
+"ja": "想像力と共感、繊細さ",
+"hi": "कल्पना, करुणा और संवेदनशीलता"
+},
+"plutone": {
+"en": "depth, resilience and the power to renew",
+"it": "profondità, resilienza e potere di rinnovarsi",
+"es": "profundidad, resiliencia y poder de renovarse",
+"pt": "profundidade, resiliência e poder de se renovar",
+"fr": "profondeur, résilience et pouvoir de renouveau",
+"ru": "глубина, стойкость и сила обновления",
+"zh": "深度、韌性與重生的力量",
+"ja": "深さと回復力、生まれ変わる力",
+"hi": "गहराई, लचीलापन और नवीकरण की शक्ति"
+},
+"rahu": {
+"en": "a drive to grow beyond the familiar",
+"it": "spinta a crescere oltre il noto",
+"es": "impulso de crecer más allá de lo conocido",
+"pt": "impulso de crescer além do conhecido",
+"fr": "élan pour grandir au-delà du familier",
+"ru": "стремление расти за пределами привычного",
+"zh": "突破熟悉範圍、持續成長的動力",
+"ja": "慣れた世界を超えて成長しようとする力",
+"hi": "परिचित से आगे बढ़ने की प्रेरणा"
+},
+"ketu": {
+"en": "natural wisdom and the ease of letting go",
+"it": "saggezza naturale e facilità nel lasciar andare",
+"es": "sabiduría natural y facilidad para soltar",
+"pt": "sabedoria natural e facilidade em soltar",
+"fr": "sagesse naturelle et aisance à lâcher prise",
+"ru": "природная мудрость и умение отпускать",
+"zh": "天生的智慧與放下的從容",
+"ja": "生まれ持った知恵と手放す軽やかさ",
+"hi": "सहज ज्ञान और छोड़ देने की सहजता"
+},
+"fortuna": {
+"en": "a sense of ease where you feel most yourself",
+"it": "senso di facilità dove ti senti più te stesso",
+"es": "sensación de facilidad donde más eres tú",
+"pt": "sensação de facilidade onde você é mais você",
+"fr": "sentiment d’aisance là où l’on est soi-même",
+"ru": "ощущение лёгкости там, где вы наиболее вы",
+"zh": "在最像自己的地方感到輕鬆自在",
+"ja": "自分らしくいられる場所での心地よさ",
+"hi": "जहाँ आप सबसे अधिक स्वयं होते हैं वहाँ सहजता"
+},
+"lilith": {
+"en": "honesty, independence and an unfiltered voice",
+"it": "onestà, indipendenza e voce senza filtri",
+"es": "honestidad, independencia y voz sin filtros",
+"pt": "honestidade, independência e voz sem filtros",
+"fr": "honnêteté, indépendance et voix sans filtre",
+"ru": "честность, независимость и голос без фильтров",
+"zh": "誠實、獨立與不加修飾的聲音",
+"ja": "正直さと自立、飾らない声",
+"hi": "ईमानदारी, स्वतंत्रता और बेबाक आवाज़"
+}
+},
+"shadow": {
+"sole": {
+"en": "ego, needing to be seen, pride",
+"it": "ego, bisogno di essere visti, orgoglio",
+"es": "ego, necesidad de ser visto, orgullo",
+"pt": "ego, necessidade de ser visto, orgulho",
+"fr": "ego, besoin d’être vu, orgueil",
+"ru": "эго, потребность в признании, гордыня",
+"zh": "自我膨脹、渴望被看見、驕傲",
+"ja": "エゴ、認められたい気持ち、プライド",
+"hi": "अहं, पहचाने जाने की चाह, अभिमान"
+},
+"luna": {
+"en": "moodiness, clinging, old emotional habits",
+"it": "sbalzi d’umore, attaccamento, vecchie abitudini emotive",
+"es": "cambios de humor, apego, viejos hábitos emocionales",
+"pt": "oscilações de humor, apego, velhos hábitos emocionais",
+"fr": "humeur changeante, attachement, vieilles habitudes émotionnelles",
+"ru": "перепады настроения, цепляние, старые эмоциональные привычки",
+"zh": "情緒起伏、依附、舊有的情緒慣性",
+"ja": "気分の波、執着、昔からの感情の癖",
+"hi": "मनोदशा में उतार-चढ़ाव, चिपकाव, पुरानी भावनात्मक आदतें"
+},
+"mercurio": {
+"en": "overthinking, scattered focus, nervous talk",
+"it": "pensare troppo, attenzione dispersa, parlare per nervosismo",
+"es": "pensar demasiado, atención dispersa, hablar por nervios",
+"pt": "pensar demais, foco disperso, falar por nervosismo",
+"fr": "trop réfléchir, attention dispersée, parler par nervosité",
+"ru": "избыток мыслей, рассеянное внимание, нервная болтовня",
+"zh": "想太多、注意力分散、緊張多話",
+"ja": "考えすぎ、集中力の散漫、緊張からの多弁",
+"hi": "ज़्यादा सोचना, बिखरा ध्यान, घबराहट में बोलना"
+},
+"venere": {
+"en": "indulgence, people-pleasing, avoiding conflict",
+"it": "eccessi di indulgenza, compiacere gli altri, evitare i conflitti",
+"es": "indulgencia, complacer a otros, evitar conflictos",
+"pt": "indulgência, agradar aos outros, evitar conflitos",
+"fr": "complaisance, vouloir plaire, éviter les conflits",
+"ru": "потакание себе, угодничество, избегание конфликтов",
+"zh": "縱容自己、討好他人、逃避衝突",
+"ja": "甘やかし、人に合わせすぎ、衝突を避けること",
+"hi": "अति-भोग, सबको खुश करना, टकराव से बचना"
+},
+"marte": {
+"en": "impatience, anger, rushing in",
+"it": "impazienza, rabbia, agire d’impulso",
+"es": "impaciencia, enojo, lanzarse sin pensar",
+"pt": "impaciência, raiva, agir por impulso",
+"fr": "impatience, colère, foncer tête baissée",
+"ru": "нетерпение, гнев, поспешные действия",
+"zh": "急躁、怒氣、貿然行動",
+"ja": "短気、怒り、衝動的な行動",
+"hi": "अधीरता, क्रोध, जल्दबाज़ी में कूद पड़ना"
+},
+"giove": {
+"en": "exaggeration, overpromising, excess",
+"it": "esagerazione, promettere troppo, eccessi",
+"es": "exageración, prometer de más, excesos",
+"pt": "exagero, prometer demais, excessos",
+"fr": "exagération, promesses excessives, excès",
+"ru": "преувеличение, лишние обещания, излишества",
+"zh": "誇大、承諾過多、過度",
+"ja": "誇張、約束のしすぎ、行き過ぎ",
+"hi": "अतिशयोक्ति, ज़रूरत से ज़्यादा वादे, अति"
+},
+"saturno": {
+"en": "fear of failing, rigidity, self-criticism",
+"it": "paura di fallire, rigidità, autocritica",
+"es": "miedo a fallar, rigidez, autocrítica",
+"pt": "medo de falhar, rigidez, autocrítica",
+"fr": "peur d’échouer, rigidité, autocritique",
+"ru": "страх неудачи, жёсткость, самокритика",
+"zh": "害怕失敗、僵化、自我批評",
+"ja": "失敗への恐れ、頑なさ、自己批判",
+"hi": "असफलता का डर, कठोरता, आत्म-आलोचना"
+},
+"urano": {
+"en": "restlessness, sudden breaks, rebelling for its own sake",
+"it": "irrequietezza, rotture improvvise, ribellione fine a sé stessa",
+"es": "inquietud, rupturas repentinas, rebeldía por rebeldía",
+"pt": "inquietação, rupturas repentinas, rebeldia por rebeldia",
+"fr": "agitation, ruptures soudaines, rébellion gratuite",
+"ru": "беспокойство, внезапные разрывы, бунт ради бунта",
+"zh": "躁動、突然斷裂、為反叛而反叛",
+"ja": "落ち着きのなさ、突然の断絶、反抗のための反抗",
+"hi": "बेचैनी, अचानक टूटना, केवल विद्रोह के लिए विद्रोह"
+},
+"nettuno": {
+"en": "confusion, idealising, avoiding reality",
+"it": "confusione, idealizzazione, fuga dalla realtà",
+"es": "confusión, idealizar, evadir la realidad",
+"pt": "confusão, idealização, fuga da realidade",
+"fr": "confusion, idéalisation, fuite du réel",
+"ru": "путаница, идеализация, бегство от реальности",
+"zh": "迷惘、過度理想化、逃避現實",
+"ja": "混乱、理想化、現実逃避",
+"hi": "भ्रम, आदर्शीकरण, वास्तविकता से भागना"
+},
+"plutone": {
+"en": "control, obsession, all-or-nothing thinking",
+"it": "controllo, ossessione, tutto o niente",
+"es": "control, obsesión, todo o nada",
+"pt": "controle, obsessão, tudo ou nada",
+"fr": "contrôle, obsession, tout ou rien",
+"ru": "контроль, одержимость, всё или ничего",
+"zh": "控制慾、執著、非黑即白",
+"ja": "支配欲、執着、極端な考え方",
+"hi": "नियंत्रण, जुनून, सब कुछ या कुछ नहीं"
+},
+"rahu": {
+"en": "restless hunger, never feeling it is enough",
+"it": "fame inquieta, non sentirsi mai appagati",
+"es": "hambre inquieta, nunca sentir que basta",
+"pt": "fome inquieta, nunca sentir que basta",
+"fr": "faim inquiète, ne jamais se sentir comblé",
+"ru": "неутолимый голод, ощущение, что всегда мало",
+"zh": "焦躁的渴求、永遠覺得不夠",
+"ja": "満たされない渇望、決して足りないという感覚",
+"hi": "बेचैन भूख, कभी पर्याप्त न लगना"
+},
+"ketu": {
+"en": "withdrawing, doubting yourself, losing interest",
+"it": "ritirarsi, dubitare di sé, perdere interesse",
+"es": "retraerse, dudar de uno mismo, perder el interés",
+"pt": "retrair-se, duvidar de si, perder o interesse",
+"fr": "se replier, douter de soi, perdre l’intérêt",
+"ru": "уход в себя, сомнения в себе, потеря интереса",
+"zh": "退縮、自我懷疑、失去興趣",
+"ja": "引きこもり、自己不信、興味の喪失",
+"hi": "सिमट जाना, ख़ुद पर संदेह, रुचि खो देना"
+},
+"fortuna": {
+"en": "taking ease for granted, drifting",
+"it": "dare la facilità per scontata, lasciarsi andare alla deriva",
+"es": "dar la facilidad por sentada, dejarse llevar",
+"pt": "tomar a facilidade como garantida, deixar-se levar",
+"fr": "tenir l’aisance pour acquise, dériver",
+"ru": "принимать лёгкость как должное, плыть по течению",
+"zh": "把順遂視為理所當然、隨波逐流",
+"ja": "心地よさを当たり前に思う、流される",
+"hi": "सहजता को सामान्य मान लेना, बहते जाना"
+},
+"lilith": {
+"en": "isolation, bitterness, picking fights",
+"it": "isolamento, amarezza, cercare lo scontro",
+"es": "aislamiento, amargura, buscar pelea",
+"pt": "isolamento, amargura, procurar briga",
+"fr": "isolement, amertume, chercher la dispute",
+"ru": "изоляция, горечь, склонность к конфликтам",
+"zh": "孤立、苦澀、愛起衝突",
+"ja": "孤立、苦々しさ、衝突を招くこと",
+"hi": "अलगाव, कड़वाहट, झगड़े मोल लेना"
+}
+},
+"ask": {
+"1": {
+"en": "How do I want to be seen — and does that match who I am?",
+"it": "Come voglio essere visto — e corrisponde a chi sono?",
+"es": "¿Cómo quiero que me vean, y coincide con quien soy?",
+"pt": "Como quero ser visto — e isso combina com quem eu sou?",
+"fr": "Comment ai-je envie d’être vu — et est-ce fidèle à qui je suis ?",
+"ru": "Каким я хочу выглядеть — и совпадает ли это с тем, кто я есть?",
+"zh": "我希望別人如何看我？這和真實的我一致嗎？",
+"ja": "私はどう見られたいのか。それは本当の私と合っているか。",
+"hi": "मैं कैसे दिखना चाहता/चाहती हूँ — और क्या यह मेरे असली रूप से मेल खाता है?"
+},
+"2": {
+"en": "What do I truly value, and am I putting my energy into it?",
+"it": "Che cosa valorizzo davvero, e ci sto mettendo le energie?",
+"es": "¿Qué valoro de verdad y le estoy dedicando mi energía?",
+"pt": "O que eu valorizo de verdade e estou investindo minha energia nisso?",
+"fr": "Qu’est-ce que je valorise vraiment, et y ai-je mis mon énergie ?",
+"ru": "Что я действительно ценю — и вкладываю ли в это силы?",
+"zh": "我真正重視的是什麼？我的精力放在上面了嗎？",
+"ja": "私が本当に大切にしているものは何か。そこにエネルギーを注げているか。",
+"hi": "मैं सच में किसे महत्व देता/देती हूँ, और क्या अपनी ऊर्जा उसी में लगा रहा/रही हूँ?"
+},
+"3": {
+"en": "What do I need to say, learn or ask — and who is waiting to hear it?",
+"it": "Che cosa devo dire, imparare o chiedere — e chi aspetta di sentirlo?",
+"es": "¿Qué necesito decir, aprender o preguntar, y quién espera oírlo?",
+"pt": "O que preciso dizer, aprender ou perguntar — e quem está esperando ouvir?",
+"fr": "Que dois-je dire, apprendre ou demander — et qui attend de l’entendre ?",
+"ru": "Что мне нужно сказать, узнать или спросить — и кто ждёт этого?",
+"zh": "我需要說出口、學習或詢問的是什麼？誰正在等著聽？",
+"ja": "私が言うべきこと、学ぶべきこと、尋ねるべきことは何か。誰が待っているか。",
+"hi": "मुझे क्या कहना, सीखना या पूछना है — और कौन इसे सुनने का इंतज़ार कर रहा है?"
+},
+"4": {
+"en": "What makes me feel at home — and what do I still carry from my roots?",
+"it": "Che cosa mi fa sentire a casa — e che cosa delle mie radici porto ancora con me?",
+"es": "¿Qué me hace sentir en casa y qué de mis raíces sigo llevando?",
+"pt": "O que me faz sentir em casa — e o que das minhas raízes ainda carrego?",
+"fr": "Qu’est-ce qui me fait me sentir chez moi — et qu’est-ce que je porte encore de mes racines ?",
+"ru": "Что даёт мне ощущение дома — и что из моих корней я до сих пор несу в себе?",
+"zh": "什麼讓我有家的感覺？我仍帶著哪些來自根源的東西？",
+"ja": "何が私に「家」を感じさせるか。ルーツから今も受け継いでいるものは何か。",
+"hi": "मुझे घर जैसा क्या लगता है — और अपनी जड़ों से मैं आज भी क्या लिए चलता/चलती हूँ?"
+},
+"5": {
+"en": "What makes me feel alive — and when did I last do it just for joy?",
+"it": "Che cosa mi fa sentire vivo — e quando l’ho fatto l’ultima volta solo per gioia?",
+"es": "¿Qué me hace sentir vivo y cuándo lo hice por última vez solo por placer?",
+"pt": "O que me faz sentir vivo — e quando fiz isso pela última vez só por prazer?",
+"fr": "Qu’est-ce qui me fait me sentir vivant — et quand l’ai-je fait pour la dernière fois juste pour le plaisir ?",
+"ru": "Что делает меня живым — и когда я в последний раз делал это просто ради радости?",
+"zh": "什麼讓我感到充滿生命力？上一次純粹為了快樂而做是什麼時候？",
+"ja": "何が私を生き生きさせるか。最後に純粋な楽しみのためにしたのはいつか。",
+"hi": "मुझे जीवंत क्या करता है — और आख़िरी बार मैंने इसे केवल आनंद के लिए कब किया?"
+},
+"6": {
+"en": "Which daily habit would change the most if I improved it?",
+"it": "Quale abitudine quotidiana cambierebbe di più la mia vita se la migliorassi?",
+"es": "¿Qué hábito diario cambiaría más mi vida si lo mejorara?",
+"pt": "Qual hábito diário mais mudaria minha vida se eu o melhorasse?",
+"fr": "Quelle habitude quotidienne changerait le plus ma vie si je l’améliorais ?",
+"ru": "Какая ежедневная привычка сильнее всего изменит мою жизнь, если я её улучшу?",
+"zh": "哪一個日常習慣若有所改善，會帶來最大的改變？",
+"ja": "日々の習慣のうち、改善すると一番変化が大きいのはどれか。",
+"hi": "कौन-सी रोज़ की आदत सुधारने पर मेरे जीवन को सबसे ज़्यादा बदलेगी?"
+},
+"7": {
+"en": "What do I look for in a partner — and what do I bring to the table?",
+"it": "Che cosa cerco in un partner — e che cosa porto io?",
+"es": "¿Qué busco en una pareja y qué aporto yo?",
+"pt": "O que procuro em um parceiro — e o que eu levo para a relação?",
+"fr": "Qu’est-ce que je cherche chez un partenaire — et qu’est-ce que j’apporte ?",
+"ru": "Что я ищу в партнёре — и что приношу в отношения сам?",
+"zh": "我在伴侶身上尋找什麼？我又帶來了什麼？",
+"ja": "私はパートナーに何を求めているか。そして私は何を差し出せるか。",
+"hi": "मैं साथी में क्या ढूँढता/ढूँढती हूँ — और रिश्ते में खुद क्या लाता/लाती हूँ?"
+},
+"8": {
+"en": "What am I ready to let go of so that something deeper can begin?",
+"it": "Che cosa sono pronto a lasciare andare perché possa iniziare qualcosa di più profondo?",
+"es": "¿Qué estoy listo para soltar para que algo más profundo pueda empezar?",
+"pt": "O que estou pronto para soltar para que algo mais profundo possa começar?",
+"fr": "De quoi suis-je prêt à me défaire pour que quelque chose de plus profond commence ?",
+"ru": "Что я готов отпустить, чтобы началось что-то более глубокое?",
+"zh": "我準備好放下什麼，好讓更深的事物開始？",
+"ja": "もっと深い何かが始まるために、私は何を手放せるか。",
+"hi": "कुछ और गहरा शुरू हो सके, इसके लिए मैं क्या छोड़ने को तैयार हूँ?"
+},
+"9": {
+"en": "What do I believe, and what would I like to explore beyond my usual world?",
+"it": "In che cosa credo, e che cosa vorrei esplorare oltre il mio mondo abituale?",
+"es": "¿En qué creo y qué me gustaría explorar más allá de mi mundo habitual?",
+"pt": "No que acredito e o que gostaria de explorar além do meu mundo habitual?",
+"fr": "En quoi est-ce que je crois, et qu’aimerais-je explorer au-delà de mon monde habituel ?",
+"ru": "Во что я верю и что хотел бы исследовать за пределами привычного мира?",
+"zh": "我相信什麼？我想在日常世界之外探索什麼？",
+"ja": "私は何を信じているか。いつもの世界の外で何を探りたいか。",
+"hi": "मैं किसमें विश्वास करता/करती हूँ, और अपनी रोज़ की दुनिया से आगे क्या खोजना चाहता/चाहती हूँ?"
+},
+"10": {
+"en": "What do I want to be known for — and what is the next concrete step?",
+"it": "Per che cosa voglio essere riconosciuto — e qual è il prossimo passo concreto?",
+"es": "¿Por qué quiero ser reconocido y cuál es el siguiente paso concreto?",
+"pt": "Pelo que quero ser reconhecido — e qual é o próximo passo concreto?",
+"fr": "Pour quoi ai-je envie d’être reconnu — et quelle est la prochaine étape concrète ?",
+"ru": "Чем я хочу быть известен — и каков следующий конкретный шаг?",
+"zh": "我希望以什麼被人認識？下一個具體的步驟是什麼？",
+"ja": "私は何で知られたいか。次の具体的な一歩は何か。",
+"hi": "मैं किस काम के लिए जाना जाना चाहता/चाहती हूँ — और अगला ठोस कदम क्या है?"
+},
+"11": {
+"en": "Which people and groups share my hopes — and am I showing up for them?",
+"it": "Quali persone e gruppi condividono le mie speranze — e io ci sono per loro?",
+"es": "¿Qué personas y grupos comparten mis esperanzas y estoy presente para ellos?",
+"pt": "Quais pessoas e grupos compartilham minhas esperanças — e eu estou presente para eles?",
+"fr": "Quelles personnes et quels groupes partagent mes espoirs — et suis-je présent pour eux ?",
+"ru": "Какие люди и сообщества разделяют мои надежды — и бываю ли я рядом с ними?",
+"zh": "哪些人與群體與我懷抱相同的願望？我有為他們現身嗎？",
+"ja": "私の希望を分かち合う人やグループは誰か。私は彼らのために動けているか。",
+"hi": "कौन-से लोग और समूह मेरी आशाएँ साझा करते हैं — और क्या मैं उनके लिए उपस्थित हूँ?"
+},
+"12": {
+"en": "What do I need in order to rest, release or face things in private?",
+"it": "Di che cosa ho bisogno per riposare, lasciar andare o affrontare in privato?",
+"es": "¿Qué necesito para descansar, soltar o enfrentar en privado?",
+"pt": "O que preciso para descansar, soltar ou enfrentar em privado?",
+"fr": "De quoi ai-je besoin pour me reposer, lâcher prise ou affronter en privé ?",
+"ru": "Что мне нужно, чтобы отдохнуть, отпустить или встретить лицом к лицу наедине с собой?",
+"zh": "我需要什麼，才能在獨處時休息、放下或面對？",
+"ja": "一人の時間に、休むため、手放すため、向き合うために何が必要か。",
+"hi": "एकांत में आराम करने, छोड़ने या सामना करने के लिए मुझे क्या चाहिए?"
+}
+},
+"dig": {
+"dom": {
+"en": "Domicile — the planet is at home here and works with ease.",
+"it": "Domicilio — il pianeta è a casa sua e lavora con facilità.",
+"es": "Domicilio: el planeta está en casa y actúa con facilidad.",
+"pt": "Domicílio: o planeta está em casa e atua com facilidade.",
+"fr": "Domicile : la planète est chez elle et agit avec aisance.",
+"ru": "Обитель: планета у себя дома и действует легко.",
+"zh": "入廟（本位）：行星如在家中，運作自然順暢。",
+"ja": "ドミサイル（本位）：天体が自分の家にいて、スムーズに働きます。",
+"hi": "स्वगृह: ग्रह अपने घर में है और सहजता से काम करता है।"
+},
+"exalt": {
+"en": "Exaltation — the planet is honoured here and shows its best side.",
+"it": "Esaltazione — il pianeta è onorato e mostra il suo lato migliore.",
+"es": "Exaltación: el planeta es honrado y muestra su mejor lado.",
+"pt": "Exaltação: o planeta é honrado e mostra seu melhor lado.",
+"fr": "Exaltation : la planète est honorée et montre son meilleur visage.",
+"ru": "Экзальтация: планета в почёте и показывает лучшее.",
+"zh": "旺（擢升）：行星受到尊崇，展現最好的一面。",
+"ja": "エグザルテーション（高揚）：天体が敬われ、最良の面を見せます。",
+"hi": "उच्च: ग्रह सम्मानित है और अपना सर्वश्रेष्ठ पक्ष दिखाता है।"
+},
+"det": {
+"en": "Detriment — the planet is out of its element and needs more conscious effort.",
+"it": "Esilio — il pianeta è fuori dal suo elemento e richiede più impegno consapevole.",
+"es": "Detrimento: el planeta está fuera de su elemento y pide más esfuerzo consciente.",
+"pt": "Detrimento: o planeta está fora do seu elemento e pede mais esforço consciente.",
+"fr": "Exil : la planète est hors de son élément et demande plus d’effort conscient.",
+"ru": "Изгнание: планета вне своей стихии и требует больше осознанных усилий.",
+"zh": "陷（失勢）：行星不在自己的領域，需要更有意識的努力。",
+"ja": "デトリメント（損傷）：天体が本領を発揮しにくく、意識的な努力が必要です。",
+"hi": "प्रतिकूल स्थिति: ग्रह अपने स्वभाव से हटकर है और उसे अधिक सचेत प्रयास चाहिए।"
+},
+"fall": {
+"en": "Fall — the planet is under pressure; its gifts grow through patience.",
+"it": "Caduta — il pianeta è sotto pressione; i suoi doni crescono con la pazienza.",
+"es": "Caída: el planeta está bajo presión; sus dones crecen con paciencia.",
+"pt": "Queda: o planeta está sob pressão; seus dons crescem com paciência.",
+"fr": "Chute : la planète est sous pression ; ses dons grandissent avec la patience.",
+"ru": "Падение: планета под давлением; её дары раскрываются с терпением.",
+"zh": "弊（落陷）：行星承受壓力，其天賦需要耐心才能成長。",
+"ja": "フォール（失墜）：天体が圧力を受けており、その才能は忍耐で育ちます。",
+"hi": "नीच: ग्रह दबाव में है; उसके उपहार धैर्य से बढ़ते हैं।"
+}
+},
+"lab": {
+"planet": {
+"en": "Planet",
+"it": "Pianeta",
+"es": "Planeta",
+"pt": "Planeta",
+"fr": "Planète",
+"ru": "Планета",
+"zh": "行星",
+"ja": "天体",
+"hi": "ग्रह"
+},
+"house": {
+"en": "House",
+"it": "Casa",
+"es": "Casa",
+"pt": "Casa",
+"fr": "Maison",
+"ru": "Дом",
+"zh": "宮位",
+"ja": "ハウス",
+"hi": "भाव"
+},
+"gift": {
+"en": "Strength",
+"it": "Punto di forza",
+"es": "Punto fuerte",
+"pt": "Ponto forte",
+"fr": "Point fort",
+"ru": "Сильная сторона",
+"zh": "優勢",
+"ja": "強み",
+"hi": "शक्ति"
+},
+"shadow": {
+"en": "Watch out for",
+"it": "Attenzione a",
+"es": "Cuidado con",
+"pt": "Atenção a",
+"fr": "Attention à",
+"ru": "Остерегайтесь",
+"zh": "留意",
+"ja": "注意点",
+"hi": "ध्यान रखें"
+},
+"ask": {
+"en": "Ask yourself",
+"it": "Chiediti",
+"es": "Pregúntate",
+"pt": "Pergunte-se",
+"fr": "Demandez-vous",
+"ru": "Спросите себя",
+"zh": "問問自己",
+"ja": "自分に問いかけてみて",
+"hi": "ख़ुद से पूछें"
+},
+"dig": {
+"en": "In the traditions",
+"it": "Nelle tradizioni",
+"es": "En las tradiciones",
+"pt": "Nas tradições",
+"fr": "Dans les traditions",
+"ru": "В традициях",
+"zh": "在傳統占星中",
+"ja": "伝統占星術では",
+"hi": "परंपरा में"
+}
+},
+"dignity": {
+"sole": {
+"5": "dom",
+"1": "exalt",
+"11": "det",
+"7": "fall"
+},
+"luna": {
+"4": "dom",
+"2": "exalt",
+"10": "det",
+"8": "fall"
+},
+"mercurio": {
+"3": "dom",
+"6": [
+"dom",
+"exalt"
+],
+"9": "det",
+"12": [
+"det",
+"fall"
+]
+},
+"venere": {
+"2": "dom",
+"7": "dom",
+"12": "exalt",
+"1": "det",
+"8": "det",
+"6": "fall"
+},
+"marte": {
+"1": "dom",
+"8": "dom",
+"10": "exalt",
+"7": "det",
+"2": "det",
+"4": "fall"
+},
+"giove": {
+"9": "dom",
+"12": "dom",
+"4": "exalt",
+"3": "det",
+"6": "det",
+"10": "fall"
+},
+"saturno": {
+"10": "dom",
+"11": "dom",
+"7": "exalt",
+"4": "det",
+"5": "det",
+"1": "fall"
+}
 }
 }

@@ -22,6 +22,7 @@ const FB = 'https://graph.facebook.com/v21.0';
 const IGG = 'https://graph.instagram.com/v21.0';
 const STATE = join(REPO, 'reel', 'state.json');
 const WORK = process.env.ATP_REEL_WORK || '/tmp/reels';
+const MEAN = JSON.parse(readFileSync(join(HERE, 'reel', 'meanings.json'), 'utf8'));
 const i18n = JSON.parse(readFileSync(join(HERE, 'reel', 'i18n.json'), 'utf8'));
 const pages = { ...JSON.parse(readFileSync(join(REPO, 'fb', 'pages.json'), 'utf8')), en: process.env.FB_PAGE_ID };
 const IG_USER = process.env.IG_USER_ID, IG_TOKEN = process.env.IG_ACCESS_TOKEN, USER_TOKEN = process.env.FB_PAGE_TOKEN;
@@ -50,8 +51,20 @@ function pending(lang) {
 }
 
 function captionOf(it, lang) {
-  const T = i18n.text[lang], P = i18n.planets[it.pl][lang];
-  return `${P} — ${T.h.replace('{N}', it.n)}\n\n${T.q.replace('{P}', P)}\n${T.c}\n\n${T.n.replace(/^[^:：]*[:：]\s*/, 'https://')}\n\n${T.t} #${it.pl}`;
+  const T = i18n.text[lang], P = i18n.planets[it.pl][lang], N = String(it.n);
+  const H = T.h.replace('{N}', N), co = (lang === 'zh' || lang === 'ja') ? '：' : ': ';
+  const g = (k) => (MEAN[k][it.pl] || MEAN[k])[lang] || '';
+  const dg = MEAN.dignity[it.pl] && MEAN.dignity[it.pl][N];
+  const digTxt = dg ? [].concat(dg).map((s) => MEAN.dig[s][lang]).join(' ') : '';
+  const L = MEAN.lab, rows = [
+    `${P} = ${MEAN.planets[it.pl][lang]}`,
+    `${H} = ${MEAN.houses[N][lang]}`,
+    `${L.gift[lang]}${co}${MEAN.gift[it.pl][lang]}`,
+    `${L.shadow[lang]}${co}${MEAN.shadow[it.pl][lang]}`,
+    digTxt && `${L.dig[lang]}${co}${digTxt}`,
+    `${L.ask[lang]}${co}${MEAN.ask[N][lang]}`,
+  ].filter(Boolean);
+  return `${P} — ${H}\n\n${rows.join('\n')}\n\n${T.q.replace('{P}', P)}\n${T.c}\n\n${T.n}\n\n${T.t} #${P.replace(/\s+/g, '')}`;
 }
 
 function renderReel(it, lang) {
