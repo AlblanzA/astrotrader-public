@@ -58,7 +58,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-freefont-ttf fonts-dejavu-core libraqm0
-          sudo pip install --break-system-packages -q pillow numpy
+          sudo pip install --break-system-packages -q pillow numpy opencv-python-headless
       - name: Pre-render ${{ matrix.planet }}
         env:
           ATP_PRERENDER: ${{ matrix.planet }}
