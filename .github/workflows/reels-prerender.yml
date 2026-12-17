@@ -28,7 +28,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          for t in $(gh release list -R "$GITHUB_REPOSITORY" --limit 100 --json tagName --jq '.[].tagName' | grep -E '^reel-[a-z]+$' || true); do gh release delete "$t" -R "$GITHUB_REPOSITORY" --cleanup-tag -y; done
+          for t in $(gh release list -R "$GITHUB_REPOSITORY" --limit 100 --json tagName --jq '.[].tagName' | grep -E '^reel(v2)?-[a-z]+$' || true); do gh release delete "$t" -R "$GITHUB_REPOSITORY" --cleanup-tag -y; done
       - id: l
         env:
           ATP_PRERENDER: LIST
@@ -44,7 +44,7 @@ jobs:
     timeout-minutes: 340
     strategy:
       fail-fast: false
-      max-parallel: 5
+      max-parallel: 14
       matrix:
         planet: ${{ fromJson(needs.elenco.outputs.planets) }}
     steps:

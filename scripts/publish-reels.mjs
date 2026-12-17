@@ -57,9 +57,9 @@ function captionOf(it, lang) {
 function renderReel(it, lang) {
   const dir = join(WORK, `${it.pl}-${it.n}-${lang}`); mkdirSync(dir, { recursive: true });
   execFileSync('curl', ['-sfL', '-o', join(dir, 'card.jpg'), it.post.images[it.n]]);
-  execFileSync('python3', ['-I', join(HERE, 'reel', 'frames.py'), join(dir, 'card.jpg'), join(dir, 'f'), lang, it.pl], { stdio: 'inherit' });
+  execFileSync('python3', ['-I', join(HERE, 'reel', 'reel3.py'), join(dir, 'card.jpg'), join(dir, 'reel.mp4'), lang, it.pl, join(WORK, 'sfx.wav'), String(it.n)], { stdio: 'inherit' });
   const out = join(dir, 'reel.mp4');
-  execFileSync('bash', [join(HERE, 'reel', 'build.sh'), join(dir, 'f'), join(WORK, 'ambient.m4a'), out], { stdio: 'inherit' });
+
   return out;
 }
 
@@ -68,7 +68,7 @@ function render(it, lang) {
   const caption = captionOf(it, lang);
   const dir = join(WORK, `${it.pl}-${it.n}-${lang}`); mkdirSync(dir, { recursive: true });
   const out = join(dir, 'reel.mp4');
-  const url = `https://github.com/${process.env.GITHUB_REPOSITORY}/releases/download/reelv2-${it.pl}/${it.pl}-${it.n}-${lang}.mp4`;
+  const url = `https://github.com/${process.env.GITHUB_REPOSITORY}/releases/download/reelv3-${it.pl}/${it.pl}-${it.n}-${lang}.mp4`;
   try { execFileSync('curl', ['-sfL', '-o', out, url]); if (statSync(out).size > 500000) { console.log('  reel pre-prodotto'); return { out, caption }; } } catch {}
   return { out: renderReel(it, lang), caption };
 }
@@ -108,11 +108,11 @@ async function postIg(file, caption, key) {
 
 if (process.env.ATP_PRERENDER === 'LIST') { console.log(JSON.stringify(order.filter((p) => i18n.planets[p]))); process.exit(0); }
 mkdirSync(WORK, { recursive: true });
-execFileSync('bash', ['-c', `[ -f ${WORK}/ambient.m4a ] || (python3 -I ${HERE}/reel/ambient.py ${WORK}/ambient.wav 60 && ffmpeg -y -loglevel error -i ${WORK}/ambient.wav -c:a aac -b:a 160k ${WORK}/ambient.m4a)`], { stdio: 'inherit' });
+execFileSync('python3', ['-I', join(HERE, 'reel', 'sfx3.py'), join(WORK, 'sfx.wav')], { stdio: 'inherit' });
 
 // Modalità pre-produzione: ATP_PRERENDER=<pianeta> → monta le 12 case × 9 lingue, controlla, carica nella Release reel-<pianeta>.
 if (process.env.ATP_PRERENDER) {
-  const pl = process.env.ATP_PRERENDER, tag = `reelv2-${pl}`, REPO_GH = process.env.GITHUB_REPOSITORY;
+  const pl = process.env.ATP_PRERENDER, tag = `reelv3-${pl}`, REPO_GH = process.env.GITHUB_REPOSITORY;
   const sh = (a, o = {}) => execFileSync('gh', a, { encoding: 'utf8', ...o });
   try { sh(['release', 'view', tag, '-R', REPO_GH]); } catch { sh(['release', 'create', tag, '-R', REPO_GH, '--title', `Reel ${pl}`, '--notes', 'Reel pre-prodotti (non modificare a mano)']); }
   const have = new Set(JSON.parse(sh(['release', 'view', tag, '-R', REPO_GH, '--json', 'assets']).trim()).assets.map((a) => a.name));
@@ -127,7 +127,7 @@ if (process.env.ATP_PRERENDER) {
         const out = renderReel({ pl, n: k, post }, lang);
         const pr = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration:stream=codec_type', '-of', 'json', out], { encoding: 'utf8' }));
         const dur = Number(pr.format.duration), kinds = pr.streams.map((s) => s.codec_type).sort().join(','), size = statSync(out).size;
-        if (dur < 53 || dur > 58 || kinds !== 'audio,video' || size < 1e6 || size > 60e6) { bad++; report.push(`SOSPETTO ${name}: ${dur}s ${kinds} ${size}B`); continue; }
+        if (dur < 29.5 || dur > 31.5 || kinds !== 'audio,video' || size < 1e6 || size > 60e6) { bad++; report.push(`SOSPETTO ${name}: ${dur}s ${kinds} ${size}B`); continue; }
         const f = join(dirname(out), name); execFileSync('cp', [out, f]);
         sh(['release', 'upload', tag, f, '-R', REPO_GH, '--clobber']);
         report.push(`ok ${name} ${size}B`);

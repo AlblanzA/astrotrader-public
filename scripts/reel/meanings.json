@@ -1,0 +1,371 @@
+{
+"planets": {
+"sole": {
+"en": "identity · vitality · purpose",
+"it": "identità · vitalità · scopo",
+"es": "identidad · vitalidad · propósito",
+"pt": "identidade · vitalidade · propósito",
+"fr": "identité · vitalité · mission",
+"ru": "идентичность · жизненная сила · предназначение",
+"zh": "自我 · 活力 · 人生使命",
+"ja": "自分らしさ · 生命力 · 目的",
+"hi": "पहचान · जीवन-शक्ति · उद्देश्य"
+},
+"luna": {
+"en": "emotions · instincts · home",
+"it": "emozioni · istinto · casa",
+"es": "emociones · instinto · hogar",
+"pt": "emoções · instinto · lar",
+"fr": "émotions · instinct · foyer",
+"ru": "эмоции · инстинкты · дом",
+"zh": "情緒 · 本能 · 安全感",
+"ja": "感情 · 本能 · 安らぎ",
+"hi": "भावनाएँ · सहज-बोध · घर"
+},
+"mercurio": {
+"en": "mind · words · learning",
+"it": "mente · parole · apprendimento",
+"es": "mente · palabras · aprendizaje",
+"pt": "mente · palavras · aprendizado",
+"fr": "esprit · mots · apprentissage",
+"ru": "ум · слова · обучение",
+"zh": "思維 · 溝通 · 學習",
+"ja": "思考 · 言葉 · 学び",
+"hi": "मन · शब्द · सीखना"
+},
+"venere": {
+"en": "love · values · pleasure",
+"it": "amore · valori · piacere",
+"es": "amor · valores · placer",
+"pt": "amor · valores · prazer",
+"fr": "amour · valeurs · plaisir",
+"ru": "любовь · ценности · наслаждение",
+"zh": "愛 · 價值觀 · 享受",
+"ja": "愛 · 価値観 · 喜び",
+"hi": "प्रेम · मूल्य · आनंद"
+},
+"marte": {
+"en": "drive · courage · desire",
+"it": "energia · coraggio · desiderio",
+"es": "impulso · coraje · deseo",
+"pt": "impulso · coragem · desejo",
+"fr": "élan · courage · désir",
+"ru": "напор · смелость · желание",
+"zh": "行動力 · 勇氣 · 慾望",
+"ja": "行動力 · 勇気 · 欲求",
+"hi": "ऊर्जा · साहस · इच्छा"
+},
+"giove": {
+"en": "growth · luck · meaning",
+"it": "crescita · fortuna · senso",
+"es": "crecimiento · suerte · sentido",
+"pt": "crescimento · sorte · sentido",
+"fr": "croissance · chance · sens",
+"ru": "рост · удача · смысл",
+"zh": "成長 · 幸運 · 意義",
+"ja": "成長 · 幸運 · 意味",
+"hi": "विकास · सौभाग्य · अर्थ"
+},
+"saturno": {
+"en": "structure · limits · mastery",
+"it": "struttura · limiti · maestria",
+"es": "estructura · límites · maestría",
+"pt": "estrutura · limites · maestria",
+"fr": "structure · limites · maîtrise",
+"ru": "структура · границы · мастерство",
+"zh": "結構 · 界限 · 精進",
+"ja": "構造 · 限界 · 熟達",
+"hi": "संरचना · सीमाएँ · निपुणता"
+},
+"urano": {
+"en": "change · freedom · originality",
+"it": "cambiamento · libertà · originalità",
+"es": "cambio · libertad · originalidad",
+"pt": "mudança · liberdade · originalidade",
+"fr": "changement · liberté · originalité",
+"ru": "перемены · свобода · оригинальность",
+"zh": "變革 · 自由 · 獨特",
+"ja": "変化 · 自由 · 独創性",
+"hi": "परिवर्तन · स्वतंत्रता · मौलिकता"
+},
+"nettuno": {
+"en": "dreams · intuition · illusion",
+"it": "sogni · intuizione · illusione",
+"es": "sueños · intuición · ilusión",
+"pt": "sonhos · intuição · ilusão",
+"fr": "rêves · intuition · illusion",
+"ru": "мечты · интуиция · иллюзии",
+"zh": "夢想 · 直覺 · 幻象",
+"ja": "夢 · 直感 · 幻想",
+"hi": "स्वप्न · अंतर्ज्ञान · भ्रम"
+},
+"plutone": {
+"en": "transformation · power · rebirth",
+"it": "trasformazione · potere · rinascita",
+"es": "transformación · poder · renacimiento",
+"pt": "transformação · poder · renascimento",
+"fr": "transformation · pouvoir · renaissance",
+"ru": "трансформация · власть · возрождение",
+"zh": "蛻變 · 力量 · 重生",
+"ja": "変容 · 力 · 再生",
+"hi": "रूपांतरण · शक्ति · पुनर्जन्म"
+},
+"rahu": {
+"en": "desire · ambition · the path ahead",
+"it": "desiderio · ambizione · strada futura",
+"es": "deseo · ambición · camino por delante",
+"pt": "desejo · ambição · caminho à frente",
+"fr": "désir · ambition · chemin à venir",
+"ru": "желание · амбиции · путь вперёд",
+"zh": "慾望 · 野心 · 未來的道路",
+"ja": "欲求 · 野心 · 進むべき道",
+"hi": "इच्छा · महत्वाकांक्षा · आगे का मार्ग"
+},
+"ketu": {
+"en": "release · the past · detachment",
+"it": "distacco · passato · liberazione",
+"es": "desapego · pasado · liberación",
+"pt": "desapego · passado · libertação",
+"fr": "détachement · passé · libération",
+"ru": "отпускание · прошлое · отрешённость",
+"zh": "放下 · 過去 · 超脫",
+"ja": "手放し · 過去 · 解脱",
+"hi": "त्याग · अतीत · वैराग्य"
+},
+"fortuna": {
+"en": "joy · ease · natural flow",
+"it": "gioia · facilità · flusso naturale",
+"es": "alegría · facilidad · flujo natural",
+"pt": "alegria · facilidade · fluxo natural",
+"fr": "joie · aisance · flux naturel",
+"ru": "радость · лёгкость · естественный поток",
+"zh": "喜悅 · 順遂 · 自然流動",
+"ja": "喜び · 軽やかさ · 自然な流れ",
+"hi": "आनंद · सहजता · स्वाभाविक प्रवाह"
+},
+"lilith": {
+"en": "shadow · instinct · raw truth",
+"it": "ombra · istinto · verità cruda",
+"es": "sombra · instinto · verdad cruda",
+"pt": "sombra · instinto · verdade crua",
+"fr": "ombre · instinct · vérité brute",
+"ru": "тень · инстинкт · голая правда",
+"zh": "陰影 · 本能 · 赤裸真相",
+"ja": "影 · 本能 · 剥き出しの真実",
+"hi": "छाया · सहज-वृत्ति · नग्न सत्य"
+}
+},
+"houses": {
+"1": {
+"en": "self · body · first impression",
+"it": "io · corpo · prima impressione",
+"es": "yo · cuerpo · primera impresión",
+"pt": "eu · corpo · primeira impressão",
+"fr": "soi · corps · première impression",
+"ru": "«я» · тело · первое впечатление",
+"zh": "自我 · 身體 · 第一印象",
+"ja": "自分 · 身体 · 第一印象",
+"hi": "स्वयं · शरीर · पहली छाप"
+},
+"2": {
+"en": "resources · values · self-worth",
+"it": "risorse · valori · autostima",
+"es": "recursos · valores · autoestima",
+"pt": "recursos · valores · autoestima",
+"fr": "ressources · valeurs · estime de soi",
+"ru": "ресурсы · ценности · самооценка",
+"zh": "資源 · 價值觀 · 自我價值",
+"ja": "資源 · 価値観 · 自己価値",
+"hi": "संसाधन · मूल्य · आत्म-सम्मान"
+},
+"3": {
+"en": "communication · learning · siblings",
+"it": "comunicazione · studio · fratelli",
+"es": "comunicación · estudio · hermanos",
+"pt": "comunicação · estudo · irmãos",
+"fr": "communication · études · fratrie",
+"ru": "общение · учёба · братья и сёстры",
+"zh": "溝通 · 學習 · 兄弟姊妹",
+"ja": "コミュニケーション · 学び · 兄弟姉妹",
+"hi": "संवाद · अध्ययन · भाई-बहन"
+},
+"4": {
+"en": "home · roots · family",
+"it": "casa · radici · famiglia",
+"es": "hogar · raíces · familia",
+"pt": "lar · raízes · família",
+"fr": "foyer · racines · famille",
+"ru": "дом · корни · семья",
+"zh": "家 · 根源 · 家庭",
+"ja": "家 · ルーツ · 家族",
+"hi": "घर · जड़ें · परिवार"
+},
+"5": {
+"en": "creativity · romance · joy",
+"it": "creatività · romanticismo · gioia",
+"es": "creatividad · romance · alegría",
+"pt": "criatividade · romance · alegria",
+"fr": "créativité · romance · joie",
+"ru": "творчество · романтика · радость",
+"zh": "創造力 · 戀愛 · 快樂",
+"ja": "創造性 · 恋愛 · 楽しみ",
+"hi": "रचनात्मकता · रोमांस · आनंद"
+},
+"6": {
+"en": "work · health habits · daily routine",
+"it": "lavoro · abitudini · routine",
+"es": "trabajo · hábitos · rutina",
+"pt": "trabalho · hábitos · rotina",
+"fr": "travail · habitudes · quotidien",
+"ru": "работа · привычки · распорядок",
+"zh": "工作 · 習慣 · 日常",
+"ja": "仕事 · 習慣 · 日課",
+"hi": "काम · आदतें · दिनचर्या"
+},
+"7": {
+"en": "partners · relationships · contracts",
+"it": "partner · relazioni · accordi",
+"es": "pareja · relaciones · acuerdos",
+"pt": "parceiros · relações · acordos",
+"fr": "partenaires · relations · accords",
+"ru": "партнёры · отношения · договорённости",
+"zh": "伴侶 · 關係 · 合作",
+"ja": "パートナー · 関係 · 契約",
+"hi": "साथी · रिश्ते · अनुबंध"
+},
+"8": {
+"en": "intimacy · shared resources · transformation",
+"it": "intimità · risorse condivise · trasformazione",
+"es": "intimidad · recursos compartidos · transformación",
+"pt": "intimidade · recursos partilhados · transformação",
+"fr": "intimité · ressources partagées · transformation",
+"ru": "близость · общие ресурсы · трансформация",
+"zh": "親密 · 共有資源 · 蛻變",
+"ja": "親密さ · 共有資源 · 変容",
+"hi": "आत्मीयता · साझा संसाधन · रूपांतरण"
+},
+"9": {
+"en": "travel · beliefs · higher learning",
+"it": "viaggi · credenze · studi superiori",
+"es": "viajes · creencias · estudios superiores",
+"pt": "viagens · crenças · estudos superiores",
+"fr": "voyages · croyances · hautes études",
+"ru": "путешествия · убеждения · высшее знание",
+"zh": "旅行 · 信念 · 高等學習",
+"ja": "旅 · 信念 · 高等教育",
+"hi": "यात्रा · विश्वास · उच्च शिक्षा"
+},
+"10": {
+"en": "career · reputation · public life",
+"it": "carriera · reputazione · vita pubblica",
+"es": "carrera · reputación · vida pública",
+"pt": "carreira · reputação · vida pública",
+"fr": "carrière · réputation · vie publique",
+"ru": "карьера · репутация · публичная жизнь",
+"zh": "事業 · 名聲 · 公眾形象",
+"ja": "キャリア · 評判 · 社会的立場",
+"hi": "करियर · प्रतिष्ठा · सार्वजनिक जीवन"
+},
+"11": {
+"en": "friends · groups · hopes",
+"it": "amici · gruppi · speranze",
+"es": "amigos · grupos · esperanzas",
+"pt": "amigos · grupos · esperanças",
+"fr": "amis · groupes · espoirs",
+"ru": "друзья · сообщества · надежды",
+"zh": "朋友 · 社群 · 願望",
+"ja": "友人 · グループ · 希望",
+"hi": "मित्र · समूह · आशाएँ"
+},
+"12": {
+"en": "the subconscious · solitude · what is hidden",
+"it": "inconscio · solitudine · ciò che è nascosto",
+"es": "subconsciente · soledad · lo oculto",
+"pt": "subconsciente · solidão · o oculto",
+"fr": "inconscient · solitude · le caché",
+"ru": "подсознание · уединение · скрытое",
+"zh": "潛意識 · 獨處 · 隱藏之事",
+"ja": "潜在意識 · 孤独 · 隠れたもの",
+"hi": "अवचेतन · एकांत · छिपी बातें"
+}
+},
+"ui": {
+"find": {
+"en": "Find out in 30 seconds",
+"it": "Scoprilo in 30 secondi",
+"es": "Descúbrelo en 30 segundos",
+"pt": "Descubra em 30 segundos",
+"fr": "Découvrez-le en 30 secondes",
+"ru": "Узнайте за 30 секунд",
+"zh": "30 秒就能知道",
+"ja": "30秒でわかります",
+"hi": "30 सेकंड में जानें"
+},
+"s1": {
+"en": "Date of birth",
+"it": "Data di nascita",
+"es": "Fecha de nacimiento",
+"pt": "Data de nascimento",
+"fr": "Date de naissance",
+"ru": "Дата рождения",
+"zh": "出生日期",
+"ja": "生年月日",
+"hi": "जन्म तिथि"
+},
+"s2": {
+"en": "Time of birth",
+"it": "Ora di nascita",
+"es": "Hora de nacimiento",
+"pt": "Hora de nascimento",
+"fr": "Heure de naissance",
+"ru": "Время рождения",
+"zh": "出生時間",
+"ja": "出生時刻",
+"hi": "जन्म समय"
+},
+"s3": {
+"en": "Place of birth",
+"it": "Luogo di nascita",
+"es": "Lugar de nacimiento",
+"pt": "Local de nascimento",
+"fr": "Lieu de naissance",
+"ru": "Место рождения",
+"zh": "出生地點",
+"ja": "出生地",
+"hi": "जन्म स्थान"
+},
+"btn": {
+"en": "Calculate your free natal chart",
+"it": "Calcola il tuo tema natale gratis",
+"es": "Calcula tu carta natal gratis",
+"pt": "Calcule seu mapa natal grátis",
+"fr": "Calculez votre thème natal gratuit",
+"ru": "Рассчитайте натальную карту бесплатно",
+"zh": "免費計算你的星盤",
+"ja": "無料でネイタルチャートを計算",
+"hi": "अपनी जन्म कुंडली मुफ़्त बनाएँ"
+},
+"free": {
+"en": "Free · no sign-up",
+"it": "Gratis · senza registrazione",
+"es": "Gratis · sin registro",
+"pt": "Grátis · sem cadastro",
+"fr": "Gratuit · sans inscription",
+"ru": "Бесплатно · без регистрации",
+"zh": "免費 · 無需註冊",
+"ja": "無料 · 登録不要",
+"hi": "मुफ़्त · बिना साइन-अप"
+},
+"link": {
+"en": "Link in the description",
+"it": "Link nella descrizione",
+"es": "Enlace en la descripción",
+"pt": "Link na descrição",
+"fr": "Lien dans la description",
+"ru": "Ссылка в описании",
+"zh": "連結在說明欄",
+"ja": "リンクは概要欄",
+"hi": "लिंक विवरण में"
+}
+}
+}
