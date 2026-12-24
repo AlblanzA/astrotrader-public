@@ -22,6 +22,7 @@ jobs:
       - name: Elenco / cancellazione
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           ATP_DELETE: ${{ inputs.delete && '1' || '' }}
         run: node scripts/reels-delete-old.mjs
       - name: Salva stato

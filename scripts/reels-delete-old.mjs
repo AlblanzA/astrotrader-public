@@ -7,7 +7,7 @@ import { tokenDiPagina } from './social.mjs';
 const HERE = dirname(fileURLToPath(import.meta.url)), ROOT = join(HERE, '..');
 const FB = 'https://graph.facebook.com/v21.0', REAL = process.env.ATP_DELETE === '1';
 const I = JSON.parse(readFileSync(join(HERE, 'reel', 'i18n.json'), 'utf8'));
-const pages = JSON.parse(readFileSync(join(ROOT, 'fb', 'pages.json'), 'utf8'));
+const pages = { ...JSON.parse(readFileSync(join(ROOT, 'fb', 'pages.json'), 'utf8')), en: process.env.FB_PAGE_ID };
 const stPath = join(ROOT, 'reel', 'state.json'), state = JSON.parse(readFileSync(stPath, 'utf8'));
 const PL = process.env.ATP_PLANET || 'giove', HOUSES = (process.env.ATP_HOUSES || '1,2,3,4,5,6').split(',').map(Number);
 const j = async (u, o) => { const r = await fetch(u, o); const t = await r.json(); if (t.error) throw new Error(JSON.stringify(t.error)); return t; };
