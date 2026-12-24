@@ -1,22 +1,24 @@
 # AstroTrader Pro
 
-> AstroTrader Pro is a classical financial-astrology and esoteric-astrology app and webapp. It maps 200+ financial assets to their ruling planets and shows planetary transits, an interactive natal chart, and long/short macro-cycle readings, grounded in classical sources (Ptolemy, Bailey, Volguine, Carter, Ebertin). Educational tool — not financial advice.
+> AstroTrader Pro is a personal, esoteric and financial astrology platform available as a web app (any browser, desktop and mobile), an Android app and an AI connector for Claude, ChatGPT and other MCP clients — one account and one subscription on every channel. It maps 200+ financial assets to their ruling planets and shows planetary transits, an interactive natal chart, and long/short macro-cycle readings, grounded in classical sources (Ptolemy, Bailey, Volguine, Carter, Ebertin). Educational tool — not financial advice.
 
 ## What it is
 - Financial astrology (astrologia finanziaria): planetary cycles and transits applied to markets, sectors and assets.
 - General & esoteric astrology (astrologia, esoterismo): 12 signs, 13 planets, houses, aspects, natal chart (tema natale), lunar nodes, fixed stars.
-- Free webapp + Android app, 13 languages, offline-capable.
+- Web app (desktop and mobile browsers) + Android app + AI connector (MCP), 13 languages, offline-capable. It is not a mobile-only app.
 
 ## Key features
 - Current sky: planetary wheel, dominant aspects, long/short asset bias by ruling planet, macro-cycle vs short-term transits.
 - Projections: scroll time forward to see future and recurring transits.
-- Personal natal chart: birth data -> radix wheel, houses, transits to natal, best-moment timing.
+- Personal natal chart: birth data -> radix wheel with North and South Node, 17 house systems, tropical or sidereal zodiac, transits, solar return, solar arcs, synastry, fixed stars, Arabic parts.
+- World (mundane) astrology: every country with its ruling sign and a bullish/neutral/bearish outlook for economy, politics, finance, military, society, health, agriculture and services.
+- Markets: any asset read through its founding chart and ruling planets (long / short / neutral).
 - News & Outlook: financial-astrology articles with real transit dates.
 
 ## Pricing (current)
 - Free: natal chart, daily sky and transits, world (mundane) map, markets section with planetary readings.
 - Markets Pro (the only paid plan, web and Android): EUR 14.99/month or EUR 99/year, with a 7-day free trial.
-- Older plans (9.99/month, 69.99/year, 199 lifetime) were retired in November 2026 and are no longer sold.
+- These are the only prices. No other plan is sold; one subscription unlocks the web app, the Android app and the AI connector.
 
 ## Use it from an AI assistant
 - MCP connector for Claude, ChatGPT and other MCP clients: https://astrotraderpro.astrotraderproapp.workers.dev/connect-ai

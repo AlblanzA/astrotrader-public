@@ -1,6 +1,14 @@
 # AstroTrader Pro — Public landing page
 
-Source for [astrotraderpro.com](https://astrotraderpro.com/) — the marketing/landing site for the AstroTrader Pro™ Android app.
+Source for [astrotraderpro.com](https://astrotraderpro.com/) — the public site of AstroTrader Pro™, a personal, esoteric and financial astrology platform.
+
+AstroTrader Pro is available on three channels with **one account and one subscription**:
+
+- **Web app** — any browser, desktop and mobile: https://astrotraderpro.astrotraderproapp.workers.dev/
+- **Android app** — Google Play: https://play.google.com/store/apps/details?id=com.lanzafamea.astrotraderpro
+- **AI connector (MCP)** — Claude, ChatGPT and other MCP clients: https://astrotraderpro.astrotraderproapp.workers.dev/connect-ai
+
+**Pricing (current):** free natal chart, daily sky, world map and market readings; **Markets Pro** is the only paid plan — EUR 14.99/month or EUR 99/year, 7-day free trial. Educational tool, not financial advice.
 
 ## What this repo contains
 
