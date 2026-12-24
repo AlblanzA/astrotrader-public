@@ -181,7 +181,18 @@ def stack(t):
         bob = int(12 * math.sin((t - T_CTA) * 7)); add(f, arr, (W - 120) // 2, 700 + ch + 40 + bob, e)
         add(f, DISC, 0, 1560, e * 0.9)
     return f
+SAFE = 0.78            # zona sicura: i player (FB iPhone alti 19,5:9) tagliano ~9% per lato e coprono alto/basso
+SW, SH = int(W * SAFE), int(H * SAFE); SX, SY = (W - SW) // 2, 215
 def frame(t):
+    f = frame0(t)
+    d = 1.0
+    if t >= T_NAT - 0.1: d = 1 - 0.94 * ease((t - T_NAT + 0.1) / 0.45)
+    B = (bgfr(t).astype(np.float32) * d).astype(np.uint8)
+    D = cv2.subtract(f, B)                      # solo il contenuto (testi, ritratto, bagliori)
+    Ds = cv2.resize(D, (SW, SH), interpolation=cv2.INTER_AREA)
+    out = B.copy(); roi = out[SY:SY + SH, SX:SX + SW]; cv2.add(roi, Ds, roi)
+    return out
+def frame0(t):
     if t < T_HOOK - 0.2: f = hook(t)
     elif t < T_HOOK + 0.2:
         x = (t - (T_HOOK - 0.2)) / 0.4; f = cv2.addWeighted(hook(min(t, T_HOOK)), 1 - x, stack(t), x, 0)
@@ -189,6 +200,7 @@ def frame(t):
     if t > T_LOOP:
         x = ease((t - T_LOOP) / (T_END - T_LOOP)); f = cv2.addWeighted(f, 1 - x, F0, x, 0)
     return f
+F0 = None
 F0 = hook(0.0)
 n = int(T_END * FPS)
 p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', audio,
