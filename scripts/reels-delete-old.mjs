@@ -15,7 +15,9 @@ let del = 0;
 for (const lang of Object.keys(I.text)) {
   const pg = pages[lang]; if (!pg) continue;
   const tok = await tokenDiPagina(FB, pg, process.env.FB_PAGE_TOKEN);
-  const want = new Map(HOUSES.map((h) => [`${I.planets[PL][lang]} — ${I.text[lang].h.replace('{N}', h)}`, h]));
+  const want = new Map();
+  for (const h of HOUSES) { const s = `${I.planets[PL][lang]} — ${I.text[lang].h.replace('{N}', h)}`; want.set(s, h); want.set(s.replace(/宮/g, '宫'), h); }
+  const done = new Set();
   let url = `${FB}/${pg}/video_reels?fields=id,description,created_time&limit=100&access_token=${encodeURIComponent(tok)}`;
   for (let p = 0; url && p < 5; p++) {
     const r = await j(url);
@@ -23,11 +25,11 @@ for (const lang of Object.keys(I.text)) {
       const first = (v.description || '').split('\n')[0].trim();
       if (!want.has(first)) continue;
       console.log(`${lang} casa ${want.get(first)} ${v.id} ${v.created_time}${REAL ? ' -> DELETE' : ''}`);
-      if (REAL) { await j(`${FB}/${v.id}?access_token=${encodeURIComponent(tok)}`, { method: 'DELETE' }); del++; }
+      if (REAL) { await j(`${FB}/${v.id}?access_token=${encodeURIComponent(tok)}`, { method: 'DELETE' }); del++; done.add(want.get(first)); }
     }
     url = r.paging && r.paging.next;
   }
-  if (REAL) for (const h of HOUSES) {
+  if (REAL) for (const h of done) {
     const k = `${PL}-${h}-${lang}`;
     if (state.posted[k]) { delete state.posted[k].fb; if (!Object.keys(state.posted[k]).length) delete state.posted[k]; }
   }
