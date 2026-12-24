@@ -1,0 +1,32 @@
+name: Reels cancella vecchi
+on:
+  workflow_dispatch:
+    inputs:
+      delete:
+        description: 'Cancella davvero (false = elenca soltanto)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: reels
+jobs:
+  del:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - name: Elenco / cancellazione
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          ATP_DELETE: ${{ inputs.delete && '1' || '' }}
+        run: node scripts/reels-delete-old.mjs
+      - name: Salva stato
+        if: inputs.delete
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add reel/state.json; git commit -m "reel: Giove 1-6 rimessi in coda (versione zona sicura)" || true
+          git pull -q --rebase origin main; git push origin HEAD:main
