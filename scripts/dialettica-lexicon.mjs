@@ -30,6 +30,14 @@ export const LEXICON = [
   { why: 'promessa: opportunità, rendimento', re: w('investment opportunit(?:y|ies)|opportunit[àa] d[\'’i]\\s?investimento|expected returns?|rendiment[oi] attes[oi]|market[- ]beating|outperform\\w*|underperform\\w*') },
   { why: 'classifica di asset', re: w('favou?red assets?|asset(?:s)? (?:favou?red|favoriti|favorit[oi]|preferred)|favoured markets?|favored markets?|best assets?|top (?:picks?|assets?)|winners? and losers?') },
   { why: 'gergo di mercato', re: w('short[- ]?(?:vol|volatility|liquidity|squeeze|interest)|sell[- ]?offs?|pump\\s*(?:&|and|e|-)\\s*dump|break[- ]?outs?|break[- ]?downs? (?:level|zone)|(?:market|stocks?|prices?|crypto|gold|relief|bull|bear)[- ]rall(?:y|ies)|rally (?:di |del |dei |delle )(?:mercat|bors|prezz|azion)\\w*|risk[- ]o(?:n|ff)|market bias|bias (?:di |del )?mercato|mean reversion|scalping|day[- ]?trading|swing[- ]?trading') },
+  // --- frasi intere, in tutte le lingue: l'ordine, la promessa, la bravura ----
+  { why: 'direzione: Long/Short/Bull/Bear dopo «segnale» o «tendenza»', re: w('(?:segnale|signal|bias|se[ñn]al|sinal|Signal|signaal|сигнал|trend|tendenza|tendencia|tend[eê]ncia|tendance)\\s*[::]?\\s*(?:long|short|bull|bear)|asset bull\\s*/\\s*bear|(?:up|down)trends?') },
+  { why: 'operatività: ordine su uno strumento', re: w('(?:compra|comprate|acquista|acquistate|vendi|vendete|buy|sell|achetez|vendez|kaufe|kaufen Sie|verkaufe|verkaufen Sie|koop|verkoop|купите|купить|продайте|продать)\\s+(?:il |lo |la |le |the |el |los |de l[’\']|du |das |den |l[’\'])?(?:oro|gold|goud|bitcoin|btc|ethereum|eth|crypto|cripto|criptovalut\\w+|azion[ei]|stocks?|shares|actions|acciones|a[cç][oõ]es|Aktien|aandelen|petrolio|oil|золото|биткоин|акции)|(?:achetez|vendez) (?:de )?l[’\']or|(?:compra|acquista|vendi) (?:ora|adesso|subito)|compre agora|venda agora|compra ya|vende ya|achetez maintenant|vendez maintenant|jetzt (?:kaufen|verkaufen)|nu (?:kopen|verkopen)') },
+  { why: 'promessa: il prezzo salirà o scenderà', re: w('(?:prices?|markets?|stocks?|gold|bitcoin) (?:will|is going to|are going to|is set to|are set to) (?:rise|fall|drop|climb|surge|crash|rally)|(?:il mercato|i mercati|la borsa|le borse|il prezzo|i prezzi|l[’\']oro|bitcoin) (?:salir|scender|croller)\\p{L}+|(?:el mercado|los mercados|el precio|o mercado|o preço) (?:subir|bajar|cair)\\p{L}*') },
+  { why: 'promessa: favorevole per uno strumento', re: w('(?:favorevol[ei]|favou?rable|günstig|favorável|gunstig|благоприятн\\p{L}*)\\s+(?:per|for|para|pour|für|voor|для)\\s+(?:il |la |le |lo |the |el |o |l[’\'])?(?:bitcoin|btc|ethereum|crypto|cripto|oro|gold|goud|or|azion[ei]|stocks?|borsa|borse|Aktien|золота|биткоина)') },
+  { why: 'promessa: percentuale di successo', re: w('win[- ]?rates?|hit[- ]?rates?|success rates?|accuracy of past (?:calls|signals|forecasts)|historical accuracy|market tone|tasso di successo|probabilit[àa] di successo|percentuale di successo|accuratezza storica|tono (?:di|del) mercato|tasa de (?:éxito|acierto)|taxa de (?:sucesso|acerto)|taux de (?:réussite|succès)|Trefferquote|Erfolgsquote|slagingspercentage|процент\\p{L}* (?:успех|попадан)\\p{L}*|точность прошлых') },
+  { why: 'promessa: percentuale di successo (zh/ja/ko/ar/hi)', re: /胜率|准确率|勝率|的中率|(?<!상)승률|적중률|نسبة النجاح|معدل النجاح|सफलता दर/gu },
+  { why: 'operatività: ordine (zh/ja/ko/ar/hi)', re: /买(?:黄金|比特币|股票)|卖(?:黄金|比特币|股票)|(?:金|ビットコイン|株)を(?:買|売)|(?:금|비트코인|주식)을? ?(?:사세요|파세요)|اشتر(?:ِ|ي)? (?:الذهب|البيتكوين)|(?:सोना|बिटकॉइन|शेयर) (?:खरीदें|बेचें)/gu },
   // --- italiano -------------------------------------------------------------
   { why: 'direzione (it)', re: w('rialzist[aei]|ribassist[aei]|al rialzo|al ribasso|in rialzo|in ribasso|di rialzo|di ribasso|rialzo|ribasso|toro e orso') },
   { why: 'operatività (it)', re: w('segnal[ei] (?:di )?(?:trading|acquisto|vendita|operativ[oi]|d[\'’]ingresso|di ingresso)|compra(?:re)?[ /]*(?:o|e|/)[ /]*vend(?:i|ere)|compra ora|vendi ora|(?:punto|prezzo|livello) d[\'’i]\\s?(?:ingresso|entrata|uscita)|mercati? favorit[oi]|settor[ei] favorit[oi]') },
@@ -63,6 +71,9 @@ export const LEXICON = [
 
 /** «Segnale di trading» nelle 13 lingue: lecito solo nelle avvertenze che lo negano. */
 export const SIGNAL = /segnal[ei] operativ[oi]|segnale di trading|trading signals?|señal de trading|signal de trading|signal d['’]entrée|sinal de trading|Handelssignal|handelssigna\w+|торгов\p{L}+ сигнал\p{L}*|交易信号|(?:売買|取引)シグナル|(?:매매|거래) ?신호|إشارة تداول|ट्रेडिंग सिग्नल/iu
+
+/** Etichette intere: «Long» o «Bear» da soli, quando sono tutto ciò che si legge. */
+export const LABEL = /^\s*(?:long|short|bull|bear|longs|shorts|bulls|bears)\s*$/iu
 
 /** Cerca il lessico in un testo. Torna `{word, why, context}` per ogni caso. */
 export function scanText(text, _lang) {
