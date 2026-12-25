@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync, copyFileSync } from 'fs';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
+import { scanText } from './dialettica-lexicon.mjs';
 
 const repo = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -17,8 +18,9 @@ const RAW = 'https://raw.githubusercontent.com/AlblanzA/astrotrader-public/main/
  * fuori regola (la prova a secco successiva ferma comunque il workflow). */
 const social = JSON.parse(readFileSync(join(repo, 'ig/social.json'), 'utf8'));
 const VIETATE = /\b(BULL|BEAR|Favored|risk-on|risk-off|buy|sell)\b/i;
+const fuoriRegola = (l) => VIETATE.test(l) || scanText(l).length > 0;
 for (const t of [social.caption, social.captionLink]) {
-  const riga = String(t || '').split('\n').find((l) => !l.includes('Not financial advice') && VIETATE.test(l));
+  const riga = String(t || '').split('\n').find((l) => !l.includes('Not financial advice') && fuoriRegola(l));
   if (!t || riga) { console.error(`::error::feed Make: testo mancante o fuori regola («${(riga || '').slice(0, 60)}»)`); process.exit(1); }
 }
 // LINKEDIN — post appositi: nei giorni in cui cambia la configurazione del
@@ -30,7 +32,7 @@ let linkedinText = social.captionLink;
 try {
   const studio = JSON.parse(readFileSync(join(repo, 'li/studio.json'), 'utf8'));
   const v = studio[social.date];
-  if (v && v.text && !VIETATE.test(v.text.split('\n').filter((l) => !l.includes('Not financial advice')).join('\n'))) {
+  if (v && v.text && !v.text.split('\n').some((l) => !l.includes('Not financial advice') && fuoriRegola(l))) {
     linkedinText = v.text;
     console.log(`LinkedIn: studio del giorno (${v.headline})`);
   } else console.log('LinkedIn: nessuno studio per oggi, testo del carosello');

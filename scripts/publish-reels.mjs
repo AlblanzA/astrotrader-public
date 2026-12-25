@@ -10,6 +10,7 @@ import { join, dirname } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { tokenDiPagina } from './social.mjs';
+import { scanText } from './dialettica-lexicon.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const REPO = join(HERE, '..');
@@ -118,6 +119,8 @@ function renderReel(it, lang) {
 // Usa il reel pre-prodotto (Release reel-<pianeta>) se esiste, altrimenti lo monta al volo.
 function render(it, lang) {
   const caption = captionOf(it, lang);
+  const vietata = scanText(caption)[0];
+  if (vietata) throw new Error(`didascalia fuori regola: «${vietata.word}» (${vietata.why})`);
   const dir = join(WORK, `${it.pl}-${it.n}-${lang}`); mkdirSync(dir, { recursive: true });
   const out = join(dir, 'reel.mp4');
   const url = it.kind === 'D' ? `https://github.com/${process.env.GITHUB_REPOSITORY}/releases/download/reeld1-${it.pl}/${it.pl}-d-${lang}.mp4` : `https://github.com/${process.env.GITHUB_REPOSITORY}/releases/download/reelv4-${it.pl}/${it.pl}-${it.n}-${lang}.mp4`;

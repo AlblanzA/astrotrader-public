@@ -61,6 +61,7 @@
 import { readFileSync, existsSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { scanText } from './dialettica-lexicon.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const REPO_DIR = join(HERE, '..');
@@ -212,6 +213,9 @@ export function urlDi(rel) {
  * non c'è. La duplicazione è voluta e va tenuta allineata a mano: meglio due
  * elenchi uguali che un canale senza controllo.
  *
+ * In più, `scanText`: il lessico operativo in 13 lingue, lo stesso elenco che
+ * ferma la build dell'app (dialettica-lexicon.mjs è una copia generata).
+ *
  * L'avvertenza legale contiene di proposito le parole proibite («not a trading
  * signal»): è esentata per confronto esatto, non per parole chiave, così se
  * qualcuno la riscrive il controllo torna ad applicarsi.
@@ -235,6 +239,7 @@ export function controlloLessicale(testo, etichetta) {
     if (riga.indexOf(AVVERTENZA) >= 0) continue;
     const m = riga.match(re);
     if (m) problemi.push(`${etichetta}: parola vietata «${m[0]}» in «${riga.slice(0, 70)}»`);
+    else for (const h of scanText(riga)) problemi.push(`${etichetta}: «${h.word}» (${h.why}) in «${riga.slice(0, 70)}»`);
   }
   const noi = String(testo).match(/\b(we|we\u2019re|we're|our|ours|us)\b/i);
   if (noi) problemi.push(`${etichetta}: prima persona plurale «${noi[0]}»`);

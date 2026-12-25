@@ -31,6 +31,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { scanText } from './dialettica-lexicon.mjs';
 
 const REPO = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DRY = process.env.ATP_DRY_RUN === '1';
@@ -53,7 +54,7 @@ function lessico(t, id) {
   const disc = 'Not financial advice';
   for (const riga of String(t).split('\n')) {
     if (riga.includes(disc)) continue;
-    const m = riga.match(VIETATE);
+    const m = riga.match(VIETATE) || scanText(riga).map((h) => [h.word])[0];
     if (m) muori(`${id}: parola vietata «${m[0]}» in «${riga.slice(0, 70)}»`);
   }
 }
