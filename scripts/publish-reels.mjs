@@ -35,8 +35,27 @@ const posts = JSON.parse(readFileSync(join(REPO, 'ig', 'series-v2.json'), 'utf8'
 const planetOf = (p) => p.id.split('_')[1].replace(/-[a-z-]+$/, '');
 const order = [...new Set(['giove', ...posts.filter((p) => p.lang === 'en').sort((a, b) => a.at.localeCompare(b.at)).map(planetOf)])];
 
+const SIGNS = JSON.parse(readFileSync(join(HERE, 'reel', 'signs.json'), 'utf8'));
+const postsD = JSON.parse(readFileSync(join(REPO, 'ig', 'series-v2.json'), 'utf8')).posts
+  .filter((p) => p.series === 'D' && Date.parse(p.at) <= NOW && p.images.length >= 14);
+const dPost = (pl, lang) => postsD.filter((p) => planetOf(p) === pl && p.lang === lang).sort((a, b) => b.at.localeCompare(a.at))[0];
+const orderD = [...new Set(postsD.filter((p) => p.lang === 'en').sort((a, b) => a.at.localeCompare(b.at)).map((p) => planetOf(p)))].filter((p) => i18n.planets[p]);
+function pendingD(lang) {
+  for (const pl of orderD) {
+    const post = dPost(pl, lang); if (!post) continue;
+    const s = state.posted[`${pl}-d-${lang}`] || {};
+    const needFb = !s.fb, needIg = lang === 'en' && IG_USER && !s.ig;
+    if (needFb || needIg) return { pl, n: 'd', kind: 'D', post, needFb, needIg };
+  }
+  return null;
+}
 function pending(lang) {
-  if (lang === 'en' && IG_USER) for (const k of Object.keys(state.posted)) { const s = state.posted[k]; if (k.endsWith('-en') && s.fb && !s.ig) { const [pl, n] = k.split('-'); const post = posts.filter((p) => planetOf(p) === pl && p.lang === 'en').sort((x, y) => y.images.length - x.images.length)[0]; if (post) return { pl, n: Number(n), post, needFb: false, needIg: true }; } }
+  const d = pendingD(lang), k = pendingK(lang);
+  if (d && (!k || (state.lastKind || {})[lang] === 'K')) return d;
+  return k || d;
+}
+function pendingK(lang) {
+  if (lang === 'en' && IG_USER) for (const k of Object.keys(state.posted)) { const s = state.posted[k]; if (k.endsWith('-en') && s.fb && !s.ig && !k.includes('-d-')) { const [pl, n] = k.split('-'); const post = posts.filter((p) => planetOf(p) === pl && p.lang === 'en').sort((x, y) => y.images.length - x.images.length)[0]; if (post) return { pl, n: Number(n), post, needFb: false, needIg: true }; } }
   for (const pl of order) {
     const post = posts.filter((p) => planetOf(p) === pl && (p.lang === lang || (lang === 'zh' && p.lang === 'zh-tw' && false)))
       .sort((a, b) => b.images.length - a.images.length)[0];
@@ -50,7 +69,17 @@ function pending(lang) {
   return null;
 }
 
+function captionD(it, lang) {
+  const T = i18n.text[lang], P = i18n.planets[it.pl][lang], U = SIGNS.ui, co = (lang === 'zh' || lang === 'ja') ? '：' : ': ';
+  const DGp = SIGNS.dg[it.pl] || {}, rows = [];
+  for (let k = 0; k < 12; k++) {
+    const st = DGp[k], dl = st ? ` (${SIGNS.dig[st][lang]})` : '';
+    rows.push(`${SIGNS.names[k][lang]}${dl}${co}${SIGNS.kw[k][lang]}`);
+  }
+  return `${U.title[lang].replace('{P}', P)}\n${U.cap[lang]}\n\n${P} = ${MEAN.planets[it.pl][lang]}\n\n${rows.join('\n')}\n\n${U.swipe[lang]}\n\n${U.q[lang].replace('{P}', P)} ${U.c[lang]}\n\n${U.more[lang]}\n\n${U.tags[lang]} #${P.replace(/\s+/g, '')}`;
+}
 function captionOf(it, lang) {
+  if (it.kind === 'D') return captionD(it, lang);
   const T = i18n.text[lang], P = i18n.planets[it.pl][lang], N = String(it.n);
   const H = T.h.replace('{N}', N), co = (lang === 'zh' || lang === 'ja') ? '：' : ': ';
   const g = (k) => (MEAN[k][it.pl] || MEAN[k])[lang] || '';
@@ -67,7 +96,17 @@ function captionOf(it, lang) {
   return `${P} — ${H}\n\n${rows.join('\n')}\n\n${T.q.replace('{P}', P)}\n${T.c}\n\n${T.n}\n\n${T.t} #${P.replace(/\s+/g, '')}`;
 }
 
+function renderReelD(it, lang) {
+  const dir = join(WORK, `${it.pl}-d-${lang}`); mkdirSync(dir, { recursive: true });
+  execFileSync('curl', ['-sfL', '-o', join(dir, 'd1.jpg'), it.post.images[0]]);
+  for (let k = 1; k <= 12; k++) execFileSync('curl', ['-sfL', '-o', join(dir, `d${k + 1}.jpg`), it.post.images[k]]);
+  const wav = join(WORK, `sfxd-${it.pl}.wav`);
+  if (!existsSync(wav)) execFileSync('python3', ['-I', join(HERE, 'reel', 'sfx_d.py'), wav, it.pl], { stdio: 'inherit' });
+  execFileSync('python3', ['-I', join(HERE, 'reel', 'reel_d.py'), join(dir, 'd1.jpg'), join(dir, 'reel.mp4'), lang, it.pl, wav, dir], { stdio: 'inherit' });
+  return join(dir, 'reel.mp4');
+}
 function renderReel(it, lang) {
+  if (it.kind === 'D') return renderReelD(it, lang);
   const dir = join(WORK, `${it.pl}-${it.n}-${lang}`); mkdirSync(dir, { recursive: true });
   execFileSync('curl', ['-sfL', '-o', join(dir, 'card.jpg'), it.post.images[it.n]]);
   execFileSync('python3', ['-I', join(HERE, 'reel', 'reel3.py'), join(dir, 'card.jpg'), join(dir, 'reel.mp4'), lang, it.pl, join(WORK, 'sfx.wav'), String(it.n)], { stdio: 'inherit' });
@@ -81,7 +120,7 @@ function render(it, lang) {
   const caption = captionOf(it, lang);
   const dir = join(WORK, `${it.pl}-${it.n}-${lang}`); mkdirSync(dir, { recursive: true });
   const out = join(dir, 'reel.mp4');
-  const url = `https://github.com/${process.env.GITHUB_REPOSITORY}/releases/download/reelv4-${it.pl}/${it.pl}-${it.n}-${lang}.mp4`;
+  const url = it.kind === 'D' ? `https://github.com/${process.env.GITHUB_REPOSITORY}/releases/download/reeld1-${it.pl}/${it.pl}-d-${lang}.mp4` : `https://github.com/${process.env.GITHUB_REPOSITORY}/releases/download/reelv4-${it.pl}/${it.pl}-${it.n}-${lang}.mp4`;
   try { execFileSync('curl', ['-sfL', '-o', out, url]); if (statSync(out).size > 500000) { console.log('  reel pre-prodotto'); return { out, caption }; } } catch {}
   return { out: renderReel(it, lang), caption };
 }
@@ -119,10 +158,33 @@ async function postIg(file, caption, key) {
   return (await j(IGG + '/' + IG_USER + '/media_publish', { method: 'POST', body: new URLSearchParams({ creation_id: c.id, access_token: IG_TOKEN }) })).id;
 }
 
+if (process.env.ATP_PRERENDER === 'LISTD') { console.log(JSON.stringify(orderD)); process.exit(0); }
 if (process.env.ATP_PRERENDER === 'LIST') { console.log(JSON.stringify(order.filter((p) => i18n.planets[p]))); process.exit(0); }
 mkdirSync(WORK, { recursive: true });
 execFileSync('python3', ['-I', join(HERE, 'reel', 'sfx3.py'), join(WORK, 'sfx.wav')], { stdio: 'inherit' });
 
+if (process.env.ATP_PRERENDER_D) {
+  const pl = process.env.ATP_PRERENDER_D, tag = `reeld1-${pl}`, REPO_GH = process.env.GITHUB_REPOSITORY;
+  const sh = (a, o = {}) => execFileSync('gh', a, { encoding: 'utf8', ...o });
+  try { sh(['release', 'view', tag, '-R', REPO_GH]); } catch { sh(['release', 'create', tag, '-R', REPO_GH, '--title', `Reel D ${pl}`, '--notes', 'Reel pre-prodotti (non modificare a mano)']); }
+  const have = new Set(JSON.parse(sh(['release', 'view', tag, '-R', REPO_GH, '--json', 'assets']).trim()).assets.map((a) => a.name));
+  const report = []; let bad = 0;
+  for (const lang of LANGS) {
+    const post = dPost(pl, lang), name = `${pl}-d-${lang}.mp4`;
+    if (!post) { report.push(`${pl} ${lang}: nessuna card`); continue; }
+    if (have.has(name)) continue;
+    try {
+      const out = renderReelD({ pl, n: 'd', kind: 'D', post }, lang);
+      const pr = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration:stream=codec_type', '-of', 'json', out], { encoding: 'utf8' }));
+      const dur = Number(pr.format.duration), kinds = pr.streams.map((s) => s.codec_type).sort().join(','), size = statSync(out).size;
+      if (dur < 33 || dur > 35.5 || kinds !== 'audio,video' || size < 1e6 || size > 80e6) { bad++; report.push(`SOSPETTO ${name}: ${dur}s ${kinds} ${size}B`); continue; }
+      const f = join(dirname(out), name); execFileSync('cp', [out, f]);
+      sh(['release', 'upload', tag, f, '-R', REPO_GH, '--clobber']); report.push(`ok ${name} ${size}B`);
+    } catch (e) { bad++; report.push(`ERRORE ${name}: ${String(e.message).split('\n')[0]}`); }
+    execFileSync('rm', ['-rf', join(WORK, `${pl}-d-${lang}`)]);
+  }
+  console.log(report.join('\n')); process.exit(bad ? 1 : 0);
+}
 // Modalità pre-produzione: ATP_PRERENDER=<pianeta> → monta le 12 case × 9 lingue, controlla, carica nella Release reel-<pianeta>.
 if (process.env.ATP_PRERENDER) {
   const pl = process.env.ATP_PRERENDER, tag = `reelv4-${pl}`, REPO_GH = process.env.GITHUB_REPOSITORY;
@@ -169,7 +231,7 @@ for (const lang of LANGS) {
     if (fbOk && pages[lang]) {
       const tok = await tokenDiPagina(FB, pages[lang], USER_TOKEN);
       const id = await postFb(pages[lang], tok, out, caption);
-      state.posted[key].fb = new Date().toISOString(); state.last[lang] = state.posted[key].fb; save();
+      state.posted[key].fb = new Date().toISOString(); state.last[lang] = state.posted[key].fb; (state.lastKind = state.lastKind || {})[lang] = it.kind === 'D' ? 'D' : 'K'; save();
       console.log(`  FB ok ${id}`);
     }
     if (it.needIg) {

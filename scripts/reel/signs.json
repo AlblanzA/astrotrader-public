@@ -1,0 +1,485 @@
+{
+"names": [
+{
+"en": "Aries",
+"it": "Ariete",
+"es": "Aries",
+"pt": "Áries",
+"fr": "Bélier",
+"ru": "Овен",
+"zh": "白羊座",
+"ja": "牡羊座",
+"hi": "मेष"
+},
+{
+"en": "Taurus",
+"it": "Toro",
+"es": "Tauro",
+"pt": "Touro",
+"fr": "Taureau",
+"ru": "Телец",
+"zh": "金牛座",
+"ja": "牡牛座",
+"hi": "वृषभ"
+},
+{
+"en": "Gemini",
+"it": "Gemelli",
+"es": "Géminis",
+"pt": "Gêmeos",
+"fr": "Gémeaux",
+"ru": "Близнецы",
+"zh": "雙子座",
+"ja": "双子座",
+"hi": "मिथुन"
+},
+{
+"en": "Cancer",
+"it": "Cancro",
+"es": "Cáncer",
+"pt": "Câncer",
+"fr": "Cancer",
+"ru": "Рак",
+"zh": "巨蟹座",
+"ja": "蟹座",
+"hi": "कर्क"
+},
+{
+"en": "Leo",
+"it": "Leone",
+"es": "Leo",
+"pt": "Leão",
+"fr": "Lion",
+"ru": "Лев",
+"zh": "獅子座",
+"ja": "獅子座",
+"hi": "सिंह"
+},
+{
+"en": "Virgo",
+"it": "Vergine",
+"es": "Virgo",
+"pt": "Virgem",
+"fr": "Vierge",
+"ru": "Дева",
+"zh": "處女座",
+"ja": "乙女座",
+"hi": "कन्या"
+},
+{
+"en": "Libra",
+"it": "Bilancia",
+"es": "Libra",
+"pt": "Libra",
+"fr": "Balance",
+"ru": "Весы",
+"zh": "天秤座",
+"ja": "天秤座",
+"hi": "तुला"
+},
+{
+"en": "Scorpio",
+"it": "Scorpione",
+"es": "Escorpio",
+"pt": "Escorpião",
+"fr": "Scorpion",
+"ru": "Скорпион",
+"zh": "天蠍座",
+"ja": "蠍座",
+"hi": "वृश्चिक"
+},
+{
+"en": "Sagittarius",
+"it": "Sagittario",
+"es": "Sagitario",
+"pt": "Sagitário",
+"fr": "Sagittaire",
+"ru": "Стрелец",
+"zh": "射手座",
+"ja": "射手座",
+"hi": "धनु"
+},
+{
+"en": "Capricorn",
+"it": "Capricorno",
+"es": "Capricornio",
+"pt": "Capricórnio",
+"fr": "Capricorne",
+"ru": "Козерог",
+"zh": "摩羯座",
+"ja": "山羊座",
+"hi": "मकर"
+},
+{
+"en": "Aquarius",
+"it": "Acquario",
+"es": "Acuario",
+"pt": "Aquário",
+"fr": "Verseau",
+"ru": "Водолей",
+"zh": "水瓶座",
+"ja": "水瓶座",
+"hi": "कुंभ"
+},
+{
+"en": "Pisces",
+"it": "Pesci",
+"es": "Piscis",
+"pt": "Peixes",
+"fr": "Poissons",
+"ru": "Рыбы",
+"zh": "雙魚座",
+"ja": "魚座",
+"hi": "मीन"
+}
+],
+"ru_in": [
+"в Овне",
+"в Тельце",
+"в Близнецах",
+"в Раке",
+"во Льве",
+"в Деве",
+"в Весах",
+"в Скорпионе",
+"в Стрельце",
+"в Козероге",
+"в Водолее",
+"в Рыбах"
+],
+"kw": [
+{
+"en": "initiative · courage · fresh starts",
+"it": "iniziativa · coraggio · nuovi inizi",
+"es": "iniciativa · coraje · nuevos comienzos",
+"pt": "iniciativa · coragem · novos começos",
+"fr": "initiative · courage · nouveaux départs",
+"ru": "инициатива · смелость · новые начала",
+"zh": "主動 · 勇氣 · 全新開始",
+"ja": "主導力 · 勇気 · 新しい始まり",
+"hi": "पहल · साहस · नई शुरुआत"
+},
+{
+"en": "stability · senses · patience",
+"it": "stabilità · sensi · pazienza",
+"es": "estabilidad · sentidos · paciencia",
+"pt": "estabilidade · sentidos · paciência",
+"fr": "stabilité · sens · patience",
+"ru": "устойчивость · чувства · терпение",
+"zh": "穩定 · 感官 · 耐心",
+"ja": "安定 · 五感 · 忍耐",
+"hi": "स्थिरता · इंद्रियाँ · धैर्य"
+},
+{
+"en": "curiosity · words · variety",
+"it": "curiosità · parole · varietà",
+"es": "curiosidad · palabras · variedad",
+"pt": "curiosidade · palavras · variedade",
+"fr": "curiosité · mots · variété",
+"ru": "любопытство · слова · разнообразие",
+"zh": "好奇 · 語言 · 多變",
+"ja": "好奇心 · 言葉 · 多様性",
+"hi": "जिज्ञासा · शब्द · विविधता"
+},
+{
+"en": "home · care · memory",
+"it": "casa · cura · memoria",
+"es": "hogar · cuidado · memoria",
+"pt": "lar · cuidado · memória",
+"fr": "foyer · soin · mémoire",
+"ru": "дом · забота · память",
+"zh": "家 · 呵護 · 記憶",
+"ja": "家 · 思いやり · 記憶",
+"hi": "घर · देखभाल · स्मृति"
+},
+{
+"en": "heart · creativity · pride",
+"it": "cuore · creatività · orgoglio",
+"es": "corazón · creatividad · orgullo",
+"pt": "coração · criatividade · orgulho",
+"fr": "cœur · créativité · fierté",
+"ru": "сердце · творчество · гордость",
+"zh": "真心 · 創造 · 驕傲",
+"ja": "心 · 創造性 · 誇り",
+"hi": "हृदय · रचनात्मकता · गर्व"
+},
+{
+"en": "detail · service · discernment",
+"it": "dettaglio · servizio · discernimento",
+"es": "detalle · servicio · discernimiento",
+"pt": "detalhe · serviço · discernimento",
+"fr": "détail · service · discernement",
+"ru": "детали · служение · рассудительность",
+"zh": "細節 · 服務 · 辨別力",
+"ja": "細部 · 奉仕 · 見極める力",
+"hi": "बारीकी · सेवा · विवेक"
+},
+{
+"en": "balance · relationships · beauty",
+"it": "equilibrio · relazioni · bellezza",
+"es": "equilibrio · relaciones · belleza",
+"pt": "equilíbrio · relações · beleza",
+"fr": "équilibre · relations · beauté",
+"ru": "равновесие · отношения · красота",
+"zh": "平衡 · 關係 · 美",
+"ja": "調和 · 関係 · 美",
+"hi": "संतुलन · संबंध · सौंदर्य"
+},
+{
+"en": "depth · intensity · transformation",
+"it": "profondità · intensità · trasformazione",
+"es": "profundidad · intensidad · transformación",
+"pt": "profundidade · intensidade · transformação",
+"fr": "profondeur · intensité · transformation",
+"ru": "глубина · интенсивность · трансформация",
+"zh": "深度 · 強度 · 轉化",
+"ja": "深さ · 強さ · 変容",
+"hi": "गहराई · तीव्रता · रूपांतरण"
+},
+{
+"en": "freedom · meaning · adventure",
+"it": "libertà · senso · avventura",
+"es": "libertad · sentido · aventura",
+"pt": "liberdade · sentido · aventura",
+"fr": "liberté · sens · aventure",
+"ru": "свобода · смысл · приключения",
+"zh": "自由 · 意義 · 冒險",
+"ja": "自由 · 意味 · 冒険",
+"hi": "स्वतंत्रता · अर्थ · रोमांच"
+},
+{
+"en": "structure · ambition · endurance",
+"it": "struttura · ambizione · resistenza",
+"es": "estructura · ambición · resistencia",
+"pt": "estrutura · ambição · resistência",
+"fr": "structure · ambition · endurance",
+"ru": "структура · амбиции · выносливость",
+"zh": "結構 · 抱負 · 毅力",
+"ja": "構造 · 野心 · 持久力",
+"hi": "संरचना · महत्वाकांक्षा · सहनशक्ति"
+},
+{
+"en": "originality · ideals · community",
+"it": "originalità · ideali · comunità",
+"es": "originalidad · ideales · comunidad",
+"pt": "originalidade · ideais · comunidade",
+"fr": "originalité · idéaux · communauté",
+"ru": "оригинальность · идеалы · сообщество",
+"zh": "獨創 · 理想 · 群體",
+"ja": "独創性 · 理想 · コミュニティ",
+"hi": "मौलिकता · आदर्श · समुदाय"
+},
+{
+"en": "intuition · compassion · dreams",
+"it": "intuizione · compassione · sogni",
+"es": "intuición · compasión · sueños",
+"pt": "intuição · compaixão · sonhos",
+"fr": "intuition · compassion · rêves",
+"ru": "интуиция · сострадание · мечты",
+"zh": "直覺 · 慈悲 · 夢想",
+"ja": "直感 · 思いやり · 夢",
+"hi": "अंतर्ज्ञान · करुणा · स्वप्न"
+}
+],
+"dig": {
+"dom": {
+"en": "Domicile",
+"it": "Domicilio",
+"es": "Domicilio",
+"pt": "Domicílio",
+"fr": "Domicile",
+"ru": "Обитель",
+"zh": "入廟",
+"ja": "ドミサイル",
+"hi": "स्वगृह"
+},
+"exalt": {
+"en": "Exaltation",
+"it": "Esaltazione",
+"es": "Exaltación",
+"pt": "Exaltação",
+"fr": "Exaltation",
+"ru": "Экзальтация",
+"zh": "旺",
+"ja": "エグザルテーション",
+"hi": "उच्च"
+},
+"det": {
+"en": "Detriment",
+"it": "Esilio",
+"es": "Detrimento",
+"pt": "Detrimento",
+"fr": "Exil",
+"ru": "Изгнание",
+"zh": "陷",
+"ja": "デトリメント",
+"hi": "प्रतिकूल"
+},
+"fall": {
+"en": "Fall",
+"it": "Caduta",
+"es": "Caída",
+"pt": "Queda",
+"fr": "Chute",
+"ru": "Падение",
+"zh": "弊",
+"ja": "フォール",
+"hi": "नीच"
+}
+},
+"dg": {
+"sole": {
+"4": "dom",
+"0": "exalt",
+"10": "det",
+"6": "fall"
+},
+"luna": {
+"3": "dom",
+"1": "exalt",
+"9": "det",
+"7": "fall"
+},
+"mercurio": {
+"2": "dom",
+"5": "exalt",
+"8": "det",
+"11": "fall"
+},
+"venere": {
+"1": "dom",
+"6": "dom",
+"11": "exalt",
+"7": "det",
+"0": "det",
+"5": "fall"
+},
+"marte": {
+"0": "dom",
+"7": "dom",
+"9": "exalt",
+"6": "det",
+"1": "det",
+"3": "fall"
+},
+"giove": {
+"8": "dom",
+"11": "dom",
+"3": "exalt",
+"2": "det",
+"5": "det",
+"9": "fall"
+},
+"saturno": {
+"9": "dom",
+"10": "dom",
+"6": "exalt",
+"3": "det",
+"4": "det",
+"0": "fall"
+}
+},
+"ui": {
+"q": {
+"en": "{P}: which sign?",
+"it": "{P}: in che segno?",
+"es": "{P}: ¿en qué signo?",
+"pt": "{P}: em que signo?",
+"fr": "{P} : dans quel signe ?",
+"ru": "{P}: в каком знаке?",
+"zh": "{P}落在哪個星座？",
+"ja": "{P}は何座？",
+"hi": "{P} किस राशि में है?"
+},
+"c": {
+"en": "Write the sign in the comments",
+"it": "Scrivi il segno nei commenti",
+"es": "Escribe el signo en los comentarios",
+"pt": "Escreva o signo nos comentários",
+"fr": "Écris le signe en commentaire",
+"ru": "Напишите знак в комментариях",
+"zh": "請在留言中寫下星座",
+"ja": "コメントに星座を書いてください",
+"hi": "कमेंट में राशि लिखें"
+},
+"title": {
+"en": "{P} in the 12 signs",
+"it": "{P} nei 12 segni",
+"es": "{P} en los 12 signos",
+"pt": "{P} nos 12 signos",
+"fr": "{P} dans les 12 signes",
+"ru": "{P} в 12 знаках",
+"zh": "{P}在十二星座",
+"ja": "12星座の{P}",
+"hi": "12 राशियों में {P}"
+},
+"tags": {
+"en": "#astrology #natalchart #zodiac #birthchart",
+"it": "#astrologia #temanatale #zodiaco #segni",
+"es": "#astrología #cartanatal #zodiaco #signos",
+"pt": "#astrologia #mapaastral #zodíaco #signos",
+"fr": "#astrologie #thèmenatal #zodiaque #signes",
+"ru": "#астрология #натальнаякарта #зодиак #знаки",
+"zh": "#占星 #本命盤 #星座 #十二星座",
+"ja": "#占星術 #ホロスコープ #星座 #12星座",
+"hi": "#ज्योतिष #जन्मकुंडली #राशि #राशिफल"
+},
+"more": {
+"en": "Free natal chart: astrotraderpro.com",
+"it": "Tema natale gratuito: astrotraderpro.com",
+"es": "Carta natal gratis: astrotraderpro.com",
+"pt": "Mapa astral grátis: astrotraderpro.com",
+"fr": "Thème natal gratuit : astrotraderpro.com",
+"ru": "Бесплатная натальная карта: astrotraderpro.com",
+"zh": "免費本命盤：astrotraderpro.com",
+"ja": "無料ホロスコープ：astrotraderpro.com",
+"hi": "मुफ़्त जन्म कुंडली: astrotraderpro.com"
+},
+"cap": {
+"en": "One sign at a time, from Aries to Pisces.",
+"it": "Un segno alla volta, dall'Ariete ai Pesci.",
+"es": "Un signo a la vez, de Aries a Piscis.",
+"pt": "Um signo de cada vez, de Áries a Peixes.",
+"fr": "Un signe à la fois, du Bélier aux Poissons.",
+"ru": "Знак за знаком — от Овна до Рыб.",
+"zh": "從白羊座到雙魚座，一個星座一個星座看。",
+"ja": "牡羊座から魚座まで、星座ごとに。",
+"hi": "मेष से मीन तक, एक-एक राशि।"
+},
+"swipe": {
+"en": "Full reading of each sign in the carousel cards.",
+"it": "La lettura completa di ogni segno è nelle card del carosello.",
+"es": "La lectura completa de cada signo está en las tarjetas del carrusel.",
+"pt": "A leitura completa de cada signo está nos cards do carrossel.",
+"fr": "La lecture complète de chaque signe est dans les cartes du carrousel.",
+"ru": "Полный разбор каждого знака — в карточках карусели.",
+"zh": "每個星座的完整解讀在輪播卡片中。",
+"ja": "各星座の詳しい解説はカルーセルのカードにあります。",
+"hi": "हर राशि की पूरी व्याख्या कैरोसेल कार्ड में है।"
+}
+},
+"chiron": {
+"name": {
+"en": "Chiron",
+"it": "Chirone",
+"es": "Quirón",
+"pt": "Quíron",
+"fr": "Chiron",
+"ru": "Хирон",
+"zh": "凱龍星",
+"ja": "キロン",
+"hi": "काइरन"
+},
+"kw": {
+"en": "wound · healing · teaching",
+"it": "ferita · guarigione · insegnamento",
+"es": "herida · sanación · enseñanza",
+"pt": "ferida · cura · ensinamento",
+"fr": "blessure · guérison · transmission",
+"ru": "рана · исцеление · наставничество",
+"zh": "創傷 · 療癒 · 傳承",
+"ja": "傷 · 癒し · 教え",
+"hi": "घाव · उपचार · शिक्षा"
+}
+}
+}
