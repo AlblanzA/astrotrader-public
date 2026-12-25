@@ -9,10 +9,8 @@
  * sei schede — copertina, quattro schede per elemento con tre segni ciascuna,
  * invito — e SEI storie con le stesse pagine.
  *
- * Il percorso vecchio non è stato cancellato: vive in `pubblicaCardSingola()` e
- * torna con `ATP_LEGACY_CARD=1`. È spento di default perché pubblicare sia la
- * card singola sia il carosello vorrebbe dire due post nel feed lo stesso
- * giorno, e il secondo mangia le impressioni del primo.
+ * Il percorso vecchio (card singola con le letture di mercato) è stato tolto il
+ * 25/12/2026: i post parlano solo di qualità del cielo e temi.
  *
  * ══ IL CAROSELLO, PASSO PER PASSO ═════════════════════════════════════
  *
@@ -64,7 +62,6 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { getSky, buildCaption } from './lib.mjs';
 import {
   DRY, CARDS, IG_MAX_CAROUSEL, leggiManifesto, urlDi, esigiLessico,
   post, get, attendiPronto, quotaResidua, annota, muori,
@@ -157,30 +154,6 @@ async function pubblicaConPazienza(creationId, cosa) {
       await new Promise((r) => setTimeout(r, 10000));
     }
   }
-}
-
-/* ------------------------------------------------------------------ *
- *  Il percorso vecchio, conservato e spento
- * ------------------------------------------------------------------ */
-
-/**
- * La card singola del flusso precedente. Non è stata cancellata: resta
- * disponibile con `ATP_LEGACY_CARD=1`, per esempio se un giorno il carosello
- * non fosse disponibile e servisse comunque qualcosa nel feed.
- */
-async function pubblicaCardSingola() {
-  const base = `https://raw.githubusercontent.com/${process.env.GH_REPO || 'AlblanzA/astrotrader-public'}/${process.env.IMG_REF || 'main'}/ig`;
-  const d = await getSky();
-  const caption = buildCaption(d);
-  esigiLessico(caption, 'didascalia card singola');
-  const fc = await post(GRAPH, `/${USER}/media`, {
-    image_url: `${base}/card-feed.png`, caption, access_token: TOKEN,
-  });
-  await attendiPronto(GRAPH, TOKEN, fc.id, 'card singola');
-  const fp = await post(GRAPH, `/${USER}/media_publish`, {
-    creation_id: fc.id, access_token: TOKEN,
-  });
-  console.log('  card singola pubblicata, id', fp.id);
 }
 
 /* ------------------------------------------------------------------ *
@@ -301,11 +274,6 @@ async function main() {
   }
 
   const guasti = [];
-
-  if (process.env.ATP_LEGACY_CARD === '1') {
-    try { await pubblicaCardSingola(); }
-    catch (e) { guasti.push(`card singola: ${String(e)}`); annota(`Instagram — card singola: ${String(e)}`); }
-  }
 
   const stato = leggiStato(m.date);
 

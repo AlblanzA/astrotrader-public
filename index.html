@@ -125,7 +125,7 @@
 :root{
   --navy:#0A1020;--navy-deep:#04060C;--navy-mid:#162038;
   --gold:#E8C96A;--gold-light:#F5E8B8;--gold-dark:#C9A84C;
-  --bull:#5DCAA5;--bear:#E05252;--neutral:#A8A095;
+  --harmony:#5DCAA5;--tension:#E05252;--balance:#A8A095;
   --text:#DCD4C0;--text-dim:#A8A095;
   --serif:'Crimson Pro','Georgia',serif;
   --display:'Cinzel','Cormorant Garamond','Georgia',serif;
@@ -141,7 +141,7 @@ html[dir="rtl"] body{direction:rtl;text-align:right}
 html[dir="rtl"] .topbar-inner{flex-direction:row-reverse}
 html[dir="rtl"] .feat{flex-direction:row-reverse;text-align:right}
 html[dir="rtl"] .aud{border-left:0;border-right:2px solid var(--gold);border-radius:8px 0 0 8px}
-html[dir="rtl"] .disclaimer-box{border-left:0;border-right:3px solid var(--bear);border-radius:8px 0 0 8px}
+html[dir="rtl"] .disclaimer-box{border-left:0;border-right:3px solid var(--tension);border-radius:8px 0 0 8px}
 html[dir="rtl"] .price-list li::before{margin-right:0;margin-left:10px}
 
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -205,6 +205,7 @@ section.alt{background:linear-gradient(180deg,transparent,rgba(22,32,56,0.4),tra
 .step{position:relative;padding:24px 22px;background:rgba(10,16,32,0.55);border:1px solid rgba(232,201,106,0.15);border-radius:12px;counter-increment:step}
 .step::before{content:counter(step,decimal-leading-zero);position:absolute;top:-14px;left:18px;background:var(--gold);color:var(--navy);font-family:var(--display);font-weight:700;font-size:13px;padding:5px 10px;border-radius:4px;letter-spacing:1px}
 html[dir="rtl"] .step::before{left:auto;right:18px}
+html[data-theme="day"] .how-visual svg{background:rgba(10,16,32,0.92);border-radius:12px}
 .step h3{font-size:1.05rem;margin:8px 0}
 
 .features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:34px}
@@ -242,9 +243,9 @@ html[dir="rtl"] .step::before{left:auto;right:18px}
 .ptier-price{font-family:var(--display);font-size:2.2rem;color:var(--gold-light);line-height:1;margin:6px 0}
 .ptier-price small{font-size:0.95rem;color:var(--text-dim);font-family:var(--ui);font-weight:400;letter-spacing:1px}
 .ptier-sub{font-size:0.88rem;color:var(--text-dim);margin-top:10px;line-height:1.5}
-.ptier-discount{color:var(--bull);font-family:var(--ui);font-size:0.85rem;margin:8px 0;font-weight:600;letter-spacing:0.3px}
-.ptier-note{display:inline-block;font-family:var(--ui);font-size:0.78rem;letter-spacing:1px;color:var(--bull);margin-top:14px;border:1px solid rgba(93,202,165,0.3);padding:5px 12px;border-radius:14px;background:rgba(93,202,165,0.08)}
-.price-trial{display:inline-block;background:rgba(93,202,165,0.15);color:var(--bull);padding:5px 12px;border-radius:14px;font-family:var(--ui);font-size:11px;letter-spacing:1.5px;margin-top:14px;border:1px solid rgba(93,202,165,0.3);text-transform:uppercase;font-weight:600}
+.ptier-discount{color:var(--harmony);font-family:var(--ui);font-size:0.85rem;margin:8px 0;font-weight:600;letter-spacing:0.3px}
+.ptier-note{display:inline-block;font-family:var(--ui);font-size:0.78rem;letter-spacing:1px;color:var(--harmony);margin-top:14px;border:1px solid rgba(93,202,165,0.3);padding:5px 12px;border-radius:14px;background:rgba(93,202,165,0.08)}
+.price-trial{display:inline-block;background:rgba(93,202,165,0.15);color:var(--harmony);padding:5px 12px;border-radius:14px;font-family:var(--ui);font-size:11px;letter-spacing:1.5px;margin-top:14px;border:1px solid rgba(93,202,165,0.3);text-transform:uppercase;font-weight:600}
 .pricing-features{max-width:520px;margin:0 auto}
 @media (max-width:760px){.pricing-grid{grid-template-columns:1fr;max-width:440px}}
 
@@ -253,15 +254,15 @@ html[dir="rtl"] .step::before{left:auto;right:18px}
 .notis-col.is-not{border-color:rgba(224,82,82,0.32);background:rgba(224,82,82,0.05)}
 .notis-col.is-is{border-color:rgba(93,202,165,0.32);background:rgba(93,202,165,0.05)}
 .notis-col h3{font-family:var(--display);letter-spacing:2px;font-size:1.05rem;margin-bottom:18px;display:flex;align-items:center;gap:10px;text-transform:uppercase}
-.notis-col.is-not h3{color:var(--bear)}
-.notis-col.is-is h3{color:var(--bull)}
+.notis-col.is-not h3{color:var(--tension)}
+.notis-col.is-is h3{color:var(--harmony)}
 .notis-col ul{list-style:none;padding:0;margin:0}
 .notis-col li{padding:9px 0;font-size:0.93rem;color:var(--text);position:relative;padding-inline-start:24px;line-height:1.45}
 .notis-col.is-not li::before{content:'✗';position:absolute;inset-inline-start:0;color:rgba(224,82,82,0.85);font-weight:700;font-size:1.05rem}
 .notis-col.is-is li::before{content:'✓';position:absolute;inset-inline-start:0;color:rgba(93,202,165,0.95);font-weight:700;font-size:1.05rem}
 
-.disclaimer-box{margin:40px auto 0;max-width:780px;background:rgba(224,82,82,0.06);border-left:3px solid var(--bear);border-radius:0 8px 8px 0;padding:20px 24px}
-.disclaimer-box strong{color:var(--bear);font-family:var(--ui);letter-spacing:1px;text-transform:uppercase;font-size:12px;display:block;margin-bottom:8px}
+.disclaimer-box{margin:40px auto 0;max-width:780px;background:rgba(224,82,82,0.06);border-left:3px solid var(--tension);border-radius:0 8px 8px 0;padding:20px 24px}
+.disclaimer-box strong{color:var(--tension);font-family:var(--ui);letter-spacing:1px;text-transform:uppercase;font-size:12px;display:block;margin-bottom:8px}
 .disclaimer-box p{font-size:0.95rem;margin-bottom:0;color:var(--text)}
 
 .sources{font-size:0.93rem;color:var(--text-dim);max-width:780px;margin:0 auto;text-align:center;line-height:1.85}
@@ -314,7 +315,6 @@ footer{padding:48px 0 32px;border-top:1px solid rgba(232,201,106,0.15);margin-to
 @keyframes glyph-pulse{0%,100%{opacity:0.85;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
 @keyframes draw-stroke{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
 @keyframes draw-line-loop{0%{stroke-dashoffset:200}45%{stroke-dashoffset:0}55%{stroke-dashoffset:0}100%{stroke-dashoffset:-200}}
-@keyframes fill-bar{0%{transform:scaleX(0)}100%{transform:scaleX(var(--w,0.85))}}
 @keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
 @keyframes orbit-sun{from{transform:rotate(0deg) translateX(min(14vw,56px)) rotate(0deg)}to{transform:rotate(360deg) translateX(min(14vw,56px)) rotate(-360deg)}}
 @keyframes orbit-moon{from{transform:rotate(45deg) translateX(min(18vw,72px)) rotate(-45deg)}to{transform:rotate(405deg) translateX(min(18vw,72px)) rotate(-405deg)}}
@@ -437,11 +437,6 @@ footer{padding:48px 0 32px;border-top:1px solid rgba(232,201,106,0.15);margin-to
 .how-svg-spin{animation:spin-slower 120s linear infinite;transform-origin:center}
 .how-svg-spin-rev{animation:spin-reverse 90s linear infinite;transform-origin:center}
 .how-svg-line{stroke-dasharray:200;stroke-dashoffset:200;animation:draw-line-loop 5s ease-in-out infinite}
-.how-svg-glyph{animation:glyph-pulse 3.5s ease-in-out infinite;transform-origin:center}
-.how-bar-bull{transform-origin:left center;animation:fill-bar 2s ease-out forwards;animation-delay:0.4s}
-.how-bar-neut{transform-origin:left center;animation:fill-bar 2s ease-out forwards;animation-delay:0.7s}
-.how-bar-bear{transform-origin:left center;animation:fill-bar 2s ease-out forwards;animation-delay:1s}
-html[dir="rtl"] .how-bar-bull,html[dir="rtl"] .how-bar-neut,html[dir="rtl"] .how-bar-bear{transform-origin:right center}
 
 /* Section eyebrow underline shimmer on hover-area */
 .section-eyebrow{position:relative;overflow:hidden}
@@ -473,7 +468,6 @@ html[dir="rtl"] .how-bar-bull,html[dir="rtl"] .how-bar-neut,html[dir="rtl"] .how
   .p-northnode{transform:rotate(290deg) translateX(min(21vw,80px)) rotate(-290deg)}
   .p-lilith{transform:rotate(110deg) translateX(min(17vw,66px)) rotate(-110deg)}
   .zodiac-ring{opacity:0.4}
-  .how-bar-bull,.how-bar-neut,.how-bar-bear{transform:scaleX(var(--w,0.85))!important}
   .how-svg-line{stroke-dashoffset:0!important}
 }
 
@@ -481,7 +475,7 @@ html[dir="rtl"] .how-bar-bull,html[dir="rtl"] .how-bar-neut,html[dir="rtl"] .how
    Stessa regola dell'app: automatica dalle 7 alle 19 ora del dispositivo, o
    forzata dal pulsante accanto alla lingua. Si ridefiniscono le variabili e
    le poche regole che usano colori scritti a mano. */
-html[data-theme="day"]{--navy:#F7F4EC;--navy-deep:#EFEADF;--navy-mid:#FFFDF8;--gold:#7A6224;--gold-light:#5E4A16;--gold-dark:#6F5A20;--text:#1E2132;--text-dim:#4A4E62;--bull:#0F7A55;--bear:#B83236}
+html[data-theme="day"]{--navy:#F7F4EC;--navy-deep:#EFEADF;--navy-mid:#FFFDF8;--gold:#7A6224;--gold-light:#5E4A16;--gold-dark:#6F5A20;--text:#1E2132;--text-dim:#4A4E62;--harmony:#0F7A55;--tension:#B83236}
 html[data-theme="day"] body::before{opacity:0}
 html[data-theme="day"] body::after{background:radial-gradient(ellipse 60% 70% at 50% 0%,#FFFDF8 0%,#F7F4EC 55%,#EFEADF 100%);opacity:1}
 html[data-theme="day"] .topbar{background:rgba(247,244,236,0.9);border-bottom-color:rgba(122,98,36,0.25)}
@@ -490,7 +484,7 @@ html[data-theme="day"] .lang-current,html[data-theme="day"] .theme-toggle{backgr
 html[data-theme="day"] .btn-primary{background:linear-gradient(180deg,#8C7330,#5E4A16);color:#FFFDF8;box-shadow:0 8px 24px rgba(94,74,22,0.2)}
 html[data-theme="day"] .btn-secondary{border-color:rgba(122,98,36,0.5)}
 html[data-theme="day"] section.alt{background:linear-gradient(180deg,transparent,rgba(122,98,36,0.06),transparent)}
-html[data-theme="day"] .value-card,html[data-theme="day"] .feat,html[data-theme="day"] .aud,html[data-theme="day"] .price-card,html[data-theme="day"] .faq-item,html[data-theme="day"] details{background:rgba(255,253,248,0.85);border-color:rgba(122,98,36,0.22)}
+html[data-theme="day"] .value-card,html[data-theme="day"] .step,html[data-theme="day"] .feat,html[data-theme="day"] .aud,html[data-theme="day"] .price-card,html[data-theme="day"] .faq-item,html[data-theme="day"] details{background:rgba(255,253,248,0.85);border-color:rgba(122,98,36,0.22)}
 html[data-theme="day"] .market-bg{opacity:0.25}
 html[data-theme="day"] .hero-icon{filter:drop-shadow(0 0 30px rgba(122,98,36,0.25))}
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:36px;height:32px;border-radius:6px;border:1px solid rgba(232,201,106,0.3);background:rgba(232,201,106,0.08);color:var(--gold-light);cursor:pointer;font-size:16px;line-height:1;margin-inline-start:auto}
@@ -636,33 +630,6 @@ html[data-theme="day"] .hero-icon{filter:drop-shadow(0 0 30px rgba(122,98,36,0.2
     <symbol id="orb-lilith" viewBox="0 0 40 40">
       <circle cx="20" cy="20" r="8" fill="url(#g-lilith)"/>
       <circle cx="20" cy="20" r="8" fill="none" stroke="rgba(180,140,210,0.5)" stroke-width="0.6"/>
-    </symbol>
-    <!-- ===== MARKET CHART SYMBOLS (candlesticks, trend line) ===== -->
-    <symbol id="m-candles" viewBox="0 0 100 60">
-      <!-- 7 candele rialziste in salita -->
-      <g stroke="#5DCAA5" stroke-width="1.2" fill="rgba(93,202,165,0.7)">
-        <line x1="8" y1="40" x2="8" y2="52"/><rect x="5" y="42" width="6" height="8"/>
-        <line x1="22" y1="32" x2="22" y2="48"/><rect x="19" y="34" width="6" height="12"/>
-        <line x1="36" y1="38" x2="36" y2="46"/><rect x="33" y="40" width="6" height="6"/>
-        <line x1="50" y1="22" x2="50" y2="40"/><rect x="47" y="24" width="6" height="14"/>
-        <line x1="64" y1="16" x2="64" y2="34"/><rect x="61" y="18" width="6" height="14"/>
-        <line x1="78" y1="20" x2="78" y2="32"/><rect x="75" y="22" width="6" height="8"/>
-        <line x1="92" y1="6" x2="92" y2="26"/><rect x="89" y="8" width="6" height="14"/>
-      </g>
-      <path d="M8 46 L22 38 L36 42 L50 30 L64 24 L78 26 L92 14" fill="none" stroke="rgba(232,201,106,0.7)" stroke-width="1" stroke-linecap="round"/>
-    </symbol>
-    <symbol id="m-trend" viewBox="0 0 120 40">
-      <path d="M2 32 L20 28 L36 30 L52 22 L70 18 L88 20 L106 10 L118 6" fill="none" stroke="rgba(93,202,165,0.7)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="118" cy="6" r="2" fill="#5DCAA5"/>
-    </symbol>
-    <symbol id="m-candles-mini" viewBox="0 0 60 50">
-      <g stroke="#5DCAA5" stroke-width="1.2" fill="rgba(93,202,165,0.7)">
-        <line x1="10" y1="35" x2="10" y2="44"/><rect x="7.5" y="37" width="5" height="6"/>
-        <line x1="22" y1="28" x2="22" y2="42"/><rect x="19.5" y="30" width="5" height="10"/>
-        <line x1="34" y1="22" x2="34" y2="38"/><rect x="31.5" y="24" width="5" height="12"/>
-        <line x1="46" y1="14" x2="46" y2="30"/><rect x="43.5" y="16" width="5" height="12"/>
-      </g>
-      <path d="M10 40 L22 34 L34 28 L46 20" fill="none" stroke="rgba(232,201,106,0.65)" stroke-width="0.8"/>
     </symbol>
     <!-- ===== PIANETI (13) ===== -->
     <symbol id="p-sun" viewBox="0 0 24 24"><circle class="as-sym" cx="12" cy="12" r="7"/><circle class="as-sym-fill" cx="12" cy="12" r="1.6"/></symbol>
@@ -975,7 +942,7 @@ html[data-theme="day"] .hero-icon{filter:drop-shadow(0 0 30px rgba(122,98,36,0.2
           <span class="orb"><svg viewBox="0 0 40 40"><use href="#orb-chiron"/></svg></span>
         </div>
         <h3 data-i18n="vc3_title">Time projections</h3>
-        <p data-i18n="vc3_body">Move the date forward or hit PLAY: watch the wheel evolve and see which assets will be favored, neutral, or under pressure.</p>
+        <p data-i18n="vc3_body">Move the date forward or hit PLAY: watch the wheel evolve and see when the sky turns harmonious, tense or balanced.</p>
       </div>
     </div>
   </div>
@@ -1026,25 +993,12 @@ html[data-theme="day"] .hero-icon{filter:drop-shadow(0 0 30px rgba(122,98,36,0.2
       <div class="step">
         <div class="how-visual" aria-hidden="true">
           <svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg">
-            <g transform="translate(45,80)">
-              <circle r="32" fill="rgba(232,201,106,0.08)" stroke="rgba(232,201,106,0.5)" stroke-width="1"/>
-              <text x="0" y="0" font-family="serif" font-size="36" fill="#F5E8B8" text-anchor="middle" dominant-baseline="central" class="how-svg-glyph">♃</text>
-            </g>
-            <path d="M82 80 Q140 50 198 80" fill="none" stroke="rgba(232,201,106,0.7)" stroke-width="1.5" stroke-dasharray="6,4" class="how-svg-line"/>
-            <g transform="translate(207,55)">
-              <!-- mini candlestick chart rialzista -->
-              <g stroke="#5DCAA5" stroke-width="1.2" fill="rgba(93,202,165,0.75)">
-                <line x1="6" y1="34" x2="6" y2="44"/><rect x="3.5" y="36" width="5" height="6"/>
-                <line x1="18" y1="26" x2="18" y2="40"/><rect x="15.5" y="28" width="5" height="10"/>
-                <line x1="30" y1="20" x2="30" y2="34"/><rect x="27.5" y="22" width="5" height="10"/>
-                <line x1="42" y1="14" x2="42" y2="28"/><rect x="39.5" y="16" width="5" height="10"/>
-                <line x1="54" y1="6" x2="54" y2="22"/><rect x="51.5" y="8" width="5" height="12"/>
-              </g>
-              <path d="M6 40 L18 32 L30 26 L42 20 L54 12" fill="none" stroke="rgba(232,201,106,0.7)" stroke-width="1" stroke-linecap="round"/>
-              <polygon points="54,12 60,16 56,8" fill="rgba(232,201,106,0.85)"/>
-            </g>
-            <text x="45" y="135" font-family="'Inter',sans-serif" font-size="9" fill="rgba(245,232,184,0.6)" text-anchor="middle" letter-spacing="2">JUPITER</text>
-            <text x="235" y="135" font-family="'Inter',sans-serif" font-size="9" fill="rgba(245,232,184,0.6)" text-anchor="middle" letter-spacing="2">MARKETS</text>
+            <path d="M82 80 L198 80" fill="none" stroke="rgba(232,201,106,0.7)" stroke-width="1.5" stroke-dasharray="6,4" class="how-svg-line"/>
+            <circle cx="50" cy="80" r="32" fill="rgba(232,201,106,0.08)" stroke="rgba(232,201,106,0.5)" stroke-width="1"/>
+            <use href="#p-jupiter" x="32" y="62" width="36" height="36" color="rgba(245,232,184,1)"/>
+            <circle cx="230" cy="80" r="32" fill="rgba(93,202,165,0.08)" stroke="rgba(93,202,165,0.5)" stroke-width="1"/>
+            <use href="#s-sagittarius" x="212" y="62" width="36" height="36" color="rgba(245,232,184,1)"/>
+            <path d="M140 66 L152 87 L128 87 Z" fill="none" stroke="rgba(93,202,165,0.9)" stroke-width="1.4"/>
           </svg>
         </div>
         <h3 data-i18n="step2_title">Each planet rules</h3>
@@ -1052,71 +1006,22 @@ html[data-theme="day"] .hero-icon{filter:drop-shadow(0 0 30px rgba(122,98,36,0.2
       </div>
       <div class="step">
         <div class="how-visual" aria-hidden="true">
-          <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg">
-            <!-- Phone-like frame -->
+          <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg" font-family="'Inter',sans-serif">
             <rect x="2" y="2" width="276" height="196" rx="12" fill="rgba(10,16,32,0.85)" stroke="rgba(232,201,106,0.4)" stroke-width="1"/>
-            <!-- Header bar -->
-            <rect x="2" y="2" width="276" height="20" rx="12" fill="rgba(232,201,106,0.06)"/>
-            <text x="14" y="15" font-family="'Cinzel',serif" font-size="8" fill="#E8C96A" letter-spacing="2">TODAY · 14:32</text>
-            <circle cx="262" cy="12" r="1.8" fill="#5DCAA5"/><circle cx="252" cy="12" r="1.8" fill="#5DCAA5"/><circle cx="242" cy="12" r="1.8" fill="#5DCAA5"/>
-            <!-- Lists header (compact, top portion only) -->
-            <text x="14" y="33" font-family="'Inter',sans-serif" font-size="7" fill="#5DCAA5" letter-spacing="1.5" font-weight="700">▲ BULL</text>
-            <text x="105" y="33" font-family="'Inter',sans-serif" font-size="7" fill="#A8A095" letter-spacing="1.5" font-weight="700">● NEUT</text>
-            <text x="195" y="33" font-family="'Inter',sans-serif" font-size="7" fill="#E05252" letter-spacing="1.5" font-weight="700">▼ BEAR</text>
-            <!-- BULL: GOLD highlighted (tapped) + NVDA -->
-            <rect x="14" y="38" width="80" height="13" rx="3" fill="rgba(93,202,165,0.32)" stroke="#5DCAA5" stroke-width="1"/>
-            <text x="20" y="47" font-family="'JetBrains Mono',monospace" font-size="7" fill="#F5E8B8">GOLD</text>
-            <text x="48" y="47" font-family="'Inter',sans-serif" font-size="6" fill="rgba(232,201,106,0.9)">♃ Jup</text>
-            <rect x="14" y="53" width="80" height="13" rx="3" fill="rgba(93,202,165,0.12)" stroke="rgba(93,202,165,0.4)" stroke-width="0.5"/>
-            <text x="20" y="62" font-family="'JetBrains Mono',monospace" font-size="7" fill="#F5E8B8">NVDA</text>
-            <text x="48" y="62" font-family="'Inter',sans-serif" font-size="6" fill="rgba(232,201,106,0.6)">☿ Mer</text>
-            <!-- NEUTRAL: SPX + AAPL -->
-            <rect x="102" y="38" width="76" height="13" rx="3" fill="rgba(168,160,149,0.1)" stroke="rgba(168,160,149,0.35)" stroke-width="0.5"/>
-            <text x="108" y="47" font-family="'JetBrains Mono',monospace" font-size="7" fill="rgba(245,232,184,0.85)">SPX</text>
-            <text x="132" y="47" font-family="'Inter',sans-serif" font-size="6" fill="rgba(232,201,106,0.6)">☉ Sun</text>
-            <rect x="102" y="53" width="76" height="13" rx="3" fill="rgba(168,160,149,0.1)" stroke="rgba(168,160,149,0.35)" stroke-width="0.5"/>
-            <text x="108" y="62" font-family="'JetBrains Mono',monospace" font-size="7" fill="rgba(245,232,184,0.85)">AAPL</text>
-            <text x="132" y="62" font-family="'Inter',sans-serif" font-size="6" fill="rgba(232,201,106,0.6)">☉ Sun</text>
-            <!-- BEAR: TSLA + EURUSD -->
-            <rect x="186" y="38" width="80" height="13" rx="3" fill="rgba(224,82,82,0.12)" stroke="rgba(224,82,82,0.4)" stroke-width="0.5"/>
-            <text x="192" y="47" font-family="'JetBrains Mono',monospace" font-size="7" fill="#F5E8B8">TSLA</text>
-            <text x="220" y="47" font-family="'Inter',sans-serif" font-size="6" fill="rgba(232,201,106,0.6)">♂ Mar</text>
-            <rect x="186" y="53" width="80" height="13" rx="3" fill="rgba(224,82,82,0.12)" stroke="rgba(224,82,82,0.4)" stroke-width="0.5"/>
-            <text x="192" y="62" font-family="'JetBrains Mono',monospace" font-size="7" fill="#F5E8B8">EURUSD</text>
-            <text x="232" y="62" font-family="'Inter',sans-serif" font-size="6" fill="rgba(232,201,106,0.6)">♀ Ven</text>
-            <!-- Tap pulse indicator on GOLD -->
-            <g opacity="0.7" class="how-tap-pulse">
-              <circle cx="54" cy="45" r="9" fill="none" stroke="#E8C96A" stroke-width="0.7"/>
-              <circle cx="54" cy="45" r="13" fill="none" stroke="#E8C96A" stroke-width="0.4" opacity="0.5"/>
-            </g>
-            <!-- Bottom-sheet detail card popping up -->
-            <rect x="10" y="74" width="260" height="124" rx="14" fill="rgba(22,32,56,0.97)" stroke="rgba(232,201,106,0.55)" stroke-width="1"/>
-            <!-- Handle -->
-            <rect x="130" y="79" width="20" height="3" rx="1.5" fill="rgba(232,201,106,0.5)"/>
-            <!-- Header: ticker + sector + BULL badge -->
-            <text x="22" y="100" font-family="'Cinzel',serif" font-size="13" fill="#F5E8B8" font-weight="700">GOLD</text>
-            <text x="22" y="111" font-family="'Inter',sans-serif" font-size="6.5" fill="rgba(232,201,106,0.7)" letter-spacing="1.5">GOLD SPOT · COMMODITIES</text>
-            <rect x="218" y="92" width="38" height="14" rx="7" fill="rgba(93,202,165,0.15)" stroke="rgba(93,202,165,0.6)" stroke-width="0.5"/>
-            <text x="237" y="102" font-family="'Inter',sans-serif" font-size="7" fill="#5DCAA5" font-weight="700" text-anchor="middle" letter-spacing="1">BULL</text>
-            <line x1="22" y1="117" x2="258" y2="117" stroke="rgba(232,201,106,0.2)" stroke-width="0.5"/>
-            <!-- Astro trigger -->
-            <text x="22" y="129" font-family="'Inter',sans-serif" font-size="6.5" fill="rgba(168,160,149,0.7)" letter-spacing="1.5">ASTRO TRIGGER</text>
-            <text x="22" y="142" font-family="'Inter',sans-serif" font-size="9" fill="#F5E8B8">♃ Jupiter <tspan fill="rgba(232,201,106,0.7)">trine</tspan> ☉ Sun</text>
-            <!-- Sector -->
-            <text x="22" y="158" font-family="'Inter',sans-serif" font-size="6.5" fill="rgba(168,160,149,0.7)" letter-spacing="1.5">SECTOR</text>
-            <text x="22" y="170" font-family="'Inter',sans-serif" font-size="8" fill="#E8C96A">Banking · Finance · Precious metals</text>
-            <!-- Window + strength -->
-            <text x="22" y="184" font-family="'Inter',sans-serif" font-size="6.5" fill="rgba(168,160,149,0.7)" letter-spacing="1.5">WINDOW · STRENGTH</text>
-            <text x="22" y="194" font-family="'Inter',sans-serif" font-size="8" fill="#5DCAA5">next 3 days · 7/10</text>
-            <!-- Mini sparkline (right side of modal) -->
-            <g transform="translate(195,168)" opacity="0.9">
-              <path d="M0 22 L10 18 L20 19 L30 12 L40 6" fill="none" stroke="#5DCAA5" stroke-width="1.4" stroke-linecap="round"/>
-              <circle cx="40" cy="6" r="2" fill="#5DCAA5"/>
-            </g>
+            <circle cx="140" cy="64" r="46" fill="none" stroke="rgba(232,201,106,0.45)" stroke-width="1"/>
+            <circle cx="140" cy="64" r="34" fill="none" stroke="rgba(232,201,106,0.2)" stroke-width="0.8"/>
+            <line x1="111" y1="82" x2="169" y2="82" stroke="rgba(93,202,165,0.9)" stroke-width="1.6"/>
+            <use href="#p-jupiter" x="92" y="74" width="17" height="17" color="rgba(245,232,184,1)"/>
+            <use href="#p-sun" x="171" y="74" width="17" height="17" color="rgba(245,232,184,1)"/>
+            <use href="#p-moon" x="131" y="21" width="17" height="17" color="rgba(201,216,232,1)"/>
+            <rect x="16" y="122" width="248" height="64" rx="10" fill="rgba(22,32,56,0.97)" stroke="rgba(93,202,165,0.55)" stroke-width="1"/>
+            <text x="140" y="142" font-size="13" font-weight="700" fill="rgba(93,202,165,1)" text-anchor="middle" data-i18n="sky_h">Harmonious sky</text>
+            <text x="140" y="158" font-size="8.5" fill="rgba(168,160,149,1)" text-anchor="middle" data-i18n="sky_title">Themes to watch</text>
+            <text x="140" y="174" font-size="10" fill="rgba(245,232,184,1)" text-anchor="middle" data-i18n="sky_ex">expansion and confidence, credit and debt</text>
           </svg>
         </div>
         <h3 data-i18n="step3_title">The app translates — and explains</h3>
-        <p data-i18n="step3_body">Three live lists (Bull, Neutral, Bear) with 200+ assets, each linked to its ruling planet. Tap any asset to see the exact transit (e.g. Jupiter trine Sun), the ruled sectors and the activation window. No black box — every reading is explained.</p>
+        <p data-i18n="step3_body">The app weighs the transits of the moment and tells you the quality of the sky: harmonious, tense or balanced, always with the themes involved. Tap a planet, a nation or an asset to see the exact transit (e.g. Jupiter trine Sun) and how long it lasts. No black box — every reading is explained.</p>
       </div>
     </div>
   </div>
@@ -1145,7 +1050,7 @@ html[data-theme="day"] .hero-icon{filter:drop-shadow(0 0 30px rgba(122,98,36,0.2
         </figure>
         <figure class="screen-card">
           <div class="screen-frame"><img src="assets/screenshots/04_asset_detail.webp" alt="Asset detail view" decoding="async" width="480" height="1093"></div>
-          <figcaption class="screen-label"><strong data-i18n="shot4_t">Asset detail</strong><span data-i18n="shot4_s">Astro trigger, sector, transit window</span></figcaption>
+          <figcaption class="screen-label"><strong data-i18n="shot4_t">Asset detail</strong><span data-i18n="shot4_s">Founding chart, quality of the sky, themes</span></figcaption>
         </figure>
         <figure class="screen-card">
           <div class="screen-frame"><img src="assets/screenshots/05_settings.webp" alt="Settings view" decoding="async" width="480" height="1093"></div>
@@ -1194,8 +1099,8 @@ html[data-theme="day"] .hero-icon{filter:drop-shadow(0 0 30px rgba(122,98,36,0.2
       <div class="feat"><div class="feat-glyph">⚡</div><div class="feat-text"><strong data-i18n="feat6_t">offline-first</strong><span data-i18n="feat6_b">Astronomy library bundled. Works even in airplane mode.</span></div></div>
       <div class="feat"><div class="feat-glyph">🔒</div><div class="feat-text"><strong data-i18n="feat7_t">Privacy-first</strong><span data-i18n="feat7_b">No tracking, no analytics, no advertising. Only data strictly necessary for subscription.</span></div></div>
       <div class="feat"><div class="feat-glyph">🌙</div><div class="feat-text"><strong data-i18n="feat8_t">Native dark mode</strong><span data-i18n="feat8_b">Designed for night use and long sessions without eye strain.</span></div></div>
-      <div class="feat"><div class="feat-glyph">🗺</div><div class="feat-text"><strong data-i18n="feat9_t">World astrology map</strong><span data-i18n="feat9_b">Country-by-country astrological forecasts: see which nations and markets the current transits touch.</span></div></div>
-      <div class="feat"><div class="feat-glyph">📈</div><div class="feat-text"><strong data-i18n="feat10_t">Astrological market analysis</strong><span data-i18n="feat10_b">Transits and aspects read on indices, commodities, forex and crypto, with long/short verdicts.</span></div></div>
+      <div class="feat"><div class="feat-glyph">🗺</div><div class="feat-text"><strong data-i18n="feat9_t">World astrology map</strong><span data-i18n="feat9_b">Country by country: see which nations the current transits touch, and which themes they bring up.</span></div></div>
+      <div class="feat"><div class="feat-glyph">📈</div><div class="feat-text"><strong data-i18n="feat10_t">Astrological market analysis</strong><span data-i18n="feat10_b">Transits and aspects read on the charts of indices, commodities, currencies and crypto: the quality of the sky and the themes to watch.</span></div></div>
     </div>
   </div>
 </section>
@@ -1373,11 +1278,11 @@ var I18N={
     value_intro:"Precise astronomy, classical symbolism, market mapping. All transparent, all built on public sources.",
     vc1_title:"Accurate sky",vc1_body:"12 signs × 13 planets. Planetary positions accurate to the arcsecond, computed via open-source public-domain algorithms (VSOP87, IAU).",
     vc2_title:"200+ mapped assets",vc2_body:"Indices, stocks, commodities, forex, crypto, ETF — each linked to its ruling planet according to classical and financial tradition.",
-    vc3_title:"Time projections",vc3_body:"Move the date forward or hit PLAY: watch the wheel evolve and see which assets will be favored, neutral, or under pressure.",
+    vc3_title:"Time projections",vc3_body:"Move the date forward or hit PLAY: watch the wheel evolve and see when the sky turns harmonious, tense or balanced.",
     how_eyebrow:"How it works",how_title:"Three simple principles",how_intro:"No need to be expert in astrology or trading. The logic is clear from the start.",
     step1_title:"The sky moves",step1_body:"Each day the planetary configuration is unique. AstroTrader Pro computes it in real time, wherever you are in the world.",
     step2_title:"Each planet rules",step2_body:"Jupiter rules banking and finance, Mars energy and defense, Venus luxury and currencies, Mercury tech and communication. Classical tradition maps planets to sectors.",
-    step3_title:"The app translates — and explains",step3_body:"Three live lists (Bull, Neutral, Bear) with 200+ assets, each linked to its ruling planet. Tap any asset to see the exact transit (e.g. Jupiter trine Sun), the ruled sectors and the activation window. No black box — every reading is explained.",
+    step3_title:"The app translates — and explains",step3_body:"The app weighs the transits of the moment and tells you the quality of the sky: harmonious, tense or balanced, always with the themes involved. Tap a planet, a nation or an asset to see the exact transit (e.g. Jupiter trine Sun) and how long it lasts. No black box — every reading is explained.",
     audience_eyebrow:"Who it's for",audience_title:"For those who want a different perspective",
     aud1_title:"Curious traders",aud1_body:"Market operators exploring classical cycle theory — Gann, Bradley, mundane astrology — as a complementary lens to their existing tools.",
     aud2_title:"Financial astrologers",aud2_body:"Astrology practitioners looking for a clean, accurate, always-updated tool to explore correlations with financial sectors.",
@@ -1409,7 +1314,7 @@ var I18N={
     shot1_t:"Dashboard",shot1_s:"Live planetary wheel and current sky",
     shot2_t:"Projections",shot2_s:"Move forward in time, watch the sky evolve",
     shot3_t:"Glossary",shot3_s:"Every term explained, from aspect to retrograde",
-    shot4_t:"Asset detail",shot4_s:"Astro trigger, sector, transit window",
+    shot4_t:"Asset detail",shot4_s:"Founding chart, quality of the sky, themes",
     shot5_t:"Settings",shot5_s:"13 languages, accessibility, theme",
     notis_eyebrow:"Clear positioning",notis_title:"What AstroTrader Pro is — and is not",notis_intro:"Total honesty before you install. We tell you exactly what to expect, and what not to.",
     notis_not_h:"It is NOT",notis_is_h:"It IS",
@@ -1450,12 +1355,12 @@ var I18N={
     value_intro:"Astronomia precisa, simbologia classica, mappatura ai mercati. Tutto trasparente, tutto basato su fonti pubbliche.",
     vc1_title:"Cielo preciso",vc1_body:"12 segni × 13 pianeti. Posizioni planetarie aggiornate al secondo d'arco con algoritmi open-source di pubblico dominio (VSOP87, IAU).",
     vc2_title:"200+ asset mappati",vc2_body:"Indici, azioni, materie prime, forex, cripto, ETF — ognuno legato al suo pianeta reggente secondo la tradizione classica e finanziaria.",
-    vc3_title:"Proiezioni nel tempo",vc3_body:"Sposta la data nel futuro o premi PLAY: osserva come evolve la ruota e quali asset risulteranno favoriti, neutri o sotto pressione.",
+    vc3_title:"Proiezioni nel tempo",vc3_body:"Sposta la data nel futuro o premi PLAY: osserva come evolve la ruota e quando il cielo diventa armonico, teso o in equilibrio.",
     how_eyebrow:"Come funziona",how_title:"Tre principi semplici",
     how_intro:"Non serve essere esperti di astrologia né di trading. La logica è chiara fin da subito.",
     step1_title:"Il cielo si muove",step1_body:"Ogni giorno la disposizione dei pianeti è unica. AstroTrader Pro calcola la configurazione esatta in tempo reale, ovunque ti trovi nel mondo.",
     step2_title:"Ogni pianeta governa",step2_body:"Giove governa banche e finanza, Marte energia e difesa, Venere lusso e valute, Mercurio tech e comunicazione. La tradizione classica mappa pianeti a settori.",
-    step3_title:"L'app traduce — e spiega",step3_body:"Tre liste live (Bull, Neutral, Bear) con 200+ asset, ognuno legato al suo pianeta dominante. Tocca un asset per vedere il transito esatto (es. Giove trigono Sole), i settori governati e la finestra di attivazione. Niente scatola nera — ogni lettura è spiegata.",
+    step3_title:"L'app traduce — e spiega",step3_body:"L'app pesa i transiti del momento e ti dice la qualità del cielo: armonico, teso o in equilibrio, sempre con i temi toccati. Tocca un pianeta, una nazione o un asset per vedere il transito esatto (es. Giove trigono Sole) e quanto dura. Niente scatola nera — ogni lettura è spiegata.",
     audience_eyebrow:"A chi è rivolta",audience_title:"Per chi cerca un altro punto di vista",
     aud1_title:"Trader curiosi",aud1_body:"Chi opera sui mercati e vuole esplorare la teoria classica dei cicli — Gann, Bradley, l'astrologia mondana — come lente complementare ai propri strumenti.",
     aud2_title:"Astrologi finanziari",aud2_body:"Chi pratica astrologia e cerca uno strumento pulito, preciso, sempre aggiornato per esplorare le correlazioni con i settori finanziari.",
@@ -1487,7 +1392,7 @@ var I18N={
     shot1_t:"Dashboard",shot1_s:"Ruota planetaria live e cielo del momento",
     shot2_t:"Proiezioni",shot2_s:"Avanza nel tempo, guarda il cielo evolvere",
     shot3_t:"Glossario",shot3_s:"Ogni termine spiegato, da aspetto a retrogrado",
-    shot4_t:"Dettaglio asset",shot4_s:"Trigger astrologico, settore, finestra del transito",
+    shot4_t:"Dettaglio asset",shot4_s:"Carta di fondazione, qualità del cielo, temi",
     shot5_t:"Impostazioni",shot5_s:"13 lingue, accessibilità, tema",
     notis_eyebrow:"Posizionamento chiaro",notis_title:"Cosa è — e cosa NON è AstroTrader Pro",notis_intro:"Onestà totale prima dell'installazione. Ti diciamo esattamente cosa aspettarti, e cosa no.",
     notis_not_h:"NON è",notis_is_h:"È",
@@ -1528,12 +1433,12 @@ var I18N={
     value_intro:"Astronomía precisa, simbología clásica, mapeo de mercados. Todo transparente, todo basado en fuentes públicas.",
     vc1_title:"Cielo preciso",vc1_body:"12 signos × 13 planetas. Posiciones planetarias precisas al segundo de arco, calculadas con algoritmos open-source de dominio público (VSOP87, IAU).",
     vc2_title:"200+ activos mapeados",vc2_body:"Índices, acciones, materias primas, forex, cripto, ETF — cada uno vinculado a su planeta regente según la tradición clásica y financiera.",
-    vc3_title:"Proyecciones en el tiempo",vc3_body:"Mueve la fecha al futuro o pulsa PLAY: observa cómo evoluciona la rueda y qué activos estarán favorecidos, neutros o bajo presión.",
+    vc3_title:"Proyecciones en el tiempo",vc3_body:"Mueve la fecha al futuro o pulsa PLAY: observa cómo evoluciona la rueda y cuándo el cielo se vuelve armónico, tenso o en equilibrio.",
     how_eyebrow:"Cómo funciona",how_title:"Tres principios simples",
     how_intro:"No es necesario ser experto en astrología ni en trading. La lógica es clara desde el principio.",
     step1_title:"El cielo se mueve",step1_body:"Cada día la configuración planetaria es única. AstroTrader Pro la calcula en tiempo real, dondequiera que estés.",
     step2_title:"Cada planeta gobierna",step2_body:"Júpiter rige banca y finanzas, Marte energía y defensa, Venus lujo y divisas, Mercurio tecnología y comunicación. La tradición clásica mapea planetas a sectores.",
-    step3_title:"La app traduce — y explica",step3_body:"Tres listas en vivo (Bull, Neutral, Bear) con más de 200 activos, cada uno vinculado a su planeta regente. Toca cualquier activo para ver el tránsito exacto (ej. Júpiter trígono Sol), los sectores regidos y la ventana de activación. Sin caja negra — cada lectura se explica.",
+    step3_title:"La app traduce — y explica",step3_body:"La app sopesa los tránsitos del momento y te dice la calidad del cielo: armónico, tenso o en equilibrio, siempre con los temas implicados. Toca un planeta, una nación o un activo para ver el tránsito exacto (ej. Júpiter trígono Sol) y cuánto dura. Sin caja negra — cada lectura se explica.",
     audience_eyebrow:"Para quién es",audience_title:"Para quien busca otra perspectiva",
     aud1_title:"Trader curiosos",aud1_body:"Operadores de mercado que exploran la teoría clásica de ciclos — Gann, Bradley, astrología mundial — como una lente complementaria a sus herramientas.",
     aud2_title:"Astrólogos financieros",aud2_body:"Practicantes de astrología que buscan una herramienta limpia, precisa y siempre actualizada para explorar correlaciones con los sectores financieros.",
@@ -1565,7 +1470,7 @@ var I18N={
     shot1_t:"Panel",shot1_s:"Rueda planetaria en vivo y cielo actual",
     shot2_t:"Proyecciones",shot2_s:"Avanza en el tiempo, observa el cielo evolucionar",
     shot3_t:"Glosario",shot3_s:"Cada término explicado, de aspecto a retrógrado",
-    shot4_t:"Detalle de activo",shot4_s:"Disparador astrológico, sector, ventana de tránsito",
+    shot4_t:"Detalle de activo",shot4_s:"Carta de fundación, calidad del cielo, temas",
     shot5_t:"Ajustes",shot5_s:"13 idiomas, accesibilidad, tema",
     notis_eyebrow:"Posicionamiento claro",notis_title:"Qué es — y qué NO es AstroTrader Pro",notis_intro:"Honestidad total antes de instalarla. Te decimos exactamente qué esperar, y qué no.",
     notis_not_h:"NO es",notis_is_h:"SÍ es",
@@ -1606,12 +1511,12 @@ var I18N={
     value_intro:"Astronomie précise, symbolique classique, cartographie des marchés. Tout transparent, tout fondé sur des sources publiques.",
     vc1_title:"Ciel précis",vc1_body:"12 signes × 13 planètes. Positions planétaires précises à la seconde d'arc, calculées via des algorithmes open-source du domaine public (VSOP87, IAU).",
     vc2_title:"200+ actifs cartographiés",vc2_body:"Indices, actions, matières premières, forex, crypto, ETF — chacun lié à sa planète maîtresse selon la tradition classique et financière.",
-    vc3_title:"Projections dans le temps",vc3_body:"Déplacez la date dans le futur ou appuyez sur PLAY : observez l'évolution de la roue et quels actifs seront favorisés, neutres ou sous pression.",
+    vc3_title:"Projections dans le temps",vc3_body:"Déplacez la date dans le futur ou appuyez sur PLAY : observez l'évolution de la roue et voyez quand le ciel devient harmonieux, tendu ou en équilibre.",
     how_eyebrow:"Comment ça marche",how_title:"Trois principes simples",
     how_intro:"Pas besoin d'être expert en astrologie ou trading. La logique est claire dès le départ.",
     step1_title:"Le ciel bouge",step1_body:"Chaque jour la configuration planétaire est unique. AstroTrader Pro la calcule en temps réel, où que vous soyez dans le monde.",
     step2_title:"Chaque planète gouverne",step2_body:"Jupiter gouverne banque et finance, Mars énergie et défense, Vénus luxe et devises, Mercure tech et communication. La tradition classique mappe planètes à secteurs.",
-    step3_title:"L'app traduit — et explique",step3_body:"Trois listes en direct (Bull, Neutral, Bear) avec plus de 200 actifs, chacun lié à sa planète maîtresse. Touchez un actif pour voir le transit exact (ex. Jupiter trigone Soleil), les secteurs gouvernés et la fenêtre d'activation. Pas de boîte noire — chaque lecture est expliquée.",
+    step3_title:"L'app traduit — et explique",step3_body:"L'app pèse les transits du moment et vous indique la qualité du ciel : harmonieux, tendu ou en équilibre, toujours avec les thèmes concernés. Touchez une planète, une nation ou un actif pour voir le transit exact (ex. Jupiter trigone Soleil) et sa durée. Pas de boîte noire — chaque lecture est expliquée.",
     audience_eyebrow:"À qui s'adresse",audience_title:"Pour qui cherche un autre point de vue",
     aud1_title:"Traders curieux",aud1_body:"Opérateurs de marché explorant la théorie classique des cycles — Gann, Bradley, astrologie mondiale — comme prisme complémentaire à leurs outils.",
     aud2_title:"Astrologues financiers",aud2_body:"Praticiens d'astrologie cherchant un outil propre, précis et toujours à jour pour explorer les corrélations avec les secteurs financiers.",
@@ -1643,7 +1548,7 @@ var I18N={
     shot1_t:"Tableau de bord",shot1_s:"Roue planétaire en direct et ciel actuel",
     shot2_t:"Projections",shot2_s:"Avancez dans le temps, voyez le ciel évoluer",
     shot3_t:"Glossaire",shot3_s:"Chaque terme expliqué, d'aspect à rétrograde",
-    shot4_t:"Détail de l'actif",shot4_s:"Déclencheur astrologique, secteur, fenêtre de transit",
+    shot4_t:"Détail de l'actif",shot4_s:"Thème de fondation, qualité du ciel, thèmes",
     shot5_t:"Paramètres",shot5_s:"13 langues, accessibilité, thème",
     notis_eyebrow:"Positionnement clair",notis_title:"Ce qu'AstroTrader Pro est — et n'est pas",notis_intro:"Honnêteté totale avant l'installation. Nous vous disons exactement à quoi vous attendre, et à quoi pas.",
     notis_not_h:"N'est PAS",notis_is_h:"EST",
@@ -1684,12 +1589,12 @@ var I18N={
     value_intro:"Präzise Astronomie, klassische Symbolik, Marktzuordnung. Alles transparent, alles auf öffentlichen Quellen basierend.",
     vc1_title:"Genauer Himmel",vc1_body:"12 Zeichen × 13 Planeten. Planetenpositionen bogensekundengenau, berechnet mit Open-Source-Algorithmen des öffentlichen Eigentums (VSOP87, IAU).",
     vc2_title:"200+ zugeordnete Assets",vc2_body:"Indizes, Aktien, Rohstoffe, Forex, Krypto, ETF — jeweils mit dem herrschenden Planeten gemäß klassischer und finanzieller Tradition verknüpft.",
-    vc3_title:"Zeitprojektionen",vc3_body:"Schieben Sie das Datum in die Zukunft oder drücken Sie PLAY: Beobachten Sie das Rad und welche Vermögenswerte begünstigt, neutral oder unter Druck sein werden.",
+    vc3_title:"Zeitprojektionen",vc3_body:"Schieben Sie das Datum in die Zukunft oder drücken Sie PLAY: Beobachten Sie das Rad und sehen Sie, wann der Himmel harmonisch, gespannt oder ausgeglichen wird.",
     how_eyebrow:"So funktioniert's",how_title:"Drei einfache Prinzipien",
     how_intro:"Sie müssen kein Experte für Astrologie oder Trading sein. Die Logik ist von Anfang an klar.",
     step1_title:"Der Himmel bewegt sich",step1_body:"Jeden Tag ist die Planetenkonstellation einzigartig. AstroTrader Pro berechnet sie in Echtzeit, wo immer Sie auf der Welt sind.",
     step2_title:"Jeder Planet regiert",step2_body:"Jupiter regiert Banken und Finanzen, Mars Energie und Verteidigung, Venus Luxus und Währungen, Merkur Technik und Kommunikation. Klassische Tradition ordnet Planeten Sektoren zu.",
-    step3_title:"Die App übersetzt — und erklärt",step3_body:"Drei Live-Listen (Bull, Neutral, Bear) mit über 200 Assets, jedes mit seinem herrschenden Planeten verknüpft. Tippen Sie auf ein Asset, um den genauen Transit (z.B. Jupiter Trigon Sonne), die regierten Sektoren und das Aktivierungsfenster zu sehen. Keine Blackbox — jede Lesart wird erklärt.",
+    step3_title:"Die App übersetzt — und erklärt",step3_body:"Die App wägt die Transite des Augenblicks ab und nennt Ihnen die Qualität des Himmels: harmonisch, gespannt oder ausgeglichen, immer mit den berührten Themen. Tippen Sie auf einen Planeten, eine Nation oder ein Asset, um den genauen Transit (z. B. Jupiter Trigon Sonne) und seine Dauer zu sehen. Keine Blackbox — jede Deutung wird erklärt.",
     audience_eyebrow:"Für wen",audience_title:"Für alle mit einer anderen Perspektive",
     aud1_title:"Neugierige Trader",aud1_body:"Marktteilnehmer, die klassische Zyklustheorie — Gann, Bradley, Mundanastrologie — als ergänzende Linse zu ihren Werkzeugen erkunden.",
     aud2_title:"Finanzastrologen",aud2_body:"Astrologie-Praktizierende auf der Suche nach einem sauberen, präzisen, stets aktuellen Werkzeug zur Erforschung der Korrelationen mit Finanzsektoren.",
@@ -1721,7 +1626,7 @@ var I18N={
     shot1_t:"Dashboard",shot1_s:"Live-Planetenrad und aktueller Himmel",
     shot2_t:"Projektionen",shot2_s:"In der Zeit vorrücken, den Himmel sich entwickeln sehen",
     shot3_t:"Glossar",shot3_s:"Jeder Begriff erklärt, von Aspekt bis Rückläufigkeit",
-    shot4_t:"Asset-Detail",shot4_s:"Astro-Trigger, Sektor, Transitfenster",
+    shot4_t:"Asset-Detail",shot4_s:"Gründungshoroskop, Qualität des Himmels, Themen",
     shot5_t:"Einstellungen",shot5_s:"13 Sprachen, Barrierefreiheit, Theme",
     notis_eyebrow:"Klare Positionierung",notis_title:"Was AstroTrader Pro ist — und nicht ist",notis_intro:"Volle Ehrlichkeit vor der Installation. Wir sagen Ihnen genau, was Sie erwarten können, und was nicht.",
     notis_not_h:"Ist NICHT",notis_is_h:"IST",
@@ -1762,12 +1667,12 @@ var I18N={
     value_intro:"Astronomia precisa, simbologia clássica, mapeamento de mercados. Tudo transparente, tudo baseado em fontes públicas.",
     vc1_title:"Céu preciso",vc1_body:"12 signos × 13 planetas. Posições planetárias precisas ao segundo de arco, calculadas com algoritmos open-source de domínio público (VSOP87, IAU).",
     vc2_title:"200+ ativos mapeados",vc2_body:"Índices, ações, commodities, forex, cripto, ETF — cada um ligado ao seu planeta regente segundo a tradição clássica e financeira.",
-    vc3_title:"Projeções no tempo",vc3_body:"Mova a data para o futuro ou pressione PLAY: observe como a roda evolui e quais ativos serão favorecidos, neutros ou sob pressão.",
+    vc3_title:"Projeções no tempo",vc3_body:"Mova a data para o futuro ou pressione PLAY: observe como a roda evolui e quando o céu fica harmonioso, tenso ou em equilíbrio.",
     how_eyebrow:"Como funciona",how_title:"Três princípios simples",
     how_intro:"Não é preciso ser especialista em astrologia ou trading. A lógica é clara desde o início.",
     step1_title:"O céu se move",step1_body:"Cada dia a configuração planetária é única. AstroTrader Pro a calcula em tempo real, onde quer que você esteja no mundo.",
     step2_title:"Cada planeta rege",step2_body:"Júpiter rege bancos e finanças, Marte energia e defesa, Vênus luxo e moedas, Mercúrio tecnologia e comunicação. A tradição clássica mapeia planetas a setores.",
-    step3_title:"O app traduz — e explica",step3_body:"Três listas em tempo real (Bull, Neutral, Bear) com mais de 200 ativos, cada um ligado ao seu planeta regente. Toque em qualquer ativo para ver o trânsito exato (ex. Júpiter trígono Sol), os setores governados e a janela de ativação. Sem caixa preta — cada leitura é explicada.",
+    step3_title:"O app traduz — e explica",step3_body:"O app pesa os trânsitos do momento e indica a qualidade do céu: harmonioso, tenso ou em equilíbrio, sempre com os temas envolvidos. Toque num planeta, numa nação ou num ativo para ver o trânsito exato (ex. Júpiter trígono Sol) e quanto dura. Sem caixa preta — cada leitura é explicada.",
     audience_eyebrow:"Para quem é",audience_title:"Para quem busca outra perspectiva",
     aud1_title:"Traders curiosos",aud1_body:"Operadores de mercado explorando a teoria clássica de ciclos — Gann, Bradley, astrologia mundial — como lente complementar às suas ferramentas.",
     aud2_title:"Astrólogos financeiros",aud2_body:"Praticantes de astrologia buscando uma ferramenta limpa, precisa e sempre atualizada para explorar correlações com setores financeiros.",
@@ -1799,7 +1704,7 @@ var I18N={
     shot1_t:"Painel",shot1_s:"Roda planetária ao vivo e céu atual",
     shot2_t:"Projeções",shot2_s:"Avance no tempo, veja o céu evoluir",
     shot3_t:"Glossário",shot3_s:"Cada termo explicado, de aspecto a retrógrado",
-    shot4_t:"Detalhe do ativo",shot4_s:"Gatilho astrológico, setor, janela de trânsito",
+    shot4_t:"Detalhe do ativo",shot4_s:"Mapa de fundação, qualidade do céu, temas",
     shot5_t:"Configurações",shot5_s:"13 idiomas, acessibilidade, tema",
     notis_eyebrow:"Posicionamento claro",notis_title:"O que é — e o que NÃO é o AstroTrader Pro",notis_intro:"Honestidade total antes da instalação. Dizemos exatamente o que esperar, e o que não esperar.",
     notis_not_h:"NÃO é",notis_is_h:"É",
@@ -1840,12 +1745,12 @@ var I18N={
     value_intro:"Precieze astronomie, klassieke symboliek, marktmapping. Alles transparant, alles gebaseerd op publieke bronnen.",
     vc1_title:"Precieze hemel",vc1_body:"12 tekens × 13 planeten. Planeetposities tot op de boogseconde nauwkeurig, berekend met open-source publieke-domein algoritmen (VSOP87, IAU).",
     vc2_title:"200+ gemapte activa",vc2_body:"Indices, aandelen, grondstoffen, forex, crypto, ETF — elk gekoppeld aan zijn heersende planeet volgens klassieke en financiële traditie.",
-    vc3_title:"Projecties in de tijd",vc3_body:"Schuif de datum naar voren of druk op PLAY: zie hoe het wiel evolueert en welke activa begunstigd, neutraal of onder druk zullen zijn.",
+    vc3_title:"Projecties in de tijd",vc3_body:"Schuif de datum naar voren of druk op PLAY: zie hoe het wiel evolueert en wanneer de hemel harmonieus, gespannen of in evenwicht is.",
     how_eyebrow:"Hoe het werkt",how_title:"Drie eenvoudige principes",
     how_intro:"Je hoeft geen expert te zijn in astrologie of trading. De logica is meteen duidelijk.",
     step1_title:"De hemel beweegt",step1_body:"Elke dag is de planetenconfiguratie uniek. AstroTrader Pro berekent het in real-time, waar je ook in de wereld bent.",
     step2_title:"Elke planeet heerst",step2_body:"Jupiter heerst over banken en financiën, Mars over energie en defensie, Venus over luxe en valuta's, Mercurius over tech en communicatie. Klassieke traditie koppelt planeten aan sectoren.",
-    step3_title:"De app vertaalt — en legt uit",step3_body:"Drie live lijsten (Bull, Neutral, Bear) met meer dan 200 activa, elk gekoppeld aan zijn regerende planeet. Tik op een activum om de exacte transit (bijv. Jupiter driehoek Zon), de geregeerde sectoren en het activeringsvenster te zien. Geen black box — elke lezing wordt uitgelegd.",
+    step3_title:"De app vertaalt — en legt uit",step3_body:"De app weegt de transits van het moment en geeft de kwaliteit van de hemel: harmonieus, gespannen of in evenwicht, altijd met de betrokken thema's. Tik op een planeet, een land of een activum om de exacte transit (bijv. Jupiter driehoek Zon) en de duur te zien. Geen black box — elke duiding wordt uitgelegd.",
     audience_eyebrow:"Voor wie",audience_title:"Voor wie een ander perspectief zoekt",
     aud1_title:"Nieuwsgierige traders",aud1_body:"Marktoperators die klassieke cyclustheorie verkennen — Gann, Bradley, mundane astrologie — als aanvullende lens op hun bestaande tools.",
     aud2_title:"Financiële astrologen",aud2_body:"Astrologiebeoefenaars op zoek naar een schone, precieze, altijd actuele tool om correlaties met financiële sectoren te verkennen.",
@@ -1877,7 +1782,7 @@ var I18N={
     shot1_t:"Dashboard",shot1_s:"Live planetenwiel en huidige hemel",
     shot2_t:"Projecties",shot2_s:"Beweeg vooruit in de tijd, zie de hemel evolueren",
     shot3_t:"Woordenlijst",shot3_s:"Elke term uitgelegd, van aspect tot retrograde",
-    shot4_t:"Activum-detail",shot4_s:"Astro-trigger, sector, transitvenster",
+    shot4_t:"Activum-detail",shot4_s:"Oprichtingshoroscoop, kwaliteit van de hemel, thema's",
     shot5_t:"Instellingen",shot5_s:"13 talen, toegankelijkheid, thema",
     notis_eyebrow:"Heldere positionering",notis_title:"Wat AstroTrader Pro is — en niet is",notis_intro:"Volledige eerlijkheid voor installatie. We vertellen je precies wat je kunt verwachten, en wat niet.",
     notis_not_h:"Het is NIET",notis_is_h:"Het IS",
@@ -1918,12 +1823,12 @@ var I18N={
     value_intro:"Точная астрономия, классическая символика, картография рынков. Всё прозрачно, всё на публичных источниках.",
     vc1_title:"Точное небо",vc1_body:"12 знаков × 13 планет. Положения планет с точностью до угловой секунды, рассчитанные через open-source алгоритмы общественного достояния (VSOP87, IAU).",
     vc2_title:"200+ активов",vc2_body:"Индексы, акции, сырьё, форекс, крипто, ETF — каждый связан со своей управляющей планетой согласно классической и финансовой традиции.",
-    vc3_title:"Прогнозы во времени",vc3_body:"Передвиньте дату в будущее или нажмите PLAY: наблюдайте за колесом и узнайте, какие активы будут благоприятствуемы, нейтральны или под давлением.",
+    vc3_title:"Прогнозы во времени",vc3_body:"Передвиньте дату в будущее или нажмите PLAY: наблюдайте за колесом и узнайте, когда небо становится гармоничным, напряжённым или приходит в равновесие.",
     how_eyebrow:"Как работает",how_title:"Три простых принципа",
     how_intro:"Не нужно быть экспертом в астрологии или трейдинге. Логика ясна с самого начала.",
     step1_title:"Небо движется",step1_body:"Каждый день расположение планет уникально. AstroTrader Pro вычисляет его в реальном времени, где бы вы ни находились.",
     step2_title:"Каждая планета правит",step2_body:"Юпитер правит банками и финансами, Марс энергией и обороной, Венера роскошью и валютами, Меркурий технологиями и связью. Классическая традиция сопоставляет планеты секторам.",
-    step3_title:"Приложение переводит — и объясняет",step3_body:"Три актуальных списка (Bull, Neutral, Bear) с более чем 200 активами, каждый связан со своей управляющей планетой. Коснитесь актива, чтобы увидеть точный транзит (напр., Юпитер тригон Солнце), управляемые секторы и окно активации. Никаких чёрных ящиков — каждая интерпретация объяснена.",
+    step3_title:"Приложение переводит — и объясняет",step3_body:"Приложение взвешивает текущие транзиты и показывает качество неба: гармоничное, напряжённое или в равновесии, всегда с затронутыми темами. Коснитесь планеты, страны или актива, чтобы увидеть точный транзит (напр., Юпитер в тригоне к Солнцу) и его длительность. Никаких чёрных ящиков — каждое толкование объяснено.",
     audience_eyebrow:"Для кого",audience_title:"Для тех, кто ищет иной взгляд",
     aud1_title:"Любознательные трейдеры",aud1_body:"Участники рынка, исследующие классическую теорию циклов — Ганн, Брэдли, мунданная астрология — как дополнительную призму к своим инструментам.",
     aud2_title:"Финансовые астрологи",aud2_body:"Практикующие астрологию, ищущие чистый, точный, всегда актуальный инструмент для изучения корреляций с финансовыми секторами.",
@@ -1955,7 +1860,7 @@ var I18N={
     shot1_t:"Панель",shot1_s:"Живое планетарное колесо и текущее небо",
     shot2_t:"Проекции",shot2_s:"Двигайтесь вперёд во времени, смотрите, как небо эволюционирует",
     shot3_t:"Глоссарий",shot3_s:"Каждый термин объяснён, от аспекта до ретрограда",
-    shot4_t:"Детали актива",shot4_s:"Астрологический триггер, сектор, окно транзита",
+    shot4_t:"Детали актива",shot4_s:"Карта основания, качество неба, темы",
     shot5_t:"Настройки",shot5_s:"13 языков, доступность, тема",
     notis_eyebrow:"Чёткое позиционирование",notis_title:"Что такое AstroTrader Pro — и чем НЕ является",notis_intro:"Полная честность перед установкой. Мы скажем точно, чего ожидать, а чего нет.",
     notis_not_h:"НЕ является",notis_is_h:"Является",
@@ -1996,12 +1901,12 @@ var I18N={
     value_intro:"精准天文学、经典符号学、市场映射。一切透明，一切基于公共资源。",
     vc1_title:"精准天空",vc1_body:"12 个星座 × 13 颗行星。行星位置精确到弧秒，使用开源公共领域算法（VSOP87、IAU）计算。",
     vc2_title:"200+ 资产映射",vc2_body:"指数、股票、商品、外汇、加密货币、ETF——每个都按经典与金融传统连接到其统治行星。",
-    vc3_title:"时间投影",vc3_body:"将日期向前推或按 PLAY：观察轮盘演变，了解哪些资产将受惠、中性或承压。",
+    vc3_title:"时间投影",vc3_body:"将日期向前推或按 PLAY：观察轮盘演变，了解天象何时和谐、紧张或平衡。",
     how_eyebrow:"工作原理",how_title:"三个简单原则",
     how_intro:"无需是占星或交易专家。从一开始逻辑就一目了然。",
     step1_title:"天空在运动",step1_body:"每天行星配置都是独一无二的。AstroTrader Pro 实时计算它，无论您身处世界何处。",
     step2_title:"每颗行星都有所统治",step2_body:"木星掌管银行金融，火星掌管能源国防，金星掌管奢侈与货币，水星掌管科技与通信。经典传统将行星映射到行业。",
-    step3_title:"应用为您翻译——并解释",step3_body:"三个实时列表（看涨、中性、看跌），200多种资产，每个都与其守护行星相连。点击任意资产，查看确切的相位（例如木星三分日）、守护行业和激活窗口。无黑盒——每条解读都有说明。",
+    step3_title:"应用为您翻译——并解释",step3_body:"应用会权衡当下的行运，告诉你天象的性质：和谐、紧张或平衡，并始终附上所涉及的主题。点击任意行星、国家或资产，即可查看确切的行运（例如木星三分太阳）及其持续时间。没有黑盒——每条解读都有说明。",
     audience_eyebrow:"目标用户",audience_title:"为寻求不同视角的人",
     aud1_title:"好奇的交易者",aud1_body:"探索经典周期理论的市场参与者——江恩、布拉德利、世俗占星——作为现有工具的补充视角。",
     aud2_title:"金融占星师",aud2_body:"寻找简洁、精准、持续更新的工具来探索与金融行业相关性的占星实践者。",
@@ -2033,7 +1938,7 @@ var I18N={
     shot1_t:"仪表板",shot1_s:"实时行星轮和当前天空",
     shot2_t:"投影",shot2_s:"在时间中前进，观察天空演变",
     shot3_t:"术语表",shot3_s:"每个术语都有解释，从相位到逆行",
-    shot4_t:"资产详情",shot4_s:"占星触发、行业、相位窗口",
+    shot4_t:"资产详情",shot4_s:"创立星盘、天象性质、主题",
     shot5_t:"设置",shot5_s:"13种语言、无障碍、主题",
     notis_eyebrow:"清晰定位",notis_title:"AstroTrader Pro 是什么——不是什么",notis_intro:"安装前完全坦诚。我们准确告诉您应期待什么，不应期待什么。",
     notis_not_h:"它不是",notis_is_h:"它是",
@@ -2074,12 +1979,12 @@ var I18N={
     value_intro:"精密な天文学、古典的シンボリズム、市場マッピング。すべて透明、すべて公開ソースに基づく。",
     vc1_title:"正確な空",vc1_body:"12星座 × 13天体。弧秒精度の惑星位置を、オープンソースのパブリックドメイン・アルゴリズム（VSOP87、IAU）で計算。",
     vc2_title:"200以上のアセットマッピング",vc2_body:"指数、株式、コモディティ、FX、暗号資産、ETF——古典と金融の伝統に従いそれぞれが支配星と結びつけられる。",
-    vc3_title:"時間投影",vc3_body:"日付を未来へ進めるか PLAY を押す：ホイールの進化を見て、どのアセットが優位、中立、または圧力下になるかを確認。",
+    vc3_title:"時間投影",vc3_body:"日付を未来へ進めるか PLAY を押すと、ホイールが動き、星回りがいつ調和・緊張・均衡になるかを確認できます。",
     how_eyebrow:"仕組み",how_title:"3つのシンプルな原則",
     how_intro:"占星術や取引の専門家である必要はありません。論理は最初から明確です。",
     step1_title:"空は動く",step1_body:"毎日、惑星配置は唯一無二。AstroTrader Pro は世界のどこにいてもリアルタイムで計算します。",
     step2_title:"各惑星が支配する",step2_body:"木星は銀行と金融、火星はエネルギーと防衛、金星は贅沢品と通貨、水星はテクノロジーと通信を支配。古典的伝統は惑星をセクターに対応させます。",
-    step3_title:"アプリが翻訳——そして説明",step3_body:"3つのライブリスト（強気、中立、弱気）と200以上の資産、それぞれ支配星に結びついています。資産をタップして正確なトランジット（例：木星トライン太陽）、支配セクター、活性化期間を確認。ブラックボックスなし——すべての解釈は説明されています。",
+    step3_title:"アプリが翻訳——そして説明",step3_body:"アプリはその時のトランジットを総合し、星回りの質（調和・緊張・均衡）を、関わるテーマとともに示します。惑星、国、資産をタップすると、正確なトランジット（例：木星と太陽のトライン）とその期間がわかります。ブラックボックスなし——すべての解釈に説明があります。",
     audience_eyebrow:"対象ユーザー",audience_title:"異なる視点を求める方へ",
     aud1_title:"好奇心旺盛なトレーダー",aud1_body:"古典的サイクル理論——ガン、ブラッドリー、マンデーン占星術——を既存ツールへの補完的レンズとして探求する市場参加者。",
     aud2_title:"金融占星術師",aud2_body:"金融セクターとの相関を探るためのクリーンで正確、常に最新のツールを求める占星術実践者。",
@@ -2111,7 +2016,7 @@ var I18N={
     shot1_t:"ダッシュボード",shot1_s:"ライブの惑星ホイールと現在の空",
     shot2_t:"プロジェクション",shot2_s:"時間を進めて、空の変化を見る",
     shot3_t:"用語集",shot3_s:"アスペクトから逆行まで、すべての用語を説明",
-    shot4_t:"アセット詳細",shot4_s:"占星トリガー、セクター、トランジット期間",
+    shot4_t:"アセット詳細",shot4_s:"設立チャート、星回りの質、テーマ",
     shot5_t:"設定",shot5_s:"13言語、アクセシビリティ、テーマ",
     notis_eyebrow:"明確な位置づけ",notis_title:"AstroTrader Proとは——そして何ではないか",notis_intro:"インストール前の完全な誠実さ。何を期待すべきか、何を期待すべきでないかを正確にお伝えします。",
     notis_not_h:"これは違います",notis_is_h:"これです",
@@ -2152,12 +2057,12 @@ var I18N={
     value_intro:"정확한 천문학, 고전적 상징, 시장 매핑. 모두 투명하게, 모두 공개 출처를 기반으로.",
     vc1_title:"정확한 하늘",vc1_body:"12 별자리 × 13 행성. 호초 정밀도의 행성 위치를, 공개 도메인 오픈소스 알고리즘(VSOP87, IAU)으로 계산.",
     vc2_title:"200+ 매핑된 자산",vc2_body:"지수, 주식, 원자재, 외환, 암호화폐, ETF—각각 고전적이고 금융적 전통에 따라 지배 행성과 연결됨.",
-    vc3_title:"시간 투영",vc3_body:"날짜를 미래로 옮기거나 PLAY를 누르세요: 휠이 진화하는 모습과 어떤 자산이 호의적, 중립적, 압박을 받는지 확인.",
+    vc3_title:"시간 투영",vc3_body:"날짜를 미래로 옮기거나 PLAY를 누르세요. 휠이 변해 가는 모습과 하늘이 언제 조화롭고, 긴장되고, 균형을 이루는지 볼 수 있습니다.",
     how_eyebrow:"작동 방식",how_title:"세 가지 단순한 원칙",
     how_intro:"점성술이나 트레이딩의 전문가일 필요는 없습니다. 로직은 처음부터 명확합니다.",
     step1_title:"하늘은 움직인다",step1_body:"매일 행성 구성은 독특합니다. AstroTrader Pro는 세계 어디에 있든 실시간으로 계산합니다.",
     step2_title:"각 행성은 다스린다",step2_body:"목성은 은행과 금융, 화성은 에너지와 국방, 금성은 사치와 통화, 수성은 기술과 통신을 다스립니다. 고전 전통은 행성을 부문에 매핑합니다.",
-    step3_title:"앱이 번역하고 설명합니다",step3_body:"세 가지 실시간 목록(불, 중립, 베어)과 각각 지배 행성과 연결된 200개 이상의 자산. 자산을 탭하여 정확한 트랜짓(예: 목성 삼분 태양), 지배 섹터, 활성화 윈도우를 확인. 블랙박스 없음 — 모든 해석이 설명됩니다.",
+    step3_title:"앱이 번역하고 설명합니다",step3_body:"앱은 지금의 트랜짓을 종합해 하늘의 성격(조화, 긴장, 균형)을 관련 주제와 함께 알려 줍니다. 행성, 국가, 자산을 탭하면 정확한 트랜짓(예: 목성과 태양의 삼분)과 지속 기간을 볼 수 있습니다. 블랙박스 없음 — 모든 해석에 설명이 있습니다.",
     audience_eyebrow:"대상 사용자",audience_title:"다른 관점을 찾는 이들을 위해",
     aud1_title:"호기심 많은 트레이더",aud1_body:"고전 주기 이론—갠, 브래들리, 문데인 점성술—을 기존 도구를 보완하는 렌즈로 탐구하는 시장 참여자.",
     aud2_title:"금융 점성술사",aud2_body:"금융 부문과의 상관관계를 탐구할 깨끗하고 정확하며 항상 업데이트되는 도구를 찾는 점성술 실천자.",
@@ -2189,7 +2094,7 @@ var I18N={
     shot1_t:"대시보드",shot1_s:"실시간 행성 휠과 현재 하늘",
     shot2_t:"프로젝션",shot2_s:"시간을 앞당겨 하늘의 변화를 관찰",
     shot3_t:"용어집",shot3_s:"각도부터 역행까지 모든 용어 설명",
-    shot4_t:"자산 상세",shot4_s:"점성술 트리거, 섹터, 트랜짓 윈도우",
+    shot4_t:"자산 상세",shot4_s:"설립 차트, 하늘의 성격, 주제",
     shot5_t:"설정",shot5_s:"13개 언어, 접근성, 테마",
     notis_eyebrow:"명확한 포지셔닝",notis_title:"AstroTrader Pro란 무엇이고 — 무엇이 아닌지",notis_intro:"설치 전 완전한 정직함. 무엇을 기대해야 하고 무엇을 기대하지 말아야 하는지 정확히 알려드립니다.",
     notis_not_h:"아닙니다",notis_is_h:"입니다",
@@ -2230,12 +2135,12 @@ var I18N={
     value_intro:"فلك دقيق، رموز كلاسيكية، رسم خرائط للأسواق. كل شيء شفاف، كل شيء مبني على مصادر عامة.",
     vc1_title:"سماء دقيقة",vc1_body:"12 برجًا × 13 كوكبًا. مواقع الكواكب دقيقة إلى الثانية القوسية، محسوبة بخوارزميات مفتوحة المصدر في الملكية العامة (VSOP87، IAU).",
     vc2_title:"+200 أصل مرسوم",vc2_body:"المؤشرات، الأسهم، السلع، الفوركس، العملات المشفرة، صناديق الاستثمار — كل منها مرتبط بكوكبه الحاكم وفقًا للتقاليد الكلاسيكية والمالية.",
-    vc3_title:"إسقاطات في الزمن",vc3_body:"حرك التاريخ إلى الأمام أو اضغط PLAY: شاهد كيف تتطور العجلة وأي الأصول ستكون مفضلة، محايدة، أو تحت الضغط.",
+    vc3_title:"إسقاطات في الزمن",vc3_body:"حرّك التاريخ إلى الأمام أو اضغط PLAY: شاهد كيف تتطور العجلة ومتى تصبح السماء متناغمة أو متوترة أو متوازنة.",
     how_eyebrow:"كيف يعمل",how_title:"ثلاثة مبادئ بسيطة",
     how_intro:"لا حاجة لأن تكون خبيرًا في علم التنجيم أو التداول. المنطق واضح من البداية.",
     step1_title:"السماء تتحرك",step1_body:"كل يوم تكوين الكواكب فريد. AstroTrader Pro يحسبه في الوقت الفعلي، أينما كنت في العالم.",
     step2_title:"كل كوكب يحكم",step2_body:"المشتري يحكم البنوك والمال، المريخ الطاقة والدفاع، الزهرة الفخامة والعملات، عطارد التكنولوجيا والاتصالات. التقاليد الكلاسيكية تربط الكواكب بالقطاعات.",
-    step3_title:"التطبيق يترجم — ويشرح",step3_body:"ثلاث قوائم مباشرة (صاعد، محايد، هابط) مع أكثر من 200 أصل، كل منها مرتبط بكوكبه الحاكم. اضغط على أي أصل لمعرفة العبور الدقيق (مثل تثليث المشتري والشمس)، القطاعات الحاكمة ونافذة التفعيل. لا صندوق أسود — كل قراءة مشروحة.",
+    step3_title:"التطبيق يترجم — ويشرح",step3_body:"يوازن التطبيق بين عبورات اللحظة ويخبرك بطبيعة السماء: متناغمة أو متوترة أو متوازنة، ودائمًا مع الموضوعات المعنية. اضغط على كوكب أو دولة أو أصل لرؤية العبور الدقيق (مثل تثليث المشتري والشمس) ومدته. لا صندوق أسود — كل قراءة مشروحة.",
     audience_eyebrow:"لمن",audience_title:"لمن يبحث عن منظور مختلف",
     aud1_title:"تجار فضوليون",aud1_body:"المتعاملون في السوق الذين يستكشفون نظرية الدورات الكلاسيكية — جان، برادلي، علم التنجيم الأرضي — كعدسة مكملة لأدواتهم.",
     aud2_title:"منجمون ماليون",aud2_body:"ممارسو علم التنجيم الباحثون عن أداة نظيفة ودقيقة ومحدثة دائمًا لاستكشاف الارتباطات مع القطاعات المالية.",
@@ -2267,7 +2172,7 @@ var I18N={
     shot1_t:"لوحة القيادة",shot1_s:"عجلة كوكبية مباشرة والسماء الحالية",
     shot2_t:"التوقعات",shot2_s:"تقدم في الوقت، شاهد السماء تتطور",
     shot3_t:"المسرد",shot3_s:"كل مصطلح موضح، من الجانب إلى الرجعي",
-    shot4_t:"تفاصيل الأصل",shot4_s:"محفز فلكي، قطاع، نافذة عبور",
+    shot4_t:"تفاصيل الأصل",shot4_s:"خريطة التأسيس، طبيعة السماء، الموضوعات",
     shot5_t:"الإعدادات",shot5_s:"13 لغة، إمكانية الوصول، السمة",
     notis_eyebrow:"تموضع واضح",notis_title:"ما هو AstroTrader Pro — وما ليس هو",notis_intro:"صدق كامل قبل التثبيت. نخبرك بالضبط ما تتوقعه، وما لا تتوقعه.",
     notis_not_h:"ليس",notis_is_h:"هو",
@@ -2308,12 +2213,12 @@ var I18N={
     value_intro:"सटीक खगोल विज्ञान, शास्त्रीय प्रतीकवाद, बाज़ार मानचित्रण। सब पारदर्शी, सब सार्वजनिक स्रोतों पर आधारित।",
     vc1_title:"सटीक आकाश",vc1_body:"12 राशियाँ × 13 ग्रह। चाप-सेकंड तक सटीक ग्रहीय स्थितियाँ, सार्वजनिक डोमेन ओपन-सोर्स एल्गोरिदम (VSOP87, IAU) से गणना की गई।",
     vc2_title:"200+ मैप की गई संपत्तियाँ",vc2_body:"सूचकांक, स्टॉक, कमोडिटी, फ़ॉरेक्स, क्रिप्टो, ETF — प्रत्येक शास्त्रीय और वित्तीय परंपरा के अनुसार अपने शासक ग्रह से जुड़ी।",
-    vc3_title:"समय में प्रक्षेपण",vc3_body:"दिनांक को आगे बढ़ाएँ या PLAY दबाएँ: चक्र को विकसित होते देखें और जानें कि कौन सी संपत्तियाँ पसंदीदा, संतुलित या दबाव में होंगी।",
+    vc3_title:"समय में प्रक्षेपण",vc3_body:"दिनांक को आगे बढ़ाएँ या PLAY दबाएँ: चक्र को बदलते देखें और जानें कि आकाश कब सामंजस्यपूर्ण, तनावपूर्ण या संतुलित होता है।",
     how_eyebrow:"यह कैसे काम करता है",how_title:"तीन सरल सिद्धांत",
     how_intro:"ज्योतिष या ट्रेडिंग में विशेषज्ञ होने की आवश्यकता नहीं। तर्क शुरू से ही स्पष्ट है।",
     step1_title:"आकाश गति करता है",step1_body:"हर दिन ग्रहीय विन्यास अद्वितीय होता है। AstroTrader Pro इसे वास्तविक समय में गणना करता है, दुनिया में आप कहीं भी हों।",
     step2_title:"प्रत्येक ग्रह शासन करता है",step2_body:"बृहस्पति बैंकिंग और वित्त, मंगल ऊर्जा और रक्षा, शुक्र विलासिता और मुद्राओं, बुध तकनीक और संचार पर शासन करता है। शास्त्रीय परंपरा ग्रहों को क्षेत्रों से जोड़ती है।",
-    step3_title:"ऐप अनुवाद करता है — और समझाता है",step3_body:"तीन लाइव सूचियाँ (बुल, न्यूट्रल, बेयर) 200+ संपत्तियों के साथ, प्रत्येक अपने शासक ग्रह से जुड़ी हुई। किसी भी संपत्ति पर टैप करें सटीक ट्रांज़िट (जैसे बृहस्पति त्रिकोण सूर्य), शासित क्षेत्र और सक्रियण विंडो देखने के लिए। कोई ब्लैक बॉक्स नहीं — हर पाठ समझाया गया है।",
+    step3_title:"ऐप अनुवाद करता है — और समझाता है",step3_body:"ऐप इस समय के गोचरों को तौलकर आकाश का स्वभाव बताता है: सामंजस्यपूर्ण, तनावपूर्ण या संतुलित, और हमेशा संबंधित विषयों के साथ। किसी ग्रह, देश या संपत्ति पर टैप करके सटीक गोचर (जैसे बृहस्पति त्रिकोण सूर्य) और उसकी अवधि देखें। कोई ब्लैक बॉक्स नहीं — हर व्याख्या समझाई गई है।",
     audience_eyebrow:"किसके लिए",audience_title:"उनके लिए जो अलग दृष्टिकोण चाहते हैं",
     aud1_title:"जिज्ञासु ट्रेडर",aud1_body:"बाज़ार ऑपरेटर जो शास्त्रीय चक्र सिद्धांत — गैन, ब्रैडली, मुंडेन ज्योतिष — को अपने मौजूदा उपकरणों के पूरक लेंस के रूप में खोजते हैं।",
     aud2_title:"वित्तीय ज्योतिषी",aud2_body:"ज्योतिष अभ्यासी जो वित्तीय क्षेत्रों के साथ सहसंबंध खोजने के लिए स्वच्छ, सटीक, हमेशा अद्यतन उपकरण की तलाश में हैं।",
@@ -2345,7 +2250,7 @@ var I18N={
     shot1_t:"डैशबोर्ड",shot1_s:"लाइव ग्रह पहिया और वर्तमान आकाश",
     shot2_t:"प्रक्षेपण",shot2_s:"समय में आगे बढ़ें, आकाश को विकसित होते देखें",
     shot3_t:"शब्दकोश",shot3_s:"हर शब्द समझाया गया, पहलू से वक्री तक",
-    shot4_t:"संपत्ति विवरण",shot4_s:"ज्योतिषीय ट्रिगर, क्षेत्र, ट्रांज़िट विंडो",
+    shot4_t:"संपत्ति विवरण",shot4_s:"स्थापना कुंडली, आकाश का स्वभाव, विषय",
     shot5_t:"सेटिंग्स",shot5_s:"13 भाषाएँ, पहुँच, थीम",
     notis_eyebrow:"स्पष्ट स्थिति",notis_title:"AstroTrader Pro क्या है — और क्या नहीं है",notis_intro:"इंस्टॉल करने से पहले पूर्ण ईमानदारी। हम आपको ठीक-ठीक बताते हैं कि क्या उम्मीद करनी है, और क्या नहीं।",
     notis_not_h:"यह नहीं है",notis_is_h:"यह है",
@@ -2402,7 +2307,7 @@ var I18N={
   (function(){var W={en:'Open the Webapp',it:'Apri la Webapp',es:'Abre la Webapp',fr:'Ouvrir la Webapp',de:'Webapp öffnen',pt:'Abrir a Webapp',nl:'Open de webapp',ru:'Открыть веб-приложение',zh:'打开网页版',ja:'Webアプリを開く',ko:'웹앱 열기',ar:'افتح تطبيق الويب',hi:'वेबऐप खोलें'};var D={en:'Get it on Google Play',it:'Disponibile su Google Play',es:'Disponible en Google Play',fr:'Disponible sur Google Play',de:'Jetzt bei Google Play',pt:'Disponível no Google Play',nl:'Ontdek het op Google Play',ru:'Доступно в Google Play',zh:'在 Google Play 上下载',ja:'Google Play で手に入れよう',ko:'Google Play에서 받기',ar:'احصل عليه من Google Play',hi:'Google Play पर पाएं'};var F={en:'Follow on X',it:'Segui su X',es:'Síguenos en X',fr:'Suivre sur X',de:'Auf X folgen',pt:'Seguir no X',nl:'Volg op X',ru:'Подписаться в X',zh:'在 X 关注',ja:'Xでフォロー',ko:'X에서 팔로우',ar:'تابعنا على X',hi:'X पर फ़ॉलो करें'};for(var k in W){ if(I18N[k]){ I18N[k].cta_webapp=W[k]; if(D[k]) I18N[k].cta_download=D[k]; if(F[k]) I18N[k].cta_follow=F[k]; } }})();
   (function(){var L={en:'Follow us',it:'Seguici',es:'Síguenos',fr:'Suivez-nous',de:'Folge uns',pt:'Siga-nos',nl:'Volg ons',ru:'Подписывайтесь',zh:'关注我们',ja:'フォローする',ko:'팔로우하기',ar:'تابعنا',hi:'हमें फ़ॉलो करें'};for(var k in L){ if(I18N[k]){ I18N[k].follow_label=L[k]; } }})();
   (function(){var S={"en": ["Ancient wisdom for modern markets", "native languages", "pages of reading", "years of projections", "trackers or ads"], "it": ["Antica saggezza per i mercati moderni", "lingue native", "pagine di lettura", "anni di proiezioni", "tracker e pubblicità"], "es": ["Sabiduría antigua para los mercados modernos", "idiomas nativos", "páginas de lectura", "años de proyecciones", "rastreadores ni anuncios"], "fr": ["Sagesse ancienne pour les marchés modernes", "langues natives", "pages de lecture", "ans de projections", "traceurs ni publicités"], "de": ["Uralte Weisheit für moderne Märkte", "Sprachen", "Seiten Deutung", "Jahre Projektionen", "Tracker oder Werbung"], "pt": ["Sabedoria antiga para os mercados modernos", "idiomas nativos", "páginas de leitura", "anos de projeções", "rastreadores ou anúncios"], "nl": ["Eeuwenoude wijsheid voor moderne markten", "talen", "pagina's lezing", "jaar projecties", "trackers of advertenties"], "ru": ["Древняя мудрость для современных рынков", "языков", "страниц разбора", "лет прогнозов", "трекеров и рекламы"], "zh": ["古老智慧，服务现代市场", "种语言", "页解读", "年推演", "追踪与广告"], "ja": ["古の叡智を、現代の市場へ", "言語", "ページの鑑定", "年先の予測", "トラッカーと広告"], "ko": ["현대 시장을 위한 고대의 지혜", "개 언어", "페이지 리딩", "년 예측", "트래커·광고 없음"], "ar": ["حكمة قديمة للأسواق الحديثة", "لغة", "صفحة من القراءة", "سنوات من التوقعات", "لا متتبعات ولا إعلانات"], "hi": ["आधुनिक बाज़ारों के लिए प्राचीन ज्ञान", "भाषाएँ", "पृष्ठ की रीडिंग", "वर्ष के प्रक्षेपण", "ट्रैकर या विज्ञापन नहीं"]};Object.keys(S).forEach(function(l){if(!I18N[l])return;var v=S[l];I18N[l].eyebrow=v[0];I18N[l].stat1=v[1];I18N[l].stat2=v[2];I18N[l].stat3=v[3];I18N[l].stat4=v[4];});})();
-  (function(){var N={"en": ["Astrologers and astrology enthusiasts", "World astrology map", "Country-by-country astrological forecasts: see which nations and markets the current transits touch.", "Astrological market analysis", "Transits and aspects read on indices, commodities, forex and crypto, with long/short verdicts."], "it": ["Astrologi e appassionati di astrologia", "Mappa dell'astrologia mondiale", "Previsioni astrologiche paese per paese: scopri quali nazioni e mercati toccano i transiti in corso.", "Analisi astrologica dei mercati", "Transiti e aspetti letti su indici, materie prime, forex e crypto, con verdetti long/short."], "es": ["Astrólogos y aficionados a la astrología", "Mapa de astrología mundial", "Previsiones astrológicas país por país: descubre qué naciones y mercados tocan los tránsitos actuales.", "Análisis astrológico de los mercados", "Tránsitos y aspectos leídos sobre índices, materias primas, forex y cripto, con veredictos long/short."], "fr": ["Astrologues et passionnés d'astrologie", "Carte de l'astrologie mondiale", "Prévisions astrologiques pays par pays : découvrez quelles nations et quels marchés les transits en cours touchent.", "Analyse astrologique des marchés", "Transits et aspects lus sur indices, matières premières, forex et crypto, avec des verdicts long/short."], "de": ["Astrologen und Astrologie-Begeisterte", "Weltkarte der Astrologie", "Astrologische Prognosen Land für Land: Sehen Sie, welche Nationen und Märkte die aktuellen Transite berühren.", "Astrologische Marktanalyse", "Transite und Aspekte auf Indizes, Rohstoffen, Forex und Krypto gelesen, mit Long/Short-Urteilen."], "pt": ["Astrólogos e entusiastas de astrologia", "Mapa da astrologia mundial", "Previsões astrológicas país a país: veja quais nações e mercados os trânsitos atuais tocam.", "Análise astrológica dos mercados", "Trânsitos e aspetos lidos em índices, commodities, forex e cripto, com veredictos long/short."], "nl": ["Astrologen en astrologieliefhebbers", "Wereldkaart van de astrologie", "Astrologische voorspellingen land voor land: zie welke landen en markten de huidige transits raken.", "Astrologische marktanalyse", "Transits en aspecten gelezen op indices, grondstoffen, forex en crypto, met long/short-oordelen."], "ru": ["Астрологи и любители астрологии", "Мировая карта астрологии", "Астрологические прогнозы по странам: какие государства и рынки затрагивают текущие транзиты.", "Астрологический анализ рынков", "Транзиты и аспекты на индексах, сырье, форексе и крипто, с вердиктами long/short."], "zh": ["占星师与占星爱好者", "世界占星地图", "逐国占星预测：查看当前行运影响哪些国家和市场。", "市场占星分析", "解读指数、大宗商品、外汇和加密货币上的行运与相位，给出多/空结论。"], "ja": ["占星術師と占星術愛好家", "世界占星マップ", "国別の占星術予測：現在のトランジットがどの国と市場に影響するかを確認。", "マーケットの占星術分析", "指数、商品、為替、暗号資産のトランジットとアスペクトを読み解き、ロング/ショートで判定。"], "ko": ["점성가와 점성술 애호가", "세계 점성술 지도", "국가별 점성술 예측: 현재 트랜짓이 어떤 국가와 시장에 영향을 주는지 확인하세요.", "시장 점성술 분석", "지수, 원자재, 외환, 암호화폐의 트랜짓과 애스펙트를 해석해 롱/숏 판정을 제공합니다."], "ar": ["المنجّمون وهواة علم التنجيم", "خريطة التنجيم العالمية", "توقعات فلكية دولة بدولة: اعرف أي الدول والأسواق تمسّها العبورات الحالية.", "التحليل الفلكي للأسواق", "قراءة العبورات والزوايا على المؤشرات والسلع والفوركس والعملات المشفرة، مع أحكام شراء/بيع."], "hi": ["ज्योतिषी और ज्योतिष प्रेमी", "विश्व ज्योतिष मानचित्र", "देश-दर-देश ज्योतिषीय पूर्वानुमान: जानें वर्तमान गोचर किन देशों और बाज़ारों को छू रहे हैं।", "बाज़ारों का ज्योतिषीय विश्लेषण", "इंडेक्स, कमोडिटी, फॉरेक्स और क्रिप्टो पर गोचर व दृष्टियों का विश्लेषण, लॉन्ग/शॉर्ट निष्कर्ष के साथ।"]};Object.keys(N).forEach(function(l){if(!I18N[l])return;var v=N[l];I18N[l].aud3_title=v[0];I18N[l].feat9_t=v[1];I18N[l].feat9_b=v[2];I18N[l].feat10_t=v[3];I18N[l].feat10_b=v[4];});})();
+  (function(){var N={"en": ["Astrologers and astrology enthusiasts", "World astrology map", "Country by country: see which nations the current transits touch, and which themes they bring up.", "Astrological market analysis", "Transits and aspects read on the charts of indices, commodities, currencies and crypto: the quality of the sky and the themes to watch.", "Harmonious sky", "Tense sky", "Balanced sky", "Themes to watch", "expansion and confidence, credit and debt"], "it": ["Astrologi e appassionati di astrologia", "Mappa dell'astrologia mondiale", "Paese per paese: scopri quali nazioni toccano i transiti in corso e quali temi portano in primo piano.", "Analisi astrologica dei mercati", "Transiti e aspetti letti sulle carte di indici, materie prime, valute e cripto: qualità del cielo e temi da osservare.", "Cielo armonico", "Cielo teso", "Cielo in equilibrio", "Temi da osservare", "espansione e fiducia, credito e debito"], "es": ["Astrólogos y aficionados a la astrología", "Mapa de astrología mundial", "País por país: descubre qué naciones tocan los tránsitos actuales y qué temas ponen en primer plano.", "Análisis astrológico de los mercados", "Tránsitos y aspectos leídos sobre las cartas de índices, materias primas, divisas y cripto: calidad del cielo y temas a observar.", "Cielo armónico", "Cielo tenso", "Cielo en equilibrio", "Temas a observar", "expansión y confianza, crédito y deuda"], "fr": ["Astrologues et passionnés d'astrologie", "Carte de l'astrologie mondiale", "Pays par pays : découvrez quelles nations les transits en cours touchent et quels thèmes ils mettent en avant.", "Analyse astrologique des marchés", "Transits et aspects lus sur les thèmes d'indices, de matières premières, de devises et de cryptos : qualité du ciel et thèmes à suivre.", "Ciel harmonieux", "Ciel tendu", "Ciel en équilibre", "Thèmes à suivre", "expansion et confiance, crédit et dette"], "de": ["Astrologen und Astrologie-Begeisterte", "Weltkarte der Astrologie", "Land für Land: Sehen Sie, welche Nationen die aktuellen Transite berühren und welche Themen sie in den Vordergrund rücken.", "Astrologische Marktanalyse", "Transite und Aspekte zu den Horoskopen von Indizes, Rohstoffen, Währungen und Krypto: Qualität des Himmels und Themen im Blick.", "Harmonischer Himmel", "Gespannter Himmel", "Ausgeglichener Himmel", "Themen im Blick", "Wachstum und Zuversicht, Kredit und Schulden"], "pt": ["Astrólogos e entusiastas de astrologia", "Mapa da astrologia mundial", "País a país: veja que nações os trânsitos atuais tocam e que temas trazem para primeiro plano.", "Análise astrológica dos mercados", "Trânsitos e aspetos lidos nos mapas de índices, matérias-primas, moedas e cripto: qualidade do céu e temas a observar.", "Céu harmonioso", "Céu tenso", "Céu em equilíbrio", "Temas a observar", "expansão e confiança, crédito e dívida"], "nl": ["Astrologen en astrologieliefhebbers", "Wereldkaart van de astrologie", "Land voor land: zie welke landen de huidige transits raken en welke thema's ze naar voren brengen.", "Astrologische marktanalyse", "Transits en aspecten gelezen op de horoscopen van indices, grondstoffen, valuta en crypto: de kwaliteit van de hemel en thema's om te volgen.", "Harmonieuze hemel", "Gespannen hemel", "Hemel in evenwicht", "Thema’s om te volgen", "groei en vertrouwen, krediet en schuld"], "ru": ["Астрологи и любители астрологии", "Мировая карта астрологии", "Страна за страной: узнайте, какие государства затрагивают текущие транзиты и какие темы они выводят на первый план.", "Астрологический анализ рынков", "Транзиты и аспекты к картам индексов, сырья, валют и криптовалют: качество неба и темы для наблюдения.", "Гармоничное небо", "Напряжённое небо", "Небо в равновесии", "Темы для наблюдения", "рост и уверенность, кредит и долг"], "zh": ["占星师与占星爱好者", "世界占星地图", "逐国查看：当前行运触及哪些国家，又凸显哪些主题。", "市场占星分析", "结合指数、大宗商品、货币和加密货币的星盘解读行运与相位：天象的性质与值得关注的主题。", "和谐天象", "紧张天象", "平衡天象", "值得关注的主题", "扩张与信心、信贷与债务"], "ja": ["占星術師と占星術愛好家", "世界占星マップ", "国ごとに確認：現在のトランジットがどの国に触れ、どんなテーマを浮かび上がらせるか。", "マーケットの占星術分析", "指数・商品・通貨・暗号資産のチャートに対するトランジットとアスペクトを読み解き、星回りの質と注目のテーマを示します。", "調和の星回り", "緊張の星回り", "均衡の星回り", "注目のテーマ", "拡大と自信、信用と債務"], "ko": ["점성가와 점성술 애호가", "세계 점성술 지도", "국가별로 확인하세요. 현재 트랜짓이 어떤 나라에 닿고 어떤 주제를 부각하는지 보여 줍니다.", "시장 점성술 분석", "지수, 원자재, 통화, 암호화폐의 차트에 비춘 트랜짓과 애스펙트: 하늘의 성격과 주목할 주제를 보여 줍니다.", "조화로운 하늘", "긴장된 하늘", "균형 잡힌 하늘", "주목할 주제", "확장과 자신감, 신용과 부채"], "ar": ["المنجّمون وهواة علم التنجيم", "خريطة التنجيم العالمية", "دولة بدولة: اعرف أي الدول تمسّها العبورات الحالية وأي الموضوعات تبرزها.", "التحليل الفلكي للأسواق", "قراءة العبورات والزوايا على خرائط المؤشرات والسلع والعملات والعملات المشفرة: طبيعة السماء والموضوعات الجديرة بالمتابعة.", "سماء متناغمة", "سماء متوترة", "سماء متوازنة", "موضوعات للمتابعة", "التوسع والثقة، الائتمان والديون"], "hi": ["ज्योतिषी और ज्योतिष प्रेमी", "विश्व ज्योतिष मानचित्र", "देश-दर-देश: जानें कि वर्तमान गोचर किन देशों को छूते हैं और कौन से विषय सामने लाते हैं।", "बाज़ारों का ज्योतिषीय विश्लेषण", "सूचकांकों, कमोडिटी, मुद्राओं और क्रिप्टो की कुंडलियों पर गोचर और दृष्टियाँ: आकाश का स्वभाव और ध्यान देने योग्य विषय।", "सामंजस्यपूर्ण आकाश", "तनावपूर्ण आकाश", "संतुलित आकाश", "ध्यान देने योग्य विषय", "विस्तार और भरोसा, ऋण और कर्ज़"]};Object.keys(N).forEach(function(l){if(!I18N[l])return;var v=N[l];I18N[l].aud3_title=v[0];I18N[l].feat9_t=v[1];I18N[l].feat9_b=v[2];I18N[l].feat10_t=v[3];I18N[l].feat10_b=v[4];I18N[l].sky_h=v[5];I18N[l].sky_t=v[6];I18N[l].sky_b=v[7];I18N[l].sky_title=v[8];I18N[l].sky_ex=v[9];});})();
 var LAUNCH_STATE='live', PLAY_STORE_URL='https://play.google.com/store/apps/details?id=com.lanzafamea.astrotraderpro'; // definito PRIMA di setLang(): applyLaunchState ora vede 'live'
     setLang(initial);
   sel.value=initial;
@@ -2528,7 +2433,7 @@ document.body.appendChild(bar);
 var st=document.createElement('a'); st.id='lpSticky'; st.href=APP;
 document.body.appendChild(st);
 function fmt(ms){var d=Math.floor(ms/86400000),h=Math.floor(ms%86400000/3600000),m=Math.floor(ms%3600000/60000),s2=Math.floor(ms%60000/1000);
- return d>0?(d+'g '+h+'h '+m+'m'):(h>0?(h+'h '+m+'m '+s2+'s'):(m+'m '+s2+'s'));}
+ return d>0?(d+(({it:'g',fr:'j',de:'T',ru:'д',zh:'天',ja:'日',ko:'일',ar:'ي',hi:'दि'})[document.documentElement.lang]||'d')+' '+h+'h '+m+'m'):(h>0?(h+'h '+m+'m '+s2+'s'):(m+'m '+s2+'s'));}
 var lun=nextLun();
 function tick(){
  var S=L[lang()];
