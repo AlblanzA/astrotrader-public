@@ -68,7 +68,7 @@ export const REPO_DIR = join(HERE, '..');
 
 /** Numero di schede del carosello. Sei è la rubrica: copertina, quattro
  *  elementi, invito. */
-export const CARDS = 6;
+export const CARDS = 1; // dal 26/12/2026 il cielo del giorno è una sola pagina (copertina)
 
 /**
  * Limiti VERIFICATI dell'API di Instagram, scritti qui perché chi legge il
