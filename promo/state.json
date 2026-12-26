@@ -2,19 +2,45 @@
   "posted": {
     "teaser": {
       "fb": {
-        "id": "1150717074445212",
-        "at": "2026-12-26T20:06:02.325Z"
+        "id": "2415218509228821",
+        "at": "2026-12-26T23:07:53.253Z"
       },
       "ig": {
-        "id": "18011304759006925",
-        "at": "2026-12-26T20:07:31.193Z"
+        "id": "17976379125197947",
+        "at": "2026-12-26T23:08:34.338Z"
       },
       "threads": {
-        "id": "18508532215097769",
-        "at": "2026-12-26T20:08:02.954Z"
+        "id": "18179498035457288",
+        "at": "2026-12-26T23:09:08.268Z"
       },
       "day": "2026-12-26",
       "done": true
+    }
+  },
+  "replaced": {
+    "teaser": {
+      "old": {
+        "fb": {
+          "id": "1150717074445212",
+          "at": "2026-12-26T20:06:02.325Z"
+        },
+        "ig": {
+          "id": "18011304759006925",
+          "at": "2026-12-26T20:07:31.193Z"
+        },
+        "threads": {
+          "id": "18508532215097769",
+          "at": "2026-12-26T20:08:02.954Z"
+        },
+        "day": "2026-12-26",
+        "done": true
+      },
+      "result": {
+        "fb": "deleted",
+        "threads": "ERR https://graph.threads.net/v1.0/18508532215097769 -> 403 {\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"THApiException\",\"fbtrace_id\":\"A5hwWsp-hMQD2ZW2C_AYR0N\"}",
+        "ig": "ERR https://graph.instagram.com/v21.0/18011304759006925 -> 400 {\"message\":\"Unsupported delete request. Object with ID '18011304759006925' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AMn8wVw2bXmPgmc32eys0am\"}"
+      },
+      "at": "2026-12-26T23:07:46.288Z"
     }
   }
 }

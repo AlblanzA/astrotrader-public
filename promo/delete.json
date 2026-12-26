@@ -1,4 +1,6 @@
 {
-  "ids": ["teaser"],
-  "done": false
+  "ids": [
+    "teaser"
+  ],
+  "done": true
 }
