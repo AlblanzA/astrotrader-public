@@ -1,0 +1,72 @@
+# Pre-produzione dei reel di approfondimento (serie E): 287 master × 9 lingue, caricati nelle Release reele1-<gruppo>.
+# Un job per gruppo (pianeta/punto) e lingua. Ripetibile: salta i file già presenti.
+name: Reels pre-render E
+on:
+  workflow_dispatch:
+    inputs:
+      groups:
+        description: 'Gruppi (es. sole,luna) — vuoto = tutti'
+        required: false
+      langs:
+        description: 'Lingue (es. en,it) — vuoto = tutte'
+        required: false
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+jobs:
+  elenco:
+    runs-on: ubuntu-24.04
+    outputs:
+      groups: ${{ steps.l.outputs.groups }}
+      langs: ${{ steps.l.outputs.langs }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - id: l
+        env:
+          ATP_PRERENDER: LISTE
+          FB_PAGE_ID: x
+          IN: ${{ inputs.groups }}
+          LN: ${{ inputs.langs }}
+        run: |
+          ALL=$(node scripts/publish-reels.mjs)
+          if [ -n "$IN" ]; then ALL=$(node -e 'const a=process.argv[1].split(","),s=new Set(JSON.parse(process.argv[2]));console.log(JSON.stringify(a.filter(x=>s.has(x))))' "$IN" "$ALL"); fi
+          echo "groups=$ALL" >> "$GITHUB_OUTPUT"
+          LANGS='["en","it","es","pt","fr","ru","zh","ja","hi"]'
+          if [ -n "$LN" ]; then LANGS=$(node -e 'console.log(JSON.stringify(process.argv[1].split(",")))' "$LN"); fi
+          echo "langs=$LANGS" >> "$GITHUB_OUTPUT"
+  render:
+    needs: elenco
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        group: ${{ fromJson(needs.elenco.outputs.groups) }}
+        lang: ${{ fromJson(needs.elenco.outputs.langs) }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - name: Dipendenze
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-freefont-ttf fonts-dejavu-core libraqm0 libcairo2
+          sudo pip install --break-system-packages -q pillow numpy opencv-python-headless cairocffi
+      - name: Pre-render ${{ matrix.group }} ${{ matrix.lang }}
+        env:
+          ATP_PRERENDER_E: ${{ matrix.group }}
+          ATP_REEL_LANGS: ${{ matrix.lang }}
+          FB_PAGE_ID: x
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/publish-reels.mjs

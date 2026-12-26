@@ -48,7 +48,7 @@ FONTMAP = {
   'latin': {'T': (os.path.join(FONTS, 'Gloock-Regular.ttf'), 0), 'B': (os.path.join(FONTS, 'CrimsonPro-Regular.ttf'), 0), 'I': (os.path.join(FONTS, 'CrimsonPro-Italic.ttf'), 0), 'BD': (os.path.join(FONTS, 'CrimsonText-Bold.ttf'), 0)},
   'ru': {'T': _noto('Bold', 0), 'B': _noto('Regular', 0), 'I': _noto('Regular', 0), 'BD': _noto('Bold', 0)},
   'ja': {'T': _noto('Bold', 0), 'B': _noto('Regular', 0), 'I': _noto('Regular', 0), 'BD': _noto('Bold', 0)},
-  'zh': {'T': _noto('Bold', 2), 'B': _noto('Regular', 2), 'I': _noto('Regular', 2), 'BD': _noto('Bold', 2)},
+  'zh': {'T': _noto('Bold', 3), 'B': _noto('Regular', 3), 'I': _noto('Regular', 3), 'BD': _noto('Bold', 3)},
   'hi': {'T': (_FF % 'Bold', 0), 'B': (_FF % '', 0), 'I': (_FF % '', 0), 'BD': (_FF % 'Bold', 0)},
 }
 FKEY = LANG if LANG in FONTMAP else 'latin'
