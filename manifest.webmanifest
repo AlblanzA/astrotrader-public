@@ -1,7 +1,7 @@
 {
   "name": "AstroTrader Pro",
   "short_name": "AstroTrader",
-  "description": "Classical financial astrology — ancient wisdom for modern markets",
+  "description": "Personal, esoteric and financial astrology: natal chart, transits, world and markets",
   "start_url": "/",
   "display": "standalone",
   "theme_color": "#0A1020",
