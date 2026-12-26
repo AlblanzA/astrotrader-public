@@ -1,0 +1,440 @@
+{
+ "id": "ascendente",
+ "badge_small": [
+  "horizon"
+ ],
+ "hashtags": [
+  "astrology",
+  "ascendant",
+  "risingsign",
+  "natalchart"
+ ],
+ "slides": [
+  {
+   "kind": "cover",
+   "cat": "angles",
+   "badge": [
+    "horizon"
+   ],
+   "trad": [
+    "hell",
+    "ved",
+    "mod"
+   ],
+   "title": [
+    "Ascendant (Rising sign)",
+    "Ascendente",
+    "Ascendente",
+    "Ascendente",
+    "Ascendant",
+    "Асцендент",
+    "上升點",
+    "アセンダント",
+    "लग्न (उदय राशि)"
+   ]
+  },
+  {
+   "kind": "page",
+   "tag": "what",
+   "head": [
+    "The rising sign",
+    "Il segno che sorge",
+    "El signo que asciende",
+    "O signo que nasce",
+    "Le signe qui se lève",
+    "Восходящий знак",
+    "升起的星座",
+    "昇るサイン",
+    "उदय होती राशि"
+   ],
+   "paras": [
+    [
+     "It is the degree of the zodiac rising on the eastern horizon at the exact moment you are born.",
+     "È il grado dello zodiaco che sale sull'orizzonte est nel momento esatto in cui nasci.",
+     "Es el grado del zodiaco que sube por el horizonte oriental en el momento exacto en que naces.",
+     "É o grau do zodíaco que sobe no horizonte leste no momento exato em que você nasce.",
+     "C'est le degré du zodiaque qui monte sur l'horizon est à l'instant exact de ta naissance.",
+     "Это градус зодиака, восходящий на восточном горизонте в точный момент вашего рождения.",
+     "那是你出生的一刻，在東方地平線上升起的黃道度數。",
+     "生まれた瞬間に東の地平線に昇る黄道の度数。",
+     "यह राशिचक्र का वह अंश है जो आपके जन्म के ठीक क्षण पूर्वी क्षितिज पर उदय हो रहा होता है।"
+    ],
+    [
+     "It makes a full turn in a day: it changes sign about every two hours.",
+     "Fa un giro completo in un giorno: cambia segno ogni due ore circa.",
+     "Da una vuelta completa en un día: cambia de signo cada dos horas aproximadamente.",
+     "Dá uma volta completa em um dia: muda de signo a cada duas horas, aproximadamente.",
+     "Il fait un tour complet en un jour : il change de signe toutes les deux heures environ.",
+     "Он делает полный оборот за сутки: знак меняется примерно каждые два часа.",
+     "它一天繞行一整圈：大約每兩小時換一個星座。",
+     "一日で一周し、およそ二時間ごとにサインが変わる。",
+     "यह एक दिन में पूरा चक्कर लगाता है: लगभग हर दो घंटे में राशि बदलती है।"
+    ],
+    [
+     "On average it moves one degree every four minutes: that is why birth time matters.",
+     "In media sposta di un grado ogni quattro minuti: per questo l'ora di nascita conta.",
+     "En promedio se mueve un grado cada cuatro minutos: por eso importa la hora de nacimiento.",
+     "Em média move-se um grau a cada quatro minutos: por isso a hora de nascimento importa.",
+     "En moyenne il avance d'un degré toutes les quatre minutes : c'est pourquoi l'heure de naissance compte.",
+     "В среднем он смещается на градус каждые четыре минуты: поэтому важно время рождения.",
+     "平均每四分鐘移動一度：所以出生時間很重要。",
+     "平均して四分ごとに1度動く。だから出生時刻が大切なのだ。",
+     "औसतन यह हर चार मिनट में एक अंश खिसकता है: इसीलिए जन्म का समय मायने रखता है।"
+    ]
+   ],
+   "note": [
+    "A few minutes shift the degrees.",
+    "Pochi minuti spostano i gradi.",
+    "Pocos minutos mueven los grados.",
+    "Poucos minutos mudam os graus.",
+    "Quelques minutes déplacent les degrés.",
+    "Несколько минут сдвигают градусы.",
+    "幾分鐘就會讓度數移動。",
+    "わずか数分で度数が動く。",
+    "कुछ मिनट अंशों को बदल देते हैं।"
+   ]
+  },
+  {
+   "kind": "page",
+   "tag": "hell",
+   "head": [
+    "Horoskopos, the one who watches the hour",
+    "Horoskopos, chi osserva l'ora",
+    "Horoskopos, quien observa la hora",
+    "Horoskopos, quem observa a hora",
+    "Horoskopos, celui qui observe l'heure",
+    "Гороскопос, наблюдающий час",
+    "Horoskopos，觀察時辰者",
+    "ホロスコポス、時を見守る者",
+    "होरोस्कोपोस, घड़ी का प्रहरी"
+   ],
+   "paras": [
+    [
+     "The Greek name is horoskopos, «observer of the hour»: from it comes «horoscope».",
+     "Il nome greco è horoskopos, «osservatore dell'ora»: da qui «oroscopo».",
+     "El nombre griego es horoskopos, «observador de la hora»: de ahí «horóscopo».",
+     "O nome grego é horoskopos, «observador da hora»: daí «horóscopo».",
+     "Le nom grec est horoskopos, « observateur de l'heure » : de là vient « horoscope ».",
+     "Греческое название — гороскопос, «наблюдатель часа»: отсюда «гороскоп».",
+     "希臘名稱是horoskopos，意為「觀察時辰者」，「星盤」一詞由此而來。",
+     "ギリシャ語の名は ホロスコポス、「時の観察者」。ここから「ホロスコープ」が生まれた。",
+     "यूनानी नाम होरोस्कोपोस है, «घड़ी का प्रहरी»: इसी से «होरोस्कोप» शब्द बना।"
+    ],
+    [
+     "It is the first place, the place of life, and one of the four angles: the most powerful points.",
+     "È il primo luogo, quello della vita, e uno dei quattro angoli: i punti più potenti.",
+     "Es el primer lugar, el de la vida, y uno de los cuatro ángulos: los puntos más poderosos.",
+     "É o primeiro lugar, o da vida, e um dos quatro ângulos: os pontos mais poderosos.",
+     "C'est le premier lieu, celui de la vie, et l'un des quatre angles : les points les plus puissants.",
+     "Это первое место, место жизни, и один из четырёх углов — самых сильных точек.",
+     "它是第一位置，即生命之位，也是四個角點之一，是最有力的點。",
+     "最初の場所、生命の場所であり、四つのアングル、最も強力なポイントの一つ。",
+     "यह पहला स्थान है, जीवन का स्थान, और चार कोणों में से एक: सबसे शक्तिशाली बिंदु।"
+    ],
+    [
+     "With whole signs, the Ascendant's sign is the 1st house and the others are counted from there.",
+     "Con i segni interi, il segno dell'Ascendente è la casa 1 e da lì si contano le altre.",
+     "Con signos enteros, el signo del Ascendente es la casa 1 y desde allí se cuentan las demás.",
+     "Com signos inteiros, o signo do Ascendente é a casa 1 e dali se contam as outras.",
+     "Avec les signes entiers, le signe de l'Ascendant est la maison 1 et on compte les autres à partir de là.",
+     "В системе целых знаков знак Асцендента — первый дом, а остальные отсчитываются от него.",
+     "採用整宮制時，上升星座就是第1宮，其他宮位由此算起。",
+     "ホールサインでは、アセンダントのサインが第1ハウスで、他はそこから数える。",
+     "पूर्ण राशि पद्धति में लग्न की राशि पहला भाव है और बाकी वहीं से गिने जाते हैं।"
+    ]
+   ],
+   "note": [
+    "Everything is counted from here.",
+    "Tutto si conta da qui.",
+    "Todo se cuenta desde aquí.",
+    "Tudo se conta daqui.",
+    "Tout se compte à partir d'ici.",
+    "Всё отсчитывается отсюда.",
+    "一切由此算起。",
+    "すべてはここから数える。",
+    "सब कुछ यहीं से गिना जाता है।"
+   ]
+  },
+  {
+   "kind": "page",
+   "tag": "ved",
+   "head": [
+    "Lagna, the point of attachment",
+    "Lagna, il punto di aggancio",
+    "Lagna, el punto de anclaje",
+    "Lagna, o ponto de ancoragem",
+    "Lagna, le point d'ancrage",
+    "Лагна, точка опоры",
+    "Lagna，繫結之點",
+    "ラグナ、結びつく点",
+    "लग्न, जुड़ाव का बिंदु"
+   ],
+   "paras": [
+    [
+     "In India it is the Lagna: the point from which houses and planets are counted.",
+     "In India è il Lagna: il punto da cui si contano case e pianeti.",
+     "En la India es el Lagna: el punto desde el que se cuentan casas y planetas.",
+     "Na Índia é o Lagna: o ponto de onde se contam casas e planetas.",
+     "En Inde c'est le Lagna : le point à partir duquel on compte maisons et planètes.",
+     "В Индии это Лагна — точка, от которой отсчитываются дома и планеты.",
+     "在印度，它稱為Lagna：宮位與行星皆由此點算起。",
+     "インドではラグナ。ハウスと惑星を数える起点となる点。",
+     "भारत में यह लग्न है: वह बिंदु जहाँ से भाव और ग्रह गिने जाते हैं।"
+    ],
+    [
+     "The lord of the Lagna is the guiding planet of the chart: its house and strength tell the direction of life.",
+     "Il signore del Lagna è il pianeta guida del tema: casa e forza raccontano la direzione della vita.",
+     "El señor del Lagna es el planeta guía de la carta: su casa y su fuerza cuentan la dirección de la vida.",
+     "O senhor do Lagna é o planeta guia do mapa: casa e força contam a direção da vida.",
+     "Le maître du Lagna est la planète guide du thème : sa maison et sa force disent la direction de la vie.",
+     "Управитель Лагны — планета-проводник карты: его дом и сила говорят о направлении жизни.",
+     "Lagna之主是星盤的引導行星：它所在的宮位與力量，說明人生的方向。",
+     "ラグナの支配星はチャートの導き手。そのハウスと強さが人生の方向を語る。",
+     "लग्नेश कुंडली का मार्गदर्शक ग्रह है: उसका भाव और बल जीवन की दिशा बताते हैं।"
+    ],
+    [
+     "Almost every reading starts here, even before the Sun.",
+     "Quasi ogni lettura parte da qui, prima ancora che dal Sole.",
+     "Casi toda lectura empieza aquí, incluso antes que por el Sol.",
+     "Quase toda leitura começa aqui, antes mesmo do Sol.",
+     "Presque toute lecture commence ici, avant même le Soleil.",
+     "Почти любое чтение начинается отсюда, ещё до Солнца.",
+     "幾乎每一次解讀都從這裡開始，甚至先於太陽。",
+     "ほとんどのリーディングは、太陽よりも先にここから始まる。",
+     "लगभग हर विश्लेषण यहीं से शुरू होता है, सूर्य से भी पहले।"
+    ]
+   ],
+   "note": [
+    "First the Lagna, then the rest.",
+    "Prima il Lagna, poi il resto.",
+    "Primero el Lagna, luego el resto.",
+    "Primeiro o Lagna, depois o resto.",
+    "D'abord le Lagna, puis le reste.",
+    "Сначала Лагна, потом остальное.",
+    "先看Lagna，再看其餘。",
+    "まずラグナ、それから残り。",
+    "पहले लग्न, फिर बाकी सब।"
+   ]
+  },
+  {
+   "kind": "page",
+   "tag": "mod",
+   "head": [
+    "The mask and the threshold",
+    "La maschera e la soglia",
+    "La máscara y el umbral",
+    "A máscara e o limiar",
+    "Le masque et le seuil",
+    "Маска и порог",
+    "面具與門檻",
+    "仮面と敷居",
+    "मुखौटा और दहलीज़"
+   ],
+   "paras": [
+    [
+     "It is the first impression: how you enter a room and how others read you.",
+     "È la prima impressione: come entri in una stanza e come gli altri ti leggono.",
+     "Es la primera impresión: cómo entras en una sala y cómo te leen los demás.",
+     "É a primeira impressão: como você entra numa sala e como os outros o leem.",
+     "C'est la première impression : comment tu entres dans une pièce et comment les autres te lisent.",
+     "Это первое впечатление: как вы входите в комнату и как вас читают другие.",
+     "那是第一印象：你如何走進一個房間，別人如何解讀你。",
+     "第一印象。部屋への入り方と、周りからどう読まれるか。",
+     "यह पहली छाप है: आप कमरे में कैसे प्रवेश करते हैं और दूसरे आपको कैसे पढ़ते हैं।"
+    ],
+    [
+     "It is not entirely who you are: it is the door, not the whole house.",
+     "Non è chi sei del tutto: è la porta, non la casa intera.",
+     "No es del todo quién eres: es la puerta, no la casa entera.",
+     "Não é totalmente quem você é: é a porta, não a casa inteira.",
+     "Ce n'est pas tout à fait qui tu es : c'est la porte, pas toute la maison.",
+     "Это не вся ваша суть: это дверь, а не весь дом.",
+     "它並不完全是你：它是門，不是整棟房子。",
+     "あなたのすべてではない。家全体ではなく、玄関の扉だ。",
+     "यह पूरी तरह आप नहीं हैं: यह द्वार है, पूरा घर नहीं।"
+    ],
+    [
+     "Together with Sun and Moon it forms the «big three» of the chart.",
+     "Con Sole e Luna forma il «grande tre» del tema.",
+     "Con Sol y Luna forma los «tres grandes» de la carta.",
+     "Com Sol e Lua forma os «três grandes» do mapa.",
+     "Avec le Soleil et la Lune il forme les « trois grands » du thème.",
+     "Вместе с Солнцем и Луной он образует «большую тройку» карты.",
+     "它與太陽、月亮並稱星盤的「三大要素」。",
+     "太陽・月とともに、チャートの「ビッグスリー」をなす。",
+     "सूर्य और चंद्र के साथ यह कुंडली की «बड़ी तिकड़ी» बनाता है।"
+    ]
+   ],
+   "note": [
+    "The door is not the house.",
+    "La porta non è la casa.",
+    "La puerta no es la casa.",
+    "A porta não é a casa.",
+    "La porte n'est pas la maison.",
+    "Дверь — не дом.",
+    "門不是房子。",
+    "扉は家ではない。",
+    "द्वार घर नहीं है।"
+   ]
+  },
+  {
+   "kind": "page",
+   "tag": "guide",
+   "head": [
+    "The lord of the chart",
+    "Il signore del tema",
+    "El señor de la carta",
+    "O senhor do mapa",
+    "Le maître du thème",
+    "Управитель карты",
+    "星盤之主",
+    "チャートの支配星",
+    "कुंडली का स्वामी"
+   ],
+   "paras": [
+    [
+     "The planet that rules your Ascendant is the lord of the chart.",
+     "Il pianeta che governa il tuo Ascendente è il signore del tema.",
+     "El planeta que rige tu Ascendente es el señor de la carta.",
+     "O planeta que rege o seu Ascendente é o senhor do mapa.",
+     "La planète qui gouverne ton Ascendant est le maître du thème.",
+     "Планета, управляющая вашим Асцендентом, — управитель карты.",
+     "掌管你上升星座的行星，就是星盤之主。",
+     "アセンダントを支配する惑星が、チャートの支配星だ。",
+     "जो ग्रह आपके लग्न का स्वामी है, वही कुंडली का स्वामी है।"
+    ],
+    [
+     "Leo: the Sun. Scorpio: Mars (and Pluto, in the modern reading). Look up its sign and house.",
+     "Leone: il Sole. Scorpione: Marte (e Plutone, nella lettura moderna). Cerca il suo segno e la sua casa.",
+     "Leo: el Sol. Escorpio: Marte (y Plutón, en la lectura moderna). Busca su signo y su casa.",
+     "Leão: o Sol. Escorpião: Marte (e Plutão, na leitura moderna). Procure o seu signo e a sua casa.",
+     "Lion : le Soleil. Scorpion : Mars (et Pluton, dans la lecture moderne). Cherche son signe et sa maison.",
+     "Лев: Солнце. Скорпион: Марс (и Плутон в современном чтении). Найдите его знак и дом.",
+     "獅子座：太陽。天蠍座：火星（現代解讀則加上冥王星）。找出它所在的星座與宮位。",
+     "獅子座は太陽、蠍座は火星（現代の解釈では冥王星も）。そのサインとハウスを探そう。",
+     "सिंह: सूर्य। वृश्चिक: मंगल (और आधुनिक पाठ में प्लूटो)। उसकी राशि और भाव देखें।"
+    ],
+    [
+     "A planet within a few degrees of the Ascendant weighs more on the whole person.",
+     "Un pianeta entro pochi gradi dall'Ascendente pesa di più su tutta la persona.",
+     "Un planeta a pocos grados del Ascendente pesa más sobre toda la persona.",
+     "Um planeta a poucos graus do Ascendente pesa mais sobre toda a pessoa.",
+     "Une planète à quelques degrés de l'Ascendant pèse davantage sur toute la personne.",
+     "Планета в нескольких градусах от Асцендента сильнее влияет на всю личность.",
+     "與上升點相距幾度內的行星，對整個人的影響更重。",
+     "アセンダントから数度以内の惑星は、その人全体により強く影響する。",
+     "लग्न से कुछ अंश के भीतर का ग्रह पूरे व्यक्तित्व पर अधिक असर डालता है।"
+    ]
+   ],
+   "note": [
+    "A planet at the door speaks first.",
+    "Un pianeta alla porta parla per primo.",
+    "Un planeta en la puerta habla primero.",
+    "Um planeta na porta fala primeiro.",
+    "Une planète à la porte parle la première.",
+    "Планета у двери говорит первой.",
+    "站在門口的行星最先開口。",
+    "扉のそばの惑星が最初に語る。",
+    "द्वार पर खड़ा ग्रह सबसे पहले बोलता है।"
+   ]
+  },
+  {
+   "kind": "table",
+   "tag": "cmp",
+   "head": [
+    "Three readings of the Ascendant",
+    "Tre sguardi sull'Ascendente",
+    "Tres miradas sobre el Ascendente",
+    "Três olhares sobre o Ascendente",
+    "Trois regards sur l'Ascendant",
+    "Три взгляда на Асцендент",
+    "三種對上升點的解讀",
+    "アセンダントをめぐる三つの視点",
+    "लग्न पर तीन दृष्टियाँ"
+   ],
+   "rows": [
+    [
+     "r_hell",
+     [
+      "Horoskopos, first place",
+      "Horoskopos, primo luogo",
+      "Horoskopos, primer lugar",
+      "Horoskopos, primeiro lugar",
+      "Horoskopos, premier lieu",
+      "Гороскопос, первое место",
+      "Horoskopos，第一位置",
+      "ホロスコポス、第一の場所",
+      "होरोस्कोपोस, पहला स्थान"
+     ]
+    ],
+    [
+     "r_ved",
+     [
+      "Lagna, the starting point",
+      "Lagna, punto di partenza",
+      "Lagna, punto de partida",
+      "Lagna, ponto de partida",
+      "Lagna, point de départ",
+      "Лагна, точка отсчёта",
+      "Lagna，起算點",
+      "ラグナ、出発点",
+      "लग्न, प्रस्थान बिंदु"
+     ]
+    ],
+    [
+     "r_mod",
+     [
+      "The mask and the threshold",
+      "La maschera e la soglia",
+      "La máscara y el umbral",
+      "A máscara e o limiar",
+      "Le masque et le seuil",
+      "Маска и порог",
+      "面具與門檻",
+      "仮面と敷居",
+      "मुखौटा और दहलीज़"
+     ]
+    ]
+   ],
+   "note": [
+    "The door through which you enter.",
+    "La porta da cui entri.",
+    "La puerta por la que entras.",
+    "A porta pela qual você entra.",
+    "La porte par laquelle tu entres.",
+    "Дверь, через которую вы входите.",
+    "你進入世界的那扇門。",
+    "あなたが入っていく扉。",
+    "वह द्वार जिससे आप प्रवेश करते हैं।"
+   ]
+  },
+  {
+   "kind": "close",
+   "badge": [
+    "horizon"
+   ],
+   "q": [
+    "Which sign is your Ascendant?",
+    "Che segno hai all'Ascendente?",
+    "¿Qué signo tienes en el Ascendente?",
+    "Que signo você tem no Ascendente?",
+    "Quel signe as-tu à l'Ascendant ?",
+    "Какой знак у вас на Асценденте?",
+    "你的上升星座是什麼？",
+    "あなたのアセンダントは何座？",
+    "आपका लग्न कौन-सी राशि है?"
+   ],
+   "sub": [
+    "Write it in the comments.",
+    "Scrivilo nei commenti.",
+    "Escríbelo en los comentarios.",
+    "Escreva nos comentários.",
+    "Écris-le en commentaire.",
+    "Напишите в комментариях.",
+    "在評論裡寫下來。",
+    "コメントに書いてください。",
+    "टिप्पणी में लिखें।"
+   ]
+  }
+ ]
+}
