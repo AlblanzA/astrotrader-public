@@ -1,4 +1,58 @@
 {
+"ascendente-en": {
+"date": "2026-12-26",
+"duration": 110,
+"thumb": "https://astrotraderpro.com/assets/reel-thumbs/ascendente-en.jpg",
+"url": "https://github.com/AlblanzA/astrotrader-public/releases/download/reele1-ascendente/ascendente-en.mp4"
+},
+"ascendente-es": {
+"date": "2026-12-26",
+"duration": 107,
+"thumb": "https://astrotraderpro.com/assets/reel-thumbs/ascendente-es.jpg",
+"url": "https://github.com/AlblanzA/astrotrader-public/releases/download/reele1-ascendente/ascendente-es.mp4"
+},
+"ascendente-fr": {
+"date": "2026-12-26",
+"duration": 113,
+"thumb": "https://astrotraderpro.com/assets/reel-thumbs/ascendente-fr.jpg",
+"url": "https://github.com/AlblanzA/astrotrader-public/releases/download/reele1-ascendente/ascendente-fr.mp4"
+},
+"ascendente-hi": {
+"date": "2026-12-26",
+"duration": 88,
+"thumb": "https://astrotraderpro.com/assets/reel-thumbs/ascendente-hi.jpg",
+"url": "https://github.com/AlblanzA/astrotrader-public/releases/download/reele1-ascendente/ascendente-hi.mp4"
+},
+"ascendente-it": {
+"date": "2026-12-26",
+"duration": 102,
+"thumb": "https://astrotraderpro.com/assets/reel-thumbs/ascendente-it.jpg",
+"url": "https://github.com/AlblanzA/astrotrader-public/releases/download/reele1-ascendente/ascendente-it.mp4"
+},
+"ascendente-ja": {
+"date": "2026-12-26",
+"duration": 90,
+"thumb": "https://astrotraderpro.com/assets/reel-thumbs/ascendente-ja.jpg",
+"url": "https://github.com/AlblanzA/astrotrader-public/releases/download/reele1-ascendente/ascendente-ja.mp4"
+},
+"ascendente-pt": {
+"date": "2026-12-26",
+"duration": 104,
+"thumb": "https://astrotraderpro.com/assets/reel-thumbs/ascendente-pt.jpg",
+"url": "https://github.com/AlblanzA/astrotrader-public/releases/download/reele1-ascendente/ascendente-pt.mp4"
+},
+"ascendente-ru": {
+"date": "2026-12-26",
+"duration": 84,
+"thumb": "https://astrotraderpro.com/assets/reel-thumbs/ascendente-ru.jpg",
+"url": "https://github.com/AlblanzA/astrotrader-public/releases/download/reele1-ascendente/ascendente-ru.mp4"
+},
+"ascendente-zh": {
+"date": "2026-12-26",
+"duration": 89,
+"thumb": "https://astrotraderpro.com/assets/reel-thumbs/ascendente-zh.jpg",
+"url": "https://github.com/AlblanzA/astrotrader-public/releases/download/reele1-ascendente/ascendente-zh.mp4"
+},
 "chirone-acquario-en": {
 "date": "2026-12-26",
 "duration": 98,
@@ -6845,6 +6899,12 @@
 "thumb": "https://astrotraderpro.com/assets/reel-thumbs/mercurio-pt.jpg",
 "url": "https://github.com/AlblanzA/astrotrader-public/releases/download/reele1-mercurio/mercurio-pt.mp4"
 },
+"mercurio-retrogrado-en": {
+"date": "2026-12-26",
+"duration": 106,
+"thumb": "https://astrotraderpro.com/assets/reel-thumbs/mercurio-retrogrado-en.jpg",
+"url": "https://github.com/AlblanzA/astrotrader-public/releases/download/reele1-mercurio/mercurio-retrogrado-en.mp4"
+},
 "mercurio-retrogrado-es": {
 "date": "2026-12-26",
 "duration": 105,
@@ -6862,6 +6922,12 @@
 "duration": 92,
 "thumb": "https://astrotraderpro.com/assets/reel-thumbs/mercurio-retrogrado-hi.jpg",
 "url": "https://github.com/AlblanzA/astrotrader-public/releases/download/reele1-mercurio/mercurio-retrogrado-hi.mp4"
+},
+"mercurio-retrogrado-it": {
+"date": "2026-12-26",
+"duration": 102,
+"thumb": "https://astrotraderpro.com/assets/reel-thumbs/mercurio-retrogrado-it.jpg",
+"url": "https://github.com/AlblanzA/astrotrader-public/releases/download/reele1-mercurio/mercurio-retrogrado-it.mp4"
 },
 "mercurio-retrogrado-ja": {
 "date": "2026-12-26",
