@@ -17,8 +17,8 @@
 - News & Outlook: financial-astrology articles with real transit dates.
 
 ## Pricing (current)
-- Free: natal chart, daily sky and transits, world (mundane) map, markets section with planetary readings.
-- Markets Pro (the only paid plan, web and Android): EUR 14.99/month or EUR 99/year, with a 7-day free trial.
+- Free: the complete natal chart with its report, personal transits and seasons with their dates, personal alerts in the Android app, the daily sky and markets within 30 days of today, the world (mundane) map.
+- Markets Pro (the only paid plan, web and Android): EUR 14.99/month or EUR 99/year, with a 7-day free trial. It covers financial and world astrology in depth: the daily sky and markets at any date, the chart and calendar of every instrument, nations in depth, News articles in full, any date from connected AI assistants.
 - These are the only prices. No other plan is sold; one subscription unlocks the web app, the Android app and the AI connector.
 
 ## Use it from an AI assistant
@@ -86,7 +86,7 @@ Classical and modern sources: Ptolemy, Morin de Villefranche, Alice Bailey (esot
 Yes, as a study of historical correlations: about 52 years of data, 52 instruments and 180,996 observations. The conclusion is plain: the readings of the sky did not anticipate the direction of prices. The app therefore describes the quality of the sky (harmonious, tense or balanced) and the themes it touches, and none of its features should be used for financial decisions.
 
 ## Is AstroTrader Pro free?
-The natal chart calculation is free and requires no registration. The daily sky, transits, the world map and the planetary readings of markets are free. Markets Pro is the only paid plan: EUR 14.99/month or EUR 99/year with a 7-day free trial; one subscription covers web, Android and the AI connector.
+Personal astrology is free, with no limits and no registration: the complete natal chart with its report, personal transits and seasons with their dates, and personal alerts in the Android app. The daily sky and the world map are free too. Markets Pro, the optional subscription (EUR 14.99 per month or EUR 99 per year, with a 7-day free trial), covers financial and world astrology in depth: any date, the chart and calendar of every instrument, nations in depth, News articles in full.
 
 ## Where is my birth data stored?
 Birth data entered in the app stays on your device. AstroTrader Pro has no advertising and no analytics. If you sign in with Google, your email is used to recognise your account and subscription. If you ask an AI assistant for your chart through the connector, the birth data is used only for that calculation and is not stored.

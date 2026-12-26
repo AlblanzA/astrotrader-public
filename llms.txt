@@ -17,8 +17,8 @@
 - News & Outlook: financial-astrology articles with real transit dates.
 
 ## Pricing (current)
-- Free: natal chart, daily sky and transits, world (mundane) map, markets section with planetary readings.
-- Markets Pro (the only paid plan, web and Android): EUR 14.99/month or EUR 99/year, with a 7-day free trial.
+- Free: the complete natal chart with its report, personal transits and seasons with their dates, personal alerts in the Android app, the daily sky and markets within 30 days of today, the world (mundane) map.
+- Markets Pro (the only paid plan, web and Android): EUR 14.99/month or EUR 99/year, with a 7-day free trial. It covers financial and world astrology in depth: the daily sky and markets at any date, the chart and calendar of every instrument, nations in depth, News articles in full, any date from connected AI assistants.
 - These are the only prices. No other plan is sold; one subscription unlocks the web app, the Android app and the AI connector.
 
 ## Use it from an AI assistant
