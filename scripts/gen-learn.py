@@ -80,6 +80,10 @@ T = {
              'hi': 'ज्योतिषीय परंपराओं का प्रतीकात्मक और शैक्षिक पाठ; यह न भविष्यवाणी है, न सलाह।'},
 }
 
+MANIFEST_PATH = os.path.join(ROOT, 'assets', 'reel-thumbs', 'manifest.json')
+VIDEOS = json.load(open(MANIFEST_PATH, encoding='utf-8')) if os.path.exists(MANIFEST_PATH) else {}
+VIDEO_MAP = {}  # path della pagina -> dati del video, per la sitemap video
+
 CAT_ORDER = ['planet', 'angles', 'node', 'lot', 'retro', 'sign', 'house']
 
 
@@ -203,6 +207,14 @@ def page(it, items_by_badge, items_by_sign, lang, i):
     key = it['id'].split('-', 1)[1] if '-' in it['id'] else None
     rel += [x for x in items_by_sign.get(key, []) if x is not it and x not in rel][:12]
     rel_html = ' · '.join(f'<a href="{SITE}/{lang}/learn/{x["slug"]}/">{e(L(x["cover"]["title"], i))}</a>' for x in rel)
+    vid = VIDEOS.get(f'{it["id"]}-{lang}')
+    video_html = ''
+    if vid:
+        VIDEO_MAP[path] = dict(vid, title=title, desc=desc)
+        video_html = (f'<figure style="margin:0 0 26px;text-align:center"><video controls preload="none" playsinline '
+                      f'poster="{e(vid["thumb"])}" style="width:100%;max-width:360px;aspect-ratio:9/16;border-radius:12px;'
+                      f'background:#000" src="{e(vid["url"])}"></video>'
+                      f'<figcaption class="sub" style="margin-top:8px">{e(title)} — {e(L(UI["stmt"], i))}</figcaption></figure>')
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "headline": title, "description": desc, "inLanguage": lang,
          "url": f"{SITE}/{path}", "mainEntityOfPage": f"{SITE}/{path}", "dateModified": TODAY,
@@ -215,11 +227,18 @@ def page(it, items_by_badge, items_by_sign, lang, i):
             {"@type": "ListItem", "position": 1, "name": "AstroTrader Pro", "item": f"{SITE}/"},
             {"@type": "ListItem", "position": 2, "name": lib, "item": f"{SITE}/{lang}/learn/"},
             {"@type": "ListItem", "position": 3, "name": title, "item": f"{SITE}/{path}"}]}]}
+    if vid:
+        ld["@graph"].append({"@type": "VideoObject", "name": title, "description": desc, "inLanguage": lang,
+                             "thumbnailUrl": vid['thumb'], "uploadDate": vid['date'], "duration": f"PT{vid['duration']}S",
+                             "contentUrl": vid['url'], "embedUrl": f"{SITE}/{path}",
+                             "publisher": {"@type": "Organization", "@id": f"{SITE}/#org", "name": "AstroTrader Pro",
+                                           "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/icon-512.png"}}})
     out = [head(lang, i, f'{title} — {L(UI["stmt"], i)} | AstroTrader Pro', desc, path, ld, f'learn/{it["slug"]}/'),
            '<body><div class="wrap">', topbar(lang, i, it['slug'] + '/'),
            f'<article><nav class="crumb"><a href="{SITE}/">AstroTrader Pro</a> › <a href="{SITE}/{lang}/learn/">{e(lib)}</a> › {e(title)}</nav>',
            f'<h1>{e(title)}</h1>',
            f'<p class="sub">{e(ui("cat", it["cat"], i))} · {e(L(UI["stmt"], i))} — {e(T["updated"][lang])} {TODAY}</p>',
+           video_html,
            f'<dl class="facts"><div><dt>{e(T["traditions"][lang])}</dt><dd>{e(trads)}</dd></div></dl>' if trads else '',
            f'<nav class="toc"><p>{e(T["onpage"][lang])}</p><ol>{toc}</ol></nav>',
            *parts,
@@ -279,11 +298,17 @@ def main():
         alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITE}/{l}/learn/{sub}"/>' for l in LANGS)
         alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/en/learn/{sub}"/>'
         for l in LANGS:
-            urls.append(f'<url><loc>{SITE}/{l}/learn/{sub}</loc><lastmod>{TODAY}</lastmod>{alts}</url>')
+            v = VIDEO_MAP.get(f'{l}/learn/{sub}')
+            vx = ''
+            if v:
+                vx = (f'<video:video><video:thumbnail_loc>{e(v["thumb"])}</video:thumbnail_loc><video:title>{e(v["title"])}</video:title>'
+                      f'<video:description>{e(v["desc"])}</video:description><video:content_loc>{e(v["url"])}</video:content_loc>'
+                      f'<video:duration>{v["duration"]}</video:duration><video:publication_date>{v["date"]}</video:publication_date></video:video>')
+            urls.append(f'<url><loc>{SITE}/{l}/learn/{sub}</loc><lastmod>{TODAY}</lastmod>{alts}{vx}</url>')
     open(os.path.join(ROOT, 'sitemap-learn.xml'), 'w', encoding='utf-8').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
-        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + '\n'.join(urls) + '\n</urlset>\n')
-    print(f'{len(items)} argomenti, {n} pagine, {len(urls)} URL in sitemap-learn.xml')
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n' + '\n'.join(urls) + '\n</urlset>\n')
+    print(f'{len(items)} argomenti, {n} pagine, {len(urls)} URL in sitemap-learn.xml, {len(VIDEO_MAP)} con video')
 
 
 if __name__ == '__main__':

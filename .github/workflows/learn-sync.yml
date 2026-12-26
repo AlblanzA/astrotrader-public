@@ -1,0 +1,65 @@
+# Biblioteca /learn/ e video dei reel di approfondimento: indicizzazione automatica.
+# Quando finisce il pre-render E (o cambiano i master), estrae le miniature dei video nuovi,
+# rigenera le pagine /<lingua>/learn/ con il video in pagina (VideoObject) e la sitemap video,
+# pubblica e avvisa i motori via IndexNow.
+name: Learn sync
+on:
+  workflow_run:
+    workflows: ["Reels pre-render E"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/reel/deep/masters/**'
+      - 'scripts/reel/deep/ui.json'
+      - 'scripts/gen-learn.py'
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: learn-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Dipendenze
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Miniature dei video nuovi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 -I scripts/reel-thumbs.py
+      - name: Pagine /learn/
+        run: python3 -I scripts/gen-learn.py
+      - name: Pubblica
+        run: |
+          git config user.name "AstroTrader Pro"
+          git config user.email "info@astrotraderpro.com"
+          git add -A assets/reel-thumbs sitemap-learn.xml en/learn it/learn es/learn pt/learn fr/learn ru/learn zh/learn ja/learn hi/learn
+          if git diff --cached --quiet; then echo "niente di nuovo"; exit 0; fi
+          git commit -q -m "learn: video e pagine aggiornati ($(date -u +%F))"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 15; done
+          git diff --name-only HEAD~1 HEAD | grep -E '^[a-z]{2}/learn/.+/index.html$' | sed 's#/index.html$#/#; s#^#https://astrotraderpro.com/#' > changed.txt || true
+          echo "pagine cambiate: $(wc -l < changed.txt)"
+      - name: IndexNow
+        run: |
+          [ -s changed.txt ] || exit 0
+          python3 - <<'PY'
+          import json, urllib.request
+          urls = open('changed.txt').read().split()[:10000]
+          key = '1205e7e025bd2c1d6b9eb9e899662075'
+          body = json.dumps({'host': 'astrotraderpro.com', 'key': key,
+                             'keyLocation': f'https://astrotraderpro.com/{key}.txt', 'urlList': urls}).encode()
+          req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body,
+                                       headers={'Content-Type': 'application/json; charset=utf-8'})
+          try:
+              print('IndexNow', urllib.request.urlopen(req, timeout=30).status, len(urls))
+          except Exception as e:
+              print('IndexNow non raggiunto:', e)
+          PY
