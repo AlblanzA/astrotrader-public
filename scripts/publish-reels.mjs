@@ -1,6 +1,6 @@
 /* publish-reels.mjs — reel «Pianeta in casa N» generati dalle card della serie K e pubblicati
  * su Facebook (ogni Pagina nella sua lingua) e, per la lingua en, anche su Instagram.
- * Fino a 3 reel al giorno per Pagina (finestra ATP_REEL_GAP_H: 5 h nel workflow, default 20 h), nell'ordine di scaletta:
+ * Fino a 3 reel al giorno per Pagina (finestra ATP_REEL_GAP_H: 5 h nel workflow, default 20 h). Precedenza agli approfondimenti (E) in en,it,es,pt,fr: 2 E ogni reel veloce (K/D alternati); nelle altre lingue E parte a coda veloce esaurita (ATP_DEEP_LANGS).
  * Giove (casa 1→12), poi gli altri pianeti nell'ordine della serie K.
  * Stato: reel/state.json. Prova senza pubblicare: ATP_DRY_RUN=1 node scripts/publish-reels.mjs
  * Secret: FB_PAGE_ID, FB_PAGE_TOKEN (pagine), IG_USER_ID, IG_ACCESS_TOKEN (solo en).
@@ -119,11 +119,18 @@ function pendingD(lang) {
   }
   return null;
 }
+// Approfondimenti (E) con precedenza: nelle lingue DEEP_LANGS escono 2 E ogni reel veloce (K/D alternati);
+// nelle altre lingue (testi in attesa di revisione madrelingua) E parte solo a coda veloce esaurita.
+const DEEP_LANGS = (process.env.ATP_DEEP_LANGS || 'en,it,es,pt,fr').split(',');
 function pending(lang) {
   if (process.env.ATP_DEEP_ONLY) return pendingE(lang);
   const d = pendingD(lang), k = pendingK(lang);
-  if (d && (!k || (state.lastKind || {})[lang] === 'K')) return d;
-  return k || d || pendingE(lang);
+  const q = d && (!k || (state.lastKind || {})[lang] === 'K') ? d : (k || d);
+  if (DEEP_LANGS.includes(lang)) {
+    const e = pendingE(lang);
+    if (e && (!q || ((state.eRun || {})[lang] || 0) < 2)) return e;
+  }
+  return q || pendingE(lang);
 }
 function pendingK(lang) {
   if (lang === 'en' && IG_USER) for (const k of Object.keys(state.posted)) { const s = state.posted[k]; if (k.endsWith('-en') && s.fb && !s.ig && !k.includes('-d-') && !k.includes('-e-')) { const [pl, n] = k.split('-'); const post = posts.filter((p) => planetOf(p) === pl && p.lang === 'en').sort((x, y) => y.images.length - x.images.length)[0]; if (post) return { pl, n: Number(n), post, needFb: false, needIg: true }; } }
@@ -363,7 +370,7 @@ for (const lang of LANGS) {
       const tok = await tokenDiPagina(FB, pages[lang], USER_TOKEN);
       const id = await postFb(pages[lang], tok, out, caption);
       if (it.kind === 'E') { const cv = coverOf(out); if (cv) await fbThumb(id, tok, cv); }
-      state.posted[key].fb = new Date().toISOString(); state.last[lang] = state.posted[key].fb; (state.lastKind = state.lastKind || {})[lang] = it.kind || 'K'; save();
+      state.posted[key].fb = new Date().toISOString(); state.last[lang] = state.posted[key].fb; (state.lastKind = state.lastKind || {})[lang] = it.kind || 'K'; (state.eRun = state.eRun || {})[lang] = it.kind === 'E' ? ((state.eRun[lang] || 0) + 1) : 0; save();
       console.log(`  FB ok ${id}`);
     }
     if (it.needIg) {
