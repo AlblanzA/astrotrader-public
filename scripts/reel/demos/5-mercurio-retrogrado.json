@@ -1,0 +1,36 @@
+{
+ "badge_small": ["mercurio"],
+ "slides": [
+  {"kind":"cover","badge":["mercurio","retro"],"kicker":"Approfondimento · pianeti retrogradi","title":"Mercurio retrogrado","sub":"quando il messaggero torna indietro, letto da quattro tradizioni"},
+  {"kind":"page","tag":"Il fenomeno","head":"Non torna davvero indietro","paras":[
+    "È un effetto prospettico: Mercurio ci supera sulla sua orbita interna e, da qui, sembra camminare all'indietro nello zodiaco.",
+    "Succede 3 o 4 volte l'anno e dura circa tre settimane.",
+    "Le due stazioni, quando si ferma e quando riparte, sono i giorni più intensi."],
+   "note":"Un'illusione che ha un senso."},
+  {"kind":"page","tag":"Mesopotamia","head":"Nabu e i diari celesti","paras":[
+    "Mercurio era Nabu, dio della scrittura e degli scribi.",
+    "Gli astronomi babilonesi annotavano di ogni pianeta apparizioni, sparizioni e stazioni.",
+    "Il cambio di direzione era già un evento da registrare."],
+   "note":"Il messaggero tiene un diario."},
+  {"kind":"page","tag":"Grecia ellenistica","head":"Un pianeta in difficoltà","paras":[
+    "Per gli ellenisti un pianeta retrogrado era meno efficace: va contro la corrente del cielo.",
+    "Si valutava accanto a segno, casa e aspetti.",
+    "Contava anche se sorge prima o dopo il Sole: visibile all'alba o alla sera."],
+   "note":"Una condizione tra tante."},
+  {"kind":"page","tag":"India · Jyotish","head":"Vakri, il pianeta forte","paras":[
+    "In India il retrogrado è vakri, «curvo».",
+    "Qui è il contrario: nello Shadbala guadagna la massima Cheshta Bala, la forza del movimento.",
+    "Si legge come intenso e insistente: torna sulle stesse questioni finché non sono risolte."],
+   "note":"Debole qui, forte là: due letture."},
+  {"kind":"page","tag":"Astrologia moderna","head":"Il prefisso re-","paras":[
+    "La parola chiave è re-: rivedere, rileggere, riordinare, ricontattare.",
+    "Si associa a messaggi che si perdono, tecnologia capricciosa, piani da rimandare.",
+    "In pratica: rileggi prima di inviare e di firmare, fai un backup, conferma gli appuntamenti."],
+   "note":"Meno fretta, più revisione."},
+  {"kind":"page","tag":"Nel tuo tema","head":"Se sei nato con Mercurio R","paras":[
+    "Circa una persona su cinque nasce con Mercurio retrogrado.",
+    "Spesso si descrive una mente che rielabora: pensa dentro, poi parla; rivede, corregge, torna sulle idee.",
+    "Non è un difetto: è un diverso ritmo del pensiero."],
+   "note":"Un altro ritmo, non un errore."},
+  {"kind":"close","badge":["mercurio","retro"],"q":"Hai Mercurio retrogrado?","sub":"Scrivilo nei commenti, con il segno.","cta":"Calcola il tuo tema natale gratis","link":"astrotraderpro.com · link in bio"}
+ ]}

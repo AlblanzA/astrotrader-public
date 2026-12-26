@@ -1,0 +1,31 @@
+{
+ "badge_small": ["marte"],
+ "slides": [
+  {"kind":"cover","badge":["marte","num:7"],"kicker":"Approfondimento · pianeta nella casa","title":"Marte in casa 7","sub":"il partner come specchio e come sfida, letto da tre tradizioni"},
+  {"kind":"page","tag":"La casa","head":"Il luogo dell'altro","paras":[
+    "La casa 7 si apre sul Discendente, il punto opposto all'Ascendente: dove tramonta il Sole.",
+    "Racconta chi ci sta di fronte: il coniuge, il socio, ma anche l'avversario dichiarato.",
+    "Marte porta energia, desiderio, scontro: l'altro non è mai neutro."],
+   "note":"Chi ci sta davanti ci muove."},
+  {"kind":"page","tag":"Grecia ellenistica","head":"Dysis, il tramonto","paras":[
+    "Per i greci era dysis, «tramonto», uno dei quattro angoli: un luogo molto potente.",
+    "Casa del matrimonio, dei soci e dei nemici aperti: liti e cause comprese.",
+    "Marte, uno dei due malefici, qui sta di fronte all'Ascendente: attrito con partner e avversari."],
+   "note":"Il conflitto ha un indirizzo."},
+  {"kind":"page","tag":"India · Jyotish","head":"Mangal Dosha","paras":[
+    "La casa 7 è Kalatra Bhava, la casa del coniuge.",
+    "Marte qui è una delle posizioni del Mangal Dosha, o «Manglik», tradizionalmente temuta per il matrimonio.",
+    ["Da qui Marte guarda","le case 10, 1 e 2: carriera, persona, famiglia e parola."]],
+   "note":"Conta la forza di Marte, non solo la casa."},
+  {"kind":"page","tag":"Astrologia moderna","head":"Proiezione e coraggio","paras":[
+    "Marte è ciò che osiamo. In casa 7 lo vediamo nell'altro: duro, competitivo, passionale.",
+    "Spesso è la nostra stessa grinta, proiettata fuori.",
+    "Il compito: competere con chiarezza e negoziare senza vincere a tutti i costi."],
+   "note":"Riprendersi la propria forza."},
+  {"kind":"page","tag":"Il segno conta","head":"Dove cade Marte?","paras":[
+    ["Forte:","in Ariete e Scorpione (suoi segni) o in Capricorno (esaltazione): agisce diretto e con metodo."],
+    ["Ostacolato:","in Cancro, Bilancia o Toro: l'azione passa per vie indirette."],
+    "Aspetti e signore del segno completano il quadro."],
+   "note":"Stessa casa, volti diversi."},
+  {"kind":"close","badge":["marte","num:7"],"q":"Che segno è sulla tua casa 7?","sub":"Scrivilo nei commenti, con la posizione di Marte.","cta":"Calcola il tuo tema natale gratis","link":"astrotraderpro.com · link in bio"}
+ ]}

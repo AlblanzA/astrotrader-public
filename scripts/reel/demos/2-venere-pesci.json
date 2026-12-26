@@ -1,0 +1,35 @@
+{
+ "badge_small": ["venere"],
+ "slides": [
+  {"kind":"cover","badge":["venere"],"kicker":"Approfondimento · pianeta nel segno","title":"Venere in Pesci","sub":"l'esaltazione dell'amore, letta da tre tradizioni"},
+  {"kind":"page","tag":"In sintesi","head":"Dove Venere è onorata","paras":[
+    "Venere in Pesci è esaltata: il pianeta dell'amore e dei valori raggiunge qui il suo punto più alto.",
+    "L'esaltazione è al 27° grado dei Pesci.",
+    "Segno d'acqua, mutevole, governato da Giove e, nella lettura moderna, da Nettuno."],
+   "note":"Amare diventa compassione."},
+  {"kind":"page","tag":"Il mito","head":"Due pesci legati da una cordicella","paras":[
+    "Nel racconto greco Afrodite ed Eros fuggono dal mostro Tifone e si gettano nel fiume: diventano due pesci.",
+    "Per non perdersi restano legati da una cordicella: è l'immagine dei Pesci in cielo."],
+   "note":"Salvarsi cambiando forma."},
+  {"kind":"page","tag":"Grecia ellenistica","head":"Hypsoma, il luogo d'onore","paras":[
+    "L'esaltazione era hypsoma, «altezza»: il pianeta è un ospite d'onore, trattato con riguardo.",
+    "Venere qui dà il meglio: affetto, grazia, accordo.",
+    "Il signore del segno è Giove: il suo stato nel tema dice quanto bene Venere è ospitata."],
+   "note":"Ospite d'onore, casa altrui."},
+  {"kind":"page","tag":"India · Jyotish","head":"Uchcha, la Venere esaltata","paras":[
+    "Shukra, Venere, è esaltata in Meena, i Pesci, sempre al 27°.",
+    "Si legge come una Venere forte: gusto, devozione, arte, affetto.",
+    "La forza va verificata nella casa: dove cade Meena nel tuo tema?"],
+   "note":"La casa decide dove si vede."},
+  {"kind":"page","tag":"Astrologia moderna","head":"Amore senza confini","paras":[
+    ["Luce:","musica, poesia, cura, perdono; un'empatia che sente l'altro."],
+    ["Ombra:","idealizzare, salvare, confondere affetto e sacrificio."],
+    "Il compito è amare senza perdersi."],
+   "note":"Fondersi, senza dissolversi."},
+  {"kind":"page","tag":"Nel tuo tema","head":"Tre domande da farti","paras":[
+    "In quale casa cadono i Pesci? Lì il tuo modo di amare si allarga.",
+    "Com'è messo Giove, signore del segno?",
+    "Che aspetti fa Venere? Saturno o Marte le danno forma e confini."],
+   "note":"Il segno è solo l'inizio."},
+  {"kind":"close","badge":["venere"],"q":"Dov'è Venere nel tuo tema?","sub":"Scrivi nei commenti il segno e la casa di Venere.","cta":"Calcola il tuo tema natale gratis","link":"astrotraderpro.com · link in bio"}
+ ]}
