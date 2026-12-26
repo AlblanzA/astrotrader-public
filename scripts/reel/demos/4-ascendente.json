@@ -1,31 +1,81 @@
 {
- "badge_small": ["horizon"],
+ "badge_small": [
+  "horizon"
+ ],
  "slides": [
-  {"kind":"cover","badge":["horizon"],"kicker":"Approfondimento · gli angoli","title":"Ascendente","sub":"la porta del tema, letta da tre tradizioni"},
-  {"kind":"page","tag":"Che cos'è","head":"Il segno che sorge","paras":[
+  {
+   "kind": "cover",
+   "badge": [
+    "horizon"
+   ],
+   "kicker": "Approfondimento · gli angoli",
+   "title": "Ascendente",
+   "sub": "ellenistica · indiana · moderna"
+  },
+  {
+   "kind": "page",
+   "tag": "Che cos'è",
+   "head": "Il segno che sorge",
+   "paras": [
     "È il grado dello zodiaco che sale sull'orizzonte est nel momento esatto in cui nasci.",
     "Fa un giro completo in un giorno: cambia segno ogni due ore circa.",
-    "In media sposta di un grado ogni quattro minuti: per questo l'ora di nascita conta."],
-   "note":"Pochi minuti spostano i gradi."},
-  {"kind":"page","tag":"Grecia ellenistica","head":"Horoskopos, chi osserva l'ora","paras":[
+    "In media sposta di un grado ogni quattro minuti: per questo l'ora di nascita conta."
+   ],
+   "note": "Pochi minuti spostano i gradi."
+  },
+  {
+   "kind": "page",
+   "tag": "Grecia ellenistica",
+   "head": "Horoskopos, chi osserva l'ora",
+   "paras": [
     "Il nome greco è horoskopos, «osservatore dell'ora»: da qui «oroscopo».",
     "È il primo luogo, quello della vita, e uno dei quattro angoli: i punti più potenti.",
-    "Con i segni interi, il segno dell'Ascendente è la casa 1 e da lì si contano le altre."],
-   "note":"Tutto si conta da qui."},
-  {"kind":"page","tag":"India · Jyotish","head":"Lagna, il punto di aggancio","paras":[
+    "Con i segni interi, il segno dell'Ascendente è la casa 1 e da lì si contano le altre."
+   ],
+   "note": "Tutto si conta da qui."
+  },
+  {
+   "kind": "page",
+   "tag": "India · Jyotish",
+   "head": "Lagna, il punto di aggancio",
+   "paras": [
     "In India è il Lagna: il punto da cui si contano case e pianeti.",
     "Il signore del Lagna è il pianeta guida del tema: casa e forza raccontano la direzione della vita.",
-    "Quasi ogni lettura parte da qui, prima ancora che dal Sole."],
-   "note":"Prima il Lagna, poi il resto."},
-  {"kind":"page","tag":"Astrologia moderna","head":"La maschera e la soglia","paras":[
+    "Quasi ogni lettura parte da qui, prima ancora che dal Sole."
+   ],
+   "note": "Prima il Lagna, poi il resto."
+  },
+  {
+   "kind": "page",
+   "tag": "Astrologia moderna",
+   "head": "La maschera e la soglia",
+   "paras": [
     "È la prima impressione: come entri in una stanza e come gli altri ti leggono.",
     "Non è chi sei del tutto: è la porta, non la casa intera.",
-    "Con Sole e Luna forma il «grande tre» del tema."],
-   "note":"La porta non è la casa."},
-  {"kind":"page","tag":"Il segno guida","head":"Il signore del tema","paras":[
+    "Con Sole e Luna forma il «grande tre» del tema."
+   ],
+   "note": "La porta non è la casa."
+  },
+  {
+   "kind": "page",
+   "tag": "Il segno guida",
+   "head": "Il signore del tema",
+   "paras": [
     "Il pianeta che governa il tuo Ascendente è il signore del tema.",
     "Leone: il Sole. Scorpione: Marte (e Plutone, nella lettura moderna). Cerca il suo segno e la sua casa.",
-    "Un pianeta entro pochi gradi dall'Ascendente pesa di più su tutta la persona."],
-   "note":"Un pianeta alla porta parla per primo."},
-  {"kind":"close","badge":["horizon"],"q":"Che segno hai all'Ascendente?","sub":"Scrivilo nei commenti.","cta":"Calcola il tuo tema natale gratis","link":"astrotraderpro.com · link in bio"}
- ]}
+    "Un pianeta entro pochi gradi dall'Ascendente pesa di più su tutta la persona."
+   ],
+   "note": "Un pianeta alla porta parla per primo."
+  },
+  {
+   "kind": "close",
+   "badge": [
+    "horizon"
+   ],
+   "q": "Che segno hai all'Ascendente?",
+   "sub": "Scrivilo nei commenti.",
+   "cta": "Calcola il tuo tema natale gratis",
+   "link": "astrotraderpro.com · link in bio"
+  }
+ ]
+}

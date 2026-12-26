@@ -1,39 +1,126 @@
 {
- "badge_small": ["saturno"],
+ "badge_small": [
+  "saturno"
+ ],
  "slides": [
-  {"kind":"cover","badge":["saturno"],"kicker":"Approfondimento · il pianeta","title":"Saturno","sub":"il tempo, letto da cinque tradizioni"},
-  {"kind":"page","tag":"Nel cielo","head":"Il guardiano della soglia","paras":[
+  {
+   "kind": "cover",
+   "badge": [
+    "saturno"
+   ],
+   "kicker": "Approfondimento · il pianeta",
+   "title": "Saturno",
+   "sub": "babilonese · ellenistica · indiana · cinese · moderna"
+  },
+  {
+   "kind": "page",
+   "tag": "Nel cielo",
+   "head": "Il guardiano della soglia",
+   "paras": [
     "L'ultimo pianeta visibile a occhio nudo e il più lento dei sette classici.",
     "Gira lo zodiaco in circa 29 anni e mezzo: due anni e mezzo per segno.",
-    "Il suo ritorno, verso i 29 anni, è la prima grande soglia."],
-   "note":"Lento, quindi inevitabile."},
-  {"kind":"page","tag":"Mesopotamia","head":"Kayamanu, il costante","paras":[
+    "Il suo ritorno, verso i 29 anni, è la prima grande soglia."
+   ],
+   "note": "Lento, quindi inevitabile."
+  },
+  {
+   "kind": "page",
+   "tag": "Mesopotamia",
+   "head": "Kayamanu, il costante",
+   "paras": [
     "Per i babilonesi era Kayamanu, «il costante»: l'astro che si muove piano e non devia.",
     "Lo legavano a Ninurta, dio agricolo e guerriero.",
-    "Ne annotavano posizioni e stazioni, anno dopo anno."],
-   "note":"Il tempo, prima, si osserva."},
-  {"kind":"page","tag":"Grecia ellenistica","head":"Phainon e Kronos","paras":[
+    "Ne annotavano posizioni e stazioni, anno dopo anno."
+   ],
+   "note": "Il tempo, prima, si osserva."
+  },
+  {
+   "kind": "page",
+   "tag": "Grecia ellenistica",
+   "head": "Phainon e Kronos",
+   "paras": [
     "Phainon, «il luminoso», legato al titano Kronos: il Saturno dei romani.",
     "Uno dei due malefici: freddo, secco, lento.",
-    ["Dignità:","domicilio in Capricorno e Acquario, esaltazione in Bilancia, caduta in Ariete."]],
-   "note":"Il freddo che conserva."},
-  {"kind":"page","tag":"India · Jyotish","head":"Shani, il lento","paras":[
+    [
+     "Dignità:",
+     "domicilio in Capricorno e Acquario, esaltazione in Bilancia, caduta in Ariete."
+    ]
+   ],
+   "note": "Il freddo che conserva."
+  },
+  {
+   "kind": "page",
+   "tag": "India · Jyotish",
+   "head": "Shani, il lento",
+   "paras": [
     "Da Shanaishchara, «colui che cammina lentamente»: governa il sabato.",
-    ["Sade Sati:","sette anni e mezzo di transito attorno alla Luna natale."],
-    "La sua dasha dura 19 anni, la seconda più lunga."],
-   "note":"Un maestro che si fa attendere."},
-  {"kind":"page","tag":"Cina","head":"La stella della Terra","paras":[
+    [
+     "Sade Sati:",
+     "sette anni e mezzo di transito attorno alla Luna natale."
+    ],
+    "La sua dasha dura 19 anni, la seconda più lunga."
+   ],
+   "note": "Un maestro che si fa attendere."
+  },
+  {
+   "kind": "page",
+   "tag": "Cina",
+   "head": "La stella della Terra",
+   "paras": [
     "Tu Xing, «stella della Terra»: uno dei cinque pianeti legati ai cinque elementi.",
     "L'antico nome Zhen Xing significa «la stella che stabilizza».",
-    "La Terra sta al centro e sorregge gli altri elementi."],
-   "note":"Ciò che sta al centro regge."},
-  {"kind":"page","tag":"Astrologia moderna","head":"Struttura, limite, maturità","paras":[
+    "La Terra sta al centro e sorregge gli altri elementi."
+   ],
+   "note": "Ciò che sta al centro regge."
+  },
+  {
+   "kind": "page",
+   "tag": "Astrologia moderna",
+   "head": "Struttura, limite, maturità",
+   "paras": [
     "Il maestro severo: un limite, una responsabilità, una paura che chiede coraggio.",
     "Segno e casa mostrano dove il lavoro costa e dove, col tempo, nasce competenza.",
-    "Non è punizione: è il prezzo della solidità."],
-   "note":"Ciò che dura si costruisce piano."},
-  {"kind":"table","tag":"A confronto","head":"Cinque nomi, una sola idea","rows":[
-    ["Babilonia","Kayamanu, il costante"],["Grecia","Phainon, legato a Kronos"],["India","Shani, il lento"],["Cina","Tu Xing, stella della Terra"],["Oggi","Struttura e limite"]],
-   "note":"La lentezza è il suo carattere."},
-  {"kind":"close","badge":["saturno"],"q":"Dov'è Saturno nel tuo tema?","sub":"Scrivi nei commenti segno e casa di Saturno.","cta":"Calcola il tuo tema natale gratis","link":"astrotraderpro.com · link in bio"}
- ]}
+    "Non è punizione: è il prezzo della solidità."
+   ],
+   "note": "Ciò che dura si costruisce piano."
+  },
+  {
+   "kind": "table",
+   "tag": "A confronto",
+   "head": "Cinque nomi, una sola idea",
+   "rows": [
+    [
+     "Babilonia",
+     "Kayamanu, il costante"
+    ],
+    [
+     "Grecia",
+     "Phainon, legato a Kronos"
+    ],
+    [
+     "India",
+     "Shani, il lento"
+    ],
+    [
+     "Cina",
+     "Tu Xing, stella della Terra"
+    ],
+    [
+     "Oggi",
+     "Struttura e limite"
+    ]
+   ],
+   "note": "La lentezza è il suo carattere."
+  },
+  {
+   "kind": "close",
+   "badge": [
+    "saturno"
+   ],
+   "q": "Dov'è Saturno nel tuo tema?",
+   "sub": "Scrivi nei commenti segno e casa di Saturno.",
+   "cta": "Calcola il tuo tema natale gratis",
+   "link": "astrotraderpro.com · link in bio"
+  }
+ ]
+}

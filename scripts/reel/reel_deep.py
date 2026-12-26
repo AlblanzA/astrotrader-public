@@ -13,7 +13,8 @@ CX0, CY0 = (W - CW) // 2, 215
 M = 58; TW = CW - 2 * M
 GOLD = (176, 128, 36); GOLD_L = (214, 176, 80); INK = (46, 36, 24); INK2 = (96, 80, 58)
 
-def F(name, sz): return ImageFont.truetype(os.path.join(FONTS, name), sz)
+BOLD = '/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/CrimsonText-Bold.ttf'
+def F(name, sz): return ImageFont.truetype(name if name.startswith('/') else os.path.join(FONTS, name), sz)
 FT, FB, FI = 'Gloock-Regular.ttf', 'CrimsonPro-Regular.ttf', 'CrimsonPro-Italic.ttf'
 
 # ---------- glifi disegnati (cairo, mai Unicode) ----------
@@ -144,13 +145,15 @@ def build_slide(sl, idx, n):
         badge = ring_badge(sl['badge'], 190, True); bx = (CW - badge.shape[1]) // 2
         groups.append([(badge, bx, 250)])
         y = 250 + badge.shape[0] + 60
-        k = text_layer([sl['kicker'].upper()], F(FB, 30), GOLD, CW, 40, 'center'); groups.append([(k, 0, 150)])
+        k = text_layer([sl['kicker'].upper()], F(BOLD, 34), GOLD, CW, 40, 'center'); groups.append([(k, 0, 150)])
         ft = F(FT, 104); tl = wrap(_dm, sl['title'], ft, TW)
         t = text_layer(tl, ft, INK, CW, 120, 'center'); groups.append([(t, 0, y)]); y += 120 * len(tl) + 24
-        fs = F(FI, 46); sl_ = wrap(_dm, sl['sub'], fs, TW - 40)
-        sb = text_layer(sl_, fs, GOLD, CW, 58, 'center'); groups.append([(sb, 0, y)]); y += 58 * len(sl_) + 70
+        fs = F(BOLD, 48); sl_ = wrap(_dm, 'Una lettura secondo le diverse tradizioni astrologiche', fs, TW - 20)
+        sb = text_layer(sl_, fs, GOLD, CW, 60, 'center'); groups.append([(sb, 0, y)]); y += 60 * len(sl_) + 22
+        f2 = F(FB, 40); l2 = wrap(_dm, sl['sub'], f2, TW - 20)
+        groups.append([(text_layer(l2, f2, INK2, CW, 50, 'center'), 0, y)]); y += 50 * len(l2) + 40
         hint = text_layer([sl.get('hint', 'leggi fino in fondo')], F(FB, 32), INK2, CW, 40, 'center'); groups.append([(hint, 0, CH - 230)])
-        return dict(groups=groups, dur=5.0, words=[1, 1, 1, 1, 1][:len(groups)])
+        return dict(groups=groups, dur=5.0, words=[1] * len(groups))
     if kind == 'close':
         badge = ring_badge(sl['badge'], 120, True); groups.append([(badge, (CW - badge.shape[1]) // 2, 190)])
         y = 190 + badge.shape[0] + 40
@@ -169,9 +172,9 @@ def build_slide(sl, idx, n):
         groups.append([(np.array(im), 0, y)])
         return dict(groups=groups, dur=7.0, words=[1, 1, 1, 1][:len(groups)])
     # page / table
-    tag = text_layer([sl['tag'].upper()], F(FB, 32), GOLD, CW, 40, 'left', M); groups.append([(tag, 0, 100)])
+    tag = text_layer([sl['tag'].upper()], F(BOLD, 36), GOLD, CW, 44, 'left', M); groups.append([(tag, 0, 100)])
     ft = F(FT, 74); hl = wrap(_dm, sl['head'], ft, TW)
-    head = text_layer(hl, ft, INK, CW, 86, 'left', M); y = 150; groups.append([(head, 0, y)]); y += 86 * len(hl) + 14
+    head = text_layer(hl, ft, INK, CW, 86, 'left', M); y = 162; groups.append([(head, 0, y)]); y += 86 * len(hl) + 14
     rule = np.zeros((6, CW, 4), np.uint8); rule[2:4, M:M + 170, :] = list(GOLD) + [255]; groups[-1].append((rule, 0, y)); y += 50
     wl = [wcount(sl['tag'], sl['head'])]
     AV = CH - 380 - y          # altezza disponibile per il corpo
