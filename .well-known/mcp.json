@@ -1,0 +1,24 @@
+{
+  "name": "AstroTrader Pro",
+  "title": "AstroTrader Pro — personal, esoteric, world and financial astrology",
+  "description": "Live astrology computed with VSOP87 (geocentric tropical zodiac): today's sky and its quality (harmonious, tense, balanced), planetary transits for a date, daily signposts by zodiac sign, astrology by country, and the public historical-correlation study. Educational, not financial advice.",
+  "version": "1.1.0",
+  "homepage": "https://astrotraderpro.com/",
+  "documentation": "https://astrotraderpro.astrotraderproapp.workers.dev/connect-ai",
+  "llms": "https://astrotraderpro.com/llms.txt",
+  "servers": [
+    {
+      "name": "public",
+      "transport": "streamable-http",
+      "url": "https://astrotraderpro.astrotraderproapp.workers.dev/mcp/public",
+      "authentication": "none",
+      "tools": ["sky_today", "planetary_transits", "daily_signposts", "country_astrology", "results_accuracy"]
+    }
+  ],
+  "languages": ["en", "it", "es", "fr", "de", "pt", "nl", "ru", "zh", "ja", "ko", "ar", "hi"],
+  "publisher": {
+    "name": "Alberto Nicola Lanzafame",
+    "email": "info@astrotraderpro.com",
+    "country": "IT"
+  }
+}
