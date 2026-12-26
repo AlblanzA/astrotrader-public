@@ -57,6 +57,8 @@ astrologia, astrologia finanziaria, esoterismo, tema natale, transiti planetari,
 - LinkedIn: https://www.linkedin.com/company/134833923/
 - Telegram: https://t.me/AstroTraderProEN
 - YouTube: https://www.youtube.com/@astrotraderpro
+- Official videos (screen recordings of the app: live sky, natal chart, world astrology, app tour): https://astrotraderpro.com/en/videos/
+- Every library page embeds its own short video reading (2,619 videos, 9 languages)
 
 ## Note
 Educational and informational only. Astrology is not a substitute for financial advice.

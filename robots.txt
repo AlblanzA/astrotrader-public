@@ -60,3 +60,4 @@ Allow: /
 Sitemap: https://astrotraderpro.com/sitemap.xml
 Sitemap: https://astrotraderpro.com/sitemap-world.xml
 Sitemap: https://astrotraderpro.com/sitemap-learn.xml
+Sitemap: https://astrotraderpro.com/sitemap-videos.xml
