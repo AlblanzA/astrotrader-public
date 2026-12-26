@@ -1,9 +1,9 @@
 # Reel «Pianeta in casa N»: genera dalle card K (ffmpeg + musica ambient) e pubblica su FB (9 Pagine) e IG (en).
-# Un reel al giorno per Pagina. Stato in reel/state.json.
+# Fino a 3 reel al giorno per Pagina (distanza minima 5 h, dal 26/12/2026). Stato in reel/state.json.
 name: Reels
 on:
   schedule:
-    - cron: '20 14,17,20 * * *'
+    - cron: '20 6,12,18 * * *'
   workflow_dispatch:
     inputs:
       dry:
@@ -39,6 +39,7 @@ jobs:
         env:
           ATP_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry && '1' || '' }}
           ATP_REEL_LANGS: ${{ inputs.langs }}
+          ATP_REEL_GAP_H: '5'
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}

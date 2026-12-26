@@ -1,6 +1,6 @@
 /* publish-reels.mjs — reel «Pianeta in casa N» generati dalle card della serie K e pubblicati
  * su Facebook (ogni Pagina nella sua lingua) e, per la lingua en, anche su Instagram.
- * Un reel al giorno per Pagina (finestra ATP_REEL_GAP_H, default 20 h), nell'ordine di scaletta:
+ * Fino a 3 reel al giorno per Pagina (finestra ATP_REEL_GAP_H: 5 h nel workflow, default 20 h), nell'ordine di scaletta:
  * Giove (casa 1→12), poi gli altri pianeti nell'ordine della serie K.
  * Stato: reel/state.json. Prova senza pubblicare: ATP_DRY_RUN=1 node scripts/publish-reels.mjs
  * Secret: FB_PAGE_ID, FB_PAGE_TOKEN (pagine), IG_USER_ID, IG_ACCESS_TOKEN (solo en).
