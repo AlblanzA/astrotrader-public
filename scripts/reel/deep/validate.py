@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Controlla i master: python3 validate.py deep/*.json  (array di 9, chiavi tag, lunghezze, durata stimata)"""
-import sys, json, os
+import sys, json, os, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); UI = json.load(open(os.path.join(HERE, 'ui.json')))
 LG = UI['langs']; bad = 0
 def arrs(o, path, errs, out):
@@ -10,7 +10,8 @@ def arrs(o, path, errs, out):
         elif any(not x.strip() for x in o): errs.append(f'{path}: stringa vuota')
         else: out.append((path, o))
     elif isinstance(o, list): [arrs(v, f'{path}[{i}]', errs, out) for i, v in enumerate(o)]
-for f in sys.argv[1:]:
+files = [x for a in sys.argv[1:] for x in (glob.glob(a) or [a])]
+for f in files:
     if os.path.basename(f) in ('ui.json',): continue
     m = json.load(open(f)); errs = []; out = []; arrs(m, os.path.basename(f), errs, out)
     sl = m['slides']
