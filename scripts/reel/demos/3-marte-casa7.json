@@ -11,7 +11,13 @@
    ],
    "kicker": "Approfondimento · pianeta nella casa",
    "title": "Marte in casa 7",
-   "sub": "ellenistica · indiana · moderna"
+   "sub": "ellenistica · indiana · moderna",
+   "category": "Pianeta nella casa",
+   "accent": [
+    128,
+    40,
+    50
+   ]
   },
   {
    "kind": "page",

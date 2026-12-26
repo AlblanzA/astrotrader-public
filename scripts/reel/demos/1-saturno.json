@@ -10,7 +10,13 @@
    ],
    "kicker": "Approfondimento · il pianeta",
    "title": "Saturno",
-   "sub": "babilonese · ellenistica · indiana · cinese · moderna"
+   "sub": "babilonese · ellenistica · indiana · cinese · moderna",
+   "category": "Il pianeta",
+   "accent": [
+    62,
+    52,
+    120
+   ]
   },
   {
    "kind": "page",

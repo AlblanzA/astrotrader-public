@@ -10,7 +10,13 @@
    ],
    "kicker": "Approfondimento · gli angoli",
    "title": "Ascendente",
-   "sub": "ellenistica · indiana · moderna"
+   "sub": "ellenistica · indiana · moderna",
+   "category": "Gli angoli del tema",
+   "accent": [
+    170,
+    92,
+    30
+   ]
   },
   {
    "kind": "page",

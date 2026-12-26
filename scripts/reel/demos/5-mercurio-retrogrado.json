@@ -11,7 +11,13 @@
    ],
    "kicker": "Approfondimento · pianeti retrogradi",
    "title": "Mercurio retrogrado",
-   "sub": "babilonese · ellenistica · indiana · moderna"
+   "sub": "babilonese · ellenistica · indiana · moderna",
+   "category": "Pianeta retrogrado",
+   "accent": [
+    112,
+    38,
+    96
+   ]
   },
   {
    "kind": "page",

@@ -142,18 +142,27 @@ def build_slide(sl, idx, n):
     """-> dict(groups=[(rgba, x, y)], dur, words) ; coordinate relative alla pagina"""
     kind = sl['kind']; groups = []; y = 0
     if kind == 'cover':
-        badge = ring_badge(sl['badge'], 190, True); bx = (CW - badge.shape[1]) // 2
-        groups.append([(badge, bx, 250)])
-        y = 250 + badge.shape[0] + 60
-        k = text_layer([sl['kicker'].upper()], F(BOLD, 34), GOLD, CW, 40, 'center'); groups.append([(k, 0, 150)])
-        ft = F(FT, 104); tl = wrap(_dm, sl['title'], ft, TW)
-        t = text_layer(tl, ft, INK, CW, 120, 'center'); groups.append([(t, 0, y)]); y += 120 * len(tl) + 24
-        fs = F(BOLD, 48); sl_ = wrap(_dm, 'Una lettura secondo le diverse tradizioni astrologiche', fs, TW - 20)
-        sb = text_layer(sl_, fs, GOLD, CW, 60, 'center'); groups.append([(sb, 0, y)]); y += 60 * len(sl_) + 22
+        acc = tuple(sl.get('accent', [62, 52, 120]))
+        # fascia di categoria a colore pieno (leggibile in miniatura)
+        s_, c = surface(CW, 330); rad = 34
+        c.new_sub_path(); c.arc(CW - rad, rad, rad, -math.pi / 2, 0); c.line_to(CW, 330); c.line_to(0, 330); c.arc(rad, rad, rad, math.pi, 1.5 * math.pi); c.close_path()
+        c.set_source_rgb(*[v / 255 for v in acc]); c.fill()
+        band = unpremul(to_np(s_)); cat = sl['category'].upper()
+        fc = F(BOLD, 78); cl = wrap(_dm, cat, fc, TW - 10)
+        ct = text_layer(cl, fc, (252, 246, 228), CW, 90, 'center')
+        cy = 100 + (330 - 100 - 90 * len(cl)) // 2
+        groups.append([(band, 0, 0), (ct, 0, cy)])
+        badge = ring_badge(sl['badge'], 170, True); bx = (CW - badge.shape[1]) // 2
+        groups.append([(badge, bx, 390)])
+        y = 390 + badge.shape[0] + 40
+        ft = F(FT, 112); _w = sl['title'].split(); _tt = ' '.join(_w[:-2] + ['~'.join(_w[-2:])]) if len(_w) > 2 and len(_w[-1]) <= 2 else sl['title']; tl = [l.replace('~', ' ') for l in wrap(_dm, _tt, ft, TW)]
+        t = text_layer(tl, ft, INK, CW, 124, 'center'); groups.append([(t, 0, y)]); y += 124 * len(tl) + 20
+        fs = F(BOLD, 46); sl_ = wrap(_dm, 'Una lettura secondo le diverse tradizioni astrologiche', fs, TW - 20)
+        groups.append([(text_layer(sl_, fs, GOLD, CW, 58, 'center'), 0, y)]); y += 58 * len(sl_) + 18
         f2 = F(FB, 40); l2 = wrap(_dm, sl['sub'], f2, TW - 20)
-        groups.append([(text_layer(l2, f2, INK2, CW, 50, 'center'), 0, y)]); y += 50 * len(l2) + 40
-        hint = text_layer([sl.get('hint', 'leggi fino in fondo')], F(FB, 32), INK2, CW, 40, 'center'); groups.append([(hint, 0, CH - 230)])
-        return dict(groups=groups, dur=5.0, words=[1] * len(groups))
+        groups.append([(text_layer(l2, f2, INK2, CW, 50, 'center'), 0, y)])
+        hint = text_layer([sl.get('hint', 'leggi fino in fondo')], F(FB, 32), INK2, CW, 40, 'center'); groups.append([(hint, 0, CH - 150)])
+        return dict(groups=groups, dur=5.0, words=[1] * len(groups), cover=True)
     if kind == 'close':
         badge = ring_badge(sl['badge'], 120, True); groups.append([(badge, (CW - badge.shape[1]) // 2, 190)])
         y = 190 + badge.shape[0] + 40
@@ -259,7 +268,7 @@ def frame(t):
         last = gi == len(s_['groups']) - 1 and s_['groups'][gi][0][1] == 0 and s_['groups'][gi][0][2] == CH - 345
         if last: t0 = 0.2
         else: t0 = 0.15 + (cum[gi] / tot_w) * dur * 0.55
-        e = ease((lt - t0) / 0.5)
+        e = 1.0 if s_.get('cover') and i == 0 else ease((lt - t0) / 0.5)
         for (lay, x, y) in g:
             blend(f, lay, x, y + int(18 * (1 - e)), e * fade_out)
     return f
