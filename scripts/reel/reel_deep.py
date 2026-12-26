@@ -76,6 +76,31 @@ def glyph(ctx, name, cx, cy, size, rgb, lw=7):
     elif name == 'saturno':
         line(34, 8, 34, 60); line(22, 22, 46, 22)
         ctx.move_to(34, 46); ctx.curve_to(52, 34, 74, 42, 70, 62); ctx.curve_to(68, 74, 58, 82, 50, 92); ctx.stroke()
+    elif name == 'sole':
+        ctx.arc(50, 50, 34, 0, 2 * math.pi); ctx.stroke(); ctx.arc(50, 50, 4.5, 0, 2 * math.pi); ctx.fill()
+    elif name == 'luna':
+        ctx.arc(46, 50, 36, -math.pi / 2, math.pi / 2); ctx.curve_to(72, 78, 72, 22, 46, 14); ctx.stroke()
+    elif name == 'giove':
+        ctx.move_to(20, 30); ctx.curve_to(26, 6, 60, 10, 55, 36); ctx.curve_to(52, 50, 36, 58, 18, 62); ctx.stroke()
+        line(18, 62, 84, 62); line(64, 30, 64, 94)
+    elif name == 'urano':
+        line(28, 14, 28, 60); line(72, 14, 72, 60); line(28, 38, 72, 38); line(50, 38, 50, 68)
+        ctx.arc(50, 80, 11, 0, 2 * math.pi); ctx.stroke()
+    elif name == 'nettuno':
+        ctx.arc(50, 36, 28, 0, math.pi); ctx.stroke(); line(22, 8, 22, 36); line(78, 8, 78, 36); line(50, 10, 50, 94); line(34, 76, 66, 76)
+        line(12, 18, 22, 8, 32, 18); line(68, 18, 78, 8, 88, 18); line(40, 20, 50, 10, 60, 20)
+    elif name == 'plutone':
+        ctx.arc(50, 34, 28, 0, math.pi); ctx.stroke(); ctx.arc(50, 30, 9, 0, 2 * math.pi); ctx.stroke(); line(50, 62, 50, 94); line(34, 80, 66, 80)
+    elif name == 'chirone':
+        line(42, 8, 42, 66); line(42, 40, 76, 10); line(42, 40, 76, 68); ctx.arc(42, 80, 14, 0, 2 * math.pi); ctx.stroke()
+    elif name == 'nodo-nord':
+        ctx.arc(50, 56, 28, math.pi, 2 * math.pi); ctx.stroke(); line(22, 56, 22, 74); line(78, 56, 78, 74)
+        ctx.arc(22, 82, 7, 0, 2 * math.pi); ctx.stroke(); ctx.arc(78, 82, 7, 0, 2 * math.pi); ctx.stroke()
+    elif name == 'nodo-sud':
+        ctx.arc(50, 44, 28, 0, math.pi); ctx.stroke(); line(22, 44, 22, 26); line(78, 44, 78, 26)
+        ctx.arc(22, 18, 7, 0, 2 * math.pi); ctx.stroke(); ctx.arc(78, 18, 7, 0, 2 * math.pi); ctx.stroke()
+    elif name == 'fortuna':
+        ctx.arc(50, 50, 36, 0, 2 * math.pi); ctx.stroke(); line(25, 25, 75, 75); line(75, 25, 25, 75)
     elif name == 'retro':       # R con coda barrata
         ctx.select_font_face('serif', cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(78)
         ctx.move_to(22, 70); ctx.show_text('R'); line(58, 66, 82, 94); line(82, 66, 58, 94)
@@ -159,11 +184,15 @@ def make_base():
     return base
 
 # ---------- testo ----------
+NOSTART = set('。、，．,.！？!?：；:;）)」』】〉》”’・ー…')
+NOEND = set('「『（(【〈《“‘')
 def wrap(d, txt, fo, maxw):
     words = list(txt) if CJK else txt.split(); lines = []; cur = ''
     for w_ in words:
         cand = (cur + w_) if CJK else (cur + ' ' + w_).strip()
         if d.textlength(cand, font=fo) <= maxw: cur = cand
+        elif CJK and w_ in NOSTART: cur = cand
+        elif CJK and cur and cur[-1] in NOEND: lines.append(cur[:-1]); cur = cur[-1] + w_
         else: lines.append(cur); cur = w_
     if cur: lines.append(cur)
     return lines
@@ -223,7 +252,7 @@ def build_slide(sl, idx, n):
     # page / table
     tag = text_layer([sl['tag'].upper()], F(BOLD, 36), GOLD, CW, 44, 'left', M); groups.append([(tag, 0, 100)])
     ft = F(FT, 74); hl = wrap(_dm, sl['head'], ft, TW)
-    head = text_layer(hl, ft, INK, CW, 86, 'left', M); y = 162; groups.append([(head, 0, y)]); y += 86 * len(hl) + 14
+    head = text_layer(hl, ft, INK, CW, 86, 'left', M); y = 162 + (10 if LANG == 'hi' else 0); groups.append([(head, 0, y)]); y += 86 * len(hl) + 14
     rule = np.zeros((6, CW, 4), np.uint8); rule[2:4, M:M + 170, :] = list(GOLD) + [255]; groups[-1].append((rule, 0, y)); y += 50
     wl = [wcount(sl['tag'], sl['head'])]
     AV = CH - 380 - y          # altezza disponibile per il corpo
@@ -253,6 +282,8 @@ def build_slide(sl, idx, n):
     for sz in (60, 56, 52, 48, 44, 40):
         out, hh = body_layout(sz)
         if hh <= AV: break
+    if hh > AV: print('WARN overflow', kind, sl['head'][:30], hh, AV)
+    if sz < 46: print('INFO small', sz, kind, sl['head'][:30])
     off = y + max(0, int((AV - hh) * 0.25))
     for grp, w_ in out:
         groups.append([(l, x, yy + off) for (l, x, yy) in grp]); wl.append(w_)
@@ -260,6 +291,7 @@ def build_slide(sl, idx, n):
     sep = np.zeros((6, CW, 4), np.uint8); sep[2:4, M:CW - M, :] = list(GOLD) + [110]; fixed = [(sep, 0, CH - 345)]
     if sl.get('note'):
         fn = F(FI, 44); nl = wrap(_dm, sl['note'], fn, 520)
+        if len(nl) > 3: print('WARN nota lunga', sl['note'][:30])
         nt = text_layer(nl, fn, GOLD, CW, 54, 'left', M); fixed.append((nt, 0, CH - 300 + (2 - min(len(nl), 3)) * 14))
     badge = ring_badge(sl.get('badge_small', spec['badge_small']), 62, True); fixed.append((badge, CW - M - badge.shape[1] + 8, CH - 335))
     groups.append(fixed); wl.append(wcount(sl.get('note', '')))
@@ -272,6 +304,7 @@ starts = []; t_ = 0.0
 for s_ in slides: starts.append(t_); t_ += s_['dur']
 TOT = t_ + 0.8
 print('slide', len(slides), 'durata', round(TOT, 1), 's', [round(s_['dur'], 1) for s_ in slides])
+if os.environ.get('LAYOUT_ONLY'): sys.exit(0)
 
 base = make_base()
 foot = text_layer([U('foot')], F(FB, 28), INK2, CW, 36, 'center')
