@@ -1,0 +1,46 @@
+{
+ "langs": ["en","it","es","pt","fr","ru","zh","ja","hi"],
+ "stmt": ["A reading through the different astrological traditions","Una lettura secondo le diverse tradizioni astrologiche","Una lectura según las distintas tradiciones astrológicas","Uma leitura segundo as diferentes tradições astrológicas","Une lecture selon les différentes traditions astrologiques","Прочтение по разным астрологическим традициям","按不同占星传统来解读","さまざまな占星術の伝統による読み解き","अलग-अलग ज्योतिषीय परंपराओं के अनुसार एक पाठ"],
+ "hint": ["read to the end","leggi fino in fondo","lee hasta el final","leia até o fim","lis jusqu'au bout","читайте до конца","请读到最后","最後まで読んでください","अंत तक पढ़ें"],
+ "foot": ["Free natal chart · astrotraderpro.com","Tema natale gratis · astrotraderpro.com","Carta natal gratis · astrotraderpro.com","Mapa natal grátis · astrotraderpro.com","Thème natal gratuit · astrotraderpro.com","Натальная карта бесплатно · astrotraderpro.com","免费本命盘 · astrotraderpro.com","無料のネイタルチャート · astrotraderpro.com","मुफ़्त जन्म कुंडली · astrotraderpro.com"],
+ "cta": ["Calculate your natal chart for free","Calcola il tuo tema natale gratis","Calcula tu carta natal gratis","Calcule seu mapa natal grátis","Calcule ton thème natal gratuitement","Рассчитайте натальную карту бесплатно","免费计算你的本命盘","無料でネイタルチャートを計算","अपनी जन्म कुंडली मुफ़्त बनाएँ"],
+ "cat": {
+  "planet": ["The planet","Il pianeta","El planeta","O planeta","La planète","Планета","行星","惑星","ग्रह"],
+  "sign": ["Planet in the sign","Pianeta nel segno","Planeta en el signo","Planeta no signo","Planète dans le signe","Планета в знаке","行星落入星座","星座にある惑星","राशि में ग्रह"],
+  "house": ["Planet in the house","Pianeta nella casa","Planeta en la casa","Planeta na casa","Planète dans la maison","Планета в доме","行星落入宫位","ハウスにある惑星","भाव में ग्रह"],
+  "angles": ["The angles of the chart","Gli angoli del tema","Los ángulos de la carta","Os ângulos do mapa","Les angles du thème","Углы карты","星盘的轴点","チャートのアングル","कुंडली के कोण"],
+  "retro": ["Retrograde planet","Pianeta retrogrado","Planeta retrógrado","Planeta retrógrado","Planète rétrograde","Ретроградная планета","逆行的行星","逆行する惑星","वक्री ग्रह"],
+  "node": ["The lunar nodes","I nodi lunari","Los nodos lunares","Os nodos lunares","Les nœuds lunaires","Лунные узлы","月交点","ルナーノード","चंद्र नोड"],
+  "lot": ["The Lot of Fortune","La Parte della Fortuna","La Parte de la Fortuna","A Parte da Fortuna","La Part de Fortune","Часть Фортуны","福点","パート・オブ・フォーチュン","भाग्य बिंदु"]
+ },
+ "accent": {"planet":[62,52,120],"sign":[26,98,88],"house":[128,40,50],"angles":[170,92,30],"retro":[112,38,96],"node":[36,76,120],"lot":[96,104,34]},
+ "trad": {
+  "bab": ["Babylonian","babilonese","babilónica","babilônica","babylonienne","вавилонская","巴比伦","バビロニア","बेबीलोनी"],
+  "hell": ["Hellenistic","ellenistica","helenística","helenística","hellénistique","эллинистическая","希腊化","ヘレニズム","हेलेनिस्टिक"],
+  "ved": ["Vedic","indiana","védica","védica","védique","ведическая","吠陀","ヴェーダ","वैदिक"],
+  "chi": ["Chinese","cinese","china","chinesa","chinoise","китайская","中国","中国","चीनी"],
+  "mod": ["modern","moderna","moderna","moderna","moderne","современная","现代","現代","आधुनिक"]
+ },
+ "tag": {
+  "bab": ["Mesopotamia","Mesopotamia","Mesopotamia","Mesopotâmia","Mésopotamie","Месопотамия","美索不达米亚","メソポタミア","मेसोपोटामिया"],
+  "hell": ["Hellenistic Greece","Grecia ellenistica","Grecia helenística","Grécia helenística","Grèce hellénistique","Эллинистическая Греция","希腊化时期","ヘレニズム期ギリシャ","यूनानी (हेलेनिस्टिक) परंपरा"],
+  "ved": ["India · Jyotish","India · Jyotish","India · Jyotish","Índia · Jyotish","Inde · Jyotish","Индия · Джйотиш","印度 · 吠陀占星","インド・ジョーティシュ","भारत · ज्योतिष"],
+  "chi": ["China","Cina","China","China","Chine","Китай","中国","中国","चीन"],
+  "mod": ["Modern astrology","Astrologia moderna","Astrología moderna","Astrologia moderna","Astrologie moderne","Современная астрология","现代占星","現代占星術","आधुनिक ज्योतिष"],
+  "cmp": ["Side by side","A confronto","Comparación","Em comparação","En comparaison","Сравнение","对照","比較","तुलना"],
+  "sky": ["In the sky","Nel cielo","En el cielo","No céu","Dans le ciel","На небе","在天空中","空では","आकाश में"],
+  "syn": ["In short","In sintesi","En resumen","Em resumo","En bref","Коротко","要点","要点","संक्षेप में"],
+  "myth": ["The myth","Il mito","El mito","O mito","Le mythe","Миф","神话","神話","मिथक"],
+  "house": ["The house","La casa","La casa","A casa","La maison","Дом","宫位","ハウス","भाव"],
+  "signc": ["The sign matters","Il segno conta","El signo importa","O signo conta","Le signe compte","Важен знак","星座也重要","サインも大切","राशि का महत्व"],
+  "chart": ["In your chart","Nel tuo tema","En tu carta","No seu mapa","Dans ton thème","В вашей карте","在你的星盘里","あなたのチャートで","आपकी कुंडली में"],
+  "phen": ["The phenomenon","Il fenomeno","El fenómeno","O fenômeno","Le phénomène","Явление","现象","現象","घटना"],
+  "what": ["What it is","Che cos'è","Qué es","O que é","Qu'est-ce que c'est","Что это","它是什么","それは何か","यह क्या है"],
+  "guide": ["The ruling sign","Il segno guida","El signo guía","O signo guia","Le signe guide","Знак-проводник","主导星座","導きのサイン","मार्गदर्शक राशि"],
+  "r_bab": ["Babylon","Babilonia","Babilonia","Babilônia","Babylone","Вавилон","巴比伦","バビロン","बेबीलोन"],
+  "r_hell": ["Greece","Grecia","Grecia","Grécia","Grèce","Греция","希腊","ギリシャ","यूनान"],
+  "r_ved": ["India","India","India","Índia","Inde","Индия","印度","インド","भारत"],
+  "r_chi": ["China","Cina","China","China","Chine","Китай","中国","中国","चीन"],
+  "r_mod": ["Today","Oggi","Hoy","Hoje","Aujourd'hui","Сегодня","今天","現代","आज"]
+ }
+}

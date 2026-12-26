@@ -6,16 +6,56 @@ from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.join(HERE, '..', '..', 'ig', 'fonts')
-spec = json.load(open(sys.argv[1])); OUT = sys.argv[2]
+OUT = sys.argv[2]
+LANG = sys.argv[3] if len(sys.argv) > 3 else 'it'
+UI = json.load(open(os.path.join(HERE, 'deep', 'ui.json'))); LANGS = UI['langs']; LI = LANGS.index(LANG)
+def U(k, sub=None):
+    o = UI[k] if sub is None else UI[k][sub]; return o[LI]
+def resolve(m):
+    def tx(o):
+        if isinstance(o, str): return o
+        assert isinstance(o, list) and len(o) == 9, ('traduzione incompleta', o)
+        return o[LI]
+    out = []
+    for s_ in m['slides']:
+        k = s_['kind']
+        if k == 'cover':
+            out.append(dict(kind='cover', badge=s_['badge'], category=U('cat', s_['cat']), accent=UI['accent'][s_['cat']], title=tx(s_['title']), sub=' · '.join(U('trad', t) for t in s_['trad'])))
+        elif k == 'close':
+            out.append(dict(kind='close', badge=s_['badge'], q=tx(s_['q']), sub=tx(s_['sub']), cta=U('cta'), link='astrotraderpro.com'))
+        else:
+            d = dict(kind=k, tag=U('tag', s_['tag']) if s_['tag'] in UI['tag'] else tx(s_['tag']))
+            if k == 'table': d['head'] = tx(s_['head']); d['rows'] = [[U('tag', r[0]), tx(r[1])] for r in s_['rows']]
+            else:
+                d['head'] = tx(s_['head']); d['paras'] = [[tx(p['lead']), tx(p['text'])] if isinstance(p, dict) else tx(p) for p in s_['paras']]
+            d['note'] = tx(s_['note']); out.append(d)
+    return dict(badge_small=m['badge_small'], slides=out)
+spec = resolve(json.load(open(sys.argv[1])))
 W, H, FPS = 1080, 1920, 30
 CW, CH = 842, 1498                      # pagina nella zona sicura
 CX0, CY0 = (W - CW) // 2, 215
 M = 58; TW = CW - 2 * M
+CJK = LANG in ('ja', 'zh')
 GOLD = (176, 128, 36); GOLD_L = (214, 176, 80); INK = (46, 36, 24); INK2 = (96, 80, 58)
 
-BOLD = '/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/CrimsonText-Bold.ttf'
-def F(name, sz): return ImageFont.truetype(name if name.startswith('/') else os.path.join(FONTS, name), sz)
-FT, FB, FI = 'Gloock-Regular.ttf', 'CrimsonPro-Regular.ttf', 'CrimsonPro-Italic.ttf'
+FT, FB, FI, BOLD = 'T', 'B', 'I', 'BD'
+_NS = '/usr/share/fonts/opentype/noto/NotoSerifCJK-%s.ttc'; _NSa = '/usr/share/fonts/opentype/noto/NotoSansCJK-%s.ttc'
+def _noto(w, idx):
+    p = _NS % w
+    return (p if os.path.exists(p) else _NSa % w, idx)
+_FF = '/usr/share/fonts/truetype/freefont/FreeSerif%s.ttf'
+FONTMAP = {
+  'latin': {'T': (os.path.join(FONTS, 'Gloock-Regular.ttf'), 0), 'B': (os.path.join(FONTS, 'CrimsonPro-Regular.ttf'), 0), 'I': (os.path.join(FONTS, 'CrimsonPro-Italic.ttf'), 0), 'BD': (os.path.join(FONTS, 'CrimsonText-Bold.ttf'), 0)},
+  'ru': {'T': _noto('Bold', 0), 'B': _noto('Regular', 0), 'I': _noto('Regular', 0), 'BD': _noto('Bold', 0)},
+  'ja': {'T': _noto('Bold', 0), 'B': _noto('Regular', 0), 'I': _noto('Regular', 0), 'BD': _noto('Bold', 0)},
+  'zh': {'T': _noto('Bold', 2), 'B': _noto('Regular', 2), 'I': _noto('Regular', 2), 'BD': _noto('Bold', 2)},
+  'hi': {'T': (_FF % 'Bold', 0), 'B': (_FF % '', 0), 'I': (_FF % '', 0), 'BD': (_FF % 'Bold', 0)},
+}
+FKEY = LANG if LANG in FONTMAP else 'latin'
+FSC = {'ru': 0.9, 'ja': 0.95, 'zh': 0.95, 'hi': 0.97}.get(LANG, 1.0)
+RATE = {'hi': 4.8, 'ru': 3.9, 'zh': 5.4, 'ja': 6.3}.get(LANG, 3.8)
+def F(role, sz):
+    p, i = FONTMAP[FKEY][role]; return ImageFont.truetype(p, max(10, int(sz * FSC)), index=i)
 
 # ---------- glifi disegnati (cairo, mai Unicode) ----------
 def glyph(ctx, name, cx, cy, size, rgb, lw=7):
@@ -120,9 +160,9 @@ def make_base():
 
 # ---------- testo ----------
 def wrap(d, txt, fo, maxw):
-    words = txt.split(); lines = []; cur = ''
+    words = list(txt) if CJK else txt.split(); lines = []; cur = ''
     for w_ in words:
-        cand = (cur + ' ' + w_).strip()
+        cand = (cur + w_) if CJK else (cur + ' ' + w_).strip()
         if d.textlength(cand, font=fo) <= maxw: cur = cand
         else: lines.append(cur); cur = w_
     if cur: lines.append(cur)
@@ -136,7 +176,7 @@ def text_layer(lines, fo, col, w, lh, align='left', x0=0, bullet=False):
         d.text((x, i * lh), ln, font=fo, fill=col + (255,))
     return np.array(im)
 
-def wcount(*xs): return sum(len(str(x).split()) for x in xs)
+def wcount(*xs): return sum((len(str(x)) / 1.55 if CJK else len(str(x).split())) for x in xs)
 
 def build_slide(sl, idx, n):
     """-> dict(groups=[(rgba, x, y)], dur, words) ; coordinate relative alla pagina"""
@@ -157,11 +197,11 @@ def build_slide(sl, idx, n):
         y = 390 + badge.shape[0] + 40
         ft = F(FT, 112); _w = sl['title'].split(); _tt = ' '.join(_w[:-2] + ['~'.join(_w[-2:])]) if len(_w) > 2 and len(_w[-1]) <= 2 else sl['title']; tl = [l.replace('~', ' ') for l in wrap(_dm, _tt, ft, TW)]
         t = text_layer(tl, ft, INK, CW, 124, 'center'); groups.append([(t, 0, y)]); y += 124 * len(tl) + 20
-        fs = F(BOLD, 46); sl_ = wrap(_dm, 'Una lettura secondo le diverse tradizioni astrologiche', fs, TW - 20)
+        fs = F(BOLD, 46); sl_ = wrap(_dm, U('stmt'), fs, TW - 20)
         groups.append([(text_layer(sl_, fs, GOLD, CW, 58, 'center'), 0, y)]); y += 58 * len(sl_) + 18
         f2 = F(FB, 40); l2 = wrap(_dm, sl['sub'], f2, TW - 20)
         groups.append([(text_layer(l2, f2, INK2, CW, 50, 'center'), 0, y)])
-        hint = text_layer([sl.get('hint', 'leggi fino in fondo')], F(FB, 32), INK2, CW, 40, 'center'); groups.append([(hint, 0, CH - 150)])
+        hint = text_layer([U('hint')], F(FB, 32), INK2, CW, 40, 'center'); groups.append([(hint, 0, CH - 150)])
         return dict(groups=groups, dur=5.0, words=[1] * len(groups), cover=True)
     if kind == 'close':
         badge = ring_badge(sl['badge'], 120, True); groups.append([(badge, (CW - badge.shape[1]) // 2, 190)])
@@ -224,7 +264,7 @@ def build_slide(sl, idx, n):
     badge = ring_badge(sl.get('badge_small', spec['badge_small']), 62, True); fixed.append((badge, CW - M - badge.shape[1] + 8, CH - 335))
     groups.append(fixed); wl.append(wcount(sl.get('note', '')))
     total = sum(wl)
-    return dict(groups=groups, dur=max(4.2, 1.8 + total / 3.8), words=wl, y_end=y)
+    return dict(groups=groups, dur=max(4.2, 1.8 + total / RATE), words=wl, y_end=y)
 
 # ---------- tempi ----------
 slides = [build_slide(sl, i, len(spec['slides'])) for i, sl in enumerate(spec['slides'])]
@@ -234,7 +274,7 @@ TOT = t_ + 0.8
 print('slide', len(slides), 'durata', round(TOT, 1), 's', [round(s_['dur'], 1) for s_ in slides])
 
 base = make_base()
-foot = text_layer(['Tema natale gratis · astrotraderpro.com'], F(FB, 28), INK2, CW, 36, 'center')
+foot = text_layer([U('foot')], F(FB, 28), INK2, CW, 36, 'center')
 def ease(x): x = min(max(x, 0.0), 1.0); return 1 - (1 - x) ** 3
 
 def blend(f, layer, x, y, alpha):
@@ -290,8 +330,8 @@ def make_audio(path):
     w = wave.open(path, 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((a * 32767).astype('<i2').tobytes()); w.close()
     os.remove(path + '.amb.wav')
 
-if len(sys.argv) > 3:      # solo fotogrammi di prova: reel_deep.py spec out_prefix t1,t2,...
-    for tt_ in sys.argv[3].split(','):
+if os.environ.get('STILLS'):      # solo fotogrammi di prova
+    for tt_ in os.environ['STILLS'].split(','):
         Image.fromarray(frame(float(tt_))).save(f'{OUT}-{tt_}.png')
     sys.exit(0)
 wav = OUT + '.wav'; make_audio(wav)
