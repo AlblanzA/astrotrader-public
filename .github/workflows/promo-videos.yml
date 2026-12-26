@@ -46,7 +46,7 @@ jobs:
         if: always()
         run: |
           git config user.name 'atp-bot'; git config user.email 'atp-bot@users.noreply.github.com'
-          git add promo/state.json 2>/dev/null || exit 0
+          git add promo/state.json promo/delete.json 2>/dev/null || exit 0
           git diff --cached --quiet && exit 0
           git commit -m 'promo: stato' -q
           for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done

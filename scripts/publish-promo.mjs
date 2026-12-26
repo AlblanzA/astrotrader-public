@@ -86,6 +86,24 @@ async function postThreads(url, text) {
 
 const state = existsSync(STATE) ? JSON.parse(readFileSync(STATE, 'utf8')) : { posted: {} };
 const save = () => { mkdirSync(join(REPO_DIR, 'promo'), { recursive: true }); writeFileSync(STATE, JSON.stringify(state, null, 2) + '\n'); };
+// Sostituzione: promo/delete.json {"ids": ["teaser"], "done": false} cancella i post di quei video e li ripubblica.
+const DEL = join(REPO_DIR, 'promo', 'delete.json');
+if (!DRY && existsSync(DEL)) {
+  const dl = JSON.parse(readFileSync(DEL, 'utf8'));
+  if (!dl.done) {
+    for (const id of dl.ids || []) {
+      const st0 = state.posted[id] || {};
+      const res = {};
+      if (st0.fb) { try { const tok = await tokenDiPagina(FB, process.env.FB_PAGE_ID, process.env.FB_PAGE_TOKEN); await j(`${FB}/${st0.fb.id}?access_token=${encodeURIComponent(tok)}`, { method: 'DELETE' }); res.fb = 'deleted'; } catch (e) { res.fb = 'ERR ' + e.message; } }
+      if (st0.threads) { try { await j(`${THG}/${st0.threads.id}?access_token=${encodeURIComponent(process.env.THREADS_ACCESS_TOKEN)}`, { method: 'DELETE' }); res.threads = 'deleted'; } catch (e) { res.threads = 'ERR ' + e.message; } }
+      if (st0.ig) { try { await j(`${IGG}/${st0.ig.id}?access_token=${encodeURIComponent(process.env.IG_ACCESS_TOKEN)}`, { method: 'DELETE' }); res.ig = 'deleted'; } catch (e) { res.ig = 'ERR ' + e.message; } }
+      console.log(`  cancellazione ${id}: ${JSON.stringify(res)}`);
+      (state.replaced = state.replaced || {})[id] = { old: st0, result: res, at: new Date().toISOString() };
+      delete state.posted[id];
+    }
+    dl.done = true; writeFileSync(DEL, JSON.stringify(dl, null, 2) + '\n'); save();
+  }
+}
 const today = new Date().toISOString().slice(0, 10);
 const forced = process.env.ATP_PROMO_ID;
 if (!forced && Object.values(state.posted).some((p) => p.day === today && p.done)) { console.log('Promo: già pubblicato oggi.'); process.exit(0); }
