@@ -14,7 +14,7 @@ VIDEOS = [
     ('natal', 'A free natal chart in seconds, no sign-up', 'Date, time and city: the wheel is drawn with houses, planets, aspects and the transits of the day, followed by the reading (money archetype, elements, Sun, Moon and Ascendant).', 'https://www.youtube.com/shorts/VOrWWz7qF4U', 'PT25S'),
     ('world', 'Astrology for every nation', 'Tap a zodiac sign and its countries light up on the globe; open a country to read its ruling sign, the quality of its sky and the collective themes to watch. Interpretation of collective themes, not financial advice.', 'https://www.youtube.com/shorts/ZNiRZpu9JJk', 'PT20S'),
     ('sky-fast', 'The sky in fast-forward', 'The same live sky at higher speed: the planets and the Moon racing across the wheel.', 'https://www.youtube.com/shorts/FI6e548ub7w', 'PT23S'),
-    ('overview', 'App tour: natal chart, live sky and world astrology', 'A one-minute tour of AstroTrader Pro: natal chart, the wheel drawn live, the interpretation, the sky of the moment and the astrology of 176 nations. Interpretation of collective themes, not financial advice.', 'https://youtu.be/nIqFRe66atM', 'PT53S'),
+    ('overview', 'App tour: natal chart, live sky and world astrology', 'A one-minute tour of AstroTrader Pro: natal chart, the wheel drawn live, the interpretation, the sky of the moment and the astrology of 176 nations. Interpretation of collective themes, not financial advice.', 'https://youtu.be/nIqFRe66atM', 'PT56S'),
 ]
 
 def style():
