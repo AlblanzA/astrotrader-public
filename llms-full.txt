@@ -43,7 +43,6 @@ astrologia, astrologia finanziaria, esoterismo, tema natale, transiti planetari,
 - FAQ (English): https://astrotraderpro.com/faq/
 - FAQ (Italiano): https://astrotraderpro.com/it/faq/
 - Is it financial advice? No — AstroTrader Pro is an educational tool, not financial advice.
-- Creator: Alberto Nicola Lanzafame (Palermo, Italy) — actor, trader and astrologer; IMDb nm8412826, MQL5 alb900, TradingView alblanz.
 - Markets covered: 211 instruments mapped to ruling planets — 39 indices, 80 stocks, 37 ETFs, 23 commodities, 18 forex pairs, 14 cryptocurrencies — plus world analysis by country.
 
 ## Links
