@@ -23,13 +23,13 @@ const TAGS = '#astrology #natalchart #birthchart #zodiac #planets';
 
 // Ordine di uscita: un video per giorno.
 const VIDEOS = [
-  { id: 'teaser', yt: 'https://youtube.com/shorts/00K41WolWh4',
+  { id: 'teaser', yt: 'https://youtube.com/shorts/tacdUZX4AB8',
     text: 'The sky moving live on the wheel, your natal chart in seconds, astrology for 176 nations. Free, no sign-up.' },
   { id: 'sky', yt: 'https://youtube.com/shorts/ELibdcJcE5Y',
     text: 'Press play and watch the planets and the Moon move across the wheel, computed live. The real sky of the moment, at normal speed.' },
-  { id: 'natal', yt: 'https://youtube.com/shorts/VOrWWz7qF4U',
+  { id: 'natal', yt: 'https://youtube.com/shorts/K2mftGqyBfE',
     text: 'Your natal chart, free in seconds. Date, time and city: the wheel is drawn live with houses, planets, aspects and today\'s transits, then the full reading.' },
-  { id: 'world', yt: 'https://youtube.com/shorts/ZNiRZpu9JJk',
+  { id: 'world', yt: 'https://youtube.com/shorts/ckIGVjm93s4',
     text: 'Astrology for every nation. Tap a sign and its countries light up on the globe; open a country and read its ruling sign, the quality of its sky and the collective themes to watch. Interpretation of collective themes, not financial advice.' },
   { id: 'sky-fast', yt: 'https://youtube.com/shorts/FI6e548ub7w',
     text: 'The same live sky in fast-forward: the planets and the Moon racing across the wheel.' },
