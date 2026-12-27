@@ -55,8 +55,8 @@ async function hostRaw(file, key) {
   await sleep(10000);
   return `https://raw.githubusercontent.com/${REPO}/media/${path}`;
 }
-async function postFb(file, text) {
-  const page = process.env.FB_PAGE_ID, tok = await tokenDiPagina(FB, page, process.env.FB_PAGE_TOKEN);
+async function postFb(file, text, pageId) {
+  const page = pageId || process.env.FB_PAGE_ID, tok = await tokenDiPagina(FB, page, process.env.FB_PAGE_TOKEN);
   const s = await j(`${FB}/${page}/video_reels`, { method: 'POST', body: new URLSearchParams({ upload_phase: 'start', access_token: tok }) });
   const buf = readFileSync(file);
   await j(s.upload_url, { method: 'POST', headers: { Authorization: `OAuth ${tok}`, offset: '0', file_size: String(buf.length) }, body: buf });
@@ -106,27 +106,54 @@ if (!DRY && existsSync(DEL)) {
 }
 const today = new Date().toISOString().slice(0, 10);
 const forced = process.env.ATP_PROMO_ID;
-if (!forced && Object.values(state.posted).some((p) => p.day === today && p.done)) { console.log('Promo: già pubblicato oggi.'); process.exit(0); }
-const v = forced ? VIDEOS.find((x) => x.id === forced) : VIDEOS.find((x) => !(state.posted[x.id] || {}).done);
-if (!v) { console.log('Promo: tutti i video pubblicati.'); process.exit(0); }
-
 for (const t of VIDEOS) { esigiLessico(caption(t), 'promo ' + t.id); }
-console.log(`Promo ${v.id}\n${caption(v)}`);
-if (DRY) process.exit(0);
+const CAP = JSON.parse(readFileSync(join(REPO_DIR, 'promo', 'captions.json'), 'utf8'));
+const PAGES = JSON.parse(readFileSync(join(REPO_DIR, 'fb', 'pages.json'), 'utf8'));
+const langText = (lang, id) => `${CAP[lang][id]}\n\n${CAP._try[lang]}: ${SITE}\n\n${CAP._tags[lang]}`;
+for (const lang of Object.keys(PAGES)) for (const t of VIDEOS) esigiLessico(langText(lang, t.id), `promo ${lang} ${t.id}`);
+const errors = [];
 
-const st = (state.posted[v.id] = state.posted[v.id] || {});
-const file = download(v);
-let raw = fileUrl(v); const errors = [];
-for (const [ch, fn] of [
-  ['fb', () => postFb(file, caption(v))],
-  ['ig', async () => postIg(raw || (raw = await hostRaw(file, v.id)), caption(v))],
-  ['threads', async () => postThreads(raw || (raw = await hostRaw(file, v.id)), threadsText(v))],
-]) {
-  if (st[ch]) { console.log(`  ${ch}: già fatto`); continue; }
-  try { const id = await fn(); st[ch] = { id, at: new Date().toISOString() }; console.log(`  ${ch} ok ${id}`); save(); }
-  catch (e) { errors.push(ch); console.log(`  ${ch} ERRORE ${e.message}`); }
+// 1) canali inglesi: Pagina FB EN, Instagram, Threads
+const enToday = Object.values(state.posted).some((p) => p.day === today && p.done);
+const v = forced ? VIDEOS.find((x) => x.id === forced) : VIDEOS.find((x) => !(state.posted[x.id] || {}).done);
+if (!v) console.log('Promo EN: tutti i video pubblicati.');
+else if (enToday && !forced) console.log('Promo EN: già pubblicato oggi.');
+else {
+  console.log(`Promo EN ${v.id}\n${caption(v)}`);
+  if (!DRY) {
+    const st = (state.posted[v.id] = state.posted[v.id] || {});
+    const file = download(v);
+    let raw = fileUrl(v);
+    for (const [ch, fn] of [
+      ['fb', () => postFb(file, caption(v))],
+      ['ig', async () => postIg(raw || (raw = await hostRaw(file, v.id)), caption(v))],
+      ['threads', async () => postThreads(raw || (raw = await hostRaw(file, v.id)), threadsText(v))],
+    ]) {
+      if (st[ch]) { console.log(`  ${ch}: già fatto`); continue; }
+      try { const id = await fn(); st[ch] = { id, at: new Date().toISOString() }; console.log(`  ${ch} ok ${id}`); save(); }
+      catch (e) { errors.push(ch); console.log(`  ${ch} ERRORE ${e.message}`); }
+    }
+    st.day = today; st.done = true; save();
+  }
 }
-st.day = today; st.done = !errors.length || (st.fb && st.ig && st.threads) ? true : false;
-if (errors.length && Object.keys(st).filter((k) => ['fb', 'ig', 'threads'].includes(k)).length) st.done = true; // non ripetere i canali riusciti
+
+// 2) Pagine Facebook per lingua: video con didascalie tradotte (branch promo-media, promo/<lang>/)
+state.lang = state.lang || {};
+for (const lang of Object.keys(PAGES)) {
+  const ls = (state.lang[lang] = state.lang[lang] || {});
+  if (ls.lastDay === today && !forced) { console.log(`Promo ${lang}: già pubblicato oggi.`); continue; }
+  const vv = forced ? VIDEOS.find((x) => x.id === forced) : VIDEOS.find((x) => !ls[x.id]);
+  if (!vv) { console.log(`Promo ${lang}: tutti i video pubblicati.`); continue; }
+  const text = langText(lang, vv.id);
+  console.log(`Promo ${lang} ${vv.id}`);
+  if (DRY) continue;
+  try {
+    const url = `https://raw.githubusercontent.com/${REPO}/promo-media/promo/${lang}/astrotraderpro-${vv.id}.mp4`;
+    const r = await fetch(url); if (!r.ok) throw new Error('video ' + url + ' ' + r.status);
+    const f = `/tmp/promo-${lang}-${vv.id}.mp4`; writeFileSync(f, Buffer.from(await r.arrayBuffer()));
+    const id = await postFb(f, text, PAGES[lang]);
+    ls[vv.id] = { id, at: new Date().toISOString() }; ls.lastDay = today; console.log(`  fb ${lang} ok ${id}`); save();
+  } catch (e) { errors.push('fb_' + lang); console.log(`  fb ${lang} ERRORE ${e.message}`); }
+}
 save();
 if (errors.length) { console.log('::warning::Promo canali non riusciti: ' + errors.join(', ')); }

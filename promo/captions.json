@@ -1,0 +1,65 @@
+{
+  "it": {
+    "teaser": "AstroTrader Pro in 20 secondi: il cielo che si muove dal vivo sulla ruota, il tuo tema natale in pochi secondi, l'astrologia di 176 nazioni. Gratis, senza registrazione.",
+    "sky": "Premi play e guarda pianeti e Luna muoversi sulla ruota, calcolati in tempo reale. Il cielo vero di questo momento, a velocità normale.",
+    "natal": "Il tuo tema natale, gratis e in pochi secondi. Data, ora e città: la ruota si disegna dal vivo con case, pianeti, aspetti e i transiti di oggi, poi la lettura completa.",
+    "world": "Astrologia per ogni nazione: tocca un segno e i suoi paesi si accendono sul globo; apri un paese e leggi il suo segno, la qualità del suo cielo e i temi collettivi da osservare. Interpretazione di temi collettivi, non consulenza finanziaria.",
+    "sky-fast": "Lo stesso cielo dal vivo, accelerato: pianeti e Luna che corrono sulla ruota."
+  },
+  "es": {
+    "teaser": "AstroTrader Pro en 20 segundos: el cielo moviéndose en vivo sobre la rueda, tu carta natal en segundos, la astrología de 176 naciones. Gratis, sin registro.",
+    "sky": "Pulsa play y mira los planetas y la Luna moverse sobre la rueda, calculados en tiempo real. El cielo real de este momento, a velocidad normal.",
+    "natal": "Tu carta natal, gratis y en segundos. Fecha, hora y ciudad: la rueda se dibuja en vivo con casas, planetas, aspectos y los tránsitos de hoy, y luego la lectura completa.",
+    "world": "Astrología para cada nación: toca un signo y sus países se iluminan en el globo; abre un país y lee su signo, la calidad de su cielo y los temas colectivos a observar. Interpretación de temas colectivos, no asesoramiento financiero.",
+    "sky-fast": "El mismo cielo en vivo, acelerado: los planetas y la Luna recorriendo la rueda."
+  },
+  "pt": {
+    "teaser": "AstroTrader Pro em 20 segundos: o céu se movendo ao vivo na roda, seu mapa natal em segundos, a astrologia de 176 nações. Grátis, sem cadastro.",
+    "sky": "Aperte play e veja os planetas e a Lua se moverem na roda, calculados em tempo real. O céu real deste momento, em velocidade normal.",
+    "natal": "Seu mapa natal, grátis e em segundos. Data, hora e cidade: a roda é desenhada ao vivo com casas, planetas, aspectos e os trânsitos de hoje, e depois a leitura completa.",
+    "world": "Astrologia para cada nação: toque um signo e seus países acendem no globo; abra um país e leia seu signo, a qualidade do seu céu e os temas coletivos a observar. Interpretação de temas coletivos, não aconselhamento financeiro.",
+    "sky-fast": "O mesmo céu ao vivo, acelerado: os planetas e a Lua percorrendo a roda."
+  },
+  "fr": {
+    "teaser": "AstroTrader Pro en 20 secondes : le ciel qui bouge en direct sur la roue, votre thème natal en quelques secondes, l’astrologie de 176 nations. Gratuit, sans inscription.",
+    "sky": "Appuyez sur lecture et regardez les planètes et la Lune bouger sur la roue, calculées en temps réel. Le vrai ciel du moment, à vitesse normale.",
+    "natal": "Votre thème natal, gratuit et en quelques secondes. Date, heure et ville : la roue se dessine en direct avec maisons, planètes, aspects et transits du jour, puis la lecture complète.",
+    "world": "L’astrologie de chaque nation : touchez un signe et ses pays s’allument sur le globe ; ouvrez un pays pour lire son signe, la qualité de son ciel et les thèmes collectifs à suivre. Interprétation de thèmes collectifs, pas un conseil financier.",
+    "sky-fast": "Le même ciel en direct, en accéléré : les planètes et la Lune filent sur la roue."
+  },
+  "ru": {
+    "teaser": "AstroTrader Pro за 20 секунд: небо движется вживую на круге, ваша натальная карта за секунды, астрология 176 стран. Бесплатно, без регистрации.",
+    "sky": "Нажмите «пуск» и смотрите, как планеты и Луна движутся по кругу, рассчитанные в реальном времени. Настоящее небо этого момента, с обычной скоростью.",
+    "natal": "Ваша натальная карта бесплатно и за секунды. Дата, время и город: круг строится вживую — дома, планеты, аспекты и сегодняшние транзиты, затем полное толкование.",
+    "world": "Астрология каждой страны: нажмите на знак, и его страны загорятся на глобусе; откройте страну, чтобы прочитать её знак, качество её неба и коллективные темы. Толкование коллективных тем, не финансовый совет.",
+    "sky-fast": "То же живое небо в ускоренном темпе: планеты и Луна бегут по кругу."
+  },
+  "zh": {
+    "teaser": "20秒了解 AstroTrader Pro：星盘上实时运行的天空、几秒生成的本命盘、176个国家的占星。免费，无需注册。",
+    "sky": "点击播放，看行星与月亮在星盘上运行，全部实时计算。此刻真实的天空，以正常速度呈现。",
+    "natal": "你的本命盘，免费且只需几秒。日期、时间和城市：星盘实时绘制，包含宫位、行星、相位与今日行运，随后是完整解读。",
+    "world": "每个国家的占星：点击一个星座，其国家在地球仪上亮起；打开一个国家，阅读它的守护星座、天空的质量与值得关注的集体主题。对集体主题的解读，并非财务建议。",
+    "sky-fast": "同样的实时天空，加速播放：行星与月亮在星盘上飞驰。"
+  },
+  "ja": {
+    "teaser": "20秒でわかる AstroTrader Pro：ホイール上でライブに動く空、数秒で出せる出生図、176か国の占星術。無料・登録不要。",
+    "sky": "再生を押すと、惑星と月がホイール上を動きます。すべてリアルタイム計算。今この瞬間の本物の空を、通常の速さで。",
+    "natal": "あなたの出生図を無料で数秒。日付・時刻・都市だけで、ハウス、惑星、アスペクト、今日のトランジットを含むホイールがライブで描かれ、続いて総合解釈が読めます。",
+    "world": "すべての国の占星術：星座をタップすると地球儀上でその国々が光り、国を開くと支配星座、空の質、注目すべき集合的テーマが読めます。集合的テーマの解釈であり、投資助言ではありません。",
+    "sky-fast": "同じライブの空を早送りで：惑星と月がホイールを駆け抜けます。"
+  },
+  "hi": {
+    "teaser": "20 सेकंड में AstroTrader Pro: चक्र पर लाइव चलता आकाश, सेकंडों में आपकी जन्म कुंडली, 176 देशों का ज्योतिष। मुफ़्त, बिना साइन-अप।",
+    "sky": "प्ले दबाएँ और ग्रहों व चंद्रमा को चक्र पर चलते देखें, सब कुछ रियल टाइम में गणना। इस पल का असली आकाश, सामान्य गति में।",
+    "natal": "आपकी जन्म कुंडली, मुफ़्त और सेकंडों में। तारीख, समय और शहर: भाव, ग्रह, योग और आज के गोचर के साथ चक्र लाइव बनता है, फिर पूरी व्याख्या।",
+    "world": "हर देश का ज्योतिष: कोई राशि चुनें और उसके देश ग्लोब पर चमक उठते हैं; कोई देश खोलें और उसकी राशि, उसके आकाश की गुणवत्ता और देखने योग्य सामूहिक विषय पढ़ें। सामूहिक विषयों की व्याख्या, वित्तीय सलाह नहीं।",
+    "sky-fast": "वही लाइव आकाश तेज़ गति में: ग्रह और चंद्रमा चक्र पर दौड़ते हुए।"
+  },
+  "_tags": {
+    "it": "#astrologia #temanatale #oroscopo", "es": "#astrología #cartanatal #horóscopo", "pt": "#astrologia #mapanatal #horóscopo", "fr": "#astrologie #thèmenatal #horoscope",
+    "ru": "#астрология #натальнаякарта #гороскоп", "zh": "#占星 #本命盘 #星座", "ja": "#占星術 #ホロスコープ #出生図", "hi": "#ज्योतिष #कुंडली #राशिफल"
+  },
+  "_try": {
+    "it": "Provalo gratis", "es": "Pruébalo gratis", "pt": "Experimente grátis", "fr": "Essayez gratuitement", "ru": "Попробуйте бесплатно", "zh": "免费试用", "ja": "無料で試す", "hi": "मुफ़्त आज़माएँ"
+  }
+}
