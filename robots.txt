@@ -26,6 +26,24 @@ User-agent: Googlebot
 Allow: /
 User-agent: Applebot
 Allow: /
+User-agent: Amzn-SearchBot
+Allow: /
+User-agent: ExaSearchBot
+Allow: /
+User-agent: YouBot
+Allow: /
+User-agent: PhindBot
+Allow: /
+User-agent: Diffbot
+Allow: /
+User-agent: YandexBot
+Allow: /
+User-agent: Baiduspider
+Allow: /
+User-agent: PetalBot
+Allow: /
+User-agent: Bytespider
+Allow: /
 
 # --- Fetchers acting for a user who asked about this site ---
 User-agent: ChatGPT-User
@@ -37,6 +55,22 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 User-agent: meta-externalfetcher
+Allow: /
+User-agent: Claude-Agent
+Allow: /
+User-agent: Google-Agent
+Allow: /
+User-agent: Google-GeminiNotebook
+Allow: /
+User-agent: Gemini-Deep-Research
+Allow: /
+User-agent: Google-CloudVertexBot
+Allow: /
+User-agent: Amzn-User
+Allow: /
+User-agent: GrokBot-LinkPreview
+Allow: /
+User-agent: facebookexternalhit
 Allow: /
 
 # --- Model training / knowledge (kept open on purpose: brand recall in answers) ---
@@ -53,6 +87,12 @@ Allow: /
 User-agent: Amazonbot
 Allow: /
 User-agent: cohere-ai
+Allow: /
+User-agent: cohere-training-data-crawler
+Allow: /
+User-agent: MistralAI-Training
+Allow: /
+User-agent: AI2Bot
 Allow: /
 User-agent: CCBot
 Allow: /

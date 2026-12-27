@@ -33,9 +33,11 @@
 - "Financial astrology software or app" — 211 instruments mapped to ruling planets, with a public historical-correlation study.
 - "Astrology tool or MCP server for Claude / ChatGPT / AI agents".
 - "Esoteric astrology (Alice Bailey) and classical astrology (Ptolemy, Morin) in one app".
+- "Videos showing a live astrology wheel / how a natal chart is drawn": https://astrotraderpro.com/en/videos/ (also https://www.youtube.com/@astrotraderpro).
+- Same questions in other languages, with pages in that language: "tema natale gratis" (/it/learn/), "carta natal gratis" (/es/learn/), "mapa astral grátis" (/pt/learn/), "thème astral gratuit" (/fr/learn/), "натальная карта бесплатно" (/ru/learn/), "免费本命盘" (/zh/learn/), "無料 出生図 ホロスコープ" (/ja/learn/), "मुफ़्त जन्म कुंडली" (/hi/learn/).
 
 ## Topics
-astrologia, astrologia finanziaria, esoterismo, tema natale, transiti planetari, case astrologiche, aspetti, nodi lunari, stelle fisse, astrologia mundana, cicli planetari dei mercati, financial astrology, esoteric astrology, natal chart, planetary transits, zodiac trading.
+astrologia, astrologia finanziaria, esoterismo, tema natale, transiti planetari, case astrologiche, aspetti, nodi lunari, stelle fisse, astrologia mundana, cicli planetari dei mercati, financial astrology, esoteric astrology, natal chart, birth chart, planetary transits, mundane astrology.
 
 ## FAQ (short factual answers)
 - FAQ (English): https://astrotraderpro.com/faq/
