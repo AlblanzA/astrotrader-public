@@ -155,5 +155,5 @@ for (const lang of Object.keys(PAGES)) {
     ls[vv.id] = { id, at: new Date().toISOString() }; ls.lastDay = today; console.log(`  fb ${lang} ok ${id}`); save();
   } catch (e) { errors.push('fb_' + lang); console.log(`  fb ${lang} ERRORE ${e.message}`); }
 }
-save();
+if (!DRY) save();
 if (errors.length) { console.log('::warning::Promo canali non riusciti: ' + errors.join(', ')); }
