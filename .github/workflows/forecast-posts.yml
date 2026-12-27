@@ -1,0 +1,69 @@
+# Previsioni: un post per evento, sui soli account di AstroTrader Pro.
+# I testi arrivano dal repository del codice in forecast/series.json. Si pubblica
+# solo se la sezione Previsioni del sito è aperta a tutti: chiuderla ferma i post.
+# Stato in forecast/posted.json, committato dopo ogni giro.
+name: Forecast Posts
+on:
+  schedule:
+    - cron: '12,42 * * * *'
+  workflow_run:
+    workflows: ['IG Series Post']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: 'Prova a secco (nessuna pubblicazione)'
+        type: boolean
+        default: true
+      now:
+        description: 'Ora simulata ISO (solo per la prova a secco)'
+        required: false
+permissions:
+  contents: write
+concurrency: forecast-posts
+defaults:
+  run:
+    shell: bash
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - name: Pubblicazione
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          MAKE_LI_SERIES_WEBHOOK: ${{ secrets.MAKE_LI_SERIES_WEBHOOK }}
+          GH_REPO: ${{ github.repository }}
+          ATP_DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry) && '1' || '0' }}
+          ATP_IGNORE_GATE: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry) && '1' || '0' }}
+          ATP_NOW: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry) && inputs.now || '' }}
+        run: |
+          set -euo pipefail
+          git pull -q --ff-only origin main || echo "::warning::pull dello stato non riuscito"
+          ATP_IMG_REF=$(git rev-parse HEAD) node scripts/publish-forecasts.mjs
+      - name: Salva lo stato
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain forecast/posted.json 2>/dev/null)" ]; then
+            git config user.name "atp-bot"
+            git config user.email "bot@astrotraderpro.com"
+            git add forecast/posted.json
+            git commit -m "forecast posted $(date -u +%FT%H:%M)"
+            for i in 1 2 3 4 5; do
+              git pull --rebase && git push && break
+              echo "push non riuscito (tentativo $i), riprovo"; sleep $((i*5))
+            done
+            [ -z "$(git log origin/main..HEAD --oneline)" ] || { echo "::error::stato NON salvato su GitHub: rischio doppio post"; exit 1; }
+          else
+            echo "stato invariato"
+          fi
