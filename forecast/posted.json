@@ -20,23 +20,20 @@
   "at": "2026-12-28T17:19:03.467Z"
  },
  "2026-12-30-aspetto-mercurio-saturno-quadratura|facebook|it": {
-  "error": "/1411735738698003/photos ha risposto 400: {\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Image required\",\"error_user_msg\":\"Make sure that your Page post includes an image that can be used in an ad.\",\"fbtra",
-  "tries": 1,
-  "at": "2026-12-28T17:19:04.005Z"
+  "post": "1411735738698003_122120073465560014",
+  "at": "2026-12-28T18:42:20.748Z"
  },
  "2026-12-30-aspetto-mercurio-saturno-quadratura|facebook|zh": {
-  "error": "/1593513123834623/photos ha risposto 400: {\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Image required\",\"error_user_msg\":\"Make sure that your Page post includes an image that can be used in an ad.\",\"fbtra",
-  "tries": 1,
-  "at": "2026-12-28T17:19:05.622Z"
+  "post": "1593513123834623_122116222305570791",
+  "at": "2026-12-28T18:42:25.757Z"
  },
  "2026-12-30-aspetto-mercurio-saturno-quadratura|facebook|ja": {
   "post": "1426414307232512_122114642679570594",
   "at": "2026-12-28T17:19:10.743Z"
  },
  "2026-12-30-aspetto-mercurio-saturno-quadratura|facebook|hi": {
-  "error": "/1538186069376341/photos ha risposto 400: {\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Image required\",\"error_user_msg\":\"Make sure that your Page post includes an image that can be used in an ad.\",\"fbtra",
-  "tries": 1,
-  "at": "2026-12-28T17:19:11.317Z"
+  "post": "1538186069376341_122112132141578023",
+  "at": "2026-12-28T18:42:30.364Z"
  },
  "2026-12-30-aspetto-mercurio-saturno-quadratura|instagram|en": {
   "post": "18166550188507004",
