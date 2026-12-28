@@ -2,10 +2,24 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { ACCOUNTS, assertOwner, assertPage, checkText, due } from './publish-forecasts.mjs';
+import { post } from './social.mjs';
 
 // Gli account: solo le Pagine di AstroTrader Pro, ognuna nella sua lingua.
 const pages = JSON.parse(readFileSync(new URL('../fb/pages.json', import.meta.url), 'utf8'));
 for (const [lang, id] of Object.entries(pages)) assert.equal(ACCOUNTS.facebook[lang], id, `Pagina ${lang}`);
+
+// Facebook non legge l'immagine: due ripetizioni, poi l'errore. Un altro rifiuto non si ripete.
+{
+  const real = [globalThis.fetch, globalThis.setTimeout, console.log]; let calls = 0;
+  const answer = (list) => async () => { const [ok, body] = list[Math.min(calls++, list.length - 1)]; return { ok, status: ok ? 200 : 400, json: async () => body }; };
+  const image = [false, { error: { code: 324, error_subcode: 2069019, is_transient: true } }], done = [true, { post_id: '1_2' }];
+  globalThis.setTimeout = (f) => { f(); return 0; }; console.log = () => {};
+  try {
+    globalThis.fetch = answer([image, done]); assert.equal((await post('https://x', '/photos', {})).post_id, '1_2'); assert.equal(calls, 2);
+    calls = 0; globalThis.fetch = answer([image]); await assert.rejects(post('https://x', '/photos', {}), /ha risposto 400/); assert.equal(calls, 3);
+    calls = 0; globalThis.fetch = answer([[false, { error: { code: 190 } }]]); await assert.rejects(post('https://x', '/photos', {}), /ha risposto 400/); assert.equal(calls, 1);
+  } finally { [globalThis.fetch, globalThis.setTimeout, console.log] = real; }
+}
 assert.equal(new Set(Object.values(ACCOUNTS.facebook)).size, 9);
 assert.doesNotThrow(() => assertPage('it', pages.it));
 assert.throws(() => assertPage('it', pages.es), /non è quella di AstroTrader Pro in it/, 'la Pagina di un’altra lingua');

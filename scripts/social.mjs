@@ -296,6 +296,8 @@ export async function post(base, path, corpo) {
   // raw.githubusercontent.com (errore 9004 / sottocodice 2207052, a caso su
   // una delle 14 immagini) pur essendo il file corretto. Si riprova con pausa
   // crescente prima di arrendersi: l'errore è del download, non del file.
+  // 28/12/2026: lo stesso su Facebook (codice 324 / sottocodice 2069019, «is_transient»):
+  // il post non è nato, quindi riprovare non fa doppioni. Due volte sole, le Pagine sono nove.
   const PAUSE = [8000, 20000, 45000, 90000];
   for (let tentativo = 0; ; tentativo += 1) {
     const r = await fetch(base + path, { method: 'POST', body: fd });
@@ -304,7 +306,8 @@ export async function post(base, path, corpo) {
     if (!r.ok || (j && j.error)) {
       const e = (j && j.error) || {};
       const download = e.code === 9004 || e.error_subcode === 2207052 || e.error_subcode === 2207003;
-      if (download && tentativo < PAUSE.length) {
+      const facebook = e.code === 324 && e.error_subcode === 2069019;
+      if ((download && tentativo < PAUSE.length) || (facebook && tentativo < 2)) {
         console.log(`        download immagine fallito, riprovo tra ${PAUSE[tentativo] / 1000}s (tentativo ${tentativo + 2})`);
         await new Promise((res) => setTimeout(res, PAUSE[tentativo]));
         continue;
