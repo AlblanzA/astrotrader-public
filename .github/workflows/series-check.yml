@@ -1,0 +1,27 @@
+# Controllo quotidiano dei post automatici (sola lettura). Rosso = qualcosa manca.
+# Sostituisce l'attività programmata di Claude, a costo zero di token.
+name: Series Check
+on:
+  schedule:
+    - cron: '40 10 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/series-check.yml', 'scripts/check-series.mjs']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - run: node scripts/check-series.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
