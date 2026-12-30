@@ -114,7 +114,7 @@ for s in scenes:
     s['lines'] = [min(c['start'] for c in cs if c['line'] == li) for li in sorted(set(c['line'] for c in cs))]
     ci += len(cs)
 pauses = [round(b - a_, 2) for a_, b in sil if 0.3 < a_ and b < len(a) / SR - ex - 0.2]
-json.dump(dict(total=round(len(a) / SR, 3), copertura=round(copertura, 3), scenes=scenes), open(od + '/timeline.json', 'w'), indent=1, ensure_ascii=False)
+json.dump(dict(total=round(len(a) / SR, 3), lang=story['lang'], copertura=round(copertura, 3), scenes=scenes), open(od + '/timeline.json', 'w'), indent=1, ensure_ascii=False)
 print('COPERTURA', round(copertura, 3))
 print('TOTALE', round(len(a) / SR, 2), '| sottotitoli', len(allc), 'allineati', len(hit), 'agganciati ai silenzi', snapped)
 print('pause (s):', pauses)

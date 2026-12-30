@@ -181,7 +181,7 @@
   }
  ],
  "engine": "recita",
- "pause_max": 1.0,
+ "pause_max": 0.8,
  "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
  "regia": {
   "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",

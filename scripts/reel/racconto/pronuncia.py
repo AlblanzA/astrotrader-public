@@ -16,11 +16,23 @@ P = story.get('pronuncia', {}); m = None
 for sc in story['scenes']:
     out = f"{od}/scene/{sc['id']}.wav"
     if os.path.exists(out): continue
-    if m is None: d = _locale('ResembleAI/chatterbox'); m = ChatterboxMultilingualTTS.from_local(d, 'cpu') if d and os.path.exists(d + '/t3_mtl23ls_v2.safetensors') else ChatterboxMultilingualTTS.from_pretrained(device='cpu'); print('pronuncia: modello caricato', flush=True)
+    if m is None:
+        d = _locale('ResembleAI/chatterbox')
+        if d:   # il tokenizer cerca la tabella Cangjie (cinese) in rete: gliela diamo dalla cartella già scaricata
+            import chatterbox.models.tokenizers.tokenizer as _tk
+            _rete = _tk.hf_hub_download
+            _tk.hf_hub_download = lambda repo_id=None, filename=None, **k: os.path.join(d, filename) if os.path.exists(os.path.join(d, filename)) else _rete(repo_id=repo_id, filename=filename, **k)
+        m = ChatterboxMultilingualTTS.from_local(d, 'cpu') if d and os.path.exists(d + '/t3_mtl23ls_v2.safetensors') else ChatterboxMultilingualTTS.from_pretrained(device='cpu'); print('pronuncia: modello caricato', flush=True)
     guida = f"{od}/scene_guida/{sc['id']}.wav"; ref = guida if os.path.exists(guida) else timbro
     text = ' '.join(c.strip() for line in sc['lines'] for c in line.split('|'))
     p = {**dict(ex=0.6, cfg=0.3, temp=0.8), **P.get('tutte', {}), **P.get(sc['id'], {})}
-    torch.manual_seed(story.get('semi', {}).get(sc['id'], story.get('seed', 7))); t0 = time.time()
-    w = m.generate(text, language_id=story['lang'], audio_prompt_path=ref, exaggeration=p['ex'], cfg_weight=p['cfg'], temperature=p['temp'])
+    seme = story.get('semi', {}).get(sc['id'], story.get('seed', 7)); t0 = time.time()
+    attesa = ta.info(guida).num_frames / ta.info(guida).sample_rate if ref == guida else None   # la guida dice quanto deve durare la scena
+    for giro in range(4):   # una lettura troncata o che non finisce più si riconosce dalla durata: si riprova con un altro seme
+        torch.manual_seed(seme + 17 * giro)
+        w = m.generate(text, language_id=story['lang'], audio_prompt_path=ref, exaggeration=p['ex'], cfg_weight=p['cfg'], temperature=p['temp'])
+        d = w.shape[-1] / m.sr
+        if attesa is None or 0.55 * attesa <= d <= 1.7 * attesa: break
+        print('pronuncia', sc['id'], f'durata {d:.1f} fuori misura (guida {attesa:.1f}): riprovo', flush=True)
     ta.save(out + '.tmp.wav', w, m.sr); os.replace(out + '.tmp.wav', out)
     print('pronuncia', sc['id'], 'durata', round(w.shape[-1] / m.sr, 1), 'calcolo', round(time.time() - t0), 'guida' if ref == guida else 'timbro', flush=True)

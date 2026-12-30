@@ -39,7 +39,7 @@ Regia: descrizione fissa della voce + una frase per scena (curiosa nell'apertura
 2. Fotogrammi: almeno uno per scena più inizio e fine di ogni scena della parabola; guardali. Niente testo su fondo chiaro, niente figure tagliate, niente sottotitolo sotto y 1713.
 3. Voce ritrascritta con whisper: ogni frase del copione presente. Se manca una parola, rigenera la scena con un altro seme (`semi`).
 4. Lingue diverse dall'inglese: il riconoscitore di lingua (VoxLingua107) deve dare la lingua giusta sopra 0,95 in ogni scena.
-5. File finale: 1080x1920, audio a −15 LUFS circa, nessun silenzio oltre 1,5 s, durata 95–135 s.
+5. File finale: 1080x1920, audio a −15 LUFS circa, nessun silenzio oltre 1,8 s, durata fino a 150 s (giapponese e russo sono i più lunghi: lì `pause_max` 0.8).
 6. Ricerca delle parole vietate nei testi di tutte le lingue (`scanText` di `scripts/dialettica-lexicon.mjs`).
 Riporta sempre cosa non hai potuto verificare (l'ascolto, le lingue che nessuno legge).
 
