@@ -1,5 +1,5 @@
 {
- "nota": "Catena della voce per lingua. recita = Qwen3-TTS VoiceDesign con regia per scena; timbro = conversione di voce Chatterbox verso timbri/<lingua>.wav; pronuncia = rilettura Chatterbox Multilingual che prende voce, tono e ritmo dalla guida. Senza pronuncia l'audio finale è la recitazione portata sul timbro. `stato`: approvata = sentita e approvata dal titolare; da provare = mai generata.",
+ "nota": "Catena della voce per lingua. recita = Qwen3-TTS VoiceDesign con regia per scena; timbro = conversione di voce Chatterbox verso timbri/<lingua>.wav; pronuncia = rilettura Chatterbox Multilingual che prende voce, tono e ritmo dalla guida. Senza pronuncia l'audio finale è la recitazione portata sul timbro. `stato`: approvata = sentita e approvata dal titolare; da provare in fabbrica = timbro pronto (lingua riconosciuta e testo ritrascritto), nessun video ancora generato; da provare = manca il timbro.",
  "en": {
   "catena": [
    "recita",
@@ -23,8 +23,9 @@
    "timbro",
    "pronuncia"
   ],
-  "timbro": "timbri/es.wav (da creare)",
-  "stato": "da provare"
+  "timbro": "timbri/es.wav",
+  "stato": "da provare in fabbrica",
+  "origine_timbro": "Kokoro ef_dora"
  },
  "pt": {
   "catena": [
@@ -32,8 +33,9 @@
    "timbro",
    "pronuncia"
   ],
-  "timbro": "timbri/pt.wav (da creare)",
-  "stato": "da provare"
+  "timbro": "timbri/pt.wav",
+  "stato": "da provare in fabbrica",
+  "origine_timbro": "Kokoro pf_dora"
  },
  "fr": {
   "catena": [
@@ -41,8 +43,9 @@
    "timbro",
    "pronuncia"
   ],
-  "timbro": "timbri/fr.wav (da creare)",
-  "stato": "da provare"
+  "timbro": "timbri/fr.wav",
+  "stato": "da provare in fabbrica",
+  "origine_timbro": "Kokoro ff_siwis"
  },
  "ja": {
   "catena": [
@@ -50,8 +53,9 @@
    "timbro",
    "pronuncia"
   ],
-  "timbro": "timbri/ja.wav (da creare)",
-  "stato": "da provare"
+  "timbro": "timbri/ja.wav",
+  "stato": "da provare in fabbrica",
+  "origine_timbro": "voce disegnata con Qwen"
  },
  "zh": {
   "catena": [
@@ -59,7 +63,7 @@
    "timbro",
    "pronuncia"
   ],
-  "timbro": "timbri/zh.wav (da creare)",
+  "timbro": "timbri/zh.wav (da creare: la prima prova con Qwen è stata scartata, il riconoscitore non la sente come cinese)",
   "stato": "da provare"
  },
  "ru": {
@@ -68,15 +72,17 @@
    "timbro",
    "pronuncia"
   ],
-  "timbro": "timbri/ru.wav (da creare)",
-  "stato": "da provare"
+  "timbro": "timbri/ru.wav",
+  "stato": "da provare in fabbrica",
+  "origine_timbro": "voce disegnata con Qwen"
  },
  "hi": {
   "catena": [
    "pronuncia"
   ],
-  "timbro": "timbri/hi.wav (da creare)",
+  "timbro": "timbri/hi.wav",
   "nota": "Qwen non copre l'hindi: manca la guida recitata, lettura più sobria",
-  "stato": "da provare"
+  "stato": "da provare in fabbrica",
+  "origine_timbro": "Kokoro hf_alpha"
  }
 }
