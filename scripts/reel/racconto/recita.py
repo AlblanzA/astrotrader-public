@@ -14,7 +14,7 @@ for sc in story['scenes']:
     if os.path.exists(out): print('già fatta', sc['id'], flush=True); continue
     if m is None: m = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign', device_map='cpu', dtype=torch.bfloat16)
     text = ' '.join(c.strip() for line in sc['lines'] for c in line.split('|'))
-    torch.manual_seed(story.get('semi', {}).get(sc['id'], story.get('seed', 7)))   # `semi`: seme diverso per una scena letta male; t0 = time.time()
+    torch.manual_seed(story.get('semi', {}).get(sc['id'], story.get('seed', 7))); t0 = time.time()   # `semi`: seme diverso per una scena letta male
     w, sr = m.generate_voice_design(text=text, language=LANG, instruct=story['voce_desc'] + ' ' + story['regia'][sc['id']])
     sf.write(out + '.tmp.wav', w[0], sr); os.replace(out + '.tmp.wav', out)
     print(sc['id'], 'durata', round(len(w[0]) / sr, 1), 'calcolo', round(time.time() - t0), flush=True)
