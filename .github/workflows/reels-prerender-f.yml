@@ -1,0 +1,126 @@
+# Fabbrica dei reel-racconto (serie F): voce interpretata + render, caricati nelle Release reelf1-<gruppo> come <id>-<lingua>.mp4.
+# Parte a mano oppure quando cambia un file in scripts/reel/racconto/richieste/. Ripetibile: salta i video già presenti.
+# Il rapporto di ogni lavoro (riuscito o no) finisce nella Release reelf1-rapporti.
+name: Reels pre-render F
+on:
+  workflow_dispatch:
+    inputs:
+      temi:
+        description: 'Temi (es. venere-casa12,mercurio-pesci) — vuoto = secondo le richieste'
+        required: false
+      lingue:
+        description: 'Lingue (es. en,it) — vuoto = secondo le richieste'
+        required: false
+      rifai:
+        description: 'Rifai anche i video già caricati'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/reel/racconto/richieste/**'
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+env:
+  HF_HUB_DISABLE_TELEMETRY: '1'
+jobs:
+  elenco:
+    runs-on: ubuntu-24.04
+    outputs:
+      lavori: ${{ steps.l.outputs.lavori }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - id: l
+        env:
+          TEMI: ${{ inputs.temi }}
+          LINGUE: ${{ inputs.lingue }}
+          RIFAI: ${{ inputs.rifai && '1' || '' }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/reel/racconto/elenco.py | tee -a "$GITHUB_OUTPUT"
+  modelli:
+    needs: elenco
+    if: needs.elenco.outputs.lavori != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - id: c
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: racconto-modelli-v1
+      - name: Scarica i modelli della voce (una volta sola)
+        if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          sudo pip install --break-system-packages -q huggingface_hub
+          python3 - <<'PY'
+          from huggingface_hub import snapshot_download
+          snapshot_download('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign', max_workers=2)
+          snapshot_download('ResembleAI/chatterbox', max_workers=2, allow_patterns=['ve.pt', 't3_mtl23ls_v2.safetensors', 's3gen.pt', 's3gen.safetensors', 'grapheme_mtl_merged_expanded_v1.json', 'conds.pt', 'Cangjie5_TC.json'])
+          PY
+          du -sh ~/.cache/huggingface
+  render:
+    needs: [elenco, modelli]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        lavoro: ${{ fromJson(needs.elenco.outputs.lavori) }}
+    env:
+      NOME: ${{ matrix.lavoro.id }}-${{ matrix.lavoro.lingua }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      HF_HUB_OFFLINE: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/huggingface
+          key: racconto-modelli-v1
+          fail-on-cache-miss: true
+      - name: Dipendenze
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-noto-core fonts-freefont-ttf
+          sudo pip install --break-system-packages -q numpy scipy soundfile
+          pipx install uv
+          uv venv -q --python 3.12 ~/venv-q
+          uv pip install -q --python ~/venv-q/bin/python torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          uv pip install -q --python ~/venv-q/bin/python qwen-tts==0.1.1 transformers==4.57.3 soundfile
+          uv venv -q --python 3.11 ~/venv-c
+          uv pip install -q --python ~/venv-c/bin/python torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          uv pip install -q --python ~/venv-c/bin/python chatterbox-tts==0.1.7 transformers==5.2.0 numpy==1.26.4 'setuptools<81'
+          nproc; free -g | sed -n 2p; df -h / | tail -1
+      - name: Fabbrica ${{ matrix.lavoro.id }} ${{ matrix.lavoro.lingua }}
+        env:
+          ATP_PY_QWEN: /home/runner/venv-q/bin/python
+          ATP_PY_CHATTERBOX: /home/runner/venv-c/bin/python
+        run: |
+          set -o pipefail
+          SECONDS=0
+          bash scripts/reel/racconto/fabbrica.sh "${{ matrix.lavoro.id }}" "${{ matrix.lavoro.lingua }}" "/tmp/out/$NOME.mp4" 2>&1 | tr '\r' '\n' | grep -v -E 'Sampling:|it/s\]|pad_token_id|^\s*$' | tee /tmp/fabbrica.log
+          echo "tempo totale: $((SECONDS/60)) min" | tee -a /tmp/fabbrica.log
+      - name: Carica il video
+        run: |
+          TAG="reelf1-${{ matrix.lavoro.gruppo }}"
+          gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$TAG" -R "$GITHUB_REPOSITORY" --title "Reel F ${{ matrix.lavoro.gruppo }}" --notes 'Reel-racconto pre-prodotti (non modificare a mano)' || sleep 5
+          gh release upload "$TAG" "/tmp/out/$NOME.mp4" -R "$GITHUB_REPOSITORY" --clobber
+      - name: Carica il rapporto
+        if: always()
+        run: |
+          TAG=reelf1-rapporti
+          { echo "$NOME — run $GITHUB_RUN_ID — $(date -u +%FT%TZ)"; grep -E '^(==|COPERTURA|TOTALE|durata|controlli|NON SUPERATO|ok |tempo|manca|catena)|calcolo|Error|error|Traceback|Check|✗|✖' /tmp/fabbrica.log | tail -80; echo '--- ultime righe'; tail -25 /tmp/fabbrica.log; } > "/tmp/$NOME.txt" 2>/dev/null || echo "$NOME: nessun log" > "/tmp/$NOME.txt"
+          [ -f "/tmp/racconto/$NOME/trascrizione.txt" ] && { echo '--- trascrizione'; cat "/tmp/racconto/$NOME/trascrizione.txt"; } >> "/tmp/$NOME.txt" || true
+          gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$TAG" -R "$GITHUB_REPOSITORY" --title 'Reel F rapporti' --notes 'Rapporti della fabbrica dei reel-racconto' || sleep 5
+          gh release upload "$TAG" "/tmp/$NOME.txt" -R "$GITHUB_REPOSITORY" --clobber

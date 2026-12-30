@@ -1,0 +1,82 @@
+{
+ "nota": "Catena della voce per lingua. recita = Qwen3-TTS VoiceDesign con regia per scena; timbro = conversione di voce Chatterbox verso timbri/<lingua>.wav; pronuncia = rilettura Chatterbox Multilingual che prende voce, tono e ritmo dalla guida. Senza pronuncia l'audio finale è la recitazione portata sul timbro. `stato`: approvata = sentita e approvata dal titolare; da provare = mai generata.",
+ "en": {
+  "catena": [
+   "recita",
+   "timbro"
+  ],
+  "timbro": "timbri/en.wav",
+  "stato": "approvata"
+ },
+ "it": {
+  "catena": [
+   "recita",
+   "timbro",
+   "pronuncia"
+  ],
+  "timbro": "timbri/it.wav",
+  "stato": "approvata"
+ },
+ "es": {
+  "catena": [
+   "recita",
+   "timbro",
+   "pronuncia"
+  ],
+  "timbro": "timbri/es.wav (da creare)",
+  "stato": "da provare"
+ },
+ "pt": {
+  "catena": [
+   "recita",
+   "timbro",
+   "pronuncia"
+  ],
+  "timbro": "timbri/pt.wav (da creare)",
+  "stato": "da provare"
+ },
+ "fr": {
+  "catena": [
+   "recita",
+   "timbro",
+   "pronuncia"
+  ],
+  "timbro": "timbri/fr.wav (da creare)",
+  "stato": "da provare"
+ },
+ "ja": {
+  "catena": [
+   "recita",
+   "timbro",
+   "pronuncia"
+  ],
+  "timbro": "timbri/ja.wav (da creare)",
+  "stato": "da provare"
+ },
+ "zh": {
+  "catena": [
+   "recita",
+   "timbro",
+   "pronuncia"
+  ],
+  "timbro": "timbri/zh.wav (da creare)",
+  "stato": "da provare"
+ },
+ "ru": {
+  "catena": [
+   "recita",
+   "timbro",
+   "pronuncia"
+  ],
+  "timbro": "timbri/ru.wav (da creare)",
+  "stato": "da provare"
+ },
+ "hi": {
+  "catena": [
+   "pronuncia"
+  ],
+  "timbro": "timbri/hi.wav (da creare)",
+  "nota": "Qwen non copre l'hindi: manca la guida recitata, lettura più sobria",
+  "stato": "da provare"
+ }
+}

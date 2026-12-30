@@ -1,0 +1,929 @@
+{
+ "nota": "Coda di produzione dei reel-racconto (serie F). Ordine: per ogni corpo le 12 case, i 12 segni, poi il corpo in generale; quindi retrogradi e punti. `extra` = segni e case da soli: prima va scritto il master.",
+ "lingue": [
+  "en",
+  "it",
+  "es",
+  "pt",
+  "fr",
+  "ru",
+  "zh",
+  "ja",
+  "hi"
+ ],
+ "coda": [
+  {
+   "id": "venere-casa1"
+  },
+  {
+   "id": "venere-casa2"
+  },
+  {
+   "id": "venere-casa3"
+  },
+  {
+   "id": "venere-casa4"
+  },
+  {
+   "id": "venere-casa5"
+  },
+  {
+   "id": "venere-casa6"
+  },
+  {
+   "id": "venere-casa7"
+  },
+  {
+   "id": "venere-casa8"
+  },
+  {
+   "id": "venere-casa9"
+  },
+  {
+   "id": "venere-casa10"
+  },
+  {
+   "id": "venere-casa11"
+  },
+  {
+   "id": "venere-casa12",
+   "stato": {
+    "en": "video",
+    "parabola": "fatta",
+    "nota": "voce interpretata approvata il 30/12"
+   }
+  },
+  {
+   "id": "venere-ariete"
+  },
+  {
+   "id": "venere-toro"
+  },
+  {
+   "id": "venere-gemelli"
+  },
+  {
+   "id": "venere-cancro"
+  },
+  {
+   "id": "venere-leone"
+  },
+  {
+   "id": "venere-vergine"
+  },
+  {
+   "id": "venere-bilancia"
+  },
+  {
+   "id": "venere-scorpione"
+  },
+  {
+   "id": "venere-sagittario"
+  },
+  {
+   "id": "venere-capricorno"
+  },
+  {
+   "id": "venere-acquario"
+  },
+  {
+   "id": "venere-pesci"
+  },
+  {
+   "id": "venere"
+  },
+  {
+   "id": "luna-casa1"
+  },
+  {
+   "id": "luna-casa2"
+  },
+  {
+   "id": "luna-casa3"
+  },
+  {
+   "id": "luna-casa4"
+  },
+  {
+   "id": "luna-casa5"
+  },
+  {
+   "id": "luna-casa6"
+  },
+  {
+   "id": "luna-casa7"
+  },
+  {
+   "id": "luna-casa8"
+  },
+  {
+   "id": "luna-casa9"
+  },
+  {
+   "id": "luna-casa10"
+  },
+  {
+   "id": "luna-casa11"
+  },
+  {
+   "id": "luna-casa12"
+  },
+  {
+   "id": "luna-ariete"
+  },
+  {
+   "id": "luna-toro"
+  },
+  {
+   "id": "luna-gemelli"
+  },
+  {
+   "id": "luna-cancro"
+  },
+  {
+   "id": "luna-leone"
+  },
+  {
+   "id": "luna-vergine"
+  },
+  {
+   "id": "luna-bilancia"
+  },
+  {
+   "id": "luna-scorpione"
+  },
+  {
+   "id": "luna-sagittario"
+  },
+  {
+   "id": "luna-capricorno"
+  },
+  {
+   "id": "luna-acquario"
+  },
+  {
+   "id": "luna-pesci"
+  },
+  {
+   "id": "luna"
+  },
+  {
+   "id": "sole-casa1"
+  },
+  {
+   "id": "sole-casa2"
+  },
+  {
+   "id": "sole-casa3"
+  },
+  {
+   "id": "sole-casa4"
+  },
+  {
+   "id": "sole-casa5"
+  },
+  {
+   "id": "sole-casa6"
+  },
+  {
+   "id": "sole-casa7"
+  },
+  {
+   "id": "sole-casa8"
+  },
+  {
+   "id": "sole-casa9"
+  },
+  {
+   "id": "sole-casa10"
+  },
+  {
+   "id": "sole-casa11"
+  },
+  {
+   "id": "sole-casa12"
+  },
+  {
+   "id": "sole-ariete"
+  },
+  {
+   "id": "sole-toro"
+  },
+  {
+   "id": "sole-gemelli"
+  },
+  {
+   "id": "sole-cancro"
+  },
+  {
+   "id": "sole-leone"
+  },
+  {
+   "id": "sole-vergine"
+  },
+  {
+   "id": "sole-bilancia"
+  },
+  {
+   "id": "sole-scorpione"
+  },
+  {
+   "id": "sole-sagittario"
+  },
+  {
+   "id": "sole-capricorno"
+  },
+  {
+   "id": "sole-acquario"
+  },
+  {
+   "id": "sole-pesci"
+  },
+  {
+   "id": "sole"
+  },
+  {
+   "id": "marte-casa1"
+  },
+  {
+   "id": "marte-casa2"
+  },
+  {
+   "id": "marte-casa3"
+  },
+  {
+   "id": "marte-casa4"
+  },
+  {
+   "id": "marte-casa5"
+  },
+  {
+   "id": "marte-casa6"
+  },
+  {
+   "id": "marte-casa7"
+  },
+  {
+   "id": "marte-casa8"
+  },
+  {
+   "id": "marte-casa9"
+  },
+  {
+   "id": "marte-casa10"
+  },
+  {
+   "id": "marte-casa11"
+  },
+  {
+   "id": "marte-casa12"
+  },
+  {
+   "id": "marte-ariete"
+  },
+  {
+   "id": "marte-toro"
+  },
+  {
+   "id": "marte-gemelli"
+  },
+  {
+   "id": "marte-cancro"
+  },
+  {
+   "id": "marte-leone"
+  },
+  {
+   "id": "marte-vergine"
+  },
+  {
+   "id": "marte-bilancia"
+  },
+  {
+   "id": "marte-scorpione"
+  },
+  {
+   "id": "marte-sagittario"
+  },
+  {
+   "id": "marte-capricorno"
+  },
+  {
+   "id": "marte-acquario"
+  },
+  {
+   "id": "marte-pesci"
+  },
+  {
+   "id": "marte"
+  },
+  {
+   "id": "mercurio-casa1"
+  },
+  {
+   "id": "mercurio-casa2"
+  },
+  {
+   "id": "mercurio-casa3"
+  },
+  {
+   "id": "mercurio-casa4"
+  },
+  {
+   "id": "mercurio-casa5"
+  },
+  {
+   "id": "mercurio-casa6"
+  },
+  {
+   "id": "mercurio-casa7"
+  },
+  {
+   "id": "mercurio-casa8"
+  },
+  {
+   "id": "mercurio-casa9"
+  },
+  {
+   "id": "mercurio-casa10"
+  },
+  {
+   "id": "mercurio-casa11"
+  },
+  {
+   "id": "mercurio-casa12"
+  },
+  {
+   "id": "mercurio-ariete"
+  },
+  {
+   "id": "mercurio-toro"
+  },
+  {
+   "id": "mercurio-gemelli"
+  },
+  {
+   "id": "mercurio-cancro"
+  },
+  {
+   "id": "mercurio-leone"
+  },
+  {
+   "id": "mercurio-vergine"
+  },
+  {
+   "id": "mercurio-bilancia"
+  },
+  {
+   "id": "mercurio-scorpione"
+  },
+  {
+   "id": "mercurio-sagittario"
+  },
+  {
+   "id": "mercurio-capricorno"
+  },
+  {
+   "id": "mercurio-acquario"
+  },
+  {
+   "id": "mercurio-pesci",
+   "stato": {
+    "it": "video (voce maschile, da rifare con la voce femminile italiana)",
+    "parabola": "fatta",
+    "en": "copione da scrivere"
+   }
+  },
+  {
+   "id": "mercurio"
+  },
+  {
+   "id": "giove-casa1"
+  },
+  {
+   "id": "giove-casa2"
+  },
+  {
+   "id": "giove-casa3"
+  },
+  {
+   "id": "giove-casa4"
+  },
+  {
+   "id": "giove-casa5"
+  },
+  {
+   "id": "giove-casa6"
+  },
+  {
+   "id": "giove-casa7"
+  },
+  {
+   "id": "giove-casa8"
+  },
+  {
+   "id": "giove-casa9"
+  },
+  {
+   "id": "giove-casa10"
+  },
+  {
+   "id": "giove-casa11"
+  },
+  {
+   "id": "giove-casa12"
+  },
+  {
+   "id": "giove-ariete"
+  },
+  {
+   "id": "giove-toro"
+  },
+  {
+   "id": "giove-gemelli"
+  },
+  {
+   "id": "giove-cancro"
+  },
+  {
+   "id": "giove-leone"
+  },
+  {
+   "id": "giove-vergine"
+  },
+  {
+   "id": "giove-bilancia"
+  },
+  {
+   "id": "giove-scorpione"
+  },
+  {
+   "id": "giove-sagittario"
+  },
+  {
+   "id": "giove-capricorno"
+  },
+  {
+   "id": "giove-acquario"
+  },
+  {
+   "id": "giove-pesci"
+  },
+  {
+   "id": "giove"
+  },
+  {
+   "id": "saturno-casa1"
+  },
+  {
+   "id": "saturno-casa2"
+  },
+  {
+   "id": "saturno-casa3"
+  },
+  {
+   "id": "saturno-casa4",
+   "stato": {
+    "en": "demo con il motore vecchio",
+    "parabola": "da portare sul nucleo"
+   }
+  },
+  {
+   "id": "saturno-casa5"
+  },
+  {
+   "id": "saturno-casa6"
+  },
+  {
+   "id": "saturno-casa7"
+  },
+  {
+   "id": "saturno-casa8"
+  },
+  {
+   "id": "saturno-casa9"
+  },
+  {
+   "id": "saturno-casa10"
+  },
+  {
+   "id": "saturno-casa11"
+  },
+  {
+   "id": "saturno-casa12"
+  },
+  {
+   "id": "saturno-ariete"
+  },
+  {
+   "id": "saturno-toro"
+  },
+  {
+   "id": "saturno-gemelli"
+  },
+  {
+   "id": "saturno-cancro"
+  },
+  {
+   "id": "saturno-leone"
+  },
+  {
+   "id": "saturno-vergine"
+  },
+  {
+   "id": "saturno-bilancia"
+  },
+  {
+   "id": "saturno-scorpione"
+  },
+  {
+   "id": "saturno-sagittario"
+  },
+  {
+   "id": "saturno-capricorno"
+  },
+  {
+   "id": "saturno-acquario"
+  },
+  {
+   "id": "saturno-pesci"
+  },
+  {
+   "id": "saturno"
+  },
+  {
+   "id": "urano-casa1"
+  },
+  {
+   "id": "urano-casa2"
+  },
+  {
+   "id": "urano-casa3"
+  },
+  {
+   "id": "urano-casa4"
+  },
+  {
+   "id": "urano-casa5"
+  },
+  {
+   "id": "urano-casa6"
+  },
+  {
+   "id": "urano-casa7"
+  },
+  {
+   "id": "urano-casa8"
+  },
+  {
+   "id": "urano-casa9"
+  },
+  {
+   "id": "urano-casa10"
+  },
+  {
+   "id": "urano-casa11"
+  },
+  {
+   "id": "urano-casa12"
+  },
+  {
+   "id": "urano-ariete"
+  },
+  {
+   "id": "urano-toro"
+  },
+  {
+   "id": "urano-gemelli"
+  },
+  {
+   "id": "urano-cancro"
+  },
+  {
+   "id": "urano-leone"
+  },
+  {
+   "id": "urano-vergine"
+  },
+  {
+   "id": "urano-bilancia"
+  },
+  {
+   "id": "urano-scorpione"
+  },
+  {
+   "id": "urano-sagittario"
+  },
+  {
+   "id": "urano-capricorno"
+  },
+  {
+   "id": "urano-acquario"
+  },
+  {
+   "id": "urano-pesci"
+  },
+  {
+   "id": "urano"
+  },
+  {
+   "id": "nettuno-casa1"
+  },
+  {
+   "id": "nettuno-casa2"
+  },
+  {
+   "id": "nettuno-casa3"
+  },
+  {
+   "id": "nettuno-casa4"
+  },
+  {
+   "id": "nettuno-casa5"
+  },
+  {
+   "id": "nettuno-casa6"
+  },
+  {
+   "id": "nettuno-casa7"
+  },
+  {
+   "id": "nettuno-casa8"
+  },
+  {
+   "id": "nettuno-casa9"
+  },
+  {
+   "id": "nettuno-casa10"
+  },
+  {
+   "id": "nettuno-casa11"
+  },
+  {
+   "id": "nettuno-casa12"
+  },
+  {
+   "id": "nettuno-ariete"
+  },
+  {
+   "id": "nettuno-toro"
+  },
+  {
+   "id": "nettuno-gemelli"
+  },
+  {
+   "id": "nettuno-cancro"
+  },
+  {
+   "id": "nettuno-leone"
+  },
+  {
+   "id": "nettuno-vergine"
+  },
+  {
+   "id": "nettuno-bilancia"
+  },
+  {
+   "id": "nettuno-scorpione"
+  },
+  {
+   "id": "nettuno-sagittario"
+  },
+  {
+   "id": "nettuno-capricorno"
+  },
+  {
+   "id": "nettuno-acquario"
+  },
+  {
+   "id": "nettuno-pesci"
+  },
+  {
+   "id": "nettuno"
+  },
+  {
+   "id": "plutone-casa1"
+  },
+  {
+   "id": "plutone-casa2"
+  },
+  {
+   "id": "plutone-casa3"
+  },
+  {
+   "id": "plutone-casa4"
+  },
+  {
+   "id": "plutone-casa5"
+  },
+  {
+   "id": "plutone-casa6"
+  },
+  {
+   "id": "plutone-casa7"
+  },
+  {
+   "id": "plutone-casa8"
+  },
+  {
+   "id": "plutone-casa9"
+  },
+  {
+   "id": "plutone-casa10"
+  },
+  {
+   "id": "plutone-casa11"
+  },
+  {
+   "id": "plutone-casa12"
+  },
+  {
+   "id": "plutone-ariete"
+  },
+  {
+   "id": "plutone-toro"
+  },
+  {
+   "id": "plutone-gemelli"
+  },
+  {
+   "id": "plutone-cancro"
+  },
+  {
+   "id": "plutone-leone"
+  },
+  {
+   "id": "plutone-vergine"
+  },
+  {
+   "id": "plutone-bilancia"
+  },
+  {
+   "id": "plutone-scorpione"
+  },
+  {
+   "id": "plutone-sagittario"
+  },
+  {
+   "id": "plutone-capricorno"
+  },
+  {
+   "id": "plutone-acquario"
+  },
+  {
+   "id": "plutone-pesci"
+  },
+  {
+   "id": "plutone"
+  },
+  {
+   "id": "chirone-casa1"
+  },
+  {
+   "id": "chirone-casa2"
+  },
+  {
+   "id": "chirone-casa3"
+  },
+  {
+   "id": "chirone-casa4"
+  },
+  {
+   "id": "chirone-casa5"
+  },
+  {
+   "id": "chirone-casa6"
+  },
+  {
+   "id": "chirone-casa7"
+  },
+  {
+   "id": "chirone-casa8"
+  },
+  {
+   "id": "chirone-casa9"
+  },
+  {
+   "id": "chirone-casa10"
+  },
+  {
+   "id": "chirone-casa11"
+  },
+  {
+   "id": "chirone-casa12"
+  },
+  {
+   "id": "chirone-ariete"
+  },
+  {
+   "id": "chirone-toro"
+  },
+  {
+   "id": "chirone-gemelli"
+  },
+  {
+   "id": "chirone-cancro"
+  },
+  {
+   "id": "chirone-leone"
+  },
+  {
+   "id": "chirone-vergine"
+  },
+  {
+   "id": "chirone-bilancia"
+  },
+  {
+   "id": "chirone-scorpione"
+  },
+  {
+   "id": "chirone-sagittario"
+  },
+  {
+   "id": "chirone-capricorno"
+  },
+  {
+   "id": "chirone-acquario"
+  },
+  {
+   "id": "chirone-pesci"
+  },
+  {
+   "id": "chirone"
+  },
+  {
+   "id": "mercurio-retrogrado"
+  },
+  {
+   "id": "venere-retrogrado"
+  },
+  {
+   "id": "marte-retrogrado"
+  },
+  {
+   "id": "giove-retrogrado"
+  },
+  {
+   "id": "saturno-retrogrado"
+  },
+  {
+   "id": "urano-retrogrado"
+  },
+  {
+   "id": "nettuno-retrogrado"
+  },
+  {
+   "id": "plutone-retrogrado"
+  },
+  {
+   "id": "chirone-retrogrado"
+  },
+  {
+   "id": "ascendente"
+  },
+  {
+   "id": "discendente"
+  },
+  {
+   "id": "medio-cielo"
+  },
+  {
+   "id": "imum-coeli"
+  },
+  {
+   "id": "nodo-nord"
+  },
+  {
+   "id": "nodo-sud"
+  },
+  {
+   "id": "parte-fortuna"
+  }
+ ],
+ "extra": [
+  "segno-ariete",
+  "segno-toro",
+  "segno-gemelli",
+  "segno-cancro",
+  "segno-leone",
+  "segno-vergine",
+  "segno-bilancia",
+  "segno-scorpione",
+  "segno-sagittario",
+  "segno-capricorno",
+  "segno-acquario",
+  "segno-pesci",
+  "casa1",
+  "casa2",
+  "casa3",
+  "casa4",
+  "casa5",
+  "casa6",
+  "casa7",
+  "casa8",
+  "casa9",
+  "casa10",
+  "casa11",
+  "casa12"
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "venere-casa12",
+ "lang": "en",
+ "planet": "venere",
+ "house": 12,
+ "accent": [
+  236,
+  128,
+  140
+ ],
+ "title": [
+  "Venus",
+  "in the 12th house"
+ ],
+ "labels": {
+  "place": "12th house",
+  "placeKeys": "solitude · secrets · the inner life",
+  "planet": "Venus",
+  "planetKeys": "love · beauty · closeness",
+  "t1": "Hellenistic",
+  "t1Text": "sorrows because of love",
+  "t2": "Jyotish",
+  "t2Text": "pleasure and splendour",
+  "psy": "Psychological",
+  "psyText": "giving a great deal, without saying so",
+  "eso": "Esoteric",
+  "esoText": "love as service, never counted",
+  "cta1": "Is your Venus in the 12th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.6
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Venus in your twelfth house?",
+    "You were probably told | your loves will stay hidden.",
+    "But have you ever asked | who a secret garden is for?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a gardener | who planted only at night, | behind a wall with no gate.",
+    "Her roses were the most beautiful | in the land. | No one had ever seen them."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "It was safer that way, | she told herself.",
+    "What no one sees, | no one can trample."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One spring evening, | a blind traveler | stopped outside the wall.",
+    "What a garden you must have, | he said.",
+    "I could smell it | from the road."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "She was silent. | Then she asked: | how do you know it is beautiful?",
+    "He smiled.",
+    "You hid the roses. | You could not hide | their scent."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, the twelfth house | is the sky that has just risen: | the hidden room of the chart.",
+    "Solitude, secrets, | the inner life.",
+    "And Venus is love, beauty, | the wish to be close."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Ancient astrologers | feared this place: | sorrows because of love.",
+    "In India | the verdict is reversed: | pleasure, and splendour."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees a heart | that gives a great deal, | often without saying so.",
+    "Letting yourself be seen | is an act of trust.",
+    "The esoteric tradition | sees love as service:",
+    "given in silence, | and never counted."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in the twelfth house | does not hide your love.",
+    "It asks you to open a gate."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "That night, the gardener | took one stone from the wall. | Then another.",
+    "By morning there was a gate, | and someone was already | standing in it.",
+    "Some gardens have no gate. | Hers does now."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in the twelfth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of mystery, lingering on the beauty of the roses.",
+  "p2": "Here she is quieter and a little sad, guarded, as someone protecting something fragile.",
+  "p3": "Here she narrates calmly and gently; when the traveler speaks she sounds amused and kind.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then brighter and lighter for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and hopeful, relief rising gently; the last two sentences come with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "semi": {
+  "p2": 11
+ }
+}
