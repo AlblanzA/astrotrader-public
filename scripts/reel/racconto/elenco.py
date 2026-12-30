@@ -5,14 +5,15 @@ import os, json, glob, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.environ.get('GITHUB_REPOSITORY', '')
 tutti = sorted(os.path.basename(f)[:-5].rsplit('.', 1) for f in glob.glob(HERE + '/storie/*.json'))
 temi = [x for x in os.environ.get('TEMI', '').split(',') if x]; lingue = [x for x in os.environ.get('LINGUE', '').split(',') if x]; rifai = os.environ.get('RIFAI') == '1'
+voci = json.load(open(HERE + '/voci.json')); pronte = {l for l, x in voci.items() if isinstance(x, dict) and x.get('produzione')}
 voluti = set()
 if temi or lingue: voluti = {(i, l) for i, l in map(tuple, tutti) if (not temi or i in temi) and (not lingue or l in lingue)}
 else:
     rich = [json.load(open(f)) for f in sorted(glob.glob(HERE + '/richieste/*.json'))]
     for r in rich:
         rifai = rifai or bool(r.get('rifai'))
-        voluti |= {(i, l) for i, l in map(tuple, tutti) if (not r.get('temi') or i in r['temi']) and (not r.get('lingue') or l in r['lingue'])}
-    if not rich: voluti = set(map(tuple, tutti))
+        voluti |= {(i, l) for i, l in map(tuple, tutti) if (not r.get('temi') or i in r['temi']) and (l in r['lingue'] if r.get('lingue') else l in pronte)}
+    if not rich: voluti = {(i, l) for i, l in map(tuple, tutti) if l in pronte}
 fatti = {}
 def gia(gruppo):
     if gruppo not in fatti:

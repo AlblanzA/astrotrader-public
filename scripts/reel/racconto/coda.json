@@ -1,5 +1,5 @@
 {
- "nota": "Coda di produzione dei reel-racconto (serie F). Ordine: per ogni corpo le 12 case, i 12 segni, poi il corpo in generale; quindi retrogradi e punti. `extra` = segni e case da soli: prima va scritto il master.",
+ "nota": "Coda di produzione dei reel-racconto (serie F). `coda`: i 264 temi pianeta in casa e pianeta in segno, nell'ordine di lavoro (per ogni corpo le 12 case e poi i 12 segni). `dopo`: pianeti in generale, retrogradi e punti: prima va esteso il nucleo grafico, che oggi disegna solo pianeta in casa o in segno. `extra`: segni e case da soli, senza master. Un tema è scritto quando ha `stato.parabola: fatta` e i copioni di tutte le lingue.",
  "lingue": [
   "en",
   "it",
@@ -103,9 +103,6 @@
    "id": "venere-pesci"
   },
   {
-   "id": "venere"
-  },
-  {
    "id": "luna-casa1"
   },
   {
@@ -176,9 +173,6 @@
   },
   {
    "id": "luna-pesci"
-  },
-  {
-   "id": "luna"
   },
   {
    "id": "sole-casa1"
@@ -253,9 +247,6 @@
    "id": "sole-pesci"
   },
   {
-   "id": "sole"
-  },
-  {
    "id": "marte-casa1"
   },
   {
@@ -326,9 +317,6 @@
   },
   {
    "id": "marte-pesci"
-  },
-  {
-   "id": "marte"
   },
   {
    "id": "mercurio-casa1"
@@ -414,9 +402,6 @@
    }
   },
   {
-   "id": "mercurio"
-  },
-  {
    "id": "giove-casa1"
   },
   {
@@ -487,9 +472,6 @@
   },
   {
    "id": "giove-pesci"
-  },
-  {
-   "id": "giove"
   },
   {
    "id": "saturno-casa1"
@@ -567,9 +549,6 @@
    "id": "saturno-pesci"
   },
   {
-   "id": "saturno"
-  },
-  {
    "id": "urano-casa1"
   },
   {
@@ -640,9 +619,6 @@
   },
   {
    "id": "urano-pesci"
-  },
-  {
-   "id": "urano"
   },
   {
    "id": "nettuno-casa1"
@@ -717,9 +693,6 @@
    "id": "nettuno-pesci"
   },
   {
-   "id": "nettuno"
-  },
-  {
    "id": "plutone-casa1"
   },
   {
@@ -792,9 +765,6 @@
    "id": "plutone-pesci"
   },
   {
-   "id": "plutone"
-  },
-  {
    "id": "chirone-casa1"
   },
   {
@@ -865,57 +835,6 @@
   },
   {
    "id": "chirone-pesci"
-  },
-  {
-   "id": "chirone"
-  },
-  {
-   "id": "mercurio-retrogrado"
-  },
-  {
-   "id": "venere-retrogrado"
-  },
-  {
-   "id": "marte-retrogrado"
-  },
-  {
-   "id": "giove-retrogrado"
-  },
-  {
-   "id": "saturno-retrogrado"
-  },
-  {
-   "id": "urano-retrogrado"
-  },
-  {
-   "id": "nettuno-retrogrado"
-  },
-  {
-   "id": "plutone-retrogrado"
-  },
-  {
-   "id": "chirone-retrogrado"
-  },
-  {
-   "id": "ascendente"
-  },
-  {
-   "id": "discendente"
-  },
-  {
-   "id": "medio-cielo"
-  },
-  {
-   "id": "imum-coeli"
-  },
-  {
-   "id": "nodo-nord"
-  },
-  {
-   "id": "nodo-sud"
-  },
-  {
-   "id": "parte-fortuna"
   }
  ],
  "extra": [
@@ -943,5 +862,34 @@
   "casa10",
   "casa11",
   "casa12"
+ ],
+ "dopo": [
+  "venere",
+  "luna",
+  "sole",
+  "marte",
+  "mercurio",
+  "giove",
+  "saturno",
+  "urano",
+  "nettuno",
+  "plutone",
+  "chirone",
+  "mercurio-retrogrado",
+  "venere-retrogrado",
+  "marte-retrogrado",
+  "giove-retrogrado",
+  "saturno-retrogrado",
+  "urano-retrogrado",
+  "nettuno-retrogrado",
+  "plutone-retrogrado",
+  "chirone-retrogrado",
+  "ascendente",
+  "discendente",
+  "medio-cielo",
+  "imum-coeli",
+  "nodo-nord",
+  "nodo-sud",
+  "parte-fortuna"
  ]
 }
