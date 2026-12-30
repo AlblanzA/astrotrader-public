@@ -48,8 +48,11 @@
   {
    "id": "venere-casa12",
    "stato": {
-    "en": "video",
     "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it"
+    ],
     "nota": "voce interpretata approvata il 30/12"
    }
   },
@@ -389,9 +392,11 @@
   {
    "id": "mercurio-pesci",
    "stato": {
-    "it": "video (voce maschile, da rifare con la voce femminile italiana)",
     "parabola": "fatta",
-    "en": "copione da scrivere"
+    "copioni": [
+     "it",
+     "en"
+    ]
    }
   },
   {
@@ -484,8 +489,7 @@
   {
    "id": "saturno-casa4",
    "stato": {
-    "en": "demo con il motore vecchio",
-    "parabola": "da portare sul nucleo"
+    "parabola": "da portare sul nucleo (demo con il motore vecchio)"
    }
   },
   {

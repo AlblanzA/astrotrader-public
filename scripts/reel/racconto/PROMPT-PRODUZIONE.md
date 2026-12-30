@@ -26,22 +26,29 @@ Video verticale 1080x1920 in stile teatro d'ombre, 95–135 s, con voce femminil
 `place` riga 0 = casa o segno, riga 2 = pianeta; `trad` riga 0 e 1 = le due tradizioni; `inner` riga 0 = psicologia, riga 2 = tradizione esoterica; `lesson` riga 1 = la richiesta; `p5` ultima riga = nota del master; `cta` riga 0 = domanda, riga 1 = invito.
 
 ## Voce
-Catena per lingua in `voci.json`. Inglese (approvata): `recita.py` → `timbro.py` → `voce.py`. Le altre lingue aggiungono la rilettura nella lingua (`voce-interpretata/pronuncia.py`) e un timbro madrelingua: una voce americana che legge un'altra lingua non è accettata.
+Catena per lingua in `voci.json`. Inglese (approvata): `recita.py` → `timbro.py` → `voce.py`. Italiano (approvata) e le altre lingue: la recitazione fa da guida, viene portata su un timbro madrelingua e `pronuncia.py` rilegge il testo nella lingua. Una voce americana che legge un'altra lingua non è accettata.
 Regia: descrizione fissa della voce + una frase per scena (curiosa nell'apertura, raccolta nel momento più intenso della parabola, lenta e sicura nella lezione, leggera nell'invito).
 
 ## Controlli obbligatori prima di dichiarare fatto un tema
 1. `npx hyperframes check` senza errori.
 2. Fotogrammi: almeno uno per scena più inizio e fine di ogni scena della parabola; guardali. Niente testo su fondo chiaro, niente figure tagliate, niente sottotitolo sotto y 1713.
 3. Voce ritrascritta con whisper: ogni frase del copione presente. Se manca una parola, rigenera la scena con un altro seme (`semi`).
-4. Lingue diverse dall'inglese: `voce-interpretata/accento.py` deve dare la lingua giusta sopra 0,95 in ogni scena.
+4. Lingue diverse dall'inglese: il riconoscitore di lingua (VoxLingua107) deve dare la lingua giusta sopra 0,95 in ogni scena.
 5. File finale: 1080x1920, audio a −15 LUFS circa, nessun silenzio oltre 1,5 s, durata 95–135 s.
-6. Ricerca delle parole vietate nei testi di tutte le lingue (`scripts/dialettica-lexicon.mjs` del repo).
+6. Ricerca delle parole vietate nei testi di tutte le lingue (`scanText` di `scripts/dialettica-lexicon.mjs`).
 Riporta sempre cosa non hai potuto verificare (l'ascolto, le lingue che nessuno legge).
 
-## Produzione in serie
-- La scrittura (copione + parabola + traduzioni + fotogrammi) è leggera e si fa qui.
-- Voce e render in tutte le lingue vanno fatti dalla fabbrica su GitHub Actions (`reels-prerender-f.yml`, da creare sul modello di `reels-prerender-e.yml`): un job per gruppo e lingua, file nelle Release `reelf1-<gruppo>` come `<id>-<lingua>.mp4`, ripetibile, salta ciò che esiste.
-- Calendario: tipo F in `scripts/publish-reels.mjs` sul modello del tipo E (stato in `reel/state.json`, didascalia e hashtag dal master, controllo di durata fino a 140 s).
+## Come si lavora (repo `astrotrader-public`, cartella `scripts/reel/racconto/`)
+1. `git pull`. Leggi `coda.json`, `mondi.md`, il master del tema e i due modelli di parabola.
+2. Scrivi `storie/<id>.en.json` e `parabole/<id>.js`.
+3. Anteprima muta (pochi secondi, senza voce): `python3 anteprima.py storie/<id>.en.json /tmp/a/<id>` → `python3 costruisci.py storie/<id>.en.json /tmp/a/<id> /tmp/a/<id>/project` (nel progetto servono `progetto/*.json`, i font di `ig/fonts` in `assets/fonts` e `gsap.min.js` in `assets`, come fa `fabbrica.sh`) → `npx hyperframes check` e `npx hyperframes snapshot --at <istanti stampati dall'anteprima>`. Guarda i fotogrammi e correggi finché sono puliti.
+4. Scrivi le traduzioni `storie/<id>.<lingua>.json` e ripeti l'anteprima almeno per it, ru, zh, ja, hi (testi più lunghi, altri alfabeti).
+5. Aggiorna `coda.json` e `mondi.md`, fai un commit per tema.
+6. Per mandare i temi in fabbrica aggiungi `richieste/<data>-<nome>.json` con `{"temi": [...], "lingue": [...]}` e fai push su `main`: parte «Reels pre-render F», che salta i video già presenti, carica i nuovi nelle Release `reelf1-<gruppo>` e i rapporti in `reelf1-rapporti`. Leggi i rapporti: un tema è fatto solo con «controlli superati».
+7. Una lingua entra in fabbrica solo se in `voci.json` ha lo stato «approvata» e il file `timbri/<lingua>.wav` esiste.
+
+## Calendario
+Tipo F in `scripts/publish-reels.mjs` sul modello del tipo E (stato in `reel/state.json`, didascalia e hashtag dal master, durata ammessa fino a 140 s). Non ancora scritto: finché non c'è, nessun reel-racconto viene pubblicato.
 
 ## Tempi misurati (2 core)
 Voce di un video: circa 25 minuti. Render: 12,5 minuti. Fotogrammi di controllo: 1–2 minuti.
