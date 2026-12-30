@@ -104,13 +104,14 @@ jobs:
           nproc; free -g | sed -n 2p; df -h / | tail -1
       - name: Fabbrica ${{ matrix.lavoro.id }} ${{ matrix.lavoro.lingua }}
         env:
+          HF_HUB_OFFLINE: '1'
           ATP_PY: /home/runner/venv-p/bin/python
           ATP_PY_QWEN: /home/runner/venv-q/bin/python
           ATP_PY_CHATTERBOX: /home/runner/venv-c/bin/python
         run: |
           set -o pipefail
           SECONDS=0
-          bash scripts/reel/racconto/fabbrica.sh "${{ matrix.lavoro.id }}" "${{ matrix.lavoro.lingua }}" "/tmp/out/$NOME.mp4" 2>&1 | tr '\r' '\n' | grep -v -E 'Sampling:|it/s\]|pad_token_id|^\s*$' | tee /tmp/fabbrica.log
+          bash scripts/reel/racconto/fabbrica.sh "${{ matrix.lavoro.id }}" "${{ matrix.lavoro.lingua }}" "/tmp/out/$NOME.mp4" 2>&1 | stdbuf -oL tr '\r' '\n' | grep --line-buffered -v -E 'Sampling:|it/s\]|pad_token_id|^\s*$' | tee /tmp/fabbrica.log
           echo "tempo totale: $((SECONDS/60)) min" | tee -a /tmp/fabbrica.log
       - name: Carica il video
         run: |
@@ -121,7 +122,7 @@ jobs:
         if: always()
         run: |
           TAG=reelf1-rapporti
-          { echo "$NOME — run $GITHUB_RUN_ID — $(date -u +%FT%TZ)"; grep -E '^(==|COPERTURA|TOTALE|durata|controlli|NON SUPERATO|ok |tempo|manca|catena)|calcolo|Error|error|Traceback|Check|✗|✖' /tmp/fabbrica.log | tail -80; echo '--- ultime righe'; tail -25 /tmp/fabbrica.log; } > "/tmp/$NOME.txt" 2>/dev/null || echo "$NOME: nessun log" > "/tmp/$NOME.txt"
+          { echo "$NOME — run $GITHUB_RUN_ID — $(date -u +%FT%TZ)"; grep -E '^(==|COPERTURA|TOTALE|durata|controlli|NON SUPERATO|ok |tempo|manca|catena|recita|timbro|pronuncia)|Error|error|Traceback|Check|✗|✖' /tmp/fabbrica.log | tail -90; echo '--- ultime righe'; tail -25 /tmp/fabbrica.log; } > "/tmp/$NOME.txt" 2>/dev/null || echo "$NOME: nessun log" > "/tmp/$NOME.txt"
           [ -f "/tmp/racconto/$NOME/trascrizione.txt" ] && { echo '--- trascrizione'; cat "/tmp/racconto/$NOME/trascrizione.txt"; } >> "/tmp/$NOME.txt" || true
           gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$TAG" -R "$GITHUB_REPOSITORY" --title 'Reel F rapporti' --notes 'Rapporti della fabbrica dei reel-racconto' || sleep 5
           gh release upload "$TAG" "/tmp/$NOME.txt" -R "$GITHUB_REPOSITORY" --clobber

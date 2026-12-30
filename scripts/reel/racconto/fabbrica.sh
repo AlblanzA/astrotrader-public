@@ -13,21 +13,22 @@ cp "$HERE"/../../../ig/fonts/{Gloock-Regular,CrimsonPro-Regular,CrimsonPro-Itali
 [ -f "$W/npm/node_modules/gsap/dist/gsap.min.js" ] || npm install --silent --no-audit --no-fund --prefix "$W/npm" gsap@3.15.1
 cp "$W/npm/node_modules/gsap/dist/gsap.min.js" "$PRJ/assets/gsap.min.js"
 CATENA="$($PY -c "import json,sys;print(' '.join(json.load(open(sys.argv[1]))[sys.argv[2]]['catena']))" "$HERE/voci.json" "$LG")"; TIMBRO="$HERE/timbri/$LG.wav"
-echo "== voce ($CATENA)"
+ora() { echo "== $(date -u +%T) $*"; }
+ora "voce ($CATENA)"
 case "$CATENA" in
   "recita timbro")           "$PYQ" "$HERE/recita.py" "$STORY" "$W"; "$PYC" "$HERE/timbro.py" "$TIMBRO" "$W" scene_raw scene ;;
-  "recita timbro pronuncia") "$PYQ" "$HERE/recita.py" "$STORY" "$W"; "$PYC" "$HERE/timbro.py" "$TIMBRO" "$W" scene_raw scene_guida; "$PYC" "$HERE/pronuncia.py" "$STORY" "$W" "$TIMBRO" ;;
+  "recita timbro pronuncia") "$PYQ" "$HERE/recita.py" "$STORY" "$W"; ora "timbro della guida"; "$PYC" "$HERE/timbro.py" "$TIMBRO" "$W" scene_raw scene_guida; ora pronuncia; "$PYC" "$HERE/pronuncia.py" "$STORY" "$W" "$TIMBRO" ;;
   "pronuncia")               "$PYC" "$HERE/pronuncia.py" "$STORY" "$W" "$TIMBRO" ;;
   *) echo "catena sconosciuta: $CATENA"; exit 2 ;;
 esac
-echo "== montaggio"
+ora montaggio
 "$PY" "$HERE/voce.py" "$STORY" "$W"
 "$PY" "$HERE/musica.py" "$STORY" "$W"
 ffmpeg -v error -y -i "$W/mix_raw.wav" -af "loudnorm=I=-15:TP=-1.5:LRA=11" -ar 48000 "$W/mix.wav"
 "$PY" "$HERE/costruisci.py" "$STORY" "$W" "$PRJ"
-echo "== render"
+ora render
 (cd "$PRJ" && $HF check && $HF render -o "$W/master.tmp.mp4" -q looks)
 ffmpeg -v error -y -i "$W/master.tmp.mp4" -c:v libx264 -preset medium -crf 23 -maxrate 6M -bufsize 12M -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart "$W/finale.tmp.mp4"
-echo "== controlli"
+ora controlli
 "$PY" "$HERE/controlla.py" "$W/finale.tmp.mp4" "$W/timeline.json"
 mkdir -p "$(dirname "$OUT")"; mv "$W/finale.tmp.mp4" "$OUT"; rm -f "$W/master.tmp.mp4"; echo "ok $OUT"
