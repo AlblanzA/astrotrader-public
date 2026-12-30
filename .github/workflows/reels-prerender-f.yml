@@ -113,6 +113,7 @@ jobs:
           uv pip install -q --python ~/venv-c/bin/python torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           uv pip install -q --python ~/venv-c/bin/python chatterbox-tts==0.1.7 transformers==5.2.0 numpy==1.26.4 'setuptools<81'
           nproc; free -g | sed -n 2p; df -h / | tail -1
+          lscpu | grep -E 'Model name' || true; echo "bf16 nel processore: $(grep -c -m1 -E 'avx512_bf16|amx_bf16' /proc/cpuinfo || true)"
       - name: Fabbrica ${{ matrix.lavoro.id }} ${{ matrix.lavoro.lingua }}
         if: steps.g.outputs.fatto != 'si'
         env:

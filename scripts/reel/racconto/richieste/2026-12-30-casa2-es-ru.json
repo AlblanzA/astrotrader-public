@@ -1,0 +1,10 @@
+{
+ "temi": [
+  "venere-casa2"
+ ],
+ "lingue": [
+  "es",
+  "ru"
+ ],
+ "nota": "lavori annullati: giravano su un processore senza bf16 (recitazione lentissima)"
+}
