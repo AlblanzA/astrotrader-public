@@ -13,7 +13,22 @@
  ],
  "coda": [
   {
-   "id": "venere-casa1"
+   "id": "venere-casa1",
+   "stato": {
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2026-12-30"
+   }
   },
   {
    "id": "venere-casa2"

@@ -75,19 +75,30 @@ jobs:
     env:
       NOME: ${{ matrix.lavoro.id }}-${{ matrix.lavoro.lingua }}
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    concurrency:
+      group: reel-f-${{ matrix.lavoro.id }}-${{ matrix.lavoro.lingua }}
+      cancel-in-progress: false
     steps:
+      - name: Già fatto?
+        id: g
+        run: |
+          if [ "${{ inputs.rifai }}" != "true" ] && gh release view "reelf1-${{ matrix.lavoro.gruppo }}" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' 2>/dev/null | grep -qx "$NOME.mp4"; then echo "fatto=si" >> "$GITHUB_OUTPUT"; echo "$NOME è già nella Release: salto"; fi
       - uses: actions/checkout@v5
+        if: steps.g.outputs.fatto != 'si'
         with:
           ref: main
       - uses: actions/setup-node@v5
+        if: steps.g.outputs.fatto != 'si'
         with:
           node-version: '22'
       - uses: actions/cache/restore@v4
+        if: steps.g.outputs.fatto != 'si'
         with:
           path: ~/.cache/huggingface
           key: racconto-modelli-v1
           fail-on-cache-miss: true
       - name: Dipendenze
+        if: steps.g.outputs.fatto != 'si'
         run: |
           sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup
           sudo apt-get update -qq
@@ -103,6 +114,7 @@ jobs:
           uv pip install -q --python ~/venv-c/bin/python chatterbox-tts==0.1.7 transformers==5.2.0 numpy==1.26.4 'setuptools<81'
           nproc; free -g | sed -n 2p; df -h / | tail -1
       - name: Fabbrica ${{ matrix.lavoro.id }} ${{ matrix.lavoro.lingua }}
+        if: steps.g.outputs.fatto != 'si'
         env:
           HF_HUB_OFFLINE: '1'
           ATP_PY: /home/runner/venv-p/bin/python
@@ -114,12 +126,13 @@ jobs:
           bash scripts/reel/racconto/fabbrica.sh "${{ matrix.lavoro.id }}" "${{ matrix.lavoro.lingua }}" "/tmp/out/$NOME.mp4" 2>&1 | stdbuf -oL tr '\r' '\n' | grep --line-buffered -v -E 'Sampling:|it/s\]|pad_token_id|^\s*$' | tee /tmp/fabbrica.log
           echo "tempo totale: $((SECONDS/60)) min" | tee -a /tmp/fabbrica.log
       - name: Carica il video
+        if: steps.g.outputs.fatto != 'si'
         run: |
           TAG="reelf1-${{ matrix.lavoro.gruppo }}"
           gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$TAG" -R "$GITHUB_REPOSITORY" --title "Reel F ${{ matrix.lavoro.gruppo }}" --notes 'Reel-racconto pre-prodotti (non modificare a mano)' || sleep 5
           gh release upload "$TAG" "/tmp/out/$NOME.mp4" -R "$GITHUB_REPOSITORY" --clobber
       - name: Carica il rapporto
-        if: always()
+        if: always() && steps.g.outputs.fatto != 'si'
         run: |
           TAG=reelf1-rapporti
           { echo "$NOME — run $GITHUB_RUN_ID — $(date -u +%FT%TZ)"; grep -E '^(==|COPERTURA|TOTALE|durata|controlli|NON SUPERATO|ok |tempo|manca|catena|recita|timbro|pronuncia)|Error|error|Traceback|Check|✗|✖' /tmp/fabbrica.log | tail -90; echo '--- ultime righe'; tail -25 /tmp/fabbrica.log; } > "/tmp/$NOME.txt" 2>/dev/null || echo "$NOME: nessun log" > "/tmp/$NOME.txt"
