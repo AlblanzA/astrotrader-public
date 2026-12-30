@@ -43,6 +43,9 @@ Regia: descrizione fissa della voce + una frase per scena (curiosa nell'apertura
 6. Ricerca delle parole vietate nei testi di tutte le lingue (`scanText` di `scripts/dialettica-lexicon.mjs`).
 Riporta sempre cosa non hai potuto verificare (l'ascolto, le lingue che nessuno legge).
 
+## Due scrittori alla volta
+Prima di cominciare un tema scrivi in `coda.json` `"stato": {"in_lavorazione": "<data e ora UTC>"}`, fai commit e push subito: così un'altra sessione non prende lo stesso tema. Salta i temi presi in carico da meno di 6 ore; uno fermo da più tempo si può riprendere.
+
 ## Come si lavora (repo `astrotrader-public`, cartella `scripts/reel/racconto/`)
 1. `git pull`. Leggi `coda.json`, `mondi.md`, il master del tema e i due modelli di parabola.
 2. Scrivi `storie/<id>.en.json` e `parabole/<id>.js`.

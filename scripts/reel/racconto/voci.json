@@ -26,9 +26,9 @@
    "pronuncia"
   ],
   "timbro": "timbri/es.wav",
-  "stato": "da provare in fabbrica",
+  "stato": "provata in fabbrica il 30/12 (controlli superati, lingua riconosciuta)",
   "origine_timbro": "Kokoro ef_dora",
-  "produzione": false
+  "produzione": true
  },
  "pt": {
   "catena": [
@@ -37,9 +37,9 @@
    "pronuncia"
   ],
   "timbro": "timbri/pt.wav",
-  "stato": "da provare in fabbrica",
+  "stato": "provata in fabbrica il 30/12 (controlli superati, lingua riconosciuta)",
   "origine_timbro": "Kokoro pf_dora",
-  "produzione": false
+  "produzione": true
  },
  "fr": {
   "catena": [
@@ -48,9 +48,9 @@
    "pronuncia"
   ],
   "timbro": "timbri/fr.wav",
-  "stato": "da provare in fabbrica",
+  "stato": "provata in fabbrica il 30/12 (controlli superati, lingua riconosciuta)",
   "origine_timbro": "Kokoro ff_siwis",
-  "produzione": false
+  "produzione": true
  },
  "ja": {
   "catena": [
@@ -81,9 +81,10 @@
    "pronuncia"
   ],
   "timbro": "timbri/ru.wav",
-  "stato": "da provare in fabbrica",
+  "stato": "provata in fabbrica il 30/12 (controlli superati, lingua riconosciuta)",
   "origine_timbro": "voce disegnata con Qwen",
-  "produzione": false
+  "produzione": true,
+  "nota": "il riconoscitore la confonde a tratti con il bielorusso; manca lo strumento degli accenti tonici"
  },
  "hi": {
   "catena": [
