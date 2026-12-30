@@ -1,0 +1,199 @@
+{
+ "id": "venere-casa12",
+ "lang": "pt",
+ "planet": "venere",
+ "house": 12,
+ "accent": [
+  236,
+  128,
+  140
+ ],
+ "title": [
+  "Vênus",
+  "na casa 12"
+ ],
+ "labels": {
+  "place": "Casa 12",
+  "placeKeys": "solidão · segredos · vida interior",
+  "planet": "Vênus",
+  "planetKeys": "amor · beleza · proximidade",
+  "t1": "Helenística",
+  "t1Text": "dores por causa do amor",
+  "t2": "Jyotish",
+  "t2Text": "prazer e esplendor",
+  "psy": "Psicológica",
+  "psyText": "dar muitíssimo, sem dizer",
+  "eso": "Esotérica",
+  "esoText": "amor como serviço, nunca contado",
+  "cta1": "Você tem Vênus na casa 12?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.6
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Vênus na casa doze?",
+    "Devem ter lhe dito | que seus amores ficarão escondidos.",
+    "Mas você já se perguntou | para quem é um jardim secreto?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma jardineira | que plantava só à noite, | atrás de um muro sem portão.",
+    "Suas rosas eram as mais belas | do país. | Ninguém jamais as tinha visto."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Assim é mais seguro, | dizia a si mesma.",
+    "O que ninguém vê, | ninguém pode pisar."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Numa tarde de primavera, | um viajante cego | parou do lado de fora do muro.",
+    "Que jardim você deve ter, | disse ele.",
+    "Senti o perfume | lá da estrada."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ela ficou em silêncio. | Depois perguntou: | como você sabe que é bonito?",
+    "Ele sorriu.",
+    "Você escondeu as rosas. | Não conseguiu esconder | o perfume delas."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa doze | é o céu que acabou de nascer: | o quarto escondido do mapa.",
+    "Solidão, segredos, | a vida interior.",
+    "E Vênus é o amor, a beleza, | o desejo de proximidade."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos | temiam este lugar: | dores por causa do amor.",
+    "Na Índia | o veredito se inverte: | prazer e esplendor."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê um coração | que dá muitíssimo, | muitas vezes sem dizer.",
+    "Deixar-se ver | é um ato de confiança.",
+    "A tradição esotérica | vê o amor como serviço:",
+    "dado em silêncio, | e nunca contado."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vênus na casa doze | não esconde o seu amor.",
+    "Ela pede que você abra um portão."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Naquela noite, a jardineira | tirou uma pedra do muro. | Depois outra.",
+    "De manhã havia um portão, | e alguém já estava | parado nele.",
+    "Alguns jardins não têm portão. | O dela agora tem."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem Vênus | na casa doze?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of mystery, lingering on the beauty of the roses.",
+  "p2": "Here she is quieter and a little sad, guarded, as someone protecting something fragile.",
+  "p3": "Here she narrates calmly and gently; when the traveler speaks she sounds amused and kind.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then brighter and lighter for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and hopeful, relief rising gently; the last two sentences come with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

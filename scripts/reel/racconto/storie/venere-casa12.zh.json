@@ -1,0 +1,199 @@
+{
+ "id": "venere-casa12",
+ "lang": "zh",
+ "planet": "venere",
+ "house": 12,
+ "accent": [
+  236,
+  128,
+  140
+ ],
+ "title": [
+  "金星",
+  "在第12宮"
+ ],
+ "labels": {
+  "place": "第12宮",
+  "placeKeys": "孤獨 · 秘密 · 內在生活",
+  "planet": "金星",
+  "planetKeys": "愛 · 美 · 親近",
+  "t1": "希臘化",
+  "t1Text": "因愛而來的憂傷",
+  "t2": "吠陀占星",
+  "t2Text": "歡愉與光彩",
+  "psy": "心理",
+  "psyText": "付出很多，卻不說",
+  "eso": "秘傳",
+  "esoText": "愛即服務，從不計較",
+  "cta1": "你的金星在第12宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.6
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在第十二宮嗎？",
+    "也許有人告訴過你，| 你的愛只能藏起來。",
+    "可是你有沒有想過，| 秘密花園是為誰而開的？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一位女園丁，| 她只在夜裡種花，| 在一堵沒有門的牆後面。",
+    "她的玫瑰是全國最美的。| 卻從來沒有人見過。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "這樣比較安全，| 她對自己說。",
+    "沒有人看見的東西，| 就沒有人能踐踏。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一個春天的傍晚，| 一位失明的旅人 | 在牆外停下了腳步。",
+    "你一定有一座很美的花園，| 他說。",
+    "我在路上 | 就聞到了。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "她沉默了。| 然後問道：| 你怎麼知道它美呢？",
+    "他笑了。",
+    "你把玫瑰藏了起來。| 卻藏不住 | 它們的香氣。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第十二宮 | 是剛剛升起的那片天空：| 星盤中隱藏的房間。",
+    "孤獨、秘密、| 內在的生活。",
+    "而金星是愛、是美，| 是渴望親近。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師 | 害怕這個位置：| 因愛而來的憂傷。",
+    "在印度，| 判斷卻相反：| 歡愉與光彩。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是一顆心，| 它付出很多，| 卻常常不說出口。",
+    "讓自己被看見，| 是一種信任。",
+    "秘傳的傳統 | 把愛看作服務：",
+    "在沉默中給予，| 從不計較。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十二宮的金星 | 並沒有把你的愛藏起來。",
+    "它請你打開一扇門。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "那天夜裡，女園丁 | 從牆上取下一塊石頭。| 然後又一塊。",
+    "到了早晨，牆上有了一扇門，| 已經有人 | 站在門口。",
+    "有些花園沒有門。| 她的花園現在有了。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在第十二宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of mystery, lingering on the beauty of the roses.",
+  "p2": "Here she is quieter and a little sad, guarded, as someone protecting something fragile.",
+  "p3": "Here she narrates calmly and gently; when the traveler speaks she sounds amused and kind.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then brighter and lighter for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and hopeful, relief rising gently; the last two sentences come with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -26,7 +26,7 @@ el('reg', lin('trad', 1), tr['end'] - 0.3, f'<div class="r1">{E_(L["t2"])}</div>
 el('reg', lin('inner', 0), lin('inner', 2) - 0.1, f'<div class="r1">{E_(L["psy"])}</div><div class="r2">{E_(L["psyText"])}</div>', 'r_psy', 'top:850px')
 el('reg', lin('inner', 2), inn['end'] - 0.3, f'<div class="r1">{E_(L["eso"])}</div><div class="r2">{E_(L["esoText"])}</div>', 'r_eso', 'top:850px')
 a = '<br>'.join(E_(c['text']) for c in ls['caps'] if c['line'] == 0); b = ' '.join(c['text'] for c in ls['caps'] if c['line'] == 1)
-el('big', lin('lesson', 0), ls['end'] - 0.2, f'<div class="b1">{a}</div>', 'big1', 'top:500px')
+el('big', lin('lesson', 0), ls['end'] - 0.2, f'<div class="b1">{a}</div>', 'big1', 'bottom:1262px')   # ancorata in basso: una riga in più cresce verso l'alto e non tocca la richiesta
 el('big', lin('lesson', 1), ls['end'] - 0.2, f'<div class="b2">{E_(b)}</div>', 'big2', 'top:770px', 24)
 q2 = ' '.join(c['text'] for c in ct['caps'] if c['line'] == 1)
 el('cta', ct['start'] + 0.3, T - 0.5, f'<div class="q">{E_(L["cta1"])}</div><div class="q2">{E_(q2)}</div>', 'cta1', 'top:1300px')
@@ -48,7 +48,9 @@ page = f'''<!doctype html>
 html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: rgba(4,5,14,1); }}
 #root {{ position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Crimson Pro", serif; color: rgba(246,234,208,1); }}
 #stage {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }}
-.clip {{ position: absolute; left: 0; width: 1080px; text-align: center; }}
+.clip {{ position: absolute; left: 0; width: 1080px; text-align: center; text-wrap: balance; }}
+html[lang="ja"] .clip {{ word-break: auto-phrase; }}
+html[lang="zh"] .clip, html[lang="ja"] .clip {{ line-break: strict; }}
 .cap {{ top: 1478px; padding: 0 150px; font-size: 58px; line-height: 1.22; letter-spacing: 0.005em; text-shadow: 0 2px 18px rgba(0,0,0,0.9), 0 0 3px rgba(0,0,0,0.8); }}
 .title {{ top: 176px; }}
 .t1 {{ font-family: "Gloock"; font-size: 132px; line-height: 1; color: rgba(236,198,112,1); text-shadow: 0 0 44px rgba(255,178,92,0.35); }}

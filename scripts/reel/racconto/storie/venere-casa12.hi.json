@@ -1,0 +1,199 @@
+{
+ "id": "venere-casa12",
+ "lang": "hi",
+ "planet": "venere",
+ "house": 12,
+ "accent": [
+  236,
+  128,
+  140
+ ],
+ "title": [
+  "शुक्र",
+  "बारहवें भाव में"
+ ],
+ "labels": {
+  "place": "बारहवाँ भाव",
+  "placeKeys": "एकांत · रहस्य · भीतर का जीवन",
+  "planet": "शुक्र",
+  "planetKeys": "प्रेम · सौंदर्य · निकटता",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "प्रेम के कारण दुख",
+  "t2": "ज्योतिष",
+  "t2Text": "सुख और वैभव",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "बहुत देना, बिना कहे",
+  "eso": "गूढ़",
+  "esoText": "प्रेम सेवा है, बिना गिनती",
+  "cta1": "क्या आपका शुक्र बारहवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.6
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र बारहवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आपका प्रेम छिपा ही रहेगा।",
+    "पर क्या आपने कभी सोचा है | कि गुप्त बग़ीचा किसके लिए होता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक मालिन थी | जो केवल रात में पौधे लगाती थी, | बिना दरवाज़े की दीवार के पीछे।",
+    "उसके गुलाब पूरे देश में | सबसे सुंदर थे। | पर उन्हें किसी ने कभी देखा नहीं था।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "यही ज़्यादा सुरक्षित है, | वह अपने आप से कहती थी।",
+    "जिसे कोई देखता नहीं, | उसे कोई रौंद नहीं सकता।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "बसंत की एक शाम, | एक नेत्रहीन राहगीर | दीवार के बाहर रुक गया।",
+    "आपका बग़ीचा कितना सुंदर होगा, | उसने कहा।",
+    "इसकी ख़ुशबू मुझे | रास्ते से ही आ गई।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "वह चुप रही। | फिर उसने पूछा: | तुम्हें कैसे पता कि यह सुंदर है?",
+    "वह मुस्कुराया।",
+    "आपने गुलाब छिपा लिए। | पर उनकी ख़ुशबू | नहीं छिपा पाईं।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में बारहवाँ भाव | वह आकाश है जो अभी-अभी उदय हुआ है: | कुंडली का छिपा हुआ कमरा।",
+    "एकांत, रहस्य, | भीतर का जीवन।",
+    "और शुक्र है प्रेम, सौंदर्य, | और पास आने की चाह।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | इस स्थान से डरते थे: | प्रेम के कारण दुख।",
+    "भारत में | निर्णय उलट जाता है: | सुख और वैभव।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान एक ऐसा हृदय देखता है | जो बहुत कुछ देता है, | अक्सर बिना कहे।",
+    "ख़ुद को दिखने देना | भरोसे का काम है।",
+    "गूढ़ परंपरा | प्रेम को सेवा के रूप में देखती है:",
+    "जो चुपचाप दी जाती है, | और कभी गिनी नहीं जाती।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "बारहवें भाव का शुक्र | आपके प्रेम को छिपाता नहीं है।",
+    "वह आपसे एक दरवाज़ा खोलने को कहता है।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "उस रात मालिन ने | दीवार से एक पत्थर निकाला। | फिर एक और।",
+    "सुबह तक वहाँ एक दरवाज़ा था, | और कोई पहले से ही | उसमें खड़ा था।",
+    "कुछ बग़ीचों में दरवाज़ा नहीं होता। | उसके बग़ीचे में अब है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | बारहवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of mystery, lingering on the beauty of the roses.",
+  "p2": "Here she is quieter and a little sad, guarded, as someone protecting something fragile.",
+  "p3": "Here she narrates calmly and gently; when the traveler speaks she sounds amused and kind.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then brighter and lighter for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and hopeful, relief rising gently; the last two sentences come with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

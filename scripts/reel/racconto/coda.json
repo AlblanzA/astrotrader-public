@@ -51,9 +51,19 @@
     "parabola": "fatta",
     "copioni": [
      "en",
-     "it"
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
     ],
-    "nota": "voce interpretata approvata il 30/12"
+    "video": [
+     "en",
+     "it"
+    ]
    }
   },
   {
@@ -396,6 +406,10 @@
     "copioni": [
      "it",
      "en"
+    ],
+    "video": [
+     "en",
+     "it"
     ]
    }
   },

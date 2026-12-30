@@ -22,6 +22,11 @@ Video verticale 1080x1920 in stile teatro d'ombre, 95–135 s, con voce femminil
 - `storie/<id>.<lingua>.json` per it, es, pt, fr, ru, zh, ja, hi: stessa storia e stessa regia, testi tradotti da madrelingua (non parola per parola), etichette dal master nella lingua giusta.
 - Una riga in `mondi.md`: tema, mondo, personaggi, oggetto simbolo.
 
+## Misure dei testi
+- Sottotitoli: ogni pezzo fra `|` sta in due righe (circa 34 lettere latine, 16 caratteri cinesi o giapponesi).
+- `lesson`: la prima frase al massimo tre righe a schermo, la seconda al massimo tre (in pratica 45 lettere latine o 20 caratteri cinesi o giapponesi ciascuna).
+- Titoli ed etichette: guardali nell'anteprima di ogni lingua, niente a capo che spezza una parola.
+
 ## Agganci che il nucleo si aspetta
 `place` riga 0 = casa o segno, riga 2 = pianeta; `trad` riga 0 e 1 = le due tradizioni; `inner` riga 0 = psicologia, riga 2 = tradizione esoterica; `lesson` riga 1 = la richiesta; `p5` ultima riga = nota del master; `cta` riga 0 = domanda, riga 1 = invito.
 

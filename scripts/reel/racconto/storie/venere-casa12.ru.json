@@ -1,0 +1,199 @@
+{
+ "id": "venere-casa12",
+ "lang": "ru",
+ "planet": "venere",
+ "house": 12,
+ "accent": [
+  236,
+  128,
+  140
+ ],
+ "title": [
+  "Венера",
+  "в 12-м доме"
+ ],
+ "labels": {
+  "place": "12-й дом",
+  "placeKeys": "уединение · тайны · внутренняя жизнь",
+  "planet": "Венера",
+  "planetKeys": "любовь · красота · близость",
+  "t1": "Эллинистическая",
+  "t1Text": "печали из-за любви",
+  "t2": "Джйотиш",
+  "t2Text": "наслаждение и великолепие",
+  "psy": "Психологическая",
+  "psyText": "отдавать много, не говоря",
+  "eso": "Эзотерическая",
+  "esoText": "любовь как служение, без счёта",
+  "cta1": "Ваша Венера в 12-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.6
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в двенадцатом доме?",
+    "Вам наверняка говорили, | что ваша любовь останется скрытой.",
+    "Но задумывались ли вы, | для кого растёт тайный сад?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была садовница, | которая сажала цветы только ночью, | за стеной без калитки.",
+    "Её розы были самыми красивыми | в округе. | Их никто никогда не видел."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Так надёжнее, | говорила она себе.",
+    "Чего никто не видит, | того никто не растопчет."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды весенним вечером | слепой путник | остановился у стены.",
+    "Какой у тебя, должно быть, сад, | сказал он.",
+    "Я услышал его запах | ещё с дороги."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Она молчала. | Потом спросила: | откуда ты знаешь, что он красив?",
+    "Он улыбнулся.",
+    "Ты спрятала розы. | Но не смогла спрятать | их аромат."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии двенадцатый дом — | это небо, которое только что взошло: | потайная комната карты.",
+    "Уединение, тайны, | внутренняя жизнь.",
+    "А Венера — это любовь, красота, | желание близости."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | опасались этого места: | печали из-за любви.",
+    "В Индии | вердикт обратный: | наслаждение и великолепие."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит сердце, | которое отдаёт очень много, | часто не говоря об этом.",
+    "Позволить себя увидеть — | это акт доверия.",
+    "Эзотерическая традиция | видит любовь как служение:",
+    "отданное в тишине | и никогда не сосчитанное."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в двенадцатом доме | не прячет вашу любовь.",
+    "Она просит открыть калитку."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "В ту ночь садовница | вынула из стены один камень. | Потом ещё один.",
+    "К утру в стене была калитка, | и кто-то уже стоял | на пороге.",
+    "У некоторых садов нет калитки. | У её сада теперь есть."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в двенадцатом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of mystery, lingering on the beauty of the roses.",
+  "p2": "Here she is quieter and a little sad, guarded, as someone protecting something fragile.",
+  "p3": "Here she narrates calmly and gently; when the traveler speaks she sounds amused and kind.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then brighter and lighter for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and hopeful, relief rising gently; the last two sentences come with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

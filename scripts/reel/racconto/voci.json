@@ -1,5 +1,5 @@
 {
- "nota": "Catena della voce per lingua. recita = Qwen3-TTS VoiceDesign con regia per scena; timbro = conversione di voce Chatterbox verso timbri/<lingua>.wav; pronuncia = rilettura Chatterbox Multilingual che prende voce, tono e ritmo dalla guida. Senza pronuncia l'audio finale è la recitazione portata sul timbro. `stato`: approvata = sentita e approvata dal titolare; da provare in fabbrica = timbro pronto (lingua riconosciuta e testo ritrascritto), nessun video ancora generato; da provare = manca il timbro.",
+ "nota": "Catena della voce per lingua. recita = Qwen3-TTS VoiceDesign con regia per scena; timbro = conversione di voce Chatterbox verso timbri/<lingua>.wav; pronuncia = rilettura Chatterbox Multilingual che prende voce, tono e ritmo dalla guida. Senza pronuncia l'audio finale è la recitazione portata sul timbro. `stato`: approvata = sentita e approvata dal titolare; da provare in fabbrica = timbro pronto (lingua riconosciuta e testo ritrascritto), nessun video ancora generato; da provare = manca il timbro. Il 30/12 il titolare ha approvato la voce femminile per tutte le lingue: le lingue «da provare in fabbrica» entrano in produzione quando il loro primo video supera i controlli.",
  "en": {
   "catena": [
    "recita",
@@ -63,8 +63,9 @@
    "timbro",
    "pronuncia"
   ],
-  "timbro": "timbri/zh.wav (da creare: la prima prova con Qwen è stata scartata, il riconoscitore non la sente come cinese)",
-  "stato": "da provare"
+  "timbro": "timbri/zh.wav",
+  "stato": "da provare in fabbrica",
+  "origine_timbro": "voce disegnata con Qwen (testo ritrascritto bene; il riconoscitore di lingua la scambia per coreano)"
  },
  "ru": {
   "catena": [

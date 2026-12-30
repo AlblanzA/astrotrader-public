@@ -1,0 +1,199 @@
+{
+ "id": "venere-casa12",
+ "lang": "ja",
+ "planet": "venere",
+ "house": 12,
+ "accent": [
+  236,
+  128,
+  140
+ ],
+ "title": [
+  "金星",
+  "第12ハウス"
+ ],
+ "labels": {
+  "place": "第12ハウス",
+  "placeKeys": "孤独 · 秘密 · 内なる暮らし",
+  "planet": "金星",
+  "planetKeys": "愛 · 美 · 親しさ",
+  "t1": "ヘレニズム",
+  "t1Text": "愛ゆえの悲しみ",
+  "t2": "ジョーティシュ",
+  "t2Text": "喜びと輝き",
+  "psy": "心理",
+  "psyText": "多くを与え、語らない",
+  "eso": "秘教",
+  "esoText": "奉仕としての愛",
+  "cta1": "あなたの金星は第12ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.6
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は第十二ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| あなたの愛は隠れたままだと。",
+    "でも、考えたことはありますか。| 秘密の庭は、誰のためにあるのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、ひとりの庭師がいました。| 彼女は夜にだけ花を植えました。| 門のない塀の向こうで。",
+    "彼女の薔薇は、国じゅうでいちばん美しい。| けれど、誰も見たことがありませんでした。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "このほうが安全だから、| と彼女は自分に言い聞かせました。",
+    "誰にも見えないものは、| 誰にも踏みにじられない。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある春の夕暮れ、| 目の見えない旅人が | 塀の外で足を止めました。",
+    "きっと素晴らしい庭をお持ちですね、| と旅人は言いました。",
+    "道からでも | 香りがしましたよ。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "彼女は黙っていました。| それから尋ねました。| どうして美しいとわかるのですか。",
+    "旅人はほほえみました。",
+    "あなたは薔薇を隠した。| けれど、香りまでは | 隠せなかった。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第十二ハウスは、| 昇ったばかりの空。| チャートの隠れた部屋です。",
+    "孤独、秘密、| 内なる暮らし。",
+    "そして金星は、愛と美、| そばにいたいという願いです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は | この場所を恐れました。| 愛ゆえの悲しみ、と。",
+    "インドでは | 判断が逆になります。| 喜びと輝き、と。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| たくさん与えながら、| それを口にしない心です。",
+    "自分を見せることは、| 信頼のしるしです。",
+    "秘教の伝統は、| 愛を奉仕として見ます。",
+    "静かに与えられ、| けっして数えられない愛。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十二ハウスの金星は、| あなたの愛を隠しません。",
+    "門を開けてほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "その夜、庭師は | 塀から石をひとつ外しました。| そして、もうひとつ。",
+    "朝には門ができていて、| もう誰かが | そこに立っていました。",
+    "門のない庭もあります。| 彼女の庭には、いま、門があります。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 第十二ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of mystery, lingering on the beauty of the roses.",
+  "p2": "Here she is quieter and a little sad, guarded, as someone protecting something fragile.",
+  "p3": "Here she narrates calmly and gently; when the traveler speaks she sounds amused and kind.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then brighter and lighter for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and hopeful, relief rising gently; the last two sentences come with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
