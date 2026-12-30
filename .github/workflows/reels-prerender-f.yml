@@ -136,7 +136,7 @@ jobs:
         if: always() && steps.g.outputs.fatto != 'si'
         run: |
           TAG=reelf1-rapporti
-          { echo "$NOME — run $GITHUB_RUN_ID — $(date -u +%FT%TZ)"; grep -E '^(==|COPERTURA|TOTALE|durata|controlli|NON SUPERATO|ok |tempo|manca|catena|recita|timbro|pronuncia)|Error|error|Traceback|Check|✗|✖' /tmp/fabbrica.log | tail -90; echo '--- ultime righe'; tail -25 /tmp/fabbrica.log; } > "/tmp/$NOME.txt" 2>/dev/null || echo "$NOME: nessun log" > "/tmp/$NOME.txt"
+          { echo "$NOME — run $GITHUB_RUN_ID — $(date -u +%FT%TZ)"; grep -E '^(==|COPERTURA|SCENE|TOTALE|durata|controlli|NON SUPERATO|ok |tempo|manca|catena|recita|timbro|pronuncia|Model name|bf16)|Error|error|Traceback|Check|✗|✖' /tmp/fabbrica.log | tail -90; echo '--- ultime righe'; tail -25 /tmp/fabbrica.log; } > "/tmp/$NOME.txt" 2>/dev/null || echo "$NOME: nessun log" > "/tmp/$NOME.txt"
           [ -f "/tmp/racconto/$NOME/trascrizione.txt" ] && { echo '--- trascrizione'; cat "/tmp/racconto/$NOME/trascrizione.txt"; } >> "/tmp/$NOME.txt" || true
           gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$TAG" -R "$GITHUB_REPOSITORY" --title 'Reel F rapporti' --notes 'Rapporti della fabbrica dei reel-racconto' || sleep 5
           gh release upload "$TAG" "/tmp/$NOME.txt" -R "$GITHUB_REPOSITORY" --clobber

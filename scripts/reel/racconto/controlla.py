@@ -4,6 +4,7 @@ uso: controlla.py video.mp4 timeline.json | controlla.py --deboli timeline.json 
 import sys, json, subprocess, re, os
 SOGLIA = {'hi': 0.5, 'ja': 0.7, 'zh': 0.7}   # whisper scrive le lingue senza spazi con omofoni (金星/近世) e l'hindi con grafie sue: lì la soglia è più bassa
 def deboli(tl, margine):
+    if tl.get('lang') == 'hi': return []   # in hindi whisper small si perde in ripetizioni e salta scene intere: la misura per scena non vale
     so = SOGLIA.get(tl.get('lang'), 0.85) - margine
     return [(s['id'], s['cop']) for s in tl['scenes'] if s['id'] != 'cta' and s.get('n', 0) >= 6 and s.get('cop', 1) < so]   # l'invito finale resta fuori: whisper taglia spesso le ultime parole
 if sys.argv[1] == '--deboli':   # scene da far rileggere: fabbrica.sh le rigenera con un altro seme
