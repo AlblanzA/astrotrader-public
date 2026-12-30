@@ -1,0 +1,216 @@
+{
+ "id": "venere-casa2",
+ "lang": "ja",
+ "planet": "venere",
+ "house": 2,
+ "accent": [
+  238,
+  170,
+  70
+ ],
+ "title": [
+  "金星",
+  "第2ハウス"
+ ],
+ "labels": {
+  "place": "第2ハウス",
+  "placeKeys": "お金 · 持ち物 · 価値",
+  "planet": "金星",
+  "planetKeys": "優美 · 喜び · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "夜なら少しずつ増す豊かさ",
+  "t2": "ジョーティシュ",
+  "t2Text": "さまざまに豊かな詩人",
+  "psy": "心理",
+  "psyText": "私の価値は？",
+  "eso": "秘教",
+  "esoText": "与えられるものだけが自分のもの",
+  "cta1": "あなたの金星は第2ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.4,
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    2
+   ],
+   "n": 7,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.9
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は第二ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| すべてはお金の話だと。",
+    "でも、考えたことはありますか。| 値段のつかない何を持っているのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、丘で蜂を飼う娘がいました。| 娘は道ばたで | はちみつを売っていました。",
+    "びんをひとつずつ、| 最後の一滴まで量りました。| そして働きながら、歌っていました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "毎晩、娘はコインを数えました。| そして毎晩、| 足りないと思いました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "やがて冬が来ました。| 蜂は眠り、| びんは空になりました。",
+    "売るものは、もう何もありません。",
+    "それでも旅人たちは、| 娘の台の前で足を止めました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "はちみつはありません、| と娘は言いました。",
+    "知っていますよ、| とおばあさんが答えました。| はちみつのために来たのではないの。",
+    "あなたの歌を聴きに来たのです。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第二ハウスは、| 第一ハウスのすぐあとに昇る空。| 私たちを支えるものです。",
+    "お金、持ち物、資源、| 大切にしているもの。",
+    "そして金星は、優美さと喜び、| 美しいものを好む心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| ここに、夜生まれなら魅力ある人と、| 少しずつ増す豊かさを見ました。",
+    "インドの古典は、| さまざまに豊かな | 詩人を描いています。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、美しいものへの愛と、| もっと深い問いです。",
+    "私の価値は、どれほどか。",
+    "秘教の伝統は、| 豊かさを、手を通り抜ける | 光として見ます。",
+    "本当に自分のものは、| 人に与えられるものだけ。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第二ハウスの金星は、| 多くを求めません。",
+    "自分の価値を知ってほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "春になると巣箱は目を覚まし、| びんはまたいっぱいになりました。",
+    "けれど夜、| 娘はもう数えませんでした。",
+    "ゆっくり育つものには、| 根があります。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 第二ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the warm summer evening.",
+  "p2": "Here she is quiet and a little worried, almost a whisper, alone at night.",
+  "p3": "Here she is hushed and a little sad, like snow falling; the last sentence carries a small surprise.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the old woman's words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

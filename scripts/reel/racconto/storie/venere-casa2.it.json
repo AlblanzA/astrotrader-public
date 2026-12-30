@@ -1,0 +1,216 @@
+{
+ "id": "venere-casa2",
+ "lang": "it",
+ "planet": "venere",
+ "house": 2,
+ "accent": [
+  238,
+  170,
+  70
+ ],
+ "title": [
+  "Venere",
+  "in casa 2"
+ ],
+ "labels": {
+  "place": "Casa 2",
+  "placeKeys": "denaro · beni · valore",
+  "planet": "Venere",
+  "planetKeys": "grazia · piacere · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "di notte, mezzi che crescono piano",
+  "t2": "Jyotish",
+  "t2Text": "un poeta, ricco in molti modi",
+  "psy": "Psicologica",
+  "psyText": "quanto valgo?",
+  "eso": "Esoterica",
+  "esoText": "possiedi ciò che sai donare",
+  "cta1": "Hai Venere in casa 2?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.4,
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    2
+   ],
+   "n": 7,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.9
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in casa due?",
+    "Ti avranno detto | che è tutta una questione di denaro.",
+    "Ma ti sei mai chiesto | che cosa possiedi che non ha prezzo?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una ragazza | che teneva le api su una collina, | e vendeva il suo miele | sul ciglio della strada.",
+    "Pesava ogni barattolo | fino all'ultima goccia. | E mentre lavorava, cantava."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ogni notte contava le sue monete, | e ogni notte | erano troppo poche."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Poi venne l'inverno. | Le api dormivano, | e i barattoli restarono vuoti.",
+    "Non aveva più niente da vendere.",
+    "Eppure i viandanti | continuavano a fermarsi al suo banco."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Non ho miele, | disse loro la ragazza.",
+    "Lo sappiamo, | rispose una vecchia. | Non siamo venuti per il miele.",
+    "Siamo venuti a sentirti cantare."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa due | è il cielo che sorge subito dopo la prima: | ciò che ci sostiene.",
+    "Denaro, beni, risorse, | le cose a cui diamo valore.",
+    "E Venere è la grazia, il piacere, | il gusto per ciò che è bello."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi | vedevano qui, di notte, persone affascinanti | i cui mezzi crescono a poco a poco.",
+    "In India | i classici descrivono un poeta, | ricco in molti modi."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede l'amore per le cose belle, | e una domanda più profonda:",
+    "quanto valgo?",
+    "La tradizione esoterica | vede la ricchezza come una luce | che passa per le mani:",
+    "possiedi davvero | soltanto ciò che sai donare."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in casa due | non ti chiede di avere di più.",
+    "Ti chiede di conoscere il tuo valore."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "A primavera le arnie si svegliarono, | e i barattoli tornarono pieni.",
+    "Ma la notte | lei non contava più.",
+    "Ciò che cresce piano | ha radici."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in casa due?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the warm summer evening.",
+  "p2": "Here she is quiet and a little worried, almost a whisper, alone at night.",
+  "p3": "Here she is hushed and a little sad, like snow falling; the last sentence carries a small surprise.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the old woman's words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

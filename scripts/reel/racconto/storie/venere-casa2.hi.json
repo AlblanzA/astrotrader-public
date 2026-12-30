@@ -1,0 +1,216 @@
+{
+ "id": "venere-casa2",
+ "lang": "hi",
+ "planet": "venere",
+ "house": 2,
+ "accent": [
+  238,
+  170,
+  70
+ ],
+ "title": [
+  "शुक्र",
+  "दूसरे भाव में"
+ ],
+ "labels": {
+  "place": "दूसरा भाव",
+  "placeKeys": "धन · संपत्ति · मूल्य",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आनंद · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "रात में धीरे-धीरे बढ़ते साधन",
+  "t2": "ज्योतिष",
+  "t2Text": "कई तरह से संपन्न कवि",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "मेरा मूल्य क्या है?",
+  "eso": "गूढ़",
+  "esoText": "जो दे सको, वही तुम्हारा",
+  "cta1": "क्या आपका शुक्र दूसरे भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.4,
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    2
+   ],
+   "n": 7,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.9
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र दूसरे भाव में है?",
+    "आपसे शायद कहा गया होगा | कि यह सब पैसे की बात है।",
+    "पर क्या आपने कभी सोचा है | कि आपके पास ऐसा क्या है जिसका कोई दाम नहीं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, | एक लड़की पहाड़ी पर मधुमक्खियाँ पालती थी | और सड़क के किनारे | अपना शहद बेचती थी।",
+    "वह हर मर्तबान को | आख़िरी बूँद तक तौलती थी। | और काम करते-करते गाती रहती थी।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "हर रात वह अपने सिक्के गिनती थी, | और हर रात | वे बहुत कम निकलते थे।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "फिर सर्दी आ गई। | मधुमक्खियाँ सो गईं, | और मर्तबान ख़ाली रह गए।",
+    "उसके पास बेचने को कुछ नहीं बचा।",
+    "फिर भी राहगीर | उसकी मेज़ पर रुकते रहे।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "मेरे पास शहद नहीं है, | लड़की ने उनसे कहा।",
+    "हमें पता है, | एक बूढ़ी औरत ने कहा। | हम शहद के लिए नहीं आए।",
+    "हम तुम्हारा गाना सुनने आए हैं।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में दूसरा भाव | वह आकाश है जो पहले के ठीक बाद उदय होता है: | जो हमें सहारा देता है।",
+    "धन, संपत्ति, संसाधन, | और वे चीज़ें जिन्हें हम मूल्य देते हैं।",
+    "और शुक्र है लालित्य, आनंद, | और सुंदर चीज़ों की रुचि।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | यहाँ, रात के जन्म में, मोहक लोग देखते थे | जिनके साधन धीरे-धीरे बढ़ते हैं।",
+    "भारत में | शास्त्र एक कवि का वर्णन करते हैं, | जो कई तरह से संपन्न है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान सुंदर चीज़ों का प्रेम देखता है, | और एक गहरा प्रश्न:",
+    "मेरा मूल्य क्या है?",
+    "गूढ़ परंपरा | धन को ऐसा प्रकाश मानती है | जो हाथों से होकर गुज़रता है:",
+    "सच में तुम्हारा वही है | जो तुम दे सकते हो।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "दूसरे भाव का शुक्र | और अधिक पाने को नहीं कहता।",
+    "वह आपसे अपना मूल्य जानने को कहता है।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वसंत में छत्ते जाग उठे, | और मर्तबान फिर भर गए।",
+    "पर रात को | वह अब गिनती नहीं करती थी।",
+    "जो धीरे-धीरे बढ़ता है, | उसकी जड़ें होती हैं।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | दूसरे भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the warm summer evening.",
+  "p2": "Here she is quiet and a little worried, almost a whisper, alone at night.",
+  "p3": "Here she is hushed and a little sad, like snow falling; the last sentence carries a small surprise.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the old woman's words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

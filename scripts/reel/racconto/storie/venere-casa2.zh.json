@@ -1,0 +1,216 @@
+{
+ "id": "venere-casa2",
+ "lang": "zh",
+ "planet": "venere",
+ "house": 2,
+ "accent": [
+  238,
+  170,
+  70
+ ],
+ "title": [
+  "金星",
+  "在第2宮"
+ ],
+ "labels": {
+  "place": "第2宮",
+  "placeKeys": "金錢 · 財物 · 價值",
+  "planet": "金星",
+  "planetKeys": "優雅 · 愉悅 · 美",
+  "t1": "希臘化",
+  "t1Text": "夜生則資財漸長",
+  "t2": "吠陀占星",
+  "t2Text": "一位多方面富足的詩人",
+  "psy": "心理",
+  "psyText": "我值多少？",
+  "eso": "秘傳",
+  "esoText": "能給出的才是你的",
+  "cta1": "你的金星在第2宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.4,
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    2
+   ],
+   "n": 7,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.9
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在第二宮嗎？",
+    "也許有人告訴過你，| 這一切都和錢有關。",
+    "可是你有沒有想過，| 你擁有什麼是無價的？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前，有一個女孩在山坡上養蜂，| 在路邊 | 賣她的蜂蜜。",
+    "每一罐她都仔細地秤，| 一滴也不差。| 她一邊做事，一邊唱歌。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "每天夜裡，她都數自己的錢幣，| 而每天夜裡，| 錢幣都太少。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "後來冬天來了。| 蜜蜂睡著了，| 罐子都空了。",
+    "她再也沒有東西可賣。",
+    "可是路過的人 | 仍然在她的桌前停下。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "我沒有蜂蜜了，| 女孩對他們說。",
+    "我們知道，| 一位老婆婆回答。| 我們不是為蜂蜜來的。",
+    "我們是來聽你唱歌的。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第二宮 | 是緊接第一宮升起的那片天空：| 支撐我們的東西。",
+    "金錢、財物、資源，| 以及我們所珍視的。",
+    "而金星是優雅、是愉悅，| 是對美的品味。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師 | 在這裡看到的是，夜生的人迷人，| 資財一點一點增長。",
+    "在印度，| 經典描寫的是一位詩人，| 在許多方面都富足。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是對美好事物的喜愛，| 以及一個更深的問題：",
+    "我值多少？",
+    "秘傳的傳統 | 把財富看作一道 | 從手中流過的光：",
+    "你真正擁有的，| 只是你能給出的。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第二宮的金星 | 並不要求你擁有更多。",
+    "它是請你認識自己的價值。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "春天，蜂箱醒來了，| 罐子又裝滿了。",
+    "但到了夜裡，| 她不再數錢。",
+    "慢慢長大的東西 | 才有根。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在第二宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the warm summer evening.",
+  "p2": "Here she is quiet and a little worried, almost a whisper, alone at night.",
+  "p3": "Here she is hushed and a little sad, like snow falling; the last sentence carries a small surprise.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the old woman's words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

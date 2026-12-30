@@ -1,0 +1,216 @@
+{
+ "id": "venere-casa2",
+ "lang": "en",
+ "planet": "venere",
+ "house": 2,
+ "accent": [
+  238,
+  170,
+  70
+ ],
+ "title": [
+  "Venus",
+  "in the 2nd house"
+ ],
+ "labels": {
+  "place": "2nd house",
+  "placeKeys": "money · goods · worth",
+  "planet": "Venus",
+  "planetKeys": "grace · pleasure · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "by night, means that grow slowly",
+  "t2": "Jyotish",
+  "t2Text": "a poet, rich in many ways",
+  "psy": "Psychological",
+  "psyText": "what am I worth?",
+  "eso": "Esoteric",
+  "esoText": "you own what you can give",
+  "cta1": "Is your Venus in the 2nd house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.4,
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    2
+   ],
+   "n": 7,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.9
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Venus in your second house?",
+    "You were probably told | it is all about money.",
+    "But have you ever asked | what you own that has no price?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a girl who kept bees on a hill, | and sold her honey | by the side of the road.",
+    "She weighed every jar | to the last drop. | And while she worked, she sang."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Every night she counted her coins, | and every night | they were too few."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Then winter came. | The bees slept, | and the jars stood empty.",
+    "She had nothing left to sell.",
+    "And yet travelers | kept stopping at her table."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "I have no honey, | the girl told them.",
+    "We know, | said an old woman. | We did not come for the honey.",
+    "We came to hear you sing."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the second house | is the sky that rises right after the first: | what sustains us.",
+    "Money, goods, resources, | the things we value.",
+    "And Venus is grace, pleasure, | the taste for what is beautiful."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | saw here, by night, charming people | whose means grow little by little.",
+    "In India | the classics describe a poet, | rich in many ways."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees the love of beautiful things, | and a deeper question:",
+    "what am I worth?",
+    "The esoteric tradition | sees wealth as a light | that passes through the hands:",
+    "you truly own | only what you can give."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in the second house | does not ask you to own more.",
+    "It asks you to know your worth."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "In spring the hives woke, | and the jars were full again.",
+    "But at night | she no longer counted.",
+    "What grows slowly | has roots."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in the second house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the warm summer evening.",
+  "p2": "Here she is quiet and a little worried, almost a whisper, alone at night.",
+  "p3": "Here she is hushed and a little sad, like snow falling; the last sentence carries a small surprise.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the old woman's words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

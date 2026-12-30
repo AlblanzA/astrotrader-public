@@ -1,0 +1,216 @@
+{
+ "id": "venere-casa2",
+ "lang": "ru",
+ "planet": "venere",
+ "house": 2,
+ "accent": [
+  238,
+  170,
+  70
+ ],
+ "title": [
+  "Венера",
+  "во 2-м доме"
+ ],
+ "labels": {
+  "place": "2-й дом",
+  "placeKeys": "деньги · имущество · ценность",
+  "planet": "Венера",
+  "planetKeys": "изящество · удовольствие · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "ночью — растущий достаток",
+  "t2": "Джйотиш",
+  "t2Text": "поэт, богатый по-разному",
+  "psy": "Психологическая",
+  "psyText": "чего я стою?",
+  "eso": "Эзотерическая",
+  "esoText": "твоё — то, что можешь отдать",
+  "cta1": "Ваша Венера во 2-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.4,
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    2
+   ],
+   "n": 7,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.9
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера во втором доме?",
+    "Вам наверняка говорили, | что всё дело в деньгах.",
+    "Но задумывались ли вы, | что у вас есть такого, чему нет цены?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была девушка, | которая держала пчёл на холме | и продавала свой мёд | у дороги.",
+    "Она взвешивала каждую банку | до последней капли. | И пока работала, пела."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Каждую ночь она считала монеты, | и каждую ночь | их было слишком мало."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Потом пришла зима. | Пчёлы уснули, | и банки опустели.",
+    "Ей больше нечего было продавать.",
+    "И всё же путники | по-прежнему останавливались у её стола."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "У меня нет мёда, | сказала им девушка.",
+    "Мы знаем, | ответила одна старушка. | Мы пришли не за мёдом.",
+    "Мы пришли послушать, как ты поёшь."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии второй дом — | это небо, которое восходит сразу после первого: | то, что нас поддерживает.",
+    "Деньги, имущество, ресурсы, | то, что мы ценим.",
+    "А Венера — это изящество, удовольствие, | вкус к прекрасному."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | видели здесь, ночью, обаятельных людей, | чей достаток растёт понемногу.",
+    "В Индии | классики описывают поэта, | богатого по-разному."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит любовь к красивым вещам | и более глубокий вопрос:",
+    "чего я стою?",
+    "Эзотерическая традиция | видит богатство как свет, | проходящий через руки:",
+    "по-настоящему твоё — | только то, что ты можешь отдать."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера во втором доме | не просит иметь больше.",
+    "Она просит знать себе цену."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Весной ульи проснулись, | и банки снова наполнились.",
+    "Но по ночам | она больше не считала.",
+    "То, что растёт медленно, | имеет корни."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | во втором доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the warm summer evening.",
+  "p2": "Here she is quiet and a little worried, almost a whisper, alone at night.",
+  "p3": "Here she is hushed and a little sad, like snow falling; the last sentence carries a small surprise.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the old woman's words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

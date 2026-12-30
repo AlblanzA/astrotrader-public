@@ -1,0 +1,216 @@
+{
+ "id": "venere-casa2",
+ "lang": "fr",
+ "planet": "venere",
+ "house": 2,
+ "accent": [
+  238,
+  170,
+  70
+ ],
+ "title": [
+  "Vénus",
+  "en maison 2"
+ ],
+ "labels": {
+  "place": "Maison 2",
+  "placeKeys": "argent · biens · valeur",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "de nuit, des moyens qui croissent",
+  "t2": "Jyotish",
+  "t2Text": "un poète, riche de bien des façons",
+  "psy": "Psychologique",
+  "psyText": "qu'est-ce que je vaux ?",
+  "eso": "Ésotérique",
+  "esoText": "tu possèdes ce que tu sais donner",
+  "cta1": "As-tu Vénus en maison 2 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.4,
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    2
+   ],
+   "n": 7,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.9
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en maison deux ?",
+    "On t'a sans doute dit | que tout est affaire d'argent.",
+    "Mais t'es-tu déjà demandé | ce que tu possèdes et qui n'a pas de prix ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une jeune fille | qui élevait des abeilles sur une colline, | et vendait son miel | au bord de la route.",
+    "Elle pesait chaque pot | jusqu'à la dernière goutte. | Et en travaillant, elle chantait."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Chaque nuit, elle comptait ses pièces, | et chaque nuit | il y en avait trop peu."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Puis l'hiver arriva. | Les abeilles dormaient, | et les pots restèrent vides.",
+    "Elle n'avait plus rien à vendre.",
+    "Et pourtant les voyageurs | continuaient de s'arrêter à sa table."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Je n'ai pas de miel, | leur dit la jeune fille.",
+    "Nous le savons, | répondit une vieille femme. | Nous ne sommes pas venus pour le miel.",
+    "Nous sommes venus t'écouter chanter."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison deux | est le ciel qui se lève juste après la première : | ce qui nous soutient.",
+    "L'argent, les biens, les ressources, | ce à quoi nous tenons.",
+    "Et Vénus, c'est la grâce, le plaisir, | le goût de ce qui est beau."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | voyaient ici, de nuit, des êtres charmants | dont les moyens croissent peu à peu.",
+    "En Inde, | les classiques décrivent un poète, | riche de bien des façons."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit l'amour des belles choses, | et une question plus profonde :",
+    "qu'est-ce que je vaux ?",
+    "La tradition ésotérique | voit la richesse comme une lumière | qui passe par les mains :",
+    "tu ne possèdes vraiment | que ce que tu sais donner."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en maison deux | ne te demande pas d'avoir plus.",
+    "Elle te demande de connaître ta valeur."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Au printemps, les ruches s'éveillèrent, | et les pots furent de nouveau pleins.",
+    "Mais la nuit, | elle ne comptait plus.",
+    "Ce qui pousse lentement | a des racines."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en maison deux ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the warm summer evening.",
+  "p2": "Here she is quiet and a little worried, almost a whisper, alone at night.",
+  "p3": "Here she is hushed and a little sad, like snow falling; the last sentence carries a small surprise.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the old woman's words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
