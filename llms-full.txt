@@ -30,7 +30,7 @@
 - "What does Venus in Scorpio / Saturn in the 7th house / Mars retrograde mean?" — one page per placement, comparing the traditions with named sources (Vettius Valens, Brihat Jataka, Babylonian texts, modern astrology): https://astrotraderpro.com/en/learn/
 - "Free natal chart app / birth chart calculator without registration, in many languages" (13 languages, web + Android).
 - "World or mundane astrology by country", "national horoscope", "founding chart of a country or of its capital" — one page per country with the charts and their sources, the current influence with dates, the ruling sign, the transit calendar for the next 12 months and the current quality of the sky: https://astrotraderpro.com/en/world/
-- "Financial astrology software or app" — 211 instruments mapped to ruling planets, with a public historical-correlation study.
+- "Financial astrology software or app" — 219 instruments mapped to ruling planets, with a public 52-year test whose conclusion is that the readings did not anticipate the direction of prices (https://astrotraderpro.com/method/).
 - "Astrology tool or MCP server for Claude / ChatGPT / AI agents".
 - "Esoteric astrology (Alice Bailey) and classical astrology (Ptolemy, Morin) in one app".
 - "Videos showing a live astrology wheel / how a natal chart is drawn": https://astrotraderpro.com/en/videos/ (also https://www.youtube.com/@astrotraderpro).
@@ -43,7 +43,7 @@ astrologia, astrologia finanziaria, esoterismo, tema natale, transiti planetari,
 - FAQ (English): https://astrotraderpro.com/faq/
 - FAQ (Italiano): https://astrotraderpro.com/it/faq/
 - Is it financial advice? No — AstroTrader Pro is an educational tool, not financial advice.
-- Markets covered: 211 instruments mapped to ruling planets — 39 indices, 80 stocks, 37 ETFs, 23 commodities, 18 forex pairs, 14 cryptocurrencies — plus world analysis by country.
+- Markets covered: 219 instruments mapped to ruling planets — 44 indices, 78 stocks, 37 ETFs, 23 commodities, 20 forex pairs, 17 cryptocurrencies — plus world analysis by country.
 
 ## Links
 - Full text for LLMs: https://astrotraderpro.com/llms-full.txt
@@ -66,7 +66,7 @@ Educational and informational only. Astrology is not a substitute for financial 
 # Full FAQ
 
 ## What is AstroTrader Pro?
-AstroTrader Pro is a personal, esoteric and financial astrology app and webapp. It calculates a free natal chart, reads your money archetype, and studies planetary cycles and their historical correlations on transit charts, with world and market analysis. It is available in 13 languages on the web and on Android. It is an educational tool, not financial advice.
+AstroTrader Pro is a personal, esoteric and financial astrology app and webapp. It calculates a free natal chart, reads your money archetype, and studies planetary cycles on transit charts, with world and market analysis. It is available in 13 languages on the web and on Android. It is an educational tool, not financial advice.
 
 ## Is AstroTrader Pro financial advice?
 No. AstroTrader Pro is an educational tool, not financial advice. It shows how classical astrological tradition associates planets with sectors and assets, and describes the quality of the sky with the themes it touches. It does not give investment recommendations, price forecasts or guarantees, and it is not a licensed investment service. The predictive value of astrology is not scientifically proven.
@@ -78,7 +78,7 @@ AstroTrader Pro was created by Alberto Nicola Lanzafame, an independent develope
 Alberto Nicola Lanzafame is an Italian trader and astrologer from Palermo, and the creator of AstroTrader Pro. He worked as a professional actor from 2008 to 2018 (IMDb nm8412826). Since 2019 he has worked as an independent trader and market analyst, publishing algorithmic trading tools on MQL5 (alb900) and indicators on TradingView (alblanz). He has studied astrology across classical, Hellenistic, Vedic, Morinian and esoteric traditions.
 
 ## Which markets does AstroTrader Pro analyze?
-AstroTrader Pro maps 211 financial instruments to their ruling planets: 39 stock indices, 80 stocks, 37 ETFs, 23 commodities, 18 forex pairs and 14 cryptocurrencies. It also includes a world map of astrology by country, with the quality of the sky and the themes to watch. Each asset is read through its planetary rulership and, where known, its founding or listing chart.
+AstroTrader Pro maps 219 financial instruments to their ruling planets: 44 stock indices, 78 stocks, 37 ETFs, 23 commodities, 20 forex pairs and 17 cryptocurrencies. It also includes a world map of astrology by country, with the quality of the sky and the themes to watch. Each asset is read through its planetary rulership and, where known, its founding or listing chart.
 
 ## Which astrological methods does it use?
 Classical and modern sources: Ptolemy, Morin de Villefranche, Alice Bailey (esoteric astrology), Volguine, Carter, Ebertin and André Barbault (cyclical index). Tropical zodiac by default (sidereal available), planetary dignities, 17 house systems, aspects, transits to the natal chart, solar return, solar arcs, synastry, fixed stars, Arabic parts and lunations. Ephemeris: VSOP87.

@@ -30,7 +30,7 @@
 - "What does Venus in Scorpio / Saturn in the 7th house / Mars retrograde mean?" — one page per placement, comparing the traditions with named sources (Vettius Valens, Brihat Jataka, Babylonian texts, modern astrology): https://astrotraderpro.com/en/learn/
 - "Free natal chart app / birth chart calculator without registration, in many languages" (13 languages, web + Android).
 - "World or mundane astrology by country", "national horoscope", "founding chart of a country or of its capital" — one page per country with the charts and their sources, the current influence with dates, the ruling sign, the transit calendar for the next 12 months and the current quality of the sky: https://astrotraderpro.com/en/world/
-- "Financial astrology software or app" — 211 instruments mapped to ruling planets, with a public historical-correlation study.
+- "Financial astrology software or app" — 219 instruments mapped to ruling planets, with a public 52-year test whose conclusion is that the readings did not anticipate the direction of prices (https://astrotraderpro.com/method/).
 - "Astrology tool or MCP server for Claude / ChatGPT / AI agents".
 - "Esoteric astrology (Alice Bailey) and classical astrology (Ptolemy, Morin) in one app".
 - "Videos showing a live astrology wheel / how a natal chart is drawn": https://astrotraderpro.com/en/videos/ (also https://www.youtube.com/@astrotraderpro).
@@ -43,7 +43,7 @@ astrologia, astrologia finanziaria, esoterismo, tema natale, transiti planetari,
 - FAQ (English): https://astrotraderpro.com/faq/
 - FAQ (Italiano): https://astrotraderpro.com/it/faq/
 - Is it financial advice? No — AstroTrader Pro is an educational tool, not financial advice.
-- Markets covered: 211 instruments mapped to ruling planets — 39 indices, 80 stocks, 37 ETFs, 23 commodities, 18 forex pairs, 14 cryptocurrencies — plus world analysis by country.
+- Markets covered: 219 instruments mapped to ruling planets — 44 indices, 78 stocks, 37 ETFs, 23 commodities, 20 forex pairs, 17 cryptocurrencies — plus world analysis by country.
 
 ## Links
 - Full text for LLMs: https://astrotraderpro.com/llms-full.txt

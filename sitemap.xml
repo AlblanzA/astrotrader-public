@@ -53,4 +53,20 @@
     <loc>https://astrotraderpro.com/en/videos/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
+  <url>
+    <loc>https://astrotraderpro.com/method/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astrotraderpro.com/method/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://astrotraderpro.com/it/metodo/"/>
+  </url>
+  <url>
+    <loc>https://astrotraderpro.com/it/metodo/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astrotraderpro.com/method/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://astrotraderpro.com/it/metodo/"/>
+  </url>
 </urlset>
