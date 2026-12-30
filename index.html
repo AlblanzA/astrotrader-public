@@ -131,6 +131,11 @@ p{margin-bottom:1em}
 .btn-secondary:hover{background:rgba(232,201,106,0.08);border-color:var(--gold);color:var(--gold-light)}
 .hero-proof{font-family:var(--ui);font-size:0.92rem;line-height:1.55;max-width:620px;margin:-20px auto 36px;color:var(--text-dim)}
 .hero-proof a{color:var(--gold);white-space:nowrap}
+.pro-previews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:760px;margin:26px auto 6px}
+.pro-previews figure{margin:0;border:1px solid rgba(232,201,106,0.22);border-radius:14px;overflow:hidden;background:var(--navy-deep)}
+.pro-previews img{display:block;width:100%;height:auto}
+.pro-previews figcaption{font-family:var(--ui);font-size:0.82rem;line-height:1.45;color:var(--text-dim);padding:10px 12px;border-top:1px solid rgba(232,201,106,0.16)}
+@media(max-width:640px){.pro-previews{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px}.pro-previews figure{flex:0 0 78%;scroll-snap-align:start}}
 .btn-note{font-size:11px;letter-spacing:1.5px;color:var(--text-dim);text-transform:uppercase;font-family:var(--ui)}
 .hero-social{display:flex;flex-direction:column;align-items:center;gap:10px;margin:2px 0 18px}
 .hero-social-label{font-family:var(--ui);font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-dark)}
@@ -638,124 +643,6 @@ html[data-theme="day"] .hero-icon{filter:drop-shadow(0 0 30px rgba(122,98,36,0.2
 <main>
 
 <section class="hero">
-  <div class="market-bg" aria-hidden="true">
-    <svg viewBox="0 0 3200 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <!-- Symbol contenente la "pattuglia" di 32 candele + trend line per UN ciclo (1600px wide) -->
-        <symbol id="market-loop" viewBox="0 0 1600 600" width="1600" height="600">
-          <!-- horizontal price grid esteso a tutta l'altezza -->
-          <g class="market-grid">
-            <line x1="0" y1="80"  x2="1600" y2="80"/>
-            <line x1="0" y1="160" x2="1600" y2="160"/>
-            <line x1="0" y1="240" x2="1600" y2="240"/>
-            <line x1="0" y1="320" x2="1600" y2="320"/>
-            <line x1="0" y1="400" x2="1600" y2="400"/>
-            <line x1="0" y1="480" x2="1600" y2="480"/>
-          </g>
-
-          <!-- ===== FASCIA SUPERIORE — ticker badges multipli ===== -->
-          <g class="market-tickerLabel">
-            
-            
-            
-            
-            
-            
-          </g>
-          <g class="market-tickerLabel">
-            
-            
-            
-            
-            
-            
-          </g>
-
-          <!-- ===== MINI SPARKLINES distribuiti in alto ===== -->
-          <g stroke-width="1.4" fill="none" opacity="0.85">
-            <path d="M70 110 L100 100 L130 105 L160 92 L190 88 L220 78" stroke="#5DCAA5"/>
-            <path d="M320 110 L360 95 L400 102 L440 110 L480 96 L520 88" stroke="#5DCAA5"/>
-            <path d="M620 100 L660 108 L700 96 L740 102 L780 110 L820 112" stroke="#E05252"/>
-            <path d="M920 105 L960 92 L1000 98 L1040 84 L1080 80 L1120 72" stroke="#5DCAA5"/>
-            <path d="M1220 100 L1260 95 L1300 105 L1340 88 L1380 82 L1420 78" stroke="#5DCAA5"/>
-          </g>
-          <!-- ===== FASCIA INFERIORE — chart principale 32 candele + trend (zona 220-550) ===== -->
-          <g stroke-width="1.6">
-            <line x1="20"  y1="450" x2="20"  y2="478" stroke="#5DCAA5"/><rect x="14"  y="455" width="12" height="20" fill="#5DCAA5"/>
-            <line x1="70"  y1="438" x2="70"  y2="468" stroke="#5DCAA5"/><rect x="64"  y="444" width="12" height="22" fill="#5DCAA5"/>
-            <line x1="120" y1="446" x2="120" y2="464" stroke="#E05252"/><rect x="114" y="450" width="12" height="12" fill="#E05252"/>
-            <line x1="170" y1="424" x2="170" y2="458" stroke="#5DCAA5"/><rect x="164" y="430" width="12" height="24" fill="#5DCAA5"/>
-            <line x1="220" y1="410" x2="220" y2="442" stroke="#5DCAA5"/><rect x="214" y="416" width="12" height="22" fill="#5DCAA5"/>
-            <line x1="270" y1="418" x2="270" y2="438" stroke="#E05252"/><rect x="264" y="422" width="12" height="14" fill="#E05252"/>
-            <line x1="320" y1="394" x2="320" y2="430" stroke="#5DCAA5"/><rect x="314" y="400" width="12" height="26" fill="#5DCAA5"/>
-            <line x1="370" y1="384" x2="370" y2="418" stroke="#5DCAA5"/><rect x="364" y="390" width="12" height="24" fill="#5DCAA5"/>
-            <line x1="420" y1="380" x2="420" y2="404" stroke="#5DCAA5"/><rect x="414" y="386" width="12" height="14" fill="#5DCAA5"/>
-            <line x1="470" y1="388" x2="470" y2="410" stroke="#E05252"/><rect x="464" y="392" width="12" height="14" fill="#E05252"/>
-            <line x1="520" y1="364" x2="520" y2="396" stroke="#5DCAA5"/><rect x="514" y="370" width="12" height="22" fill="#5DCAA5"/>
-            <line x1="570" y1="352" x2="570" y2="380" stroke="#5DCAA5"/><rect x="564" y="356" width="12" height="22" fill="#5DCAA5"/>
-            <line x1="620" y1="342" x2="620" y2="374" stroke="#5DCAA5"/><rect x="614" y="348" width="12" height="24" fill="#5DCAA5"/>
-            <line x1="670" y1="352" x2="670" y2="372" stroke="#E05252"/><rect x="664" y="356" width="12" height="14" fill="#E05252"/>
-            <line x1="720" y1="330" x2="720" y2="366" stroke="#5DCAA5"/><rect x="714" y="336" width="12" height="26" fill="#5DCAA5"/>
-            <line x1="770" y1="318" x2="770" y2="352" stroke="#5DCAA5"/><rect x="764" y="324" width="12" height="24" fill="#5DCAA5"/>
-            <line x1="820" y1="308" x2="820" y2="342" stroke="#5DCAA5"/><rect x="814" y="314" width="12" height="24" fill="#5DCAA5"/>
-            <line x1="870" y1="318" x2="870" y2="338" stroke="#E05252"/><rect x="864" y="322" width="12" height="14" fill="#E05252"/>
-            <line x1="920" y1="336" x2="920" y2="356" stroke="#5DCAA5"/><rect x="914" y="340" width="12" height="14" fill="#5DCAA5"/>
-            <line x1="970" y1="354" x2="970" y2="378" stroke="#E05252"/><rect x="964" y="358" width="12" height="18" fill="#E05252"/>
-            <line x1="1020" y1="366" x2="1020" y2="390" stroke="#E05252"/><rect x="1014" y="370" width="12" height="18" fill="#E05252"/>
-            <line x1="1070" y1="358" x2="1070" y2="380" stroke="#5DCAA5"/><rect x="1064" y="362" width="12" height="16" fill="#5DCAA5"/>
-            <line x1="1120" y1="366" x2="1120" y2="388" stroke="#5DCAA5"/><rect x="1114" y="370" width="12" height="16" fill="#5DCAA5"/>
-            <line x1="1170" y1="376" x2="1170" y2="400" stroke="#5DCAA5"/><rect x="1164" y="382" width="12" height="16" fill="#5DCAA5"/>
-            <line x1="1220" y1="386" x2="1220" y2="410" stroke="#5DCAA5"/><rect x="1214" y="392" width="12" height="16" fill="#5DCAA5"/>
-            <line x1="1270" y1="394" x2="1270" y2="416" stroke="#E05252"/><rect x="1264" y="398" width="12" height="16" fill="#E05252"/>
-            <line x1="1320" y1="398" x2="1320" y2="422" stroke="#5DCAA5"/><rect x="1314" y="404" width="12" height="16" fill="#5DCAA5"/>
-            <line x1="1370" y1="406" x2="1370" y2="430" stroke="#5DCAA5"/><rect x="1364" y="412" width="12" height="16" fill="#5DCAA5"/>
-            <line x1="1420" y1="416" x2="1420" y2="438" stroke="#E05252"/><rect x="1414" y="420" width="12" height="14" fill="#E05252"/>
-            <line x1="1470" y1="424" x2="1470" y2="446" stroke="#5DCAA5"/><rect x="1464" y="430" width="12" height="14" fill="#5DCAA5"/>
-            <line x1="1520" y1="436" x2="1520" y2="460" stroke="#5DCAA5"/><rect x="1514" y="442" width="12" height="16" fill="#5DCAA5"/>
-            <line x1="1570" y1="448" x2="1570" y2="478" stroke="#5DCAA5"/><rect x="1564" y="454" width="12" height="20" fill="#5DCAA5"/>
-          </g>
-          <!-- trend line congiungendo le chiusure (loop seamless: parte e arriva alla stessa quota ~465) -->
-          <path d="M20 465 L70 450 L120 460 L170 442 L220 428 L270 434 L320 412 L370 402 L420 398 L470 408 L520 382 L570 368 L620 360 L670 366 L720 348 L770 336 L820 326 L870 332 L920 348 L970 368 L1020 380 L1070 372 L1120 378 L1170 390 L1220 400 L1270 408 L1320 414 L1370 422 L1420 430 L1470 440 L1520 452 L1570 466"
-            fill="none" stroke="#E8C96A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
-
-          <!-- VOLUME BARS in basso -->
-          <g fill="rgba(232,201,106,0.25)">
-            <rect x="14"  y="555" width="12" height="20"/><rect x="64"  y="548" width="12" height="27"/><rect x="114" y="562" width="12" height="13"/>
-            <rect x="164" y="545" width="12" height="30"/><rect x="214" y="540" width="12" height="35"/><rect x="264" y="558" width="12" height="17"/>
-            <rect x="314" y="535" width="12" height="40"/><rect x="364" y="542" width="12" height="33"/><rect x="414" y="560" width="12" height="15"/>
-            <rect x="464" y="555" width="12" height="20"/><rect x="514" y="538" width="12" height="37"/><rect x="564" y="546" width="12" height="29"/>
-            <rect x="614" y="532" width="12" height="43"/><rect x="664" y="555" width="12" height="20"/><rect x="714" y="528" width="12" height="47"/>
-            <rect x="764" y="540" width="12" height="35"/><rect x="814" y="525" width="12" height="50"/><rect x="864" y="555" width="12" height="20"/>
-            <rect x="914" y="548" width="12" height="27"/><rect x="964" y="554" width="12" height="21"/><rect x="1014" y="552" width="12" height="23"/>
-            <rect x="1064" y="546" width="12" height="29"/><rect x="1114" y="548" width="12" height="27"/><rect x="1164" y="552" width="12" height="23"/>
-            <rect x="1214" y="558" width="12" height="17"/><rect x="1264" y="555" width="12" height="20"/><rect x="1314" y="560" width="12" height="15"/>
-            <rect x="1364" y="558" width="12" height="17"/><rect x="1414" y="562" width="12" height="13"/><rect x="1464" y="560" width="12" height="15"/>
-            <rect x="1514" y="555" width="12" height="20"/><rect x="1564" y="552" width="12" height="23"/>
-          </g>
-
-          <!-- right-axis price labels -->
-          <g class="market-priceLabel" text-anchor="end">
-            
-            
-            
-            
-            
-            
-          </g>
-
-          <!-- live pulse dot sul picco trend -->
-          <circle cx="820" cy="326" r="5" fill="#F5E8B8" opacity="0.95">
-            <animate attributeName="r" values="5;10;5" dur="2s" repeatCount="indefinite"/>
-            <animate attributeName="opacity" values="0.95;0.3;0.95" dur="2s" repeatCount="indefinite"/>
-          </circle>
-          <circle cx="820" cy="326" r="3" fill="#FFFAE8"/>
-        </symbol>
-      </defs>
-      <!-- Doppia copia affiancata per loop infinito senza interruzioni -->
-      <use href="#market-loop" x="0"    y="0" width="1600" height="600"/>
-      <use href="#market-loop" x="1600" y="0" width="1600" height="600"/>
-    </svg>
-  </div>
   <div class="container">
     <div class="hero-eyebrow" data-i18n="eyebrow">Ancient wisdom for modern markets</div>
     <div class="wheel-card"><canvas id="atp-wheel" role="img" aria-label="Zodiac wheel with orbiting planets"></canvas></div>
@@ -1068,6 +955,10 @@ html[data-theme="day"] .hero-icon{filter:drop-shadow(0 0 30px rgba(122,98,36,0.2
       <p class="dim" data-i18n="pricing_intro" style="max-width:580px;margin:0 auto">One subscription, monthly or annual, with the same features.</p>
     </div>
     <p class="dim" style="text-align:center;font-size:1rem;margin:22px auto 0;max-width:620px;color:var(--text)" data-i18n="pricing_trial"><strong>7-day free trial.</strong> Markets Pro is available on both the Android app and the web app. Cancel anytime.</p>
+    <div class="pro-previews">
+      <figure><img data-prev="nazione" src="/assets/previews/nazione-en.jpg" alt="Markets Pro: the two-year calendar of a nation" loading="lazy" decoding="async"><figcaption data-i18n="pli1"></figcaption></figure>
+      <figure><img data-prev="strumento" src="/assets/previews/strumento-en.jpg" alt="Markets Pro: the next twelve months of an instrument" loading="lazy" decoding="async"><figcaption data-i18n="pli3"></figcaption></figure>
+    </div>
     <div class="pricing-grid">
       <div class="ptier">
         <span class="ptier-badge" data-i18n="ptier_monthly_badge">Monthly</span>
@@ -1388,7 +1279,7 @@ var I18N={
   es:{
     title:"AstroTrader Pro — Astrología personal, esotérica y financiera",
     tagline:"Astrología personal, esotérica y financiera",
-    hero_pitch:"Descubre tu arquetipo del dinero a partir de tu carta natal — astrología clásica, explicada con claridad. Un cálculo natal gratuito, una lectura de ~26 páginas, estaciones personales y un cielo en vivo. Elegante, sin conexión y privacy-first. Y el estudio de los ciclos planetarios en las cartas de tránsitos, con análisis del mundo y de los mercados.",
+    hero_pitch:"Descubre tu arquetipo del dinero a partir de tu carta natal — astrología clásica, explicada con claridad. Un cálculo natal gratuito, una lectura de ~26 páginas, estaciones personales y un cielo en vivo. Elegante, sin conexión y privacy-first. Y el estudio de los ciclos planetarios en las cartas de tránsitos, con análisis del mundo y de los mercados.",hero_proof:"En las pruebas históricas las lecturas del cielo no anticiparon la dirección de los precios. Por eso la app describe la calidad del cielo y los temas que toca, y ninguna de sus funciones debe usarse para decidir operaciones de mercado. <a href=\"/es/method/\">Poner el cielo a prueba</a>",
     nc_eyebrow:"Más que una lente sobre los mercados",
     nc_title:"Empieza por tu propia carta",
     nc_intro:"El corazón de la app es personal: calculas tu carta natal y la lees planeta por planeta, casa por casa. Al lado está la astrología financiera y mundial: naciones, índices, materias primas, divisas y cripto.",
@@ -1466,7 +1357,7 @@ var I18N={
   fr:{
     title:"AstroTrader Pro — Astrologie personnelle, ésotérique et financière",
     tagline:"Astrologie personnelle, ésotérique et financière",
-    hero_pitch:"Découvrez votre archétype de l'argent à partir de votre thème natal — l'astrologie classique, rendue claire. Un calcul natal gratuit, une lecture de ~26 pages, des saisons personnelles et un ciel en direct. Élégant, hors-ligne et privacy-first. Et l'étude des cycles planétaires sur les cartes de transits, avec l'analyse du monde et des marchés.",
+    hero_pitch:"Découvrez votre archétype de l'argent à partir de votre thème natal — l'astrologie classique, rendue claire. Un calcul natal gratuit, une lecture de ~26 pages, des saisons personnelles et un ciel en direct. Élégant, hors-ligne et privacy-first. Et l'étude des cycles planétaires sur les cartes de transits, avec l'analyse du monde et des marchés.",hero_proof:"Dans les tests historiques, les lectures du ciel n’ont pas anticipé la direction des prix. C’est pourquoi l’app décrit la qualité du ciel et les thèmes qu’il touche, et aucune de ses fonctions ne doit servir à décider d’opérations de marché. <a href=\"/fr/method/\">Mettre le ciel à l'épreuve</a>",
     nc_eyebrow:"Plus qu'un regard sur les marchés",
     nc_title:"Tout commence par votre thème",
     nc_intro:"Le cœur de l'app est personnel : vous calculez votre thème natal et le lisez planète par planète, maison par maison. À côté, l'astrologie financière et mondiale : nations, indices, matières premières, devises et cryptos.",
@@ -1544,7 +1435,7 @@ var I18N={
   de:{
     title:"AstroTrader Pro — Persönliche, esoterische und Finanzastrologie",
     tagline:"Persönliche, esoterische und Finanzastrologie",
-    hero_pitch:"Entdecke deinen Geld-Archetyp aus deinem Geburtshoroskop — klassische Astrologie, klar erklärt. Eine kostenlose Horoskopberechnung, eine ~26-seitige Deutung, persönliche Zeiten und ein Live-Himmel. Elegant, offline-fähig, datenschutzorientiert. Dazu das Studium der Planetenzyklen in Transitkarten, mit Welt- und Marktanalyse.",
+    hero_pitch:"Entdecke deinen Geld-Archetyp aus deinem Geburtshoroskop — klassische Astrologie, klar erklärt. Eine kostenlose Horoskopberechnung, eine ~26-seitige Deutung, persönliche Zeiten und ein Live-Himmel. Elegant, offline-fähig, datenschutzorientiert. Dazu das Studium der Planetenzyklen in Transitkarten, mit Welt- und Marktanalyse.",hero_proof:"In den historischen Tests haben die Himmelsdeutungen die Richtung der Kurse nicht vorweggenommen. Deshalb beschreibt die App die Qualität des Himmels und die berührten Themen; keine ihrer Funktionen eignet sich für Marktentscheidungen. <a href=\"/de/method/\">Den Himmel auf die Probe stellen</a>",
     nc_eyebrow:"Mehr als ein Blick auf die Märkte",
     nc_title:"Es beginnt mit deinem Horoskop",
     nc_intro:"Das Herz der App ist persönlich: Du berechnest dein Geburtshoroskop und liest es Planet für Planet, Haus für Haus. Daneben steht die Finanz- und Weltastrologie: Länder, Indizes, Rohstoffe, Währungen und Krypto.",
@@ -1622,7 +1513,7 @@ var I18N={
   pt:{
     title:"AstroTrader Pro — Astrologia pessoal, esotérica e financeira",
     tagline:"Astrologia pessoal, esotérica e financeira",
-    hero_pitch:"Descubra o seu arquétipo do dinheiro a partir do seu mapa natal — astrologia clássica, explicada com clareza. Um cálculo natal gratuito, uma leitura de ~26 páginas, estações pessoais e um céu ao vivo. Elegante, offline e privacy-first. E o estudo dos ciclos planetários nos mapas de trânsitos, com análise do mundo e dos mercados.",
+    hero_pitch:"Descubra o seu arquétipo do dinheiro a partir do seu mapa natal — astrologia clássica, explicada com clareza. Um cálculo natal gratuito, uma leitura de ~26 páginas, estações pessoais e um céu ao vivo. Elegante, offline e privacy-first. E o estudo dos ciclos planetários nos mapas de trânsitos, com análise do mundo e dos mercados.",hero_proof:"Nos testes históricos, as leituras do céu não anteciparam a direção dos preços. Por isso o app descreve a qualidade do céu e os temas que toca, e nenhuma função deve ser usada para decidir operações de mercado. <a href=\"/pt/method/\">Pôr o céu à prova</a>",
     nc_eyebrow:"Mais do que uma lente sobre os mercados",
     nc_title:"Começa pelo seu próprio mapa",
     nc_intro:"O coração do app é pessoal: calcula o seu mapa natal e lê-o planeta a planeta, casa a casa. Ao lado está a astrologia financeira e mundial: nações, índices, matérias-primas, moedas e cripto.",
@@ -1700,7 +1591,7 @@ var I18N={
   nl:{
     title:"AstroTrader Pro — Persoonlijke, esoterische en financiële astrologie",
     tagline:"Persoonlijke, esoterische en financiële astrologie",
-    hero_pitch:"Ontdek jouw geld-archetype vanuit je geboortehoroscoop — klassieke astrologie, helder uitgelegd. Een gratis horoscoopberekening, een lezing van ~26 pagina's, persoonlijke seizoenen en een live hemel. Elegant, offline en privacy-first. Plus de studie van planeetcycli in transitkaarten, met wereld- en marktanalyse.",
+    hero_pitch:"Ontdek jouw geld-archetype vanuit je geboortehoroscoop — klassieke astrologie, helder uitgelegd. Een gratis horoscoopberekening, een lezing van ~26 pagina's, persoonlijke seizoenen en een live hemel. Elegant, offline en privacy-first. Plus de studie van planeetcycli in transitkaarten, met wereld- en marktanalyse.",hero_proof:"In de historische tests liepen de hemellezingen niet vooruit op de richting van de koersen. Daarom beschrijft de app de kwaliteit van de hemel en de thema’s die zij raakt; geen enkele functie is bedoeld om marktbeslissingen op te baseren. <a href=\"/nl/method/\">De hemel op de proef stellen</a>",
     nc_eyebrow:"Meer dan een blik op de markten",
     nc_title:"Het begint met je eigen horoscoop",
     nc_intro:"Het hart van de app is persoonlijk: je berekent je geboortehoroscoop en leest hem planeet voor planeet, huis voor huis. Daarnaast is er financiële en mondiale astrologie: landen, indices, grondstoffen, valuta en crypto.",
@@ -1778,7 +1669,7 @@ var I18N={
   ru:{
     title:"AstroTrader Pro — Личная, эзотерическая и финансовая астрология",
     tagline:"Личная, эзотерическая и финансовая астрология",
-    hero_pitch:"Откройте свой денежный архетип по натальной карте — классическая астрология, объяснённая ясно. Бесплатный расчёт карты, разбор на ~26 страниц, личные сезоны и живое небо. Элегантно, работает офлайн, privacy-first. А также изучение планетных циклов на картах транзитов, с анализом мира и рынков.",
+    hero_pitch:"Откройте свой денежный архетип по натальной карте — классическая астрология, объяснённая ясно. Бесплатный расчёт карты, разбор на ~26 страниц, личные сезоны и живое небо. Элегантно, работает офлайн, privacy-first. А также изучение планетных циклов на картах транзитов, с анализом мира и рынков.",hero_proof:"В исторических проверках толкования неба не предвосхищали направление цен. Поэтому приложение описывает качество неба и темы, которых оно касается, и ни одну его функцию не следует использовать для решений о рыночных операциях. <a href=\"/ru/method/\">Проверка неба на прочность</a>",
     nc_eyebrow:"Больше, чем взгляд на рынки",
     nc_title:"Всё начинается с вашей карты",
     nc_intro:"Сердце приложения — личное: вы рассчитываете свою натальную карту и читаете её планету за планетой, дом за домом. Рядом — финансовая и мировая астрология: страны, индексы, сырьё, валюты и криптовалюты.",
@@ -1856,7 +1747,7 @@ var I18N={
   zh:{
     title:"AstroTrader Pro — 个人、秘传与金融占星",
     tagline:"个人、秘传与金融占星",
-    hero_pitch:"从你的星盘发现你的金钱原型——把古典占星讲清楚。免费星盘计算、约26页的解读、个人季节，以及实时星空。优雅、可离线、隐私优先。另有基于行运盘的行星周期研究，以及世界与市场分析。",
+    hero_pitch:"从你的星盘发现你的金钱原型——把古典占星讲清楚。免费星盘计算、约26页的解读、个人季节，以及实时星空。优雅、可离线、隐私优先。另有基于行运盘的行星周期研究，以及世界与市场分析。",hero_proof:"在历史检验中，天象解读并未预示价格的走向。因此本应用描述天象的性质及其触及的主题，任何功能都不应用于决定市场操作。 <a href=\"/zh/method/\">把星空放上检验台</a>",
     nc_eyebrow:"不只是看市场的镜头",
     nc_title:"从你自己的星盘开始",
     nc_intro:"应用的核心是个人的：计算你的本命星盘，逐颗行星、逐个宫位地阅读。与之并列的是金融与世界占星：各国、指数、大宗商品、货币和加密货币。",
@@ -1934,7 +1825,7 @@ var I18N={
   ja:{
     title:"AstroTrader Pro — パーソナル・秘教・金融の占星術",
     tagline:"パーソナル・秘教・金融の占星術",
-    hero_pitch:"出生図からあなたの「お金の元型」を見つける——古典占星術を、わかりやすく。無料の出生図計算、約26ページの読み解き、パーソナル・シーズン、そしてリアルタイムの星空。エレガントで、オフライン対応、プライバシー重視。さらに、トランジット図による惑星周期の研究、世界と市場の分析も。",
+    hero_pitch:"出生図からあなたの「お金の元型」を見つける——古典占星術を、わかりやすく。無料の出生図計算、約26ページの読み解き、パーソナル・シーズン、そしてリアルタイムの星空。エレガントで、オフライン対応、プライバシー重視。さらに、トランジット図による惑星周期の研究、世界と市場の分析も。",hero_proof:"過去のデータによる検証では、星回りの解釈は価格の方向を先取りしていませんでした。そのためアプリは星回りの質と関わるテーマを描くもので、どの機能も市場での取引判断に使うべきではありません。 <a href=\"/ja/method/\">空を検証にかける</a>",
     nc_eyebrow:"市場を見るレンズにとどまらない",
     nc_title:"まず、あなた自身の出生図から",
     nc_intro:"アプリの核心は個人的です。あなたの出生図を計算し、惑星ごと、ハウスごとに読み解きます。その隣にあるのが金融占星術と世界占星術です。国、指数、商品、通貨、暗号資産を扱います。",
@@ -2012,7 +1903,7 @@ var I18N={
   ko:{
     title:"AstroTrader Pro — 개인·비전·금융 점성술",
     tagline:"개인·비전·금융 점성술",
-    hero_pitch:"출생 차트에서 당신의 '돈의 원형'을 발견하세요 — 고전 점성술을 명확하게. 무료 출생 차트 계산, 약 26페이지의 해석, 개인 시즌, 그리고 실시간 하늘. 우아하고 오프라인 가능하며 프라이버시 우선. 또한 트랜짓 차트로 보는 행성 주기 연구, 세계와 시장 분석까지.",
+    hero_pitch:"출생 차트에서 당신의 '돈의 원형'을 발견하세요 — 고전 점성술을 명확하게. 무료 출생 차트 계산, 약 26페이지의 해석, 개인 시즌, 그리고 실시간 하늘. 우아하고 오프라인 가능하며 프라이버시 우선. 또한 트랜짓 차트로 보는 행성 주기 연구, 세계와 시장 분석까지.",hero_proof:"과거 데이터 검증에서 하늘 해석은 가격의 방향을 앞서 알려주지 못했습니다. 그래서 앱은 하늘의 성질과 그것이 닿는 주제를 설명하며, 어떤 기능도 시장 거래를 결정하는 데 사용해서는 안 됩니다. <a href=\"/ko/method/\">하늘을 검증대에 올리다</a>",
     nc_eyebrow:"시장을 보는 렌즈, 그 이상",
     nc_title:"당신 자신의 차트에서 시작합니다",
     nc_intro:"앱의 핵심은 개인적입니다. 출생 차트를 계산하고 행성별로, 하우스별로 읽습니다. 그 옆에는 금융 점성술과 세계 점성술이 있습니다. 국가, 지수, 원자재, 통화, 암호화폐를 다룹니다.",
@@ -2090,7 +1981,7 @@ var I18N={
   ar:{
     title:"AstroTrader Pro — علم التنجيم الشخصي والباطني والمالي",
     tagline:"علم التنجيم الشخصي والباطني والمالي",
-    hero_pitch:"اكتشف نمط المال الخاص بك من خريطتك الفلكية — علم التنجيم الكلاسيكي، موضَّحًا بوضوح. حساب مجاني للخريطة، قراءة من نحو 26 صفحة، مواسم شخصية، وسماء حية. أنيق، يعمل دون اتصال، ويحترم الخصوصية. إضافة إلى دراسة دورات الكواكب على خرائط العبور، مع تحليل العالم والأسواق.",
+    hero_pitch:"اكتشف نمط المال الخاص بك من خريطتك الفلكية — علم التنجيم الكلاسيكي، موضَّحًا بوضوح. حساب مجاني للخريطة، قراءة من نحو 26 صفحة، مواسم شخصية، وسماء حية. أنيق، يعمل دون اتصال، ويحترم الخصوصية. إضافة إلى دراسة دورات الكواكب على خرائط العبور، مع تحليل العالم والأسواق.",hero_proof:"في الاختبارات التاريخية لم تستبق قراءات السماء اتجاه الأسعار. لذلك يصف التطبيق طبيعة السماء والموضوعات التي تمسّها، ولا ينبغي استخدام أي من وظائفه لاتخاذ قرارات في السوق. <a href=\"/ar/method/\">وضع السماء على المحك</a>",
     nc_eyebrow:"أكثر من مجرد عدسة على الأسواق",
     nc_title:"يبدأ الأمر من خريطتك أنت",
     nc_intro:"قلب التطبيق شخصي: تحسب خريطتك الفلكية وتقرأها كوكبًا كوكبًا وبيتًا بيتًا. وإلى جانبها التنجيم المالي والعالمي: الدول والمؤشرات والسلع والعملات والعملات المشفرة.",
@@ -2168,7 +2059,7 @@ var I18N={
   hi:{
     title:"AstroTrader Pro — व्यक्तिगत, गूढ़ और वित्तीय ज्योतिष",
     tagline:"व्यक्तिगत, गूढ़ और वित्तीय ज्योतिष",
-    hero_pitch:"अपनी जन्म कुंडली से अपना धन-आदर्श (money archetype) जानें — शास्त्रीय ज्योतिष, स्पष्ट रूप में। मुफ़्त कुंडली गणना, ~26 पृष्ठ की व्याख्या, व्यक्तिगत ऋतुएँ, और सजीव आकाश। सुरुचिपूर्ण, ऑफ़लाइन-सक्षम, गोपनीयता-प्रथम। साथ ही गोचर कुंडलियों पर ग्रह चक्रों का अध्ययन, विश्व और बाज़ार विश्लेषण के साथ।",
+    hero_pitch:"अपनी जन्म कुंडली से अपना धन-आदर्श (money archetype) जानें — शास्त्रीय ज्योतिष, स्पष्ट रूप में। मुफ़्त कुंडली गणना, ~26 पृष्ठ की व्याख्या, व्यक्तिगत ऋतुएँ, और सजीव आकाश। सुरुचिपूर्ण, ऑफ़लाइन-सक्षम, गोपनीयता-प्रथम। साथ ही गोचर कुंडलियों पर ग्रह चक्रों का अध्ययन, विश्व और बाज़ार विश्लेषण के साथ।",hero_proof:"ऐतिहासिक परीक्षणों में आकाश की व्याख्याओं ने भावों की दिशा पहले से नहीं बताई। इसीलिए ऐप आकाश की गुणवत्ता और उससे जुड़े विषय बताता है, और उसकी किसी सुविधा का उपयोग बाज़ार के निर्णयों के लिए नहीं करना चाहिए। <a href=\"/hi/method/\">आकाश को कसौटी पर परखना</a>",
     nc_eyebrow:"केवल बाज़ार का लेंस नहीं",
     nc_title:"शुरुआत आपकी अपनी कुंडली से",
     nc_intro:"ऐप का हृदय व्यक्तिगत है: आप अपनी जन्म कुंडली बनाते हैं और उसे ग्रह-दर-ग्रह, भाव-दर-भाव पढ़ते हैं। साथ में है वित्तीय और विश्व ज्योतिष: देश, सूचकांक, कमोडिटी, मुद्राएँ और क्रिप्टो।",
@@ -2292,6 +2183,7 @@ var LAUNCH_STATE='live', PLAY_STORE_URL='https://play.google.com/store/apps/deta
     try{localStorage.setItem('atpLandLang',l)}catch(e){}
     var dict=I18N[l];
     document.title=dict.title;
+    document.querySelectorAll('img[data-prev]').forEach(function(im){im.src='/assets/previews/'+im.getAttribute('data-prev')+'-'+l+'.jpg'});
     var elems=document.querySelectorAll('[data-i18n]');
     elems.forEach(function(el){
       var key=el.getAttribute('data-i18n');
