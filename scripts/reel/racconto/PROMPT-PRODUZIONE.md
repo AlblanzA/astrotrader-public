@@ -26,6 +26,7 @@ Video verticale 1080x1920 in stile teatro d'ombre, 95–135 s, con voce femminil
 - Sottotitoli: ogni pezzo fra `|` sta in due righe (circa 34 lettere latine, 16 caratteri cinesi o giapponesi).
 - `lesson`: la prima frase al massimo tre righe a schermo, la seconda al massimo tre (in pratica 45 lettere latine o 20 caratteri cinesi o giapponesi ciascuna).
 - Titoli ed etichette: guardali nell'anteprima di ogni lingua, niente a capo che spezza una parola.
+- Etichette delle tradizioni (`t1Text`, `t2Text`): una riga sola, al massimo 30 lettere latine, 25 cirilliche o devanagari, 14 caratteri cinesi o giapponesi. Se vanno a capo coprono l'etichetta sotto e la fabbrica scarta il video (`content_overlap`).
 
 ## Agganci che il nucleo si aspetta
 `place` riga 0 = casa o segno, riga 2 = pianeta; `trad` riga 0 e 1 = le due tradizioni; `inner` riga 0 = psicologia, riga 2 = tradizione esoterica; `lesson` riga 1 = la richiesta; `p5` ultima riga = nota del master; `cta` riga 0 = domanda, riga 1 = invito.
@@ -50,7 +51,7 @@ Prima di cominciare un tema scrivi in `coda.json` `"stato": {"in_lavorazione": "
 1. `git pull`. Leggi `coda.json`, `mondi.md`, il master del tema e i due modelli di parabola.
 2. Scrivi `storie/<id>.en.json` e `parabole/<id>.js`.
 3. Anteprima muta (pochi secondi, senza voce): `python3 anteprima.py storie/<id>.en.json /tmp/a/<id>` → `python3 costruisci.py storie/<id>.en.json /tmp/a/<id> /tmp/a/<id>/project` (nel progetto servono `progetto/*.json`, i font di `ig/fonts` in `assets/fonts` e `gsap.min.js` in `assets`, come fa `fabbrica.sh`) → `npx hyperframes check` e `npx hyperframes snapshot --at <istanti stampati dall'anteprima>`. Guarda i fotogrammi e correggi finché sono puliti.
-4. Scrivi le traduzioni `storie/<id>.<lingua>.json` e ripeti l'anteprima almeno per it, ru, zh, ja, hi (testi più lunghi, altri alfabeti).
+4. Scrivi le traduzioni `storie/<id>.<lingua>.json`. Fai l'anteprima e `npx hyperframes check` per tutte e nove le lingue (il controllo trova i testi che si sovrappongono) e guarda i fotogrammi almeno di it, ru, zh, ja, hi (testi più lunghi, altri alfabeti): scena `trad`, `inner`, `lesson`, `cta`.
 5. Aggiorna `coda.json` e `mondi.md`, fai un commit per tema.
 6. Per mandare i temi in fabbrica aggiungi `richieste/<data>-<nome>.json` con `{"temi": [...], "lingue": [...]}` e fai push su `main`: parte «Reels pre-render F», che salta i video già presenti, carica i nuovi nelle Release `reelf1-<gruppo>` e i rapporti in `reelf1-rapporti`. Leggi i rapporti: un tema è fatto solo con «controlli superati».
 7. Una lingua entra in fabbrica solo se in `voci.json` ha lo stato «approvata» e il file `timbri/<lingua>.wav` esiste.

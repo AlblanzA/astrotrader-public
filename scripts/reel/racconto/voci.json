@@ -92,8 +92,8 @@
   ],
   "timbro": "timbri/hi.wav",
   "nota": "Qwen non copre l'hindi: manca la guida recitata, lettura più sobria",
-  "stato": "da provare in fabbrica",
+  "stato": "in produzione dal 30/12/2026: controlli superati su venere-casa12 (lingua riconosciuta hindi 1,00 su tutti i segmenti; parole ritrovate 59% con whisper small, soglia 50%). Mai ascoltata da un madrelingua.",
   "origine_timbro": "Kokoro hf_alpha",
-  "produzione": false
+  "produzione": true
  }
 }
