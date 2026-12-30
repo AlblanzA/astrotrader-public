@@ -26,7 +26,7 @@ for sc in story['scenes']:
     guida = f"{od}/scene_guida/{sc['id']}.wav"; ref = guida if os.path.exists(guida) else timbro
     text = ' '.join(c.strip() for line in sc['lines'] for c in line.split('|'))
     p = {**dict(ex=0.6, cfg=0.3, temp=0.8), **P.get('tutte', {}), **P.get(sc['id'], {})}
-    seme = story.get('semi', {}).get(sc['id'], story.get('seed', 7)); t0 = time.time()
+    seme = story.get('semi', {}).get(sc['id'], story.get('seed', 7)) + 101 * int(os.environ.get('ATP_GIRO', '0')); t0 = time.time()   # ATP_GIRO: rilettura di una scena riuscita male
     attesa = ta.info(guida).num_frames / ta.info(guida).sample_rate if ref == guida else None   # la guida dice quanto deve durare la scena
     for giro in range(4):   # una lettura troncata o che non finisce più si riconosce dalla durata: si riprova con un altro seme
         torch.manual_seed(seme + 17 * giro)

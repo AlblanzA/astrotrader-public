@@ -14,15 +14,27 @@ cp "$HERE"/../../../ig/fonts/{Gloock-Regular,CrimsonPro-Regular,CrimsonPro-Itali
 cp "$W/npm/node_modules/gsap/dist/gsap.min.js" "$PRJ/assets/gsap.min.js"
 CATENA="$($PY -c "import json,sys;print(' '.join(json.load(open(sys.argv[1]))[sys.argv[2]]['catena']))" "$HERE/voci.json" "$LG")"; TIMBRO="$HERE/timbri/$LG.wav"
 ora() { echo "== $(date -u +%T) $*"; }
+catena() {
+  case "$CATENA" in
+    "recita timbro")           "$PYQ" "$HERE/recita.py" "$STORY" "$W"; "$PYC" "$HERE/timbro.py" "$TIMBRO" "$W" scene_raw scene ;;
+    "recita timbro pronuncia") "$PYQ" "$HERE/recita.py" "$STORY" "$W"; ora "timbro della guida"; "$PYC" "$HERE/timbro.py" "$TIMBRO" "$W" scene_raw scene_guida; ora pronuncia; "$PYC" "$HERE/pronuncia.py" "$STORY" "$W" "$TIMBRO" ;;
+    "pronuncia")               "$PYC" "$HERE/pronuncia.py" "$STORY" "$W" "$TIMBRO" ;;
+    *) echo "catena sconosciuta: $CATENA"; exit 2 ;;
+  esac
+}
 ora "voce ($CATENA)"
-case "$CATENA" in
-  "recita timbro")           "$PYQ" "$HERE/recita.py" "$STORY" "$W"; "$PYC" "$HERE/timbro.py" "$TIMBRO" "$W" scene_raw scene ;;
-  "recita timbro pronuncia") "$PYQ" "$HERE/recita.py" "$STORY" "$W"; ora "timbro della guida"; "$PYC" "$HERE/timbro.py" "$TIMBRO" "$W" scene_raw scene_guida; ora pronuncia; "$PYC" "$HERE/pronuncia.py" "$STORY" "$W" "$TIMBRO" ;;
-  "pronuncia")               "$PYC" "$HERE/pronuncia.py" "$STORY" "$W" "$TIMBRO" ;;
-  *) echo "catena sconosciuta: $CATENA"; exit 2 ;;
-esac
+catena
 ora montaggio
 "$PY" "$HERE/voce.py" "$STORY" "$W"
+# una scena letta male (parole mancanti o una coda inventata) si riconosce dalla trascrizione: si rilegge con un altro seme, al massimo due volte
+for GIRO in 1 2; do
+  DEB="$("$PY" "$HERE/controlla.py" --deboli "$W/timeline.json")"
+  if [ -z "$DEB" ]; then break; fi
+  ora "rilettura $GIRO delle scene: $DEB"
+  for s in $DEB; do rm -f "$W/scene/$s.wav"; if [ "$CATENA" = "recita timbro" ]; then rm -f "$W/scene_raw/$s.wav"; fi; done
+  ATP_GIRO=$GIRO catena
+  "$PY" "$HERE/voce.py" "$STORY" "$W"
+done
 "$PY" "$HERE/musica.py" "$STORY" "$W"
 ffmpeg -v error -y -i "$W/mix_raw.wav" -af "loudnorm=I=-15:TP=-1.5:LRA=11" -ar 48000 "$W/mix.wav"
 "$PY" "$HERE/costruisci.py" "$STORY" "$W" "$PRJ"

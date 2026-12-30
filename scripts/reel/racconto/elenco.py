@@ -20,5 +20,5 @@ def gia(gruppo):
         try: fatti[gruppo] = {a['name'] for a in json.loads(subprocess.run(['gh', 'release', 'view', 'reelf1-' + gruppo, '-R', REPO, '--json', 'assets'], capture_output=True, text=True, check=True).stdout)['assets']}
         except Exception: fatti[gruppo] = set()
     return fatti[gruppo]
-lavori = [dict(id=i, lingua=l, gruppo=i.split('-')[0]) for i, l in sorted(voluti) if os.path.exists(f'{HERE}/parabole/{i}.js') and (rifai or f'{i}-{l}.mp4' not in gia(i.split('-')[0]))]
+lavori = [dict(id=i, lingua=l, gruppo=i.split('-')[0], rifai=rifai) for i, l in sorted(voluti) if os.path.exists(f'{HERE}/parabole/{i}.js') and (rifai or f'{i}-{l}.mp4' not in gia(i.split('-')[0]))]
 print('lavori=' + json.dumps(lavori))

@@ -82,7 +82,7 @@ jobs:
       - name: Già fatto?
         id: g
         run: |
-          if [ "${{ inputs.rifai }}" != "true" ] && gh release view "reelf1-${{ matrix.lavoro.gruppo }}" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' 2>/dev/null | grep -qx "$NOME.mp4"; then echo "fatto=si" >> "$GITHUB_OUTPUT"; echo "$NOME è già nella Release: salto"; fi
+          if [ "${{ matrix.lavoro.rifai }}" != "true" ] && gh release view "reelf1-${{ matrix.lavoro.gruppo }}" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' 2>/dev/null | grep -qx "$NOME.mp4"; then echo "fatto=si" >> "$GITHUB_OUTPUT"; echo "$NOME è già nella Release: salto"; fi
       - uses: actions/checkout@v5
         if: steps.g.outputs.fatto != 'si'
         with:

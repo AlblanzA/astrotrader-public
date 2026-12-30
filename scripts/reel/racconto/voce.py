@@ -93,6 +93,20 @@ CJK = story['lang'] in ('zh', 'ja')
 A_ = [norm(x) for x in (list(''.join(c['text'] for c in allc)) if CJK else [w for c in allc for w in c['text'].split()])]; A_ = [x for x in A_ if x]
 B_ = [norm(x) for x in (list(''.join(w['text'] for w in ws)) if CJK else [w['text'] for w in ws])]; B_ = [x for x in B_ if x]
 copertura = sum(b.size for b in difflib.SequenceMatcher(None, A_, B_, autojunk=False).get_matching_blocks()) / max(1, len(A_))
+# la stessa misura scena per scena, sull'allineamento di tutto il testo (i tempi di whisper non servono): parole del copione ritrovate
+# e parole dette fra la scena prima e quella dopo che stanno nel copione. Una coda inventata dal lettore abbassa il secondo rapporto.
+tok = lambda testo: [x for x in (norm(y) for y in (list(testo) if CJK else testo.split())) if x]
+pair = {}
+for b in difflib.SequenceMatcher(None, A_, B_, autojunk=False).get_matching_blocks():
+    for d_ in range(b.size): pair[b.a + d_] = b.b + d_
+i0 = 0; fin = -1
+for s in scenes:
+    n = len(tok(('' if CJK else ' ').join(c['text'] for c in s['caps']))); mb = [pair[i] for i in range(i0, i0 + n) if i in pair]; dopo = [pair[i] for i in range(i0 + n, len(A_)) if i in pair]
+    detto = (dopo[0] if dopo else len(B_)) - (fin + 1)   # parole dette fra l'ultima della scena prima e la prima della scena dopo
+    s['n'] = n; s['cop'] = round(min(len(mb) / max(1, n), len(mb) / max(1, detto)), 3) if len(ws) > 20 else 1.0
+    if mb: fin = mb[-1]
+    i0 += n
+print('SCENE', ' '.join(f"{s['id']}:{s['cop']:.2f}" for s in scenes))
 ci = 0; snapped = 0
 def voiced_time(v0, v1, frac):
     """istante in cui si è consumata la frazione `frac` del parlato (silenzi esclusi) fra v0 e v1"""
