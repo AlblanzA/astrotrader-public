@@ -75,7 +75,6 @@ jobs:
     env:
       NOME: ${{ matrix.lavoro.id }}-${{ matrix.lavoro.lingua }}
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      HF_HUB_OFFLINE: '1'
     steps:
       - uses: actions/checkout@v5
         with:
