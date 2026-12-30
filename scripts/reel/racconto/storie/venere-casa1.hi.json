@@ -1,0 +1,186 @@
+{
+ "id": "venere-casa1",
+ "lang": "hi",
+ "planet": "venere",
+ "house": 1,
+ "accent": [
+  240,
+  160,
+  104
+ ],
+ "title": [
+  "शुक्र",
+  "पहले भाव में"
+ ],
+ "labels": {
+  "place": "पहला भाव",
+  "placeKeys": "शरीर · चेहरा · शुरुआत",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आकर्षण · प्रेम",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "रात में लालित्य, वाक्पटुता",
+  "t2": "ज्योतिष",
+  "t2Text": "सौंदर्य और स्वास्थ्य",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "प्रेम पाने के लिए हाँ",
+  "eso": "गूढ़",
+  "esoText": "जो कुछ नहीं छिपाता",
+  "cta1": "क्या आपका शुक्र पहले भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र पहले भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप सबको भाने के लिए जन्मे हैं।",
+    "पर क्या आपने कभी सोचा है | कि लोगों को कौन-सा चेहरा भाता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, गाँव के मेले में एक लड़की थी | जो हर मिलने वाले के लिए | एक नया मुखौटा पहन लेती थी।",
+    "नानबाई के लिए मुस्कुराता हुआ। | न्यायाधीश के लिए शांत। | सब उसे बहुत चाहते थे।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "हर रात वह मुखौटे | दीवार पर टाँग देती थी, | और उसे अपना चेहरा याद नहीं रहा था।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक शाम एक बच्चा | उसकी दुकान के सामने रुक गया।",
+    "उसने सारे मुखौटे देखे, | और फिर उसे देखा।",
+    "इनमें से तुम कौन-सी हो? | उसने पूछा।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "उसने जवाब देने के लिए मुँह खोला, | और पाया कि उसे पता ही नहीं।",
+    "तब, पहली बार, | उसने मुखौटा उतार दिया।",
+    "बच्चा मुस्कुराया। | यह वाला, उसने कहा। | मुझे यह पसंद है।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में पहला भाव | वह आकाश है जो उदय होने वाला है: | शरीर, चेहरा, और हमारी शुरुआत का ढंग।",
+    "रूप, स्वभाव, | पहली छाप।",
+    "और शुक्र है लालित्य, आकर्षण, | और प्रेम पाने की चाह।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | यहाँ, रात के जन्म में, | लालित्य और वाक्पटुता देखते थे।",
+    "भारत में | शास्त्र सहमत हैं: | सौंदर्य और स्वास्थ्य।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान भाने की कला देखता है, | और उसका जोखिम:",
+    "प्रेम पाने के लिए | हाँ कह देना।",
+    "गूढ़ परंपरा | सौंदर्य को ऐसा चेहरा मानती है | जो कुछ नहीं छिपाता:",
+    "बाहर का रूप, | जो भीतर के रूप के प्रति सच्चा हो।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "पहले भाव का शुक्र | आपसे सबको भाने को नहीं कहता।",
+    "वह आपसे अपना चेहरा दिखाने को कहता है।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "अगली सुबह उसने दुकान खोली, | मुखौटे अब भी दीवार पर टँगे थे।",
+    "और लोग फिर भी आए: | इस बार, उसके लिए।",
+    "एक 'नहीं' में भी | लालित्य हो सकता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | पहले भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and amused, enjoying the bustle of the fair.",
+  "p2": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p3": "Here she narrates gently; the child's question is simple, clear and innocent.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the child's last words are warm and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and a little playful.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

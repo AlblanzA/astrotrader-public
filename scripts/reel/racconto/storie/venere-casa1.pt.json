@@ -1,0 +1,186 @@
+{
+ "id": "venere-casa1",
+ "lang": "pt",
+ "planet": "venere",
+ "house": 1,
+ "accent": [
+  240,
+  160,
+  104
+ ],
+ "title": [
+  "Vênus",
+  "na casa 1"
+ ],
+ "labels": {
+  "place": "Casa 1",
+  "placeKeys": "corpo · rosto · começos",
+  "planet": "Vênus",
+  "planetKeys": "graça · encanto · amor",
+  "t1": "Helenística",
+  "t1Text": "à noite, graça e eloquência",
+  "t2": "Jyotish",
+  "t2Text": "beleza e saúde",
+  "psy": "Psicológica",
+  "psyText": "dizer sim para ser amado",
+  "eso": "Esotérica",
+  "esoText": "um rosto que nada esconde",
+  "cta1": "Você tem Vênus na casa 1?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Vênus na casa um?",
+    "Devem ter lhe dito | que você nasceu para agradar.",
+    "Mas você já se perguntou | qual rosto é que agrada?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez, na feira da vila, uma moça | que usava uma máscara nova | para cada pessoa que encontrava.",
+    "Uma sorridente para o padeiro. | Uma serena para o juiz. | Todos a adoravam."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Toda noite ela pendurava as máscaras | na parede, | e já não se lembrava do próprio rosto."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Certa tarde, um menino | parou diante da barraca dela.",
+    "Olhou todas as máscaras, | e depois olhou para ela.",
+    "Qual delas é você? | perguntou."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ela abriu a boca para responder, | e descobriu que não sabia.",
+    "Então, pela primeira vez, | tirou a máscara.",
+    "O menino sorriu. | Essa, disse ele. | Dessa eu gosto."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa um | é o céu prestes a nascer: | o corpo, o rosto, o jeito de começar.",
+    "A aparência, o caráter, | a primeira impressão.",
+    "E Vênus é a graça, o encanto, | o desejo de ser amado."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos | viam aqui, à noite, | graça e eloquência.",
+    "Na Índia | os clássicos concordam: | beleza e saúde."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê a arte de agradar, | e o seu risco:",
+    "dizer sim | para ser amado.",
+    "A tradição esotérica | vê a beleza como um rosto | que nada esconde:",
+    "a forma de fora | tornada fiel à de dentro."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vênus na casa um | não pede que você agrade a todos.",
+    "Ela pede que você mostre o seu rosto."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Na manhã seguinte ela abriu a barraca | com as máscaras ainda na parede.",
+    "E as pessoas vieram mesmo assim: | desta vez, por ela.",
+    "Um não também | pode ter graça."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem Vênus | na casa um?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and amused, enjoying the bustle of the fair.",
+  "p2": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p3": "Here she narrates gently; the child's question is simple, clear and innocent.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the child's last words are warm and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and a little playful.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

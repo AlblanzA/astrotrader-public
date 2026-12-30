@@ -1,0 +1,186 @@
+{
+ "id": "venere-casa1",
+ "lang": "en",
+ "planet": "venere",
+ "house": 1,
+ "accent": [
+  240,
+  160,
+  104
+ ],
+ "title": [
+  "Venus",
+  "in the 1st house"
+ ],
+ "labels": {
+  "place": "1st house",
+  "placeKeys": "body · face · beginnings",
+  "planet": "Venus",
+  "planetKeys": "grace · charm · love",
+  "t1": "Hellenistic",
+  "t1Text": "by night, grace and eloquence",
+  "t2": "Jyotish",
+  "t2Text": "beauty and health",
+  "psy": "Psychological",
+  "psyText": "saying yes to be loved",
+  "eso": "Esoteric",
+  "esoText": "a face that hides nothing",
+  "cta1": "Is your Venus in the 1st house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Venus in your first house?",
+    "You were probably told | that you were born to be liked.",
+    "But have you ever asked | which face they like?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a girl at the village fair | who wore a new mask | for every person she met.",
+    "A smiling one for the baker. | A quiet one for the judge. | Everyone adored her."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Each night she hung the masks | on her wall, | and could not remember her own face."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One evening, a child | stopped at her stall.",
+    "He looked at all the masks, | and then at her.",
+    "Which one is you? | he asked."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "She opened her mouth to answer, | and found she did not know.",
+    "So, for the first time, | she took the mask off.",
+    "The child smiled. | That one, he said. | I like that one."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, the first house | is the sky about to rise: | the body, the face, the way we begin.",
+    "Appearance, character, | the first impression.",
+    "And Venus is grace, charm, | the wish to be loved."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Ancient astrologers | saw here, by night, | grace and eloquence.",
+    "In India | the classics agree: | beauty, and health."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees the art of pleasing, | and its risk:",
+    "saying yes | in order to be loved.",
+    "The esoteric tradition | sees beauty as a face | that hides nothing:",
+    "the outer form | made true to the inner one."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in the first house | does not ask you to please everyone.",
+    "It asks you to show your face."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "The next morning she opened her stall | with the masks still on the wall.",
+    "And people came all the same: | this time, for her.",
+    "Even a no | can be graceful."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in the first house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and amused, enjoying the bustle of the fair.",
+  "p2": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p3": "Here she narrates gently; the child's question is simple, clear and innocent.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the child's last words are warm and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and a little playful.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

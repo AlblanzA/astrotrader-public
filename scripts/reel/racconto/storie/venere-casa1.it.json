@@ -1,0 +1,186 @@
+{
+ "id": "venere-casa1",
+ "lang": "it",
+ "planet": "venere",
+ "house": 1,
+ "accent": [
+  240,
+  160,
+  104
+ ],
+ "title": [
+  "Venere",
+  "in casa 1"
+ ],
+ "labels": {
+  "place": "Casa 1",
+  "placeKeys": "corpo · volto · inizi",
+  "planet": "Venere",
+  "planetKeys": "grazia · fascino · amore",
+  "t1": "Ellenistica",
+  "t1Text": "di notte, grazia ed eloquenza",
+  "t2": "Jyotish",
+  "t2Text": "bellezza e salute",
+  "psy": "Psicologica",
+  "psyText": "dire di sì per essere amati",
+  "eso": "Esoterica",
+  "esoText": "un volto che non nasconde nulla",
+  "cta1": "Hai Venere in casa 1?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in casa uno?",
+    "Ti avranno detto | che sei nato per piacere.",
+    "Ma ti sei mai chiesto | quale volto piace?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta, alla fiera del paese, una ragazza | che metteva una maschera nuova | per ogni persona che incontrava.",
+    "Una sorridente per il fornaio. | Una quieta per il giudice. | Tutti la adoravano."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ogni notte appendeva le maschere | alla parete, | e non ricordava più il proprio volto."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una sera un bambino | si fermò alla sua bancarella.",
+    "Guardò tutte le maschere, | e poi guardò lei.",
+    "Quale sei tu? | chiese."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Lei aprì la bocca per rispondere, | e scoprì di non saperlo.",
+    "Così, per la prima volta, | si tolse la maschera.",
+    "Il bambino sorrise. | Quella, disse. | Quella mi piace."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa uno | è il cielo che sta per sorgere: | il corpo, il volto, il modo in cui cominciamo.",
+    "L'aspetto, il carattere, | la prima impressione.",
+    "E Venere è la grazia, il fascino, | il desiderio di essere amati."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi | vedevano qui, di notte, | grazia ed eloquenza.",
+    "In India | i classici concordano: | bellezza e salute."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede l'arte di piacere, | e il suo rischio:",
+    "dire di sì | per essere amati.",
+    "La tradizione esoterica | vede la bellezza come un volto | che non nasconde nulla:",
+    "la forma di fuori | resa fedele a quella di dentro."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in casa uno | non ti chiede di piacere a tutti.",
+    "Ti chiede di mostrare il tuo volto."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "La mattina dopo aprì la bancarella | con le maschere ancora appese.",
+    "E la gente venne lo stesso: | questa volta, per lei.",
+    "Anche un no | può avere grazia."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in casa uno?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and amused, enjoying the bustle of the fair.",
+  "p2": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p3": "Here she narrates gently; the child's question is simple, clear and innocent.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the child's last words are warm and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and a little playful.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

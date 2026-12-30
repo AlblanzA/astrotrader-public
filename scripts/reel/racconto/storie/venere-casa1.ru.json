@@ -1,0 +1,186 @@
+{
+ "id": "venere-casa1",
+ "lang": "ru",
+ "planet": "venere",
+ "house": 1,
+ "accent": [
+  240,
+  160,
+  104
+ ],
+ "title": [
+  "Венера",
+  "в 1-м доме"
+ ],
+ "labels": {
+  "place": "1-й дом",
+  "placeKeys": "тело · лицо · начало",
+  "planet": "Венера",
+  "planetKeys": "изящество · обаяние · любовь",
+  "t1": "Эллинистическая",
+  "t1Text": "ночью: изящество и красноречие",
+  "t2": "Джйотиш",
+  "t2Text": "красота и здоровье",
+  "psy": "Психологическая",
+  "psyText": "говорить «да», чтобы любили",
+  "eso": "Эзотерическая",
+  "esoText": "лицо, которое ничего не скрывает",
+  "cta1": "Ваша Венера в 1-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в первом доме?",
+    "Вам наверняка говорили, | что вы рождены нравиться.",
+    "Но задумывались ли вы, | какое именно лицо нравится?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была на сельской ярмарке девушка, | которая надевала новую маску | для каждого, кого встречала.",
+    "Улыбчивую — для пекаря. | Тихую — для судьи. | Все её обожали."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Каждую ночь она вешала маски | на стену | и уже не помнила собственного лица."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды вечером ребёнок | остановился у её прилавка.",
+    "Он посмотрел на все маски, | а потом на неё.",
+    "А которая из них ты? | спросил он."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Она открыла рот, чтобы ответить, | и поняла, что не знает.",
+    "И тогда, впервые, | она сняла маску.",
+    "Ребёнок улыбнулся. | Вот эта, сказал он. | Эта мне нравится."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии первый дом — | это небо, которое вот-вот взойдёт: | тело, лицо, то, как мы начинаем.",
+    "Внешность, характер, | первое впечатление.",
+    "А Венера — это изящество, обаяние, | желание быть любимым."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | видели здесь, ночью, | изящество и красноречие.",
+    "В Индии | классики согласны: | красота и здоровье."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит искусство нравиться | и его риск:",
+    "говорить «да», | чтобы тебя любили.",
+    "Эзотерическая традиция | видит красоту как лицо, | которое ничего не скрывает:",
+    "внешняя форма, | ставшая верной внутренней."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в первом доме | не просит нравиться всем.",
+    "Она просит показать своё лицо."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "На следующее утро она открыла прилавок, | а маски так и висели на стене.",
+    "И люди всё равно пришли: | на этот раз — к ней.",
+    "Даже «нет» | может быть изящным."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в первом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and amused, enjoying the bustle of the fair.",
+  "p2": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p3": "Here she narrates gently; the child's question is simple, clear and innocent.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the child's last words are warm and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and a little playful.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

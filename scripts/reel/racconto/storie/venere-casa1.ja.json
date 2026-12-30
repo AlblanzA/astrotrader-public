@@ -1,0 +1,186 @@
+{
+ "id": "venere-casa1",
+ "lang": "ja",
+ "planet": "venere",
+ "house": 1,
+ "accent": [
+  240,
+  160,
+  104
+ ],
+ "title": [
+  "金星",
+  "第1ハウス"
+ ],
+ "labels": {
+  "place": "第1ハウス",
+  "placeKeys": "身体 · 顔 · 始まり",
+  "planet": "金星",
+  "planetKeys": "優美 · 魅力 · 愛",
+  "t1": "ヘレニズム",
+  "t1Text": "夜なら優美と雄弁",
+  "t2": "ジョーティシュ",
+  "t2Text": "美しさと健康",
+  "psy": "心理",
+  "psyText": "愛されるための「はい」",
+  "eso": "秘教",
+  "esoText": "何も隠さない顔",
+  "cta1": "あなたの金星は第1ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は第一ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| あなたは好かれるために生まれたと。",
+    "でも、考えたことはありますか。| 好かれているのは、どの顔なのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、村の市に、ひとりの娘がいました。| 娘は、会う人ごとに | 新しい仮面をつけました。",
+    "パン屋には、笑顔の仮面。| 裁判官には、静かな仮面。| 誰もが娘を大好きでした。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "夜になると、娘は仮面を壁にかけました。| そして、自分の顔を | 思い出せなくなっていました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夕暮れ、ひとりの子どもが | 娘の店の前で足を止めました。",
+    "子どもは仮面をぜんぶ見て、| それから娘を見ました。",
+    "どれが、あなたなの。| と子どもは尋ねました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "娘は答えようと口を開き、| 自分でもわからないと気づきました。",
+    "そこで、はじめて、| 仮面を外しました。",
+    "子どもはほほえみました。| それ、と言いました。| それが好き。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第一ハウスは、| まもなく昇る空。| 身体、顔、物事の始め方です。",
+    "見た目、気質、| 第一印象。",
+    "そして金星は、優美さと魅力、| 愛されたいという願いです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| ここに、夜生まれなら | 優美と雄弁を見ました。",
+    "インドの古典も | 同じ見方です。| 美しさと健康、と。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、人に好かれる技と、| その危うさです。",
+    "愛されるために、| はい、と言ってしまうこと。",
+    "秘教の伝統は、| 美を、何も隠さない顔として | 見ます。",
+    "外のかたちが、| 内のかたちに忠実であること。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第一ハウスの金星は、| 好かれなさいとは言いません。",
+    "顔を見せてほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "次の朝、娘は店を開けました。| 仮面は壁にかけたままで。",
+    "それでも人々はやって来ました。| こんどは、娘に会うために。",
+    "いいえ、という言葉にも | 優美さはあります。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 第一ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and amused, enjoying the bustle of the fair.",
+  "p2": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p3": "Here she narrates gently; the child's question is simple, clear and innocent.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the child's last words are warm and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and a little playful.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

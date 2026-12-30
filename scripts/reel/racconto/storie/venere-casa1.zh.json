@@ -1,0 +1,186 @@
+{
+ "id": "venere-casa1",
+ "lang": "zh",
+ "planet": "venere",
+ "house": 1,
+ "accent": [
+  240,
+  160,
+  104
+ ],
+ "title": [
+  "金星",
+  "在第1宮"
+ ],
+ "labels": {
+  "place": "第1宮",
+  "placeKeys": "身體 · 面容 · 開始",
+  "planet": "金星",
+  "planetKeys": "優雅 · 魅力 · 愛",
+  "t1": "希臘化",
+  "t1Text": "夜生則優雅善言",
+  "t2": "吠陀占星",
+  "t2Text": "美麗與健康",
+  "psy": "心理",
+  "psyText": "為了被愛而說好",
+  "eso": "秘傳",
+  "esoText": "毫無隱藏的臉",
+  "cta1": "你的金星在第1宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在第一宮嗎？",
+    "也許有人告訴過你，| 你天生就討人喜歡。",
+    "可是你有沒有想過，| 人們喜歡的是哪一張臉？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前，村子的市集上有一個女孩，| 她每遇見一個人，| 就換上一副新的面具。",
+    "給麵包師的是微笑的。| 給法官的是安靜的。| 人人都喜歡她。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "每天夜裡，她把面具掛在牆上，| 卻再也想不起 | 自己的臉。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天傍晚，一個孩子 | 在她的攤位前停了下來。",
+    "他看了看所有的面具，| 又看了看她。",
+    "哪一個是你？| 他問。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "她張開嘴想回答，| 卻發現自己不知道。",
+    "於是，她第一次 | 摘下了面具。",
+    "孩子笑了。| 這一個，他說。| 我喜歡這一個。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第一宮 | 是即將升起的那片天空：| 身體、面容，以及我們如何開始。",
+    "外表、性格、| 第一印象。",
+    "而金星是優雅、是魅力，| 是渴望被愛。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師 | 在這裡看到的是，夜生的人 | 優雅而善言。",
+    "在印度，| 經典的看法一致：| 美麗與健康。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是討人喜歡的藝術，| 以及它的風險：",
+    "為了被愛 | 而說「好」。",
+    "秘傳的傳統 | 把美看作一張 | 毫無隱藏的臉：",
+    "外在的樣子 | 忠於內在的樣子。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第一宮的金星 | 並不要求你討好所有人。",
+    "它請你露出自己的臉。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "第二天早晨，她打開攤位，| 面具仍然掛在牆上。",
+    "人們還是來了：| 這一次，是為了她。",
+    "就算說「不」，| 也可以很優雅。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在第一宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and amused, enjoying the bustle of the fair.",
+  "p2": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p3": "Here she narrates gently; the child's question is simple, clear and innocent.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the child's last words are warm and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and a little playful.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
