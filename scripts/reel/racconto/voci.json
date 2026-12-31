@@ -59,9 +59,9 @@
    "pronuncia"
   ],
   "timbro": "timbri/ja.wav",
-  "stato": "quarta prova (31/12/2026): controlli superati (154,9 s, 96% sulla lettura in kana), ma la misura per scena non era attiva (whisper in giapponese dà poche «parole») e nella trascrizione l'ultima frase della parabola è letta male. Corretto il controllo, video rifatto: in produzione solo dopo il rapporto.",
+  "stato": "in produzione dal 31/12/2026: quinta prova superata su venere-casa12 con la misura per scena attiva (158,1 s; 96% sulla lettura in kana; tre scene lette male al primo passaggio, rilette da sole: alla fine tutte le scene fra 0,85 e 1,00). Mai ascoltata da un madrelingua.",
   "origine_timbro": "voce disegnata con Qwen",
-  "produzione": false
+  "produzione": true
  },
  "zh": {
   "catena": [
