@@ -105,7 +105,7 @@ jobs:
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-noto-core fonts-freefont-ttf
           pipx install uv
           uv venv -q --python 3.12 ~/venv-p
-          uv pip install -q --python ~/venv-p/bin/python numpy scipy soundfile
+          uv pip install -q --python ~/venv-p/bin/python numpy scipy soundfile zhconv pykakasi
           uv venv -q --python 3.12 ~/venv-q
           uv pip install -q --python ~/venv-q/bin/python torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           uv pip install -q --python ~/venv-q/bin/python qwen-tts==0.1.1 transformers==4.57.3 soundfile
