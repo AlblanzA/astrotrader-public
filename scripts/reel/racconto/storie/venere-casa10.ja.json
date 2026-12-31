@@ -1,0 +1,260 @@
+{
+ "id": "venere-casa10",
+ "lang": "ja",
+ "planet": "venere",
+ "house": 10,
+ "accent": [
+  226,
+  124,
+  204
+ ],
+ "title": [
+  "金星",
+  "第10ハウス"
+ ],
+ "labels": {
+  "place": "第10ハウス",
+  "placeKeys": "仕事 · 社会的役割 · 評判",
+  "planet": "金星",
+  "planetKeys": "愛 · 優美 · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "民に敬われる弦の名手",
+  "t2": "ジョーティシュ",
+  "t2Text": "ここでは優美にふるまう",
+  "psy": "心理",
+  "psyText": "イメージがすべてではない",
+  "eso": "秘教",
+  "esoText": "ここでは名声に旋律がある",
+  "cta1": "あなたの金星は第10ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.8,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 1.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は第十ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| 大切なのは人に称えられることだと。",
+    "でも、考えたことはありますか。| 誰のために奏でているのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、竪琴を弾く女がいました。| 屋根の連なる町の、| いちばん高いテラスで弾いていました。",
+    "正午になると、広場じゅうの人が | 足を止めて耳を傾け、| 花の冠を投げました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "もっと冠がほしくて、| 女は自分の歌を変え、| 人々が求める曲だけを弾きました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一曲、また一曲。| やがて女は、自分の音楽が | わからなくなりました。",
+    "そして雨の夕暮れが来て、| 広場には誰もいなくなりました。",
+    "聴かせる相手は、| もう誰もいません。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "そこで女は、誰のためでもなく、| 自分の愛する旋律を弾きました。",
+    "窓がひとつ、灯りました。| 子どもが聴いていたのです。",
+    "それからもうひとつ、| またひとつ。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第十ハウスは、| 空のいちばん高い点。| 誰の目にも見えるところです。",
+    "仕事、社会的な役割、評判。| みんなの見ているところで | 私たちが行うことです。",
+    "そして金星は、愛と優美さ、| 美しいものを | 喜ぶ心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| ここを行いの場所、| 最も強いアングルと呼びました。| 金星が明けの星なら、| 民に敬われる音楽家を見ました。",
+    "インドでは行為のハウスと呼ばれ、| 古典は | 敬われる仕事を描きます。| ここでは優美にふるまうのです。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学は言います。| 世間には好ましい姿が映る、と。| そして、こう付け加えます。",
+    "イメージがすべてではない。| 好きなことのほうが、| よい羅針盤になる。",
+    "秘教の伝統は、| 地位を、仕えることで測ります。| そして、こう言います。",
+    "ここでは、| 名声に旋律がある。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十ハウスの金星は、| 拍手を求めなさいとは | 言いません。",
+    "好きなことを、人の前でしてほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "窓はひとつ、またひとつと灯り、| いちばん遠い屋根まで届きました。",
+    "夜明けにも、女はまだ弾いていました。| 明けの星の下で。",
+    "私たちの行いは、| 遠くからも見える。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 第十ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright and warm, with a touch of wonder, enjoying the music in the midday light.",
+  "p2": "Here she is quieter and a little uneasy, as someone slowly giving something of herself away.",
+  "p3": "Here she is hushed and a little sad, like rain on empty stones; the last sentence is lonely, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last one almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

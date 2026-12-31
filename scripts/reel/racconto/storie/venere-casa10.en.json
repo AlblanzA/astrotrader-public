@@ -1,0 +1,260 @@
+{
+ "id": "venere-casa10",
+ "lang": "en",
+ "planet": "venere",
+ "house": 10,
+ "accent": [
+  226,
+  124,
+  204
+ ],
+ "title": [
+  "Venus",
+  "in the 10th house"
+ ],
+ "labels": {
+  "place": "10th house",
+  "placeKeys": "career · public role · reputation",
+  "planet": "Venus",
+  "planetKeys": "love · grace · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "honoured masters of strings",
+  "t2": "Jyotish",
+  "t2Text": "here one acts with grace",
+  "psy": "Psychological",
+  "psyText": "image is not everything",
+  "eso": "Esoteric",
+  "esoText": "fame, here, has a melody",
+  "cta1": "Is your Venus in the 10th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.8,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 1.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Venus in your tenth house?",
+    "You were probably told | it is all about being admired.",
+    "But have you ever asked | who you are playing for?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a harp player | who played on the highest terrace | of a city of rooftops.",
+    "At noon the whole square | stopped to listen, | and threw her crowns of flowers."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "To be given more crowns, | she changed her songs, | and played only what the crowd asked for."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Song after song, | she stopped recognising | her own music.",
+    "Then came an evening of rain, | and the square was empty.",
+    "There was no one left | to play for."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "So, for no one at all, | she played the melody she loved.",
+    "A window lit up. | A child was listening.",
+    "Then another window, | and another."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the tenth house | is the highest point of the sky, | in full view.",
+    "Career, public role, reputation: | what we do | where everyone can see.",
+    "And Venus is love and grace, | the pleasure | of beautiful things."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | called it the place of action, | the most powerful angle. | With Venus as a morning star, | they saw musicians honoured by the people.",
+    "In India it is the house of action, | and the classics describe | respected work: | here, one acts with grace."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology says | the public sees a pleasant image, | and adds a warning:",
+    "image is not everything. | What you love doing | is the better compass.",
+    "The esoteric tradition | measures rank by service, | and says:",
+    "fame, here, | has a melody."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in the tenth house | does not ask you | to be applauded.",
+    "It asks you to do what you love, in plain sight."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "One by one the windows lit, | as far as the farthest roofs.",
+    "And at dawn she was still playing, | under the morning star.",
+    "What we do | can be seen from afar."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in the tenth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright and warm, with a touch of wonder, enjoying the music in the midday light.",
+  "p2": "Here she is quieter and a little uneasy, as someone slowly giving something of herself away.",
+  "p3": "Here she is hushed and a little sad, like rain on empty stones; the last sentence is lonely, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last one almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

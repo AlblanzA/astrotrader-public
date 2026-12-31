@@ -1,0 +1,260 @@
+{
+ "id": "venere-casa10",
+ "lang": "es",
+ "planet": "venere",
+ "house": 10,
+ "accent": [
+  226,
+  124,
+  204
+ ],
+ "title": [
+  "Venus",
+  "en casa 10"
+ ],
+ "labels": {
+  "place": "Casa 10",
+  "placeKeys": "carrera · papel público · reputación",
+  "planet": "Venus",
+  "planetKeys": "amor · gracia · belleza",
+  "t1": "Helenística",
+  "t1Text": "honrados maestros de la cuerda",
+  "t2": "Jyotish",
+  "t2Text": "aquí se actúa con gracia",
+  "psy": "Psicológica",
+  "psyText": "la imagen no lo es todo",
+  "eso": "Esotérica",
+  "esoText": "aquí la fama tiene melodía",
+  "cta1": "¿Tienes Venus en casa 10?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.8,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 1.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes Venus en la casa diez?",
+    "Seguro que te han dicho | que solo cuenta que te admiren.",
+    "Pero ¿te has preguntado alguna vez | para quién estás tocando?",
+    "Déjame contarte una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una arpista | que tocaba en la terraza más alta | de una ciudad de tejados.",
+    "Al mediodía toda la plaza | se detenía a escuchar, | y le lanzaba coronas de flores."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Para recibir más coronas | cambió sus canciones, | y tocó solo lo que la gente pedía."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Canción tras canción, | dejó de reconocer | su propia música.",
+    "Luego llegó una tarde de lluvia, | y la plaza quedó vacía.",
+    "Ya no había nadie | para quien tocar."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Entonces, para nadie, | tocó la melodía que amaba.",
+    "Una ventana se encendió. | Un niño escuchaba.",
+    "Luego otra ventana, | y otra más."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología la casa diez | es el punto más alto del cielo, | a la vista de todos.",
+    "Carrera, papel público, reputación: | lo que hacemos | donde todos pueden ver.",
+    "Y Venus es amor y gracia, | el placer | de las cosas bellas."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos | lo llamaban el lugar de la acción, | el más poderoso de los ángulos. | Con Venus como estrella matutina | veían músicos honrados por el pueblo.",
+    "En la India es la casa de la acción, | y los clásicos describen | un trabajo respetado: | aquí se actúa con gracia."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología dice | que el público ve una imagen agradable, | y añade una advertencia:",
+    "la imagen no lo es todo. | Lo que amas hacer | es mejor brújula.",
+    "La tradición esotérica | mide el rango en el servicio, | y dice:",
+    "aquí la fama | tiene melodía."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus en la casa diez | no te pide | que te aplaudan.",
+    "Te pide hacer lo que amas, a la vista de todos."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Una a una se encendieron las ventanas, | hasta los tejados más lejanos.",
+    "Y al amanecer ella seguía tocando, | bajo la estrella de la mañana.",
+    "Lo que hacemos | se ve de lejos."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes Venus | en la casa diez?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright and warm, with a touch of wonder, enjoying the music in the midday light.",
+  "p2": "Here she is quieter and a little uneasy, as someone slowly giving something of herself away.",
+  "p3": "Here she is hushed and a little sad, like rain on empty stones; the last sentence is lonely, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last one almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

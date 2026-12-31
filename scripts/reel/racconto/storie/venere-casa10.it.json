@@ -1,0 +1,260 @@
+{
+ "id": "venere-casa10",
+ "lang": "it",
+ "planet": "venere",
+ "house": 10,
+ "accent": [
+  226,
+  124,
+  204
+ ],
+ "title": [
+  "Venere",
+  "in casa 10"
+ ],
+ "labels": {
+  "place": "Casa 10",
+  "placeKeys": "carriera · ruolo pubblico · reputazione",
+  "planet": "Venere",
+  "planetKeys": "amore · grazia · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "maestri delle corde, onorati",
+  "t2": "Jyotish",
+  "t2Text": "qui si agisce con grazia",
+  "psy": "Psicologica",
+  "psyText": "l'immagine non è tutto",
+  "eso": "Esoterica",
+  "esoText": "qui la fama ha una melodia",
+  "cta1": "Hai Venere in casa 10?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.8,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 1.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in casa dieci?",
+    "Ti avranno detto | che conta solo essere ammirati.",
+    "Ma hai mai provato a chiederti | per chi stai suonando?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una suonatrice d'arpa | che suonava sulla terrazza più alta | di una città di tetti.",
+    "A mezzogiorno tutta la piazza | si fermava ad ascoltare, | e le lanciava corone di fiori."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Per avere altre corone | cambiò le sue canzoni, | e suonò soltanto ciò che la folla chiedeva."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Canzone dopo canzone, | non riconobbe più | la propria musica.",
+    "Poi venne una sera di pioggia, | e la piazza rimase vuota.",
+    "Non c'era più nessuno | per cui suonare."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Allora, per nessuno, | suonò la melodia che amava.",
+    "Una finestra si accese. | Un bambino ascoltava.",
+    "Poi un'altra finestra, | e un'altra ancora."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la decima casa | è il punto più alto del cielo, | sotto gli occhi di tutti.",
+    "Carriera, ruolo pubblico, reputazione: | ciò che facciamo | dove tutti possono vedere.",
+    "E Venere è amore e grazia, | il piacere | delle cose belle."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi | lo chiamavano il luogo dell'azione, | il più potente degli angoli. | Con Venere stella del mattino | vedevano musicisti stimati dal popolo.",
+    "In India è la casa dell'azione, | e i classici descrivono | un lavoro rispettato: | qui si agisce con grazia."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia dice | che il pubblico vede un'immagine gradevole, | e aggiunge un avvertimento:",
+    "l'immagine non è tutto. | Ciò che ami fare | è la bussola migliore.",
+    "La tradizione esoterica | misura il rango nel servizio, | e dice:",
+    "qui la fama | ha una melodia."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in casa dieci | non ti chiede | di farti applaudire.",
+    "Ti chiede di fare ciò che ami, davanti a tutti."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Una a una le finestre si accesero, | fino ai tetti più lontani.",
+    "E all'alba lei suonava ancora, | sotto la stella del mattino.",
+    "Ciò che facciamo | si vede da lontano."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in casa dieci?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright and warm, with a touch of wonder, enjoying the music in the midday light.",
+  "p2": "Here she is quieter and a little uneasy, as someone slowly giving something of herself away.",
+  "p3": "Here she is hushed and a little sad, like rain on empty stones; the last sentence is lonely, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last one almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

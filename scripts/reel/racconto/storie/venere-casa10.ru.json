@@ -1,0 +1,260 @@
+{
+ "id": "venere-casa10",
+ "lang": "ru",
+ "planet": "venere",
+ "house": 10,
+ "accent": [
+  226,
+  124,
+  204
+ ],
+ "title": [
+  "Венера",
+  "в 10-м доме"
+ ],
+ "labels": {
+  "place": "10-й дом",
+  "placeKeys": "карьера · общественная роль · репутация",
+  "planet": "Венера",
+  "planetKeys": "любовь · изящество · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "чтимые мастера струн",
+  "t2": "Джйотиш",
+  "t2Text": "действовать с изяществом",
+  "psy": "Психологическая",
+  "psyText": "образ — ещё не всё",
+  "eso": "Эзотерическая",
+  "esoText": "у славы здесь есть мелодия",
+  "cta1": "Ваша Венера в 10-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.8,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 1.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Ваша Венера в десятом доме?",
+    "Вам, наверное, говорили: | главное здесь — чтобы вами восхищались.",
+    "А вы когда-нибудь спрашивали себя, | для кого вы играете?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была арфистка. | Она играла на самой высокой террасе | города крыш.",
+    "В полдень вся площадь | останавливалась послушать | и бросала ей венки из цветов."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Чтобы венков было больше, | она переменила свои песни | и стала играть лишь то, о чём просила толпа."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Песня за песней — | и она перестала узнавать | собственную музыку.",
+    "А потом пришёл дождливый вечер, | и площадь опустела.",
+    "Играть было больше | не для кого."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "И тогда, ни для кого, | она заиграла мелодию, которую любила.",
+    "Зажглось одно окно. | Слушал ребёнок.",
+    "Потом ещё одно окно, | и ещё."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии десятый дом — | высшая точка неба, | у всех на виду.",
+    "Карьера, общественная роль, репутация: | то, что мы делаем | там, где это видят все.",
+    "А Венера — это любовь и изящество, | радость | от красивых вещей."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | называли его местом действия, | самым сильным из углов. | При Венере — утренней звезде | они видели музыкантов, чтимых народом.",
+    "В Индии это дом действия, | и классики описывают | уважаемый труд: | здесь действуют с изяществом."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология говорит: | публика видит приятный образ, — | и предупреждает:",
+    "образ — ещё не всё. | Любимое дело — | лучший компас.",
+    "Эзотерическая традиция | измеряет положение служением | и говорит:",
+    "у славы здесь | есть мелодия."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в десятом доме | не просит, | чтобы вам рукоплескали.",
+    "Она просит делать любимое дело у всех на виду."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Одно за другим зажигались окна, | до самых дальних крыш.",
+    "А на рассвете она всё играла, | под утренней звездой.",
+    "То, что мы делаем, | видно издалека."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в десятом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright and warm, with a touch of wonder, enjoying the music in the midday light.",
+  "p2": "Here she is quieter and a little uneasy, as someone slowly giving something of herself away.",
+  "p3": "Here she is hushed and a little sad, like rain on empty stones; the last sentence is lonely, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last one almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

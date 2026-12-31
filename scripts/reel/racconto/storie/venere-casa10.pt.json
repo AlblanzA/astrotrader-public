@@ -1,0 +1,260 @@
+{
+ "id": "venere-casa10",
+ "lang": "pt",
+ "planet": "venere",
+ "house": 10,
+ "accent": [
+  226,
+  124,
+  204
+ ],
+ "title": [
+  "Vênus",
+  "na casa 10"
+ ],
+ "labels": {
+  "place": "Casa 10",
+  "placeKeys": "carreira · papel público · reputação",
+  "planet": "Vênus",
+  "planetKeys": "amor · graça · beleza",
+  "t1": "Helenística",
+  "t1Text": "honrados mestres das cordas",
+  "t2": "Jyotish",
+  "t2Text": "aqui se age com graça",
+  "psy": "Psicológica",
+  "psyText": "a imagem não é tudo",
+  "eso": "Esotérica",
+  "esoText": "aqui a fama tem melodia",
+  "cta1": "Você tem Vênus na casa 10?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.8,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 1.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Vênus na casa dez?",
+    "Devem ter lhe dito | que o que importa é a admiração.",
+    "Mas você já se perguntou | para quem está tocando?",
+    "Deixe-me contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma harpista | que tocava no terraço mais alto | de uma cidade de telhados.",
+    "Ao meio-dia a praça inteira | parava para ouvir, | e lhe jogava coroas de flores."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Para ganhar mais coroas, | ela mudou suas canções, | e tocou só o que a multidão pedia."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Canção após canção, | deixou de reconhecer | a própria música.",
+    "Então veio uma tarde de chuva, | e a praça ficou vazia.",
+    "Não havia mais ninguém | para quem tocar."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Então, para ninguém, | ela tocou a melodia que amava.",
+    "Uma janela se acendeu. | Uma criança escutava.",
+    "Depois outra janela, | e mais outra."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia a casa dez | é o ponto mais alto do céu, | à vista de todos.",
+    "Carreira, papel público, reputação: | o que fazemos | onde todos podem ver.",
+    "E Vênus é amor e graça, | o prazer | das coisas belas."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos | a chamavam de lugar da ação, | o mais poderoso dos ângulos. | Com Vênus como estrela matutina, | viam músicos honrados pelo povo.",
+    "Na Índia é a casa da ação, | e os clássicos descrevem | um trabalho respeitado: | aqui se age com graça."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia diz | que o público vê uma imagem agradável, | e acrescenta um aviso:",
+    "a imagem não é tudo. | O que você ama fazer | é a melhor bússola.",
+    "A tradição esotérica | mede a posição no serviço, | e diz:",
+    "aqui a fama | tem melodia."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vênus na casa dez | não pede | que aplaudam você.",
+    "Pede que você faça o que ama, à vista de todos."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Uma a uma as janelas se acenderam, | até os telhados mais distantes.",
+    "E ao amanhecer ela ainda tocava, | sob a estrela da manhã.",
+    "O que fazemos | se vê de longe."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem Vênus | na casa dez?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright and warm, with a touch of wonder, enjoying the music in the midday light.",
+  "p2": "Here she is quieter and a little uneasy, as someone slowly giving something of herself away.",
+  "p3": "Here she is hushed and a little sad, like rain on empty stones; the last sentence is lonely, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last one almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

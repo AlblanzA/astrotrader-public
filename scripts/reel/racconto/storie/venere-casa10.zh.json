@@ -1,0 +1,260 @@
+{
+ "id": "venere-casa10",
+ "lang": "zh",
+ "planet": "venere",
+ "house": 10,
+ "accent": [
+  226,
+  124,
+  204
+ ],
+ "title": [
+  "金星",
+  "在第10宮"
+ ],
+ "labels": {
+  "place": "第10宮",
+  "placeKeys": "事業 · 公眾角色 · 名聲",
+  "planet": "金星",
+  "planetKeys": "愛 · 優雅 · 美",
+  "t1": "希臘化",
+  "t1Text": "受民眾敬重的絃樂名家",
+  "t2": "吠陀占星",
+  "t2Text": "在此，行事亦優雅",
+  "psy": "心理",
+  "psyText": "形象並非一切",
+  "eso": "秘傳",
+  "esoText": "在此，名聲自有旋律",
+  "cta1": "你的金星在第10宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.8,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 1.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在第十宮嗎？",
+    "也許有人告訴過你，| 這個位置只在乎受人仰慕。",
+    "但你有沒有問過自己，| 你是為誰而彈奏？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一位彈豎琴的女子，| 她在滿城屋頂之上、| 最高的露台上彈琴。",
+    "每到正午，整個廣場 | 都停下來聆聽，| 把花冠拋給她。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "為了得到更多花冠，| 她改了自己的曲子，| 只彈人群點的歌。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一曲又一曲，| 她再也認不出 | 自己的音樂。",
+    "後來，一個下雨的傍晚，| 廣場空無一人。",
+    "再也沒有人 | 可以為之彈奏。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "於是，不為任何人，| 她彈起自己心愛的旋律。",
+    "一扇窗亮了。| 一個孩子在聽。",
+    "接著又一扇，| 再一扇。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學中，第十宮 | 是天空的最高點，| 眾目所見之處。",
+    "事業、公眾角色、名聲：| 我們在眾人眼前 | 所做的事。",
+    "而金星是愛與優雅，| 是對美好事物的 | 喜悅。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代占星家 | 稱它為行動之位，| 四軸中最有力者。| 金星為晨星時，| 他們看見受民眾敬重的樂師。",
+    "在印度，它是行動之宮，| 經典描述 | 受人敬重的工作：| 在此，行事亦優雅。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學說，| 公眾看到的是悅目的形象，| 並提醒一句：",
+    "形象並非一切。| 你熱愛之事，| 才是更好的指南針。",
+    "秘傳的傳統 | 以擔當來衡量地位，| 並且說：",
+    "在此，| 名聲自有旋律。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十宮的金星 | 並不要求你 | 贏得掌聲。",
+    "它請你光明正大，做你所愛的事。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "窗一扇接一扇亮起，| 直到最遠的屋頂。",
+    "天亮時，她仍在彈奏，| 在晨星之下。",
+    "我們所做的，| 遠處可見。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在第十宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright and warm, with a touch of wonder, enjoying the music in the midday light.",
+  "p2": "Here she is quieter and a little uneasy, as someone slowly giving something of herself away.",
+  "p3": "Here she is hushed and a little sad, like rain on empty stones; the last sentence is lonely, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last one almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

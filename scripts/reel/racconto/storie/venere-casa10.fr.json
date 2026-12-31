@@ -1,0 +1,260 @@
+{
+ "id": "venere-casa10",
+ "lang": "fr",
+ "planet": "venere",
+ "house": 10,
+ "accent": [
+  226,
+  124,
+  204
+ ],
+ "title": [
+  "Vénus",
+  "en maison 10"
+ ],
+ "labels": {
+  "place": "Maison 10",
+  "placeKeys": "carrière · rôle public · réputation",
+  "planet": "Vénus",
+  "planetKeys": "amour · grâce · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "maîtres des cordes, honorés",
+  "t2": "Jyotish",
+  "t2Text": "ici, on agit avec grâce",
+  "psy": "Psychologique",
+  "psyText": "l'image n'est pas tout",
+  "eso": "Ésotérique",
+  "esoText": "ici, la renommée a une mélodie",
+  "cta1": "As-tu Vénus en maison 10 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.8,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 1.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Vénus dans ta maison dix ?",
+    "On t'a sans doute dit | que seule compte l'admiration.",
+    "Mais t'es-tu déjà demandé | pour qui tu joues ?",
+    "Laisse-moi te raconter une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une harpiste | qui jouait sur la plus haute terrasse | d'une ville de toits.",
+    "À midi, toute la place | s'arrêtait pour écouter, | et lui lançait des couronnes de fleurs."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Pour recevoir d'autres couronnes, | elle changea ses chansons, | et ne joua plus que ce que la foule demandait."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Chanson après chanson, | elle ne reconnut plus | sa propre musique.",
+    "Puis vint un soir de pluie, | et la place resta vide.",
+    "Il n'y avait plus personne | pour qui jouer."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Alors, pour personne, | elle joua la mélodie qu'elle aimait.",
+    "Une fenêtre s'alluma. | Un enfant écoutait.",
+    "Puis une autre fenêtre, | et une autre encore."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison dix | est le point le plus haut du ciel, | à la vue de tous.",
+    "Carrière, rôle public, réputation : | ce que nous faisons | là où chacun peut voir.",
+    "Et Vénus est amour et grâce, | le plaisir | des belles choses."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | l'appelaient le lieu de l'action, | le plus puissant des angles. | Avec Vénus en étoile du matin, | ils voyaient des musiciens honorés par le peuple.",
+    "En Inde, c'est la maison de l'action, | et les classiques décrivent | un travail respecté : | ici, on agit avec grâce."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie dit | que le public voit une image agréable, | et ajoute un avertissement :",
+    "l'image n'est pas tout. | Ce que tu aimes faire | est une meilleure boussole.",
+    "La tradition ésotérique | mesure le rang au service rendu, | et dit :",
+    "ici, la renommée | a une mélodie."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en maison dix | ne te demande pas | de te faire applaudir.",
+    "Elle te dit : fais ce que tu aimes, au grand jour."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Une à une, les fenêtres s'allumèrent, | jusqu'aux toits les plus lointains.",
+    "Et à l'aube elle jouait encore, | sous l'étoile du matin.",
+    "Ce que nous faisons | se voit de loin."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en maison dix ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright and warm, with a touch of wonder, enjoying the music in the midday light.",
+  "p2": "Here she is quieter and a little uneasy, as someone slowly giving something of herself away.",
+  "p3": "Here she is hushed and a little sad, like rain on empty stones; the last sentence is lonely, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last one almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

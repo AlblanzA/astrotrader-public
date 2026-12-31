@@ -1,0 +1,260 @@
+{
+ "id": "venere-casa10",
+ "lang": "hi",
+ "planet": "venere",
+ "house": 10,
+ "accent": [
+  226,
+  124,
+  204
+ ],
+ "title": [
+  "शुक्र",
+  "दसवें भाव में"
+ ],
+ "labels": {
+  "place": "दसवाँ भाव",
+  "placeKeys": "करियर · सार्वजनिक भूमिका · प्रतिष्ठा",
+  "planet": "शुक्र",
+  "planetKeys": "प्रेम · लालित्य · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "तार वाद्यों के सम्मानित उस्ताद",
+  "t2": "ज्योतिष",
+  "t2Text": "कर्म, लालित्य के साथ",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "छवि ही सब कुछ नहीं",
+  "eso": "गूढ़",
+  "esoText": "यहाँ यश की एक धुन है",
+  "cta1": "क्या आपका शुक्र दसवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.8,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 1.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र दसवें भाव में है?",
+    "शायद आपसे कहा गया होगा | कि यहाँ बस प्रशंसा पाना ही सब कुछ है।",
+    "पर क्या आपने कभी पूछा है | कि आप किसके लिए बजा रहे हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, | हार्प बजाने वाली एक स्त्री थी। | वह छतों के शहर की सबसे ऊँची छत पर बजाती थी।",
+    "दोपहर में पूरा चौक | रुककर सुनता था, | और उसकी ओर फूलों के मुकुट उछालता था।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "और मुकुट पाने के लिए | उसने अपने गीत बदल दिए, | और बस वही बजाने लगी जो भीड़ माँगती थी।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "गीत पर गीत बीतते गए, | और वह अपना ही संगीत | पहचानना भूल गई।",
+    "फिर बारिश की एक शाम आई, | और चौक ख़ाली रह गया।",
+    "अब कोई नहीं था | जिसके लिए बजाया जाए।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "तब, किसी के लिए नहीं, | उसने वह धुन बजाई जो उसे प्रिय थी।",
+    "एक खिड़की में रोशनी हुई। | एक बच्चा सुन रहा था।",
+    "फिर एक और खिड़की, | और एक और।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में दसवाँ भाव | आकाश का सबसे ऊँचा बिंदु है, | सबकी नज़र में।",
+    "करियर, सार्वजनिक भूमिका, प्रतिष्ठा: | वह सब जो हम | सबके सामने करते हैं।",
+    "और शुक्र है प्रेम और लालित्य, | सुंदर चीज़ों का | आनंद।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | इसे कर्म का स्थान कहते थे, | कोणों में सबसे बलवान। | शुक्र जब प्रातः का तारा हो, | तो वे जनता से सम्मानित संगीतकार देखते थे।",
+    "भारत में यह कर्म भाव है, | और शास्त्र | सम्मानित कार्य का वर्णन करते हैं: | यहाँ कर्म लालित्य से होता है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान कहता है | कि जनता एक सुखद छवि देखती है, | और एक चेतावनी जोड़ता है:",
+    "छवि ही सब कुछ नहीं। | जो करना आपको प्रिय है, | वही बेहतर दिशासूचक है।",
+    "गूढ़ परंपरा | पद को सेवा से मापती है, | और कहती है:",
+    "यहाँ यश की | एक धुन है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "दसवें भाव का शुक्र | आपसे तालियाँ बटोरने को | नहीं कहता।",
+    "वह कहता है: जो प्रिय है, वही सबके सामने कीजिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "एक-एक करके खिड़कियाँ जगमगा उठीं, | सबसे दूर की छतों तक।",
+    "और भोर में भी वह बजा रही थी, | प्रातः के तारे के नीचे।",
+    "हम जो करते हैं, | वह दूर से दिखता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | दसवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright and warm, with a touch of wonder, enjoying the music in the midday light.",
+  "p2": "Here she is quieter and a little uneasy, as someone slowly giving something of herself away.",
+  "p3": "Here she is hushed and a little sad, like rain on empty stones; the last sentence is lonely, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last one almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
