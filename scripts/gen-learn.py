@@ -87,6 +87,11 @@ VIDEO_MAP = {}  # path della pagina -> dati del video, per la sitemap video
 CAT_ORDER = ['planet', 'angles', 'node', 'lot', 'retro', 'sign', 'house']
 
 
+def iso_dt(d):
+    # Google richiede data, ora e fuso in uploadDate (Search Console, VideoObject).
+    return d if 'T' in d else d + 'T12:00:00+01:00'
+
+
 def slugify(s):
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode()
     return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
@@ -229,7 +234,7 @@ def page(it, items_by_badge, items_by_sign, lang, i):
             {"@type": "ListItem", "position": 3, "name": title, "item": f"{SITE}/{path}"}]}]}
     if vid:
         ld["@graph"].append({"@type": "VideoObject", "name": title, "description": desc, "inLanguage": lang,
-                             "thumbnailUrl": vid['thumb'], "uploadDate": vid['date'], "duration": f"PT{vid['duration']}S",
+                             "thumbnailUrl": vid['thumb'], "uploadDate": iso_dt(vid['date']), "duration": f"PT{vid['duration']}S",
                              "contentUrl": vid['url'], "embedUrl": f"{SITE}/{path}",
                              "publisher": {"@type": "Organization", "@id": f"{SITE}/#org", "name": "AstroTrader Pro",
                                            "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/icon-512.png"}}})

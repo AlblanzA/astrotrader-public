@@ -29,7 +29,7 @@ for vid, title, desc, yt, dur in VIDEOS:
     mp4 = f'{SITE}/promo/videos/astrotraderpro-{vid}.mp4'
     jpg = f'{SITE}/promo/videos/astrotraderpro-{vid}.jpg'
     graph.append({'@type': 'VideoObject', '@id': f'{url}#{vid}', 'name': f'{title} | AstroTrader Pro', 'description': desc,
-                  'thumbnailUrl': jpg, 'uploadDate': DATE, 'duration': dur, 'contentUrl': mp4, 'url': f'{url}#{vid}',
+                  'thumbnailUrl': jpg, 'uploadDate': DATE + 'T12:00:00+01:00', 'duration': dur, 'contentUrl': mp4, 'url': f'{url}#{vid}',
                   'sameAs': yt, 'inLanguage': 'en', 'publisher': {'@id': f'{SITE}/#org'}, 'about': {'@id': f'{SITE}/#app'}})
     cards.append(f'<section id="{vid}" class="card"><h2>{html.escape(title)}</h2>'
                  f'<video controls preload="none" playsinline poster="{jpg}" src="{mp4}" style="width:100%;max-width:{"720" if vid == "overview" else "360"}px;border-radius:12px;display:block;margin:12px auto"></video>'
