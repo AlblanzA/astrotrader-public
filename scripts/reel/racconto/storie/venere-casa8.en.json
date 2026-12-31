@@ -1,0 +1,265 @@
+{
+ "id": "venere-casa8",
+ "lang": "en",
+ "planet": "venere",
+ "house": 8,
+ "accent": [
+  96,
+  206,
+  178
+ ],
+ "title": [
+  "Venus",
+  "in the 8th house"
+ ],
+ "labels": {
+  "place": "8th house",
+  "placeKeys": "inheritance · sharing · change",
+  "planet": "Venus",
+  "planetKeys": "love · grace · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "by night, women's legacies",
+  "t2": "Jyotish",
+  "t2Text": "many years, wealth, land",
+  "psy": "Psychological",
+  "psyText": "possession is not intimacy",
+  "eso": "Esoteric",
+  "esoText": "what is given freely returns",
+  "cta1": "Is your Venus in the 8th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.6,
+   "delay": 2.6,
+   "gap": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 1,
+   "g": 0.6,
+   "delay": 1.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Venus in your eighth house?",
+    "You were probably told | it speaks of loss and endings.",
+    "But have you ever asked | what you are afraid to share?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a young woman | who inherited a spring | from her grandmother.",
+    "A thread of water | sang out of a crack in the rock, | in a land of dust."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "She was so afraid of losing it | that she closed the crack with stones, | and kept the water for herself."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "But water that is shut in | stops singing. | The pool turned dark and still.",
+    "Then travelers came, | with empty jugs.",
+    "If I give, she thought, | nothing will be left."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Your grandmother | gave us water here, | said an old woman.",
+    "The girl took away | a single stone.",
+    "And the spring | began to sing again."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the eighth house | is the western sky, | on its way down.",
+    "Loss, inheritance, | what we share with others, | deep change.",
+    "And Venus is love, beauty, | the brightest light | after the Sun and the Moon."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | saw here, by night, | legacies from women, and a gentle end.",
+    "In India it is called the fissure, | a feared house. Yet the classics promise | many years, wealth, and land."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees intense bonds, | and a warning:",
+    "possession is not intimacy.",
+    "The esoteric tradition | sees every gift as water | that travels:",
+    "what is given freely | comes back."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in the eighth house | does not ask you | to hold on tighter.",
+    "It asks you to share without fear."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "The water ran down into the valley, | and the dry land turned green.",
+    "The more it flowed, | the clearer it ran.",
+    "A gift can cross time."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in the eighth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the sound of water in a dry land.",
+  "p2": "Here she is quiet and a little worried, guarded, almost a whisper, alone at night.",
+  "p3": "Here she is hushed and a little sad, like still water; the last sentence is a frightened thought, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the old woman's words are kind and smiling, and the last sentence opens with relief.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

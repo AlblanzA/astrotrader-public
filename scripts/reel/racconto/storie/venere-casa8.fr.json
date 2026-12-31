@@ -1,0 +1,265 @@
+{
+ "id": "venere-casa8",
+ "lang": "fr",
+ "planet": "venere",
+ "house": 8,
+ "accent": [
+  96,
+  206,
+  178
+ ],
+ "title": [
+  "Vénus",
+  "en maison 8"
+ ],
+ "labels": {
+  "place": "Maison 8",
+  "placeKeys": "héritage · partage · changement",
+  "planet": "Vénus",
+  "planetKeys": "amour · grâce · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "de nuit, des legs de femmes",
+  "t2": "Jyotish",
+  "t2Text": "des années, richesse, terres",
+  "psy": "Psychologique",
+  "psyText": "posséder n'est pas l'intimité",
+  "eso": "Ésotérique",
+  "esoText": "ce qui est donné revient",
+  "cta1": "As-tu Vénus en maison 8 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.6,
+   "delay": 2.6,
+   "gap": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 1,
+   "g": 0.6,
+   "delay": 1.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en maison huit ?",
+    "On t'a sans doute dit | qu'elle parle de pertes et de fins.",
+    "Mais t'es-tu déjà demandé | ce que tu as peur de partager ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une jeune femme | qui avait hérité d'une source | de sa grand-mère.",
+    "Un filet d'eau | sortait en chantant d'une fente du rocher, | dans une terre de poussière."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Elle avait si peur de la perdre | qu'elle ferma la fente avec des pierres, | et garda l'eau pour elle seule."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Mais l'eau enfermée | cesse de chanter. | Le bassin devint sombre et immobile.",
+    "Puis des voyageurs arrivèrent, | avec des cruches vides.",
+    "Si je donne, pensa-t-elle, | il ne restera rien."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ta grand-mère | nous donnait de l'eau ici, | dit une vieille femme.",
+    "La jeune femme retira | une seule pierre.",
+    "Et la source | se remit à chanter."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison huit | est le ciel de l'ouest, | en train de descendre.",
+    "Pertes, héritages, | ce que l'on met en commun, | changements profonds.",
+    "Et Vénus est amour, beauté, | la lumière la plus brillante | après le Soleil et la Lune."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | voyaient ici, de nuit, | des legs de femmes et une fin douce.",
+    "En Inde on l'appelle la fissure, | une maison redoutée. Mais les classiques promettent | bien des années, richesse et terres."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit des liens intenses, | et un avertissement :",
+    "posséder n'est pas l'intimité.",
+    "La tradition ésotérique | voit chaque don comme une eau | qui voyage :",
+    "ce qui est donné librement | revient."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en maison huit | ne te demande pas | de serrer plus fort.",
+    "Elle te demande de partager sans peur."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "L'eau descendit dans la vallée, | et la terre sèche devint verte.",
+    "Plus elle coulait, | plus elle était claire.",
+    "Un don peut traverser le temps."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en maison huit ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the sound of water in a dry land.",
+  "p2": "Here she is quiet and a little worried, guarded, almost a whisper, alone at night.",
+  "p3": "Here she is hushed and a little sad, like still water; the last sentence is a frightened thought, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the old woman's words are kind and smiling, and the last sentence opens with relief.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

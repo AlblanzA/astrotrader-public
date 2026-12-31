@@ -1,0 +1,265 @@
+{
+ "id": "venere-casa8",
+ "lang": "it",
+ "planet": "venere",
+ "house": 8,
+ "accent": [
+  96,
+  206,
+  178
+ ],
+ "title": [
+  "Venere",
+  "in casa 8"
+ ],
+ "labels": {
+  "place": "Casa 8",
+  "placeKeys": "eredità · condivisione · cambiamento",
+  "planet": "Venere",
+  "planetKeys": "amore · grazia · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "di notte, lasciti di donne",
+  "t2": "Jyotish",
+  "t2Text": "molti anni, ricchezza, terra",
+  "psy": "Psicologica",
+  "psyText": "il possesso non è intimità",
+  "eso": "Esoterica",
+  "esoText": "ciò che si dona ritorna",
+  "cta1": "Hai Venere in casa 8?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.6,
+   "delay": 2.6,
+   "gap": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 1,
+   "g": 0.6,
+   "delay": 1.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in casa otto?",
+    "Ti avranno detto | che parla di perdite e di fine.",
+    "Ma ti sei mai chiesto | che cosa hai paura di condividere?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una giovane donna | che aveva ereditato una sorgente | da sua nonna.",
+    "Un filo d'acqua | usciva cantando da una fessura nella roccia, | in una terra di polvere."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Aveva tanta paura di perderla | che chiuse la fessura con le pietre, | e tenne l'acqua per sé."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Ma l'acqua rinchiusa | smette di cantare. | La vasca si fece scura e ferma.",
+    "Poi arrivarono dei viandanti, | con le brocche vuote.",
+    "Se ne do, pensò, | non resterà nulla."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Tua nonna | ci dava l'acqua qui, | disse una vecchia.",
+    "La ragazza tolse | una sola pietra.",
+    "E la sorgente | ricominciò a cantare."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa otto | è il cielo a ovest, | che sta scendendo.",
+    "Perdite, eredità, | ciò che si ha in comune, | cambiamenti profondi.",
+    "E Venere è amore, bellezza, | la luce più brillante | dopo il Sole e la Luna."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli antichi astrologi | vedevano qui, di notte, | lasciti di donne e una fine dolce.",
+    "In India la chiamano la fessura, | una casa temuta. Eppure i classici promettono | molti anni, ricchezza e terra."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede legami intensi, | e un avvertimento:",
+    "il possesso non è intimità.",
+    "La tradizione esoterica | vede ogni dono come acqua | che viaggia:",
+    "ciò che si dona liberamente | ritorna."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in casa otto | non ti chiede | di stringere più forte.",
+    "Ti chiede di condividere senza paura."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "L'acqua scese nella valle, | e la terra arida si fece verde.",
+    "Più scorreva, | più era limpida.",
+    "Un dono può attraversare il tempo."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in casa otto?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the sound of water in a dry land.",
+  "p2": "Here she is quiet and a little worried, guarded, almost a whisper, alone at night.",
+  "p3": "Here she is hushed and a little sad, like still water; the last sentence is a frightened thought, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the old woman's words are kind and smiling, and the last sentence opens with relief.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

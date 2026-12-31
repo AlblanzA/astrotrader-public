@@ -1,0 +1,265 @@
+{
+ "id": "venere-casa8",
+ "lang": "zh",
+ "planet": "venere",
+ "house": 8,
+ "accent": [
+  96,
+  206,
+  178
+ ],
+ "title": [
+  "金星",
+  "在第8宮"
+ ],
+ "labels": {
+  "place": "第8宮",
+  "placeKeys": "遺產 · 共享 · 轉變",
+  "planet": "金星",
+  "planetKeys": "愛 · 優雅 · 美",
+  "t1": "希臘化",
+  "t1Text": "夜生得女性遺贈",
+  "t2": "吠陀占星",
+  "t2Text": "長壽、財富、土地",
+  "psy": "心理",
+  "psyText": "佔有不是親密",
+  "eso": "秘傳",
+  "esoText": "自由給出的終會回來",
+  "cta1": "你的金星在第8宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.6,
+   "delay": 2.6,
+   "gap": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 1,
+   "g": 0.6,
+   "delay": 1.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在第八宮嗎？",
+    "也許有人告訴過你，| 它說的是失去與終結。",
+    "可是你有沒有想過，| 你害怕分享的是什麼？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個年輕女子，| 從祖母那裡 | 繼承了一眼泉水。",
+    "在滿是塵土的旱地上，| 一線細水唱著歌，| 從岩縫裡流出來。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "她太害怕失去它，| 就用石頭堵住了岩縫，| 把水留給自己一個人。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "可是被關住的水，| 不再歌唱。| 水池變得又暗又靜。",
+    "後來，來了幾個旅人，| 提著空空的水罐。",
+    "她想：我若給了，| 就什麼也不剩了。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "你的祖母，| 從前就在這裡給我們水喝，| 一位老婆婆說。",
+    "女子只搬開了 | 一塊石頭。",
+    "泉水 | 又唱起歌來。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第八宮 | 是西邊的天空，| 正在往下沉。",
+    "失去、遺產、| 與他人共有的東西、| 深刻的轉變。",
+    "而金星是愛與美，| 是日月之後 | 最亮的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代占星家 | 在這裡看見：夜間出生的人，| 得女性的遺贈，得善終。",
+    "在印度，它叫作「裂隙」，| 是令人畏懼的一宮。| 然而經典許諾：| 長壽、財富與土地。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看見強烈的連結，| 也看見一個提醒：",
+    "佔有不是親密。",
+    "秘傳的傳統 | 把每一份饋贈看作 | 遠行的水：",
+    "自由給出的，| 終會回來。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第八宮的金星，| 不要你抓得更緊。",
+    "它要你無懼分享。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "水流進了山谷，| 乾旱的土地綠了起來。",
+    "水流得越遠，| 就越清澈。",
+    "饋贈可以穿越時光。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在第八宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the sound of water in a dry land.",
+  "p2": "Here she is quiet and a little worried, guarded, almost a whisper, alone at night.",
+  "p3": "Here she is hushed and a little sad, like still water; the last sentence is a frightened thought, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the old woman's words are kind and smiling, and the last sentence opens with relief.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

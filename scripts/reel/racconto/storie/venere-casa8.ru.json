@@ -1,0 +1,265 @@
+{
+ "id": "venere-casa8",
+ "lang": "ru",
+ "planet": "venere",
+ "house": 8,
+ "accent": [
+  96,
+  206,
+  178
+ ],
+ "title": [
+  "Венера",
+  "в 8-м доме"
+ ],
+ "labels": {
+  "place": "8-й дом",
+  "placeKeys": "наследство · общее · перемены",
+  "planet": "Венера",
+  "planetKeys": "любовь · изящество · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "ночью — дары от женщин",
+  "t2": "Джйотиш",
+  "t2Text": "годы, богатство, земля",
+  "psy": "Психологическая",
+  "psyText": "обладание — не близость",
+  "eso": "Эзотерическая",
+  "esoText": "отданное возвращается",
+  "cta1": "Ваша Венера в 8-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.6,
+   "delay": 2.6,
+   "gap": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 1,
+   "g": 0.6,
+   "delay": 1.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в восьмом доме?",
+    "Вам наверняка говорили, | что это дом потерь и концов.",
+    "Но задумывались ли вы, | чем вы боитесь делиться?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была молодая женщина. | От бабушки ей достался | родник.",
+    "Тонкая струйка воды | с песней бежала из трещины в скале | посреди сухой, пыльной земли."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Она так боялась его потерять, | что заложила трещину камнями | и оставила воду себе одной."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Но запертая вода | перестаёт петь. | Чаша стала тёмной и неподвижной.",
+    "Потом пришли путники | с пустыми кувшинами.",
+    "Если я дам, подумала она, | ничего не останется."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Твоя бабушка | поила нас здесь, | сказала одна старушка.",
+    "Девушка вынула | один-единственный камень.",
+    "И родник | запел снова."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии восьмой дом — | это западное небо, | идущее вниз.",
+    "Утраты, наследство, | то, что у нас общее с другими, | глубокие перемены.",
+    "А Венера — это любовь, красота, | самый яркий свет | после Солнца и Луны."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | видели здесь, при ночном рождении, | наследство от женщин и тихий конец.",
+    "В Индии его зовут трещиной, | домом, которого боятся. Но классики обещают | многие годы, богатство и землю."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит сильные узы | и предупреждение:",
+    "обладание — не близость.",
+    "Эзотерическая традиция | видит в каждом даре воду, | которая странствует:",
+    "отданное свободно | возвращается."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в восьмом доме | не просит держать крепче.",
+    "Она просит делиться без страха."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Вода сбежала в долину, | и сухая земля зазеленела.",
+    "Чем дальше она текла, | тем чище становилась.",
+    "Дар может пройти сквозь время."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в восьмом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the sound of water in a dry land.",
+  "p2": "Here she is quiet and a little worried, guarded, almost a whisper, alone at night.",
+  "p3": "Here she is hushed and a little sad, like still water; the last sentence is a frightened thought, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the old woman's words are kind and smiling, and the last sentence opens with relief.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

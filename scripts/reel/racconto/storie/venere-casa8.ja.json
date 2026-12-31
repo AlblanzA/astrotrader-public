@@ -1,0 +1,265 @@
+{
+ "id": "venere-casa8",
+ "lang": "ja",
+ "planet": "venere",
+ "house": 8,
+ "accent": [
+  96,
+  206,
+  178
+ ],
+ "title": [
+  "金星",
+  "第8ハウス"
+ ],
+ "labels": {
+  "place": "第8ハウス",
+  "placeKeys": "遺産 · 分かち合い · 変化",
+  "planet": "金星",
+  "planetKeys": "愛 · 優美 · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "夜なら女性からの遺産",
+  "t2": "ジョーティシュ",
+  "t2Text": "長寿と富と土地",
+  "psy": "心理",
+  "psyText": "所有は親密さではない",
+  "eso": "秘教",
+  "esoText": "与えたものは戻ってくる",
+  "cta1": "あなたの金星は第8ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.6,
+   "delay": 2.6,
+   "gap": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 1,
+   "g": 0.6,
+   "delay": 1.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は第八ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| 喪失と終わりの場所だと。",
+    "でも、考えたことはありますか。| 分かち合うのが怖いものは何かを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、ひとりの若い女が、| 祖母から | 泉を受け継ぎました。",
+    "乾いた土ぼこりの土地で、| 岩の裂け目から、| 細い水が歌いながら流れていました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "女は泉を失うのが怖くて、| 裂け目を石でふさぎ、| 水を自分だけのものにしました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "けれど、閉じこめられた水は | 歌うのをやめます。| 水ためは暗く、動かなくなりました。",
+    "そこへ旅人たちが、| 空の水がめを持ってやって来ました。",
+    "あげてしまえば何も残らない、| と女は思いました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "あなたのおばあさまは、| ここで私たちに水をくれましたよ、| と年老いた女が言いました。",
+    "女は石を、| ひとつだけ取りのぞきました。",
+    "すると泉は、| また歌いはじめました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第八ハウスは、| 西の空、| 沈んでいくところです。",
+    "喪失、遺産、| 人と分かち合うもの、| 深い変化。",
+    "そして金星は、愛と美、| 太陽と月の次に | 明るい光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| ここに、夜生まれなら、| 女性からの遺産と | 穏やかな最期を見ました。",
+    "インドでは「裂け目」と呼ばれ、| 恐れられるハウスです。| けれど古典は、| 長寿と富と土地を約束します。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、強い絆と、| ひとつの戒めです。",
+    "所有は、親密さではない。",
+    "秘教の伝統は、| すべての贈り物を、| 旅をする水として見ます。",
+    "惜しみなく与えたものは、| 戻ってくる。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第八ハウスの金星は、| 強く握れとは言いません。",
+    "恐れずに分かち合ってほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "水は谷へと流れくだり、| 乾いた土地は緑になりました。",
+    "流れれば流れるほど、| 水は澄んでいきました。",
+    "贈り物は時を越える。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 第八ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the sound of water in a dry land.",
+  "p2": "Here she is quiet and a little worried, guarded, almost a whisper, alone at night.",
+  "p3": "Here she is hushed and a little sad, like still water; the last sentence is a frightened thought, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the old woman's words are kind and smiling, and the last sentence opens with relief.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

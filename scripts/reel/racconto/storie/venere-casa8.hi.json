@@ -1,0 +1,265 @@
+{
+ "id": "venere-casa8",
+ "lang": "hi",
+ "planet": "venere",
+ "house": 8,
+ "accent": [
+  96,
+  206,
+  178
+ ],
+ "title": [
+  "शुक्र",
+  "आठवें भाव में"
+ ],
+ "labels": {
+  "place": "आठवाँ भाव",
+  "placeKeys": "विरासत · साझेदारी · बदलाव",
+  "planet": "शुक्र",
+  "planetKeys": "प्रेम · लालित्य · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "रात में, स्त्रियों की देन",
+  "t2": "ज्योतिष",
+  "t2Text": "लंबी आयु, धन, भूमि",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "अधिकार निकटता नहीं है",
+  "eso": "गूढ़",
+  "esoText": "जो दिया जाता है, लौट आता है",
+  "cta1": "क्या आपका शुक्र आठवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.6,
+   "delay": 2.6,
+   "gap": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 7,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 1,
+   "g": 0.6,
+   "delay": 1.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र आठवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि यह हानि और अंत का भाव है।",
+    "पर क्या आपने कभी सोचा है | कि आप क्या बाँटने से डरते हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक युवती को | अपनी दादी से | एक झरना विरासत में मिला।",
+    "धूल भरी सूखी धरती पर | चट्टान की दरार से | पानी की पतली धार गाती हुई बहती थी।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "उसे खोने का इतना डर था | कि उसने दरार को पत्थरों से बंद कर दिया | और पानी अपने लिए रख लिया।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "पर बंद पानी | गाना छोड़ देता है। | कुंड अँधेरा और ठहरा हुआ हो गया।",
+    "फिर कुछ राहगीर आए, | ख़ाली घड़े लेकर।",
+    "उसने सोचा: अगर मैं दूँगी, | तो कुछ नहीं बचेगा।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "तुम्हारी दादी | हमें यहीं पानी पिलाती थीं, | एक बूढ़ी औरत ने कहा।",
+    "युवती ने बस | एक पत्थर हटाया।",
+    "और झरना | फिर से गाने लगा।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में आठवाँ भाव | पश्चिम का आकाश है, | जो नीचे उतर रहा है।",
+    "हानि, विरासत, | जो हम दूसरों के साथ बाँटते हैं, | गहरे बदलाव।",
+    "और शुक्र है प्रेम, सौंदर्य, | सूर्य और चंद्रमा के बाद | सबसे चमकीला प्रकाश।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों ने | यहाँ रात के जन्म में देखा: | स्त्रियों से मिली विरासत और शांत अंत।",
+    "भारत में इसे रंध्र, यानी दरार, कहते हैं, | एक ऐसा भाव जिससे लोग डरते हैं। | फिर भी शास्त्र देते हैं | लंबी आयु, धन और भूमि।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान गहरे बंधन देखता है, | और एक चेतावनी:",
+    "अधिकार जताना निकटता नहीं है।",
+    "गूढ़ परंपरा | हर उपहार को ऐसा पानी मानती है | जो यात्रा करता है:",
+    "जो खुले मन से दिया जाता है, | वह लौट आता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "आठवें भाव का शुक्र | कसकर पकड़ने को नहीं कहता।",
+    "वह कहता है, निडर होकर बाँटो।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "पानी घाटी में उतर गया, | और सूखी धरती हरी हो गई।",
+    "वह जितना बहा, | उतना ही निर्मल होता गया।",
+    "उपहार समय को पार कर सकता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | आठवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the sound of water in a dry land.",
+  "p2": "Here she is quiet and a little worried, guarded, almost a whisper, alone at night.",
+  "p3": "Here she is hushed and a little sad, like still water; the last sentence is a frightened thought, said under her breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the old woman's words are kind and smiling, and the last sentence opens with relief.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning after rain; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
