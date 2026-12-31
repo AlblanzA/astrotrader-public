@@ -1,0 +1,235 @@
+{
+ "id": "venere-casa6",
+ "lang": "fr",
+ "planet": "venere",
+ "house": 6,
+ "accent": [
+  128,
+  176,
+  238
+ ],
+ "title": [
+  "Vénus",
+  "en maison 6"
+ ],
+ "labels": {
+  "place": "Maison 6",
+  "placeKeys": "travail · service · santé",
+  "planet": "Vénus",
+  "planetKeys": "harmonie · grâce · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "peine, ou grâce de nuit",
+  "t2": "Jyotish",
+  "t2Text": "pas d'ennemis, dons aux autres",
+  "psy": "Psychologique",
+  "psyText": "gagner l'amour en étant utile",
+  "eso": "Ésotérique",
+  "esoText": "le soin, beauté en habit de travail",
+  "cta1": "As-tu Vénus en maison 6 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 0.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 1.5
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en maison six ?",
+    "On t'a sans doute dit | que ton amour n'est que travail et devoir.",
+    "Mais t'es-tu déjà demandé | qui prend soin de toi ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui allumait chaque nuit le four du village, | sous l'étoile du matin.",
+    "Et avant l'aube, à chaque porte, | elle laissait un pain chaud."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mais elle ne s'asseyait jamais | à la table de personne.",
+    "Ils aiment mon pain, pensait-elle. | Tant que je suis utile."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Une nuit, la fièvre | l'arrêta.",
+    "Le four resta froid, | et le village s'éveilla sans pain.",
+    "Sans mon pain, pensa-t-elle, | que suis-je pour eux ?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Alors on frappa à la porte. | Les voisins entrèrent, | et personne ne demanda de pain.",
+    "L'un alluma le four. | L'une balaya la farine. | Et une autre lui mit dans les mains un bol de soupe chaude, | et s'assit près d'elle.",
+    "Repose-toi, dirent-ils. | Aujourd'hui, c'est notre tour."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison six | se trouve juste sous l'horizon ouest, | là où la lumière a disparu.",
+    "Le travail, le service, la santé, | les habitudes de chaque jour.",
+    "Et Vénus, c'est l'affection et la grâce : | une lumière qu'on voit avant l'aube ou après le couchant, | jamais toute la nuit."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | l'appelaient un lieu pénible. | Mais de nuit, avec une planète dans le dixième, | le jugement devient grâce.",
+    "En Inde, c'est la maison des ennemis, | et les classiques disent : pas d'ennemis. | Mais Vénus dépense ses dons pour les autres."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit l'affection | qui devient aide,",
+    "et le risque de gagner l'amour | en se rendant utile.",
+    "La tradition ésotérique | voit dans le service une forme de beauté :",
+    "le soin est la beauté | en habit de travail."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en maison six | ne te demande pas de mériter l'amour.",
+    "Elle te demande de le laisser entrer."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Depuis ce jour, elle fit encore | son pain avant l'aube.",
+    "Mais ensuite, elle s'asseyait | à table avec les autres.",
+    "Le soin est fait | de petits gestes."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en maison six ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and affectionate, describing the quiet hour before dawn.",
+  "p2": "Here she is quiet and a little wistful, almost a whisper; the woman's thought is small and resigned.",
+  "p3": "Here she is hushed and worried, like a cold night; the last sentence is a frightened, fragile thought.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the neighbours' last words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

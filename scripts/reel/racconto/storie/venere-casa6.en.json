@@ -1,0 +1,235 @@
+{
+ "id": "venere-casa6",
+ "lang": "en",
+ "planet": "venere",
+ "house": 6,
+ "accent": [
+  128,
+  176,
+  238
+ ],
+ "title": [
+  "Venus",
+  "in the 6th house"
+ ],
+ "labels": {
+  "place": "6th house",
+  "placeKeys": "work · service · health",
+  "planet": "Venus",
+  "planetKeys": "harmony · grace · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "toil, or grace by night",
+  "t2": "Jyotish",
+  "t2Text": "no enemies, gifts for others",
+  "psy": "Psychological",
+  "psyText": "earning love by being useful",
+  "eso": "Esoteric",
+  "esoText": "care is beauty in work clothes",
+  "cta1": "Is your Venus in the 6th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 0.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 1.5
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Venus in your sixth house?",
+    "You were probably told | that your love is all work and duty.",
+    "But have you ever asked | who takes care of you?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who lit the village oven every night, | under the morning star.",
+    "And before dawn, at every door, | she left a warm loaf."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "But she never sat down | at anyone's table.",
+    "They love my bread, she thought. | Only while I am useful."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One night a fever | kept her from her work.",
+    "The oven stayed cold, | and the village woke without bread.",
+    "Without my bread, she thought, | what am I to them?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Then someone knocked. | Her neighbours came in, | and no one asked for bread.",
+    "One lit the oven. | One swept the flour. | And one put a bowl of warm soup | in her hands, and sat beside her.",
+    "Rest, they said. | Today it is our turn."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the sixth house | lies just under the western horizon, | where the light has gone out.",
+    "Work, service, health, | our daily habits.",
+    "And Venus is affection and grace: | a light seen before dawn or after sunset, | never all night through."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | called this a laborious place. | But by night, with a planet in the tenth, | the verdict turns to grace.",
+    "In India this is the house of enemies, | and the classics say: no enemies. | But Venus spends its gifts on others."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees affection | turning into help,",
+    "and the risk of earning love | by being useful.",
+    "The esoteric tradition | sees service as a form of beauty:",
+    "care is beauty | in work clothes."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in the sixth house | does not ask you to earn love.",
+    "It asks you to let it in."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "From that day she still baked | her bread before dawn.",
+    "But then she sat down | at the table with the others.",
+    "Care is made | of small gestures."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in the sixth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and affectionate, describing the quiet hour before dawn.",
+  "p2": "Here she is quiet and a little wistful, almost a whisper; the woman's thought is small and resigned.",
+  "p3": "Here she is hushed and worried, like a cold night; the last sentence is a frightened, fragile thought.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the neighbours' last words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

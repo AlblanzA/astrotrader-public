@@ -1,0 +1,235 @@
+{
+ "id": "venere-casa6",
+ "lang": "ja",
+ "planet": "venere",
+ "house": 6,
+ "accent": [
+  128,
+  176,
+  238
+ ],
+ "title": [
+  "金星",
+  "第6ハウス"
+ ],
+ "labels": {
+  "place": "第6ハウス",
+  "placeKeys": "仕事 · 奉仕 · 健康",
+  "planet": "金星",
+  "planetKeys": "調和 · 優美 · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "労苦の場所、夜なら優美",
+  "t2": "ジョーティシュ",
+  "t2Text": "敵はなく、恵みは人へ",
+  "psy": "心理",
+  "psyText": "愛は働きの対価ではない",
+  "eso": "秘教",
+  "esoText": "世話は作業着を着た美しさ",
+  "cta1": "あなたの金星は第6ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 0.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 1.5
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は第六ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| あなたの愛は働きと務めばかりだと。",
+    "でも、考えたことはありますか。| 誰があなたの世話をするのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、ひとりの女の人がいました。| 毎晩、明けの明星の下で、| 村のかまどに火を入れました。",
+    "そして夜明け前、| どの家の戸口にも、| あたたかいパンを置いていきました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "けれど、だれの食卓にも | 座ることはありませんでした。",
+    "みんなが好きなのは、私のパン。| 役に立つあいだだけ。| そう思っていました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夜、熱が出て、| 起き上がれなくなりました。",
+    "かまどは冷たいまま。| 村はパンのない朝を迎えました。",
+    "パンがなければ、と彼女は思いました。| 私はみんなにとって何だろう。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "そのとき、戸をたたく音がしました。| 近所の人たちが入ってきました。| だれもパンのことを聞きません。",
+    "ひとりはかまどに火を入れ、| ひとりは粉を掃きました。| もうひとりは、あたたかいスープを | 彼女の手に持たせ、そばに座りました。",
+    "休んで、とみんなは言いました。| 今日は私たちの番です。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第六ハウスは、| 西の地平線のすぐ下、| 光が消えたところです。",
+    "仕事、奉仕、健康、| 毎日の習慣。",
+    "そして金星は、愛情と優美さ。| 夜明け前か日没後に見える光で、| 一晩じゅう見えることはありません。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| ここを骨の折れる場所と呼びました。| けれど夜生まれで第十に惑星があれば、| 判断は優美さに変わります。",
+    "インドでは、ここは敵のハウス。| 古典は、敵はいないと言います。| ただ金星の恵みは、人のために使われます。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 手助けになる愛情と、",
+    "役に立つことで | 愛を得ようとする危うさです。",
+    "秘教の伝統は、| 奉仕をひとつの美として見ます。",
+    "世話とは、| 作業着を着た美しさ。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第六ハウスの金星は、| 愛を稼げとは言いません。",
+    "愛を迎え入れて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "その日からも、彼女は夜明け前に | パンを焼きました。",
+    "けれどそのあとは、| みんなと食卓に座りました。",
+    "ケアは、| 小さな行いからできている。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 第六ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and affectionate, describing the quiet hour before dawn.",
+  "p2": "Here she is quiet and a little wistful, almost a whisper; the woman's thought is small and resigned.",
+  "p3": "Here she is hushed and worried, like a cold night; the last sentence is a frightened, fragile thought.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the neighbours' last words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

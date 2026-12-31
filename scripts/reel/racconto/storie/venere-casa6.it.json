@@ -1,0 +1,235 @@
+{
+ "id": "venere-casa6",
+ "lang": "it",
+ "planet": "venere",
+ "house": 6,
+ "accent": [
+  128,
+  176,
+  238
+ ],
+ "title": [
+  "Venere",
+  "in casa 6"
+ ],
+ "labels": {
+  "place": "Casa 6",
+  "placeKeys": "lavoro · servizio · salute",
+  "planet": "Venere",
+  "planetKeys": "armonia · grazia · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "fatica, o grazia di notte",
+  "t2": "Jyotish",
+  "t2Text": "nessun nemico, doni agli altri",
+  "psy": "Psicologica",
+  "psyText": "farsi amare rendendosi utili",
+  "eso": "Esoterica",
+  "esoText": "la cura è bellezza in abiti da lavoro",
+  "cta1": "Hai Venere in casa 6?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 0.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 1.5
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in casa sei?",
+    "Ti avranno detto | che il tuo amore è tutto lavoro e dovere.",
+    "Ma ti sei mai chiesto | chi si prende cura di te?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che ogni notte accendeva il forno del paese, | sotto la stella del mattino.",
+    "E prima dell'alba, a ogni porta, | lasciava un pane caldo."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ma non si sedeva mai | alla tavola di nessuno.",
+    "Amano il mio pane, pensava. | Finché sono utile."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una notte la febbre | la fermò.",
+    "Il forno restò freddo, | e il paese si svegliò senza pane.",
+    "Senza il mio pane, pensò, | che cosa sono per loro?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Poi qualcuno bussò. | Entrarono i vicini, | e nessuno chiese il pane.",
+    "Uno accese il forno. | Una spazzò la farina. | E una le mise fra le mani una scodella di minestra calda, | e le sedette accanto.",
+    "Riposa, dissero. | Oggi tocca a noi."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa sei | sta appena sotto l'orizzonte a ovest, | dove la luce è scomparsa.",
+    "Lavoro, servizio, salute, | le abitudini di ogni giorno.",
+    "E Venere è affetto e grazia: | una luce che si vede prima dell'alba o dopo il tramonto, | mai per tutta la notte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi | lo chiamavano un luogo faticoso. | Ma di notte, con un pianeta nel decimo, | il giudizio diventa grazia.",
+    "In India questa è la casa dei nemici, | e i classici dicono: nessun nemico. | Ma Venere spende i suoi doni per gli altri."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede l'affetto | che diventa aiuto,",
+    "e il rischio di guadagnarsi l'amore | rendendosi utili.",
+    "La tradizione esoterica | vede nel servizio una forma di bellezza:",
+    "la cura è bellezza | in abiti da lavoro."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in casa sei | non ti chiede di meritarti l'amore.",
+    "Ti chiede di lasciarlo entrare."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Da quel giorno continuò a fare | il suo pane prima dell'alba.",
+    "Ma poi si sedeva | a tavola con gli altri.",
+    "La cura è fatta | di gesti piccoli."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in casa sei?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and affectionate, describing the quiet hour before dawn.",
+  "p2": "Here she is quiet and a little wistful, almost a whisper; the woman's thought is small and resigned.",
+  "p3": "Here she is hushed and worried, like a cold night; the last sentence is a frightened, fragile thought.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the neighbours' last words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

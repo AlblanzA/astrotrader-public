@@ -1,0 +1,235 @@
+{
+ "id": "venere-casa6",
+ "lang": "hi",
+ "planet": "venere",
+ "house": 6,
+ "accent": [
+  128,
+  176,
+  238
+ ],
+ "title": [
+  "शुक्र",
+  "छठे भाव में"
+ ],
+ "labels": {
+  "place": "छठा भाव",
+  "placeKeys": "काम · सेवा · स्वास्थ्य",
+  "planet": "शुक्र",
+  "planetKeys": "सामंजस्य · लालित्य · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "श्रम, या रात में लालित्य",
+  "t2": "ज्योतिष",
+  "t2Text": "शत्रु नहीं, उपहार औरों को",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "उपयोगी बनकर प्रेम न कमाएँ",
+  "eso": "गूढ़",
+  "esoText": "काम के कपड़ों में सुंदरता",
+  "cta1": "क्या आपका शुक्र छठे भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 0.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 1.5
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र छठे भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आपका प्रेम बस काम और कर्तव्य है।",
+    "पर क्या आपने कभी सोचा है | कि आपका ख़याल कौन रखता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक स्त्री थी | जो हर रात भोर के तारे के नीचे | गाँव का तंदूर जलाती थी।",
+    "और सुबह होने से पहले, हर दरवाज़े पर | एक गरम रोटी रख आती थी।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "पर वह कभी किसी की | मेज़ पर नहीं बैठती थी।",
+    "उन्हें मेरी रोटी प्यारी है, वह सोचती। | जब तक मैं काम की हूँ।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक रात बुखार ने | उसे उठने न दिया।",
+    "तंदूर ठंडा रहा, | और गाँव बिना रोटी के जागा।",
+    "मेरी रोटी के बिना, उसने सोचा, | मैं उनके लिए क्या हूँ?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "तभी किसी ने दरवाज़ा खटखटाया। | पड़ोसी भीतर आए, | और किसी ने रोटी नहीं माँगी।",
+    "एक ने तंदूर जलाया। | एक ने आटा बुहारा। | और एक ने गरम शोरबे का कटोरा उसके हाथों में रखा, | और उसके पास बैठ गई।",
+    "आराम करो, उन्होंने कहा। | आज हमारी बारी है।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में छठा भाव | पश्चिमी क्षितिज के ठीक नीचे है, | जहाँ प्रकाश डूब चुका है।",
+    "काम, सेवा, स्वास्थ्य, | और रोज़ की आदतें।",
+    "और शुक्र है स्नेह और लालित्य: | वह प्रकाश जो भोर से पहले या साँझ के बाद दिखता है, | पूरी रात कभी नहीं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | इसे श्रम का स्थान कहते थे। | पर रात के जन्म में, दसवें में ग्रह हो, | तो निर्णय लालित्य में बदल जाता है।",
+    "भारत में यह शत्रुओं का भाव है, | और शास्त्र कहते हैं: कोई शत्रु नहीं। | पर शुक्र अपने उपहार दूसरों पर ख़र्च करता है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान देखता है कि स्नेह | सहायता बन जाता है,",
+    "और यह जोखिम भी: | उपयोगी बनकर प्रेम कमाना।",
+    "गूढ़ परंपरा | सेवा को सौंदर्य का एक रूप मानती है:",
+    "देखभाल काम के कपड़ों में | सुंदरता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "छठे भाव का शुक्र | प्रेम कमाने को नहीं कहता।",
+    "वह कहता है: प्रेम को भीतर आने दो।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "उस दिन के बाद भी वह भोर से पहले | अपनी रोटी सेंकती रही।",
+    "पर फिर वह सबके साथ | मेज़ पर बैठने लगी।",
+    "देखभाल | छोटे-छोटे कामों से बनती है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | छठे भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and affectionate, describing the quiet hour before dawn.",
+  "p2": "Here she is quiet and a little wistful, almost a whisper; the woman's thought is small and resigned.",
+  "p3": "Here she is hushed and worried, like a cold night; the last sentence is a frightened, fragile thought.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the neighbours' last words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

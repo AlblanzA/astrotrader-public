@@ -1,0 +1,235 @@
+{
+ "id": "venere-casa6",
+ "lang": "ru",
+ "planet": "venere",
+ "house": 6,
+ "accent": [
+  128,
+  176,
+  238
+ ],
+ "title": [
+  "Венера",
+  "в 6-м доме"
+ ],
+ "labels": {
+  "place": "6-й дом",
+  "placeKeys": "работа · служение · здоровье",
+  "planet": "Венера",
+  "planetKeys": "гармония · изящество · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "труд, а ночью — грация",
+  "t2": "Джйотиш",
+  "t2Text": "без врагов, дары — другим",
+  "psy": "Психологическая",
+  "psyText": "любовь не зарабатывают",
+  "eso": "Эзотерическая",
+  "esoText": "забота — красота за работой",
+  "cta1": "Ваша Венера в 6-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 0.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 1.5
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в шестом доме?",
+    "Вам наверняка говорили, | что ваша любовь — это труд и обязанность.",
+    "Но задумывались ли вы, | кто заботится о вас?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина. | Каждую ночь она растапливала деревенскую печь | под утренней звездой.",
+    "И до рассвета у каждой двери | оставляла тёплый хлеб."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Но сама никогда не садилась | ни за чей стол.",
+    "Они любят мой хлеб, думала она. | Пока я полезна."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды ночью жар | не дал ей подняться.",
+    "Печь осталась холодной, | и деревня проснулась без хлеба.",
+    "Без моего хлеба, подумала она, | кто я для них?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "И тут в дверь постучали. | Вошли соседи, | и никто не спросил о хлебе.",
+    "Один растопил печь. | Другая подмела муку. | А третья вложила ей в руки миску тёплого супа | и села рядом.",
+    "Отдохни, сказали они. | Сегодня наша очередь."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии шестой дом | лежит сразу под западным горизонтом, | там, где погас свет.",
+    "Работа, служение, здоровье, | повседневные привычки.",
+    "А Венера — это нежность и изящество: | свет, который виден перед рассветом или после заката, | но никогда всю ночь."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | называли это место трудным. | Но ночью, при планете в десятом, | приговор сменяется изяществом.",
+    "В Индии это дом врагов, | и классики говорят: врагов нет. | Но свои дары Венера тратит на других."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит, как чувство | становится помощью,",
+    "и видит риск: зарабатывать любовь | своей полезностью.",
+    "Эзотерическая традиция | видит в служении форму красоты:",
+    "забота — это красота | в рабочей одежде."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в шестом доме | не просит заслуживать любовь.",
+    "Она просит впустить её."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "С того дня она по-прежнему пекла | свой хлеб до рассвета.",
+    "Но потом садилась | за стол вместе со всеми.",
+    "Забота складывается | из малых дел."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в шестом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and affectionate, describing the quiet hour before dawn.",
+  "p2": "Here she is quiet and a little wistful, almost a whisper; the woman's thought is small and resigned.",
+  "p3": "Here she is hushed and worried, like a cold night; the last sentence is a frightened, fragile thought.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the neighbours' last words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

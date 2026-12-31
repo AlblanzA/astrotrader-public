@@ -1,0 +1,235 @@
+{
+ "id": "venere-casa6",
+ "lang": "zh",
+ "planet": "venere",
+ "house": 6,
+ "accent": [
+  128,
+  176,
+  238
+ ],
+ "title": [
+  "金星",
+  "在第6宮"
+ ],
+ "labels": {
+  "place": "第6宮",
+  "placeKeys": "工作 · 服務 · 健康",
+  "planet": "金星",
+  "planetKeys": "和諧 · 優雅 · 美",
+  "t1": "希臘化",
+  "t1Text": "勞苦之位，夜生轉優雅",
+  "t2": "吠陀占星",
+  "t2Text": "無敵，饋贈用於他人",
+  "psy": "心理",
+  "psyText": "不必以有用換取愛",
+  "eso": "秘傳",
+  "esoText": "照料是穿著工裝的美",
+  "cta1": "你的金星在第6宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 0.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 1.5
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在第六宮嗎？",
+    "也許有人告訴過你，| 你的愛只是勞作與責任。",
+    "可是你有沒有想過，| 誰來照顧你？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人，| 每天夜裡，她都在晨星下 | 點燃村裡的烤爐。",
+    "天亮之前，| 她在每一扇門前 | 放下一個溫熱的麵包。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "可是她從不坐到 | 任何人的餐桌旁。",
+    "他們愛的是我的麵包，她想。| 只要我還有用。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "有一夜，一場高燒 | 讓她起不了身。",
+    "烤爐是冷的，| 村子醒來時沒有麵包。",
+    "沒有了麵包，她想，| 我對他們算什麼呢？"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "這時有人敲門。| 鄰居們走了進來，| 沒有人問起麵包。",
+    "一個人點燃了烤爐。| 一個人掃淨了麵粉。| 還有一個人把一碗熱湯放進她手裡，| 在她身旁坐下。",
+    "歇一歇吧，他們說。| 今天輪到我們了。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第六宮 | 就在西方地平線之下，| 光剛剛隱去的地方。",
+    "工作、服務、健康，| 還有日常的習慣。",
+    "而金星是溫情與優雅：| 它只在黎明前或日落後出現，| 從不整夜可見。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師 | 稱這裡為勞苦之位。| 但夜生的人，若第十位有行星，| 斷語便轉為優雅。",
+    "在印度，這是敵人之宮，| 而經典說：沒有敵人。| 只是金星的饋贈多用於他人。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是 | 情感化為幫助，",
+    "也看到一種風險：| 以有用來換取愛。",
+    "秘傳的傳統 | 把服務看作一種美：",
+    "照料，| 是穿著工裝的美。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第六宮的金星 | 不要你去掙得愛。",
+    "它要你讓愛進來。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "從那天起，她依然在天亮前 | 烤她的麵包。",
+    "只是後來，她會坐下來，| 和大家同桌。",
+    "照料，| 由細小的舉動構成。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在第六宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and affectionate, describing the quiet hour before dawn.",
+  "p2": "Here she is quiet and a little wistful, almost a whisper; the woman's thought is small and resigned.",
+  "p3": "Here she is hushed and worried, like a cold night; the last sentence is a frightened, fragile thought.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the neighbours' last words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

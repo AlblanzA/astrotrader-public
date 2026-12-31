@@ -1,0 +1,235 @@
+{
+ "id": "venere-casa6",
+ "lang": "es",
+ "planet": "venere",
+ "house": 6,
+ "accent": [
+  128,
+  176,
+  238
+ ],
+ "title": [
+  "Venus",
+  "en casa 6"
+ ],
+ "labels": {
+  "place": "Casa 6",
+  "placeKeys": "trabajo · servicio · salud",
+  "planet": "Venus",
+  "planetKeys": "armonía · gracia · belleza",
+  "t1": "Helenística",
+  "t1Text": "fatiga, o gracia de noche",
+  "t2": "Jyotish",
+  "t2Text": "sin enemigos, dones a otros",
+  "psy": "Psicológica",
+  "psyText": "ganarse el amor siendo útil",
+  "eso": "Esotérica",
+  "esoText": "cuidar es belleza en ropa de trabajo",
+  "cta1": "¿Tienes Venus en casa 6?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 0.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 1.5
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes Venus en la casa seis?",
+    "Te habrán dicho | que tu amor es todo trabajo y deber.",
+    "Pero ¿te has preguntado alguna vez | quién cuida de ti?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | que cada noche encendía el horno del pueblo, | bajo el lucero del alba.",
+    "Y antes del amanecer, en cada puerta, | dejaba un pan caliente."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Pero nunca se sentaba | a la mesa de nadie.",
+    "Quieren mi pan, pensaba. | Mientras yo sea útil."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una noche la fiebre | la detuvo.",
+    "El horno se quedó frío, | y el pueblo despertó sin pan.",
+    "Sin mi pan, pensó, | ¿qué soy para ellos?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Entonces alguien llamó a la puerta. | Entraron los vecinos, | y nadie pidió pan.",
+    "Uno encendió el horno. | Una barrió la harina. | Y otra le puso en las manos un cuenco de sopa caliente, | y se sentó a su lado.",
+    "Descansa, le dijeron. | Hoy nos toca a nosotros."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa seis | está justo bajo el horizonte oeste, | donde la luz se ha ido.",
+    "Trabajo, servicio, salud, | los hábitos de cada día.",
+    "Y Venus es afecto y gracia: | una luz que se ve antes del alba o tras el ocaso, | nunca durante toda la noche."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos | lo llamaban un lugar trabajoso. | Pero de noche, con un planeta en el décimo, | el juicio se vuelve gracia.",
+    "En la India esta es la casa de los enemigos, | y los clásicos dicen: ningún enemigo. | Pero Venus gasta sus dones en los demás."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve el afecto | que se vuelve ayuda,",
+    "y el riesgo de ganarse el amor | siendo útil.",
+    "La tradición esotérica | ve en el servicio una forma de belleza:",
+    "el cuidado es belleza | en ropa de trabajo."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus en la casa seis | no te pide que te ganes el amor.",
+    "Te pide que lo dejes entrar."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Desde aquel día siguió haciendo | su pan antes del amanecer.",
+    "Pero después se sentaba | a la mesa con los demás.",
+    "El cuidado está hecho | de gestos pequeños."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes Venus | en la casa seis?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and affectionate, describing the quiet hour before dawn.",
+  "p2": "Here she is quiet and a little wistful, almost a whisper; the woman's thought is small and resigned.",
+  "p3": "Here she is hushed and worried, like a cold night; the last sentence is a frightened, fragile thought.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the neighbours' last words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

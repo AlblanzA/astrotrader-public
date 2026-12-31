@@ -1,0 +1,235 @@
+{
+ "id": "venere-casa6",
+ "lang": "pt",
+ "planet": "venere",
+ "house": 6,
+ "accent": [
+  128,
+  176,
+  238
+ ],
+ "title": [
+  "Vênus",
+  "na casa 6"
+ ],
+ "labels": {
+  "place": "Casa 6",
+  "placeKeys": "trabalho · serviço · saúde",
+  "planet": "Vênus",
+  "planetKeys": "harmonia · graça · beleza",
+  "t1": "Helenística",
+  "t1Text": "fadiga, ou graça à noite",
+  "t2": "Jyotish",
+  "t2Text": "sem inimigos, dons aos outros",
+  "psy": "Psicológica",
+  "psyText": "ganhar o amor sendo útil",
+  "eso": "Esotérica",
+  "esoText": "cuidar é beleza em roupa de trabalho",
+  "cta1": "Você tem Vênus na casa 6?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 0.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 1.5
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Vênus na casa seis?",
+    "Devem ter lhe dito | que o seu amor é só trabalho e dever.",
+    "Mas você já se perguntou | quem cuida de você?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que toda noite acendia o forno da aldeia, | sob a estrela da manhã.",
+    "E antes do amanhecer, em cada porta, | deixava um pão quentinho."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mas ela nunca se sentava | à mesa de ninguém.",
+    "Eles gostam do meu pão, pensava. | Enquanto eu for útil."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma noite a febre | a deteve.",
+    "O forno ficou frio, | e a aldeia acordou sem pão.",
+    "Sem o meu pão, pensou, | o que eu sou para eles?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Então alguém bateu à porta. | Os vizinhos entraram, | e ninguém pediu pão.",
+    "Um acendeu o forno. | Uma varreu a farinha. | E outra pôs nas mãos dela uma tigela de sopa quente, | e sentou-se ao seu lado.",
+    "Descanse, disseram. | Hoje é a nossa vez."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa seis | fica logo abaixo do horizonte oeste, | onde a luz se foi.",
+    "Trabalho, serviço, saúde, | os hábitos de cada dia.",
+    "E Vênus é afeto e graça: | uma luz vista antes do amanhecer ou depois do pôr do sol, | nunca a noite inteira."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos | o chamavam de lugar trabalhoso. | Mas à noite, com um planeta no décimo, | o juízo vira graça.",
+    "Na Índia esta é a casa dos inimigos, | e os clássicos dizem: nenhum inimigo. | Mas Vênus gasta seus dons com os outros."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê o afeto | que vira ajuda,",
+    "e o risco de ganhar o amor | sendo útil.",
+    "A tradição esotérica | vê no serviço uma forma de beleza:",
+    "o cuidado é beleza | em roupa de trabalho."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vênus na casa seis | não pede que você conquiste o amor.",
+    "Ela pede que você o deixe entrar."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Desde aquele dia ela continuou a fazer | o seu pão antes do amanhecer.",
+    "Mas depois se sentava | à mesa com os outros.",
+    "O cuidado é feito | de pequenos gestos."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem Vênus | na casa seis?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and affectionate, describing the quiet hour before dawn.",
+  "p2": "Here she is quiet and a little wistful, almost a whisper; the woman's thought is small and resigned.",
+  "p3": "Here she is hushed and worried, like a cold night; the last sentence is a frightened, fragile thought.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the neighbours' last words are kind and smiling.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
