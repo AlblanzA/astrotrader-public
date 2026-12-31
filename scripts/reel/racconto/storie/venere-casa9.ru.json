@@ -1,0 +1,247 @@
+{
+ "id": "venere-casa9",
+ "lang": "ru",
+ "planet": "venere",
+ "house": 9,
+ "accent": [
+  156,
+  222,
+  136
+ ],
+ "title": [
+  "Венера",
+  "в 9-м доме"
+ ],
+ "labels": {
+  "place": "9-й дом",
+  "placeKeys": "путешествия · вера · смысл",
+  "planet": "Венера",
+  "planetKeys": "любовь · изящество · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "храмы, сны, обряды",
+  "t2": "Джйотиш",
+  "t2Text": "удовольствие и долг вместе",
+  "psy": "Психологическая",
+  "psyText": "любовь живёт и в обычные дни",
+  "eso": "Эзотерическая",
+  "esoText": "идти далеко, чтобы понять",
+  "cta1": "Ваша Венера в 9-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.45,
+   "delay": 1.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    2
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в девятом доме?",
+    "Вам наверняка говорили, | что она о любви в дальних краях.",
+    "Но задумывались ли вы, | что находишь, когда приходишь?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | которая рисовала карты земель, | где никогда не бывала.",
+    "Она жила на горном перевале | и слушала путников, | что шли мимо."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Один рассказ она любила | больше всех: | о далёком городе | внизу, на равнине.",
+    "Каждую ночь, при свете лампы, | она рисовала его всё прекраснее."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "И однажды утром | она не смогла больше ждать.",
+    "Она свернула карту | и отправилась в город.",
+    "Дорога вилась вниз по горе | день за днём."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Город был соткан из обычных дней: | хлеб, бельё на верёвке, | бегущий ребёнок.",
+    "Вы с гор? | спросила женщина, | развешивая бельё.",
+    "А мы здесь видим их во сне | каждую ночь."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии девятый дом — | это небо сразу за | высшей точкой.",
+    "Дальние путешествия, вера, учёба, | поиск смысла.",
+    "А Венера — это любовь и красота, | звезда, которую видно перед восходом | или после заката."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи называли его | местом Бога, где радуется Солнце: | днём — жизнь при храмах | и толкователи снов; | ночью — преданность обрядам.",
+    "В Индии это дом дхармы, | праведного пути: | отец, учитель, удача. | Здесь удовольствие и долг | идут вместе."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит тягу | к далёкому | и риск идеализировать.",
+    "Но любовь живёт | и в обычные дни.",
+    "Эзотерическая традиция | видит в красоте молитву,",
+    "а в дальнем пути — | способ понять."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в девятом доме | не просит вас | мечтать о далёком.",
+    "Она просит идти и понять."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Женщина с картами улыбнулась.",
+    "И на своей карте наконец | нарисовала настоящую дорогу.",
+    "Всякая любовь — чужая страна."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в девятом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the clear mountain air.",
+  "p2": "Here she is hushed and dreamy, in love with something far away, alone at night by a lamp.",
+  "p3": "Here she is brighter and resolved, with the quiet thrill of leaving; the last sentence is slow and patient, like walking.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, surprised and tender; the woman's words are kind and smiling, and the last sentence is said softly, with wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and at peace, with a smile in her voice; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,247 @@
+{
+ "id": "venere-casa9",
+ "lang": "en",
+ "planet": "venere",
+ "house": 9,
+ "accent": [
+  156,
+  222,
+  136
+ ],
+ "title": [
+  "Venus",
+  "in the 9th house"
+ ],
+ "labels": {
+  "place": "9th house",
+  "placeKeys": "travel · faith · meaning",
+  "planet": "Venus",
+  "planetKeys": "love · grace · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "temples, dreams, the rites",
+  "t2": "Jyotish",
+  "t2Text": "pleasure and duty together",
+  "psy": "Psychological",
+  "psyText": "love lives on ordinary days",
+  "eso": "Esoteric",
+  "esoText": "going far, to understand",
+  "cta1": "Is your Venus in the 9th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.45,
+   "delay": 1.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    2
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Venus in your ninth house?",
+    "You were probably told | it speaks of love in distant lands.",
+    "But have you ever asked | what you find when you arrive?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who drew maps of lands | she had never seen.",
+    "She lived on a mountain pass, | and listened to the travelers | who came through."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "One tale she loved above all: | a city far away, | down on the plain.",
+    "Every night, by lamplight, | she drew it more splendid."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "And one morning | she could wait no more.",
+    "She rolled up the map, | and set out for the city.",
+    "The road wound down the mountain | for days and days."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "The city was made of ordinary days: | bread, washing on a line, | a child running.",
+    "You come from the mountains? | asked a woman, | hanging out her washing.",
+    "Here, we dream of them | every night."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the ninth house | is the sky just past | its highest point.",
+    "Distant travel, faith, study, | the search for meaning.",
+    "And Venus is love and beauty, | the star seen before sunrise | or after sunset."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers called it | the place of God, where the Sun rejoices: | by day, a life near temples | and interpreters of dreams; | by night, devotion to the rites.",
+    "In India it is the house of dharma, | of right conduct: | father, teacher, fortune. | Here pleasure and duty | walk together."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees an attraction | to what is far away, | and the risk of idealising.",
+    "Yet love also lives | on ordinary days.",
+    "The esoteric tradition | sees beauty as a prayer,",
+    "and going far | as a way to understand."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in the ninth house | does not ask you | to dream of distant lands.",
+    "It asks you to go, and understand."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "The mapmaker smiled.",
+    "And on her map, at last, | she drew the real road.",
+    "Every love is a foreign land."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in the ninth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the clear mountain air.",
+  "p2": "Here she is hushed and dreamy, in love with something far away, alone at night by a lamp.",
+  "p3": "Here she is brighter and resolved, with the quiet thrill of leaving; the last sentence is slow and patient, like walking.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, surprised and tender; the woman's words are kind and smiling, and the last sentence is said softly, with wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and at peace, with a smile in her voice; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

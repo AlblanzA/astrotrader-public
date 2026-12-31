@@ -1,0 +1,247 @@
+{
+ "id": "venere-casa9",
+ "lang": "it",
+ "planet": "venere",
+ "house": 9,
+ "accent": [
+  156,
+  222,
+  136
+ ],
+ "title": [
+  "Venere",
+  "in casa 9"
+ ],
+ "labels": {
+  "place": "Casa 9",
+  "placeKeys": "viaggi · fede · senso",
+  "planet": "Venere",
+  "planetKeys": "amore · grazia · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "templi, sogni, i riti",
+  "t2": "Jyotish",
+  "t2Text": "piacere e dovere insieme",
+  "psy": "Psicologica",
+  "psyText": "l'amore vive nei giorni qualunque",
+  "eso": "Esoterica",
+  "esoText": "andare lontano, per capire",
+  "cta1": "Hai Venere in casa 9?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.45,
+   "delay": 1.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    2
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in casa nove?",
+    "Ti avranno detto | che parla di amori in terre lontane.",
+    "Ma ti sei mai chiesto | che cosa si trova quando si arriva?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che disegnava mappe di terre | che non aveva mai visto.",
+    "Viveva su un valico di montagna, | e ascoltava i viandanti | che passavano di lì."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Fra tutti i racconti ne amava uno: | una città lontana, | giù nella pianura.",
+    "Ogni notte, al lume, | la disegnava più splendida."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "E una mattina | non seppe più aspettare.",
+    "Arrotolò la mappa, | e partì verso la città.",
+    "La strada scese a tornanti | per giorni e giorni."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "La città era fatta di giorni qualunque: | pane, panni stesi, | un bambino che corre.",
+    "Vieni dalle montagne? | chiese una donna, | stendendo i panni.",
+    "Noi, qui, le sogniamo | ogni notte."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa nove | è il cielo appena oltre | il punto più alto.",
+    "Viaggi lontani, fede, studi, | ricerca di senso.",
+    "E Venere è amore e bellezza, | la stella che si vede prima dell'alba | o dopo il tramonto."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi la chiamavano | il luogo del Dio, dove il Sole ha la sua gioia: | di giorno, una vita accanto ai templi | e interpreti di sogni; | di notte, devozione ai riti.",
+    "In India è la casa del dharma, | della retta via: | padre, maestro, fortuna. | Qui piacere e dovere | camminano insieme."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede un'attrazione | per ciò che è lontano, | e il rischio di idealizzare.",
+    "Eppure l'amore vive | anche nei giorni qualunque.",
+    "La tradizione esoterica | vede nella bellezza una preghiera,",
+    "e nell'andare lontano | un modo per capire."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in casa nove | non ti chiede | di sognare ciò che è lontano.",
+    "Ti chiede di andare, e capire."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "La donna delle mappe sorrise.",
+    "E sulla sua mappa, finalmente, | disegnò la strada vera.",
+    "Ogni amore è una terra straniera."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in casa nove?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the clear mountain air.",
+  "p2": "Here she is hushed and dreamy, in love with something far away, alone at night by a lamp.",
+  "p3": "Here she is brighter and resolved, with the quiet thrill of leaving; the last sentence is slow and patient, like walking.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, surprised and tender; the woman's words are kind and smiling, and the last sentence is said softly, with wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and at peace, with a smile in her voice; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

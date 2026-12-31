@@ -1,0 +1,247 @@
+{
+ "id": "venere-casa9",
+ "lang": "zh",
+ "planet": "venere",
+ "house": 9,
+ "accent": [
+  156,
+  222,
+  136
+ ],
+ "title": [
+  "金星",
+  "在第9宮"
+ ],
+ "labels": {
+  "place": "第9宮",
+  "placeKeys": "遠行 · 信仰 · 意義",
+  "planet": "金星",
+  "planetKeys": "愛 · 優雅 · 美",
+  "t1": "希臘化",
+  "t1Text": "神廟、夢、儀式",
+  "t2": "吠陀占星",
+  "t2Text": "喜樂與責任同行",
+  "psy": "心理",
+  "psyText": "愛也活在平凡的日子裡",
+  "eso": "秘傳",
+  "esoText": "遠行，是為了明白",
+  "cta1": "你的金星在第9宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.45,
+   "delay": 1.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    2
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在第九宮嗎？",
+    "也許有人告訴過你，| 它說的是遠方的愛。",
+    "可是你有沒有想過，| 到了那裡，會遇見什麼？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人，| 她畫的地圖，| 都是從沒見過的地方。",
+    "她住在山口上，| 聽過路的旅人 | 講他們的故事。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "所有故事裡，她最愛一個：| 一座遙遠的城，| 在山下的平原上。",
+    "每個夜晚，在燈下，| 她把它畫得更加輝煌。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "有一天早晨，| 她再也等不下去了。",
+    "她捲起地圖，| 向那座城出發。",
+    "山路彎彎，一直向下，| 走了一天又一天。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "那座城，| 是平凡的日子做成的：| 麵包，晾著的衣裳，| 一個奔跑的孩子。",
+    "你是從山上來的嗎？| 一個晾衣裳的女人問。",
+    "我們這裡，| 每晚都夢見那些山。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第九宮 | 是剛過最高點的 | 那片天空。",
+    "遠行、信仰、學問，| 對意義的追尋。",
+    "而金星是愛與美，| 是日出前或日落後 | 才看得見的那顆星。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代占星家稱它為 | 「神」之位，太陽在此歡喜：| 晝生的人，棲身神廟，| 為解夢之人；| 夜生的人，虔心於儀式。",
+    "在印度，它是正法之宮：| 父親、上師、福運。| 在這裡，喜樂與責任 | 並肩而行。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看見的，| 是對遠方的嚮往，| 以及理想化的風險。",
+    "然而愛，| 也活在平凡的日子裡。",
+    "秘傳的傳統，| 把美看作一種祈禱，",
+    "把遠行，| 看作明白的方式。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第九宮的金星，| 不是要你 | 夢想遠方。",
+    "它要你出發，去明白。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "畫地圖的女人笑了。",
+    "在她的地圖上，| 她終於畫下了真正的路。",
+    "每一段愛，都是異鄉。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在第九宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the clear mountain air.",
+  "p2": "Here she is hushed and dreamy, in love with something far away, alone at night by a lamp.",
+  "p3": "Here she is brighter and resolved, with the quiet thrill of leaving; the last sentence is slow and patient, like walking.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, surprised and tender; the woman's words are kind and smiling, and the last sentence is said softly, with wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and at peace, with a smile in her voice; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

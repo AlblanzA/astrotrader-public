@@ -1,0 +1,247 @@
+{
+ "id": "venere-casa9",
+ "lang": "fr",
+ "planet": "venere",
+ "house": 9,
+ "accent": [
+  156,
+  222,
+  136
+ ],
+ "title": [
+  "Vénus",
+  "en maison 9"
+ ],
+ "labels": {
+  "place": "Maison 9",
+  "placeKeys": "voyages · foi · sens",
+  "planet": "Vénus",
+  "planetKeys": "amour · grâce · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "temples, songes, les rites",
+  "t2": "Jyotish",
+  "t2Text": "plaisir et devoir, ensemble",
+  "psy": "Psychologique",
+  "psyText": "l'amour vit aussi les jours ordinaires",
+  "eso": "Ésotérique",
+  "esoText": "aller loin, pour comprendre",
+  "cta1": "As-tu Vénus en maison 9 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.45,
+   "delay": 1.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    2
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en maison neuf ?",
+    "On t'a sans doute dit | qu'elle parle d'amours en terres lointaines.",
+    "Mais t'es-tu déjà demandé | ce qu'on trouve en arrivant ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui dessinait les cartes de terres | qu'elle n'avait jamais vues.",
+    "Elle vivait sur un col de montagne, | et écoutait les voyageurs | qui passaient par là."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "De tous les récits, elle en aimait un : | une ville lointaine, | en bas, dans la plaine.",
+    "Chaque nuit, à la lueur de la lampe, | elle la dessinait plus splendide."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Et un matin, | elle ne put plus attendre.",
+    "Elle roula la carte | et partit vers la ville.",
+    "La route descendit la montagne | pendant des jours et des jours."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "La ville était faite | de jours ordinaires : | du pain, du linge qui sèche, | un enfant qui court.",
+    "Tu viens des montagnes ? | demanda une femme | qui étendait son linge.",
+    "Ici, nous en rêvons | chaque nuit."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison neuf | est le ciel juste après | son point le plus haut.",
+    "Voyages lointains, foi, études, | quête de sens.",
+    "Et Vénus est amour et beauté, | l'étoile qu'on voit avant l'aube | ou après le couchant."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens l'appelaient | le lieu du Dieu, où le Soleil a sa joie : | le jour, une vie près des temples | et des interprètes de songes ; | la nuit, la dévotion aux rites.",
+    "En Inde, c'est la maison du dharma, | de la voie juste : | père, maître, fortune. | Ici, plaisir et devoir | marchent ensemble."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit une attirance | pour le lointain, | et le risque d'idéaliser.",
+    "Pourtant l'amour vit aussi | les jours ordinaires.",
+    "La tradition ésotérique | voit dans la beauté une prière,",
+    "et dans le fait d'aller loin | une façon de comprendre."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en maison neuf | ne te demande pas | de rêver du lointain.",
+    "Elle te demande de comprendre en y allant."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "La femme aux cartes sourit.",
+    "Et sur sa carte, enfin, | elle dessina la vraie route.",
+    "Tout amour est une terre étrangère."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en maison neuf ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the clear mountain air.",
+  "p2": "Here she is hushed and dreamy, in love with something far away, alone at night by a lamp.",
+  "p3": "Here she is brighter and resolved, with the quiet thrill of leaving; the last sentence is slow and patient, like walking.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, surprised and tender; the woman's words are kind and smiling, and the last sentence is said softly, with wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and at peace, with a smile in her voice; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

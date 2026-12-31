@@ -1,0 +1,247 @@
+{
+ "id": "venere-casa9",
+ "lang": "pt",
+ "planet": "venere",
+ "house": 9,
+ "accent": [
+  156,
+  222,
+  136
+ ],
+ "title": [
+  "Vênus",
+  "na casa 9"
+ ],
+ "labels": {
+  "place": "Casa 9",
+  "placeKeys": "viagens · fé · sentido",
+  "planet": "Vênus",
+  "planetKeys": "amor · graça · beleza",
+  "t1": "Helenística",
+  "t1Text": "templos, sonhos, os ritos",
+  "t2": "Jyotish",
+  "t2Text": "prazer e dever, juntos",
+  "psy": "Psicológica",
+  "psyText": "o amor vive nos dias comuns",
+  "eso": "Esotérica",
+  "esoText": "ir longe, para compreender",
+  "cta1": "Você tem Vênus na casa 9?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.45,
+   "delay": 1.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    2
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Vênus na casa nove?",
+    "Devem ter lhe dito | que ela fala de amores em terras distantes.",
+    "Mas você já se perguntou | o que se encontra ao chegar?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que desenhava mapas de terras | que nunca tinha visto.",
+    "Ela vivia num passo de montanha, | e escutava os viajantes | que passavam por ali."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "De todas as histórias, amava uma: | uma cidade distante, | lá embaixo, na planície.",
+    "Toda noite, à luz da lamparina, | ela a desenhava mais esplêndida."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "E, certa manhã, | não pôde mais esperar.",
+    "Enrolou o mapa | e partiu rumo à cidade.",
+    "A estrada desceu a montanha | por dias e dias."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "A cidade era feita de dias comuns: | pão, roupa no varal, | uma criança correndo.",
+    "Você vem das montanhas? | perguntou uma mulher, | estendendo a roupa.",
+    "Aqui, sonhamos com elas | toda noite."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa nove | é o céu logo depois | do ponto mais alto.",
+    "Viagens distantes, fé, estudos, | busca de sentido.",
+    "E Vênus é amor e beleza, | a estrela que se vê antes do amanhecer | ou depois do poente."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos a chamavam | o lugar do Deus, onde o Sol tem o seu júbilo: | de dia, uma vida junto aos templos | e intérpretes de sonhos; | de noite, devoção aos ritos.",
+    "Na Índia é a casa do dharma, | do reto caminho: | pai, mestre, fortuna. | Aqui prazer e dever | caminham juntos."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê uma atração | pelo que é distante, | e o risco de idealizar.",
+    "Mas o amor vive também | nos dias comuns.",
+    "A tradição esotérica | vê na beleza uma oração,",
+    "e em ir longe | um modo de compreender."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vênus na casa nove | não lhe pede | que sonhe com o distante.",
+    "Pede que você vá, e compreenda."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "A mulher dos mapas sorriu.",
+    "E no seu mapa, enfim, | desenhou a estrada verdadeira.",
+    "Todo amor é uma terra estrangeira."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem Vênus | na casa nove?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the clear mountain air.",
+  "p2": "Here she is hushed and dreamy, in love with something far away, alone at night by a lamp.",
+  "p3": "Here she is brighter and resolved, with the quiet thrill of leaving; the last sentence is slow and patient, like walking.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, surprised and tender; the woman's words are kind and smiling, and the last sentence is said softly, with wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and at peace, with a smile in her voice; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

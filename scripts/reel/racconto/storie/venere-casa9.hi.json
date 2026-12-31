@@ -1,0 +1,247 @@
+{
+ "id": "venere-casa9",
+ "lang": "hi",
+ "planet": "venere",
+ "house": 9,
+ "accent": [
+  156,
+  222,
+  136
+ ],
+ "title": [
+  "शुक्र",
+  "नौवें भाव में"
+ ],
+ "labels": {
+  "place": "नौवाँ भाव",
+  "placeKeys": "यात्रा · आस्था · अर्थ",
+  "planet": "शुक्र",
+  "planetKeys": "प्रेम · लालित्य · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "मंदिर, स्वप्न, अनुष्ठान",
+  "t2": "ज्योतिष",
+  "t2Text": "सुख और कर्तव्य एक साथ",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "प्रेम साधारण दिनों में भी जीता है",
+  "eso": "गूढ़",
+  "esoText": "दूर जाना, समझने के लिए",
+  "cta1": "क्या आपका शुक्र नौवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.45,
+   "delay": 1.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    2
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र नौवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि यह दूर देशों के प्रेम की बात है।",
+    "पर क्या आपने कभी सोचा है | कि वहाँ पहुँचकर क्या मिलता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक स्त्री थी | जो उन देशों के नक़्शे बनाती थी | जिन्हें उसने कभी देखा नहीं था।",
+    "वह पहाड़ के दर्रे पर रहती थी | और वहाँ से गुज़रते | राहगीरों की बातें सुनती थी।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "सब कहानियों में उसे एक सबसे प्यारी थी: | दूर का एक नगर, | नीचे मैदान में।",
+    "हर रात, दीये की रोशनी में, | वह उसे और भव्य बनाती जाती।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "और एक सुबह | उससे और रुका न गया।",
+    "उसने नक़्शा लपेटा | और नगर की ओर चल पड़ी।",
+    "रास्ता पहाड़ से घूमता हुआ उतरा, | कई-कई दिनों तक।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "नगर साधारण दिनों से बना था: | रोटी, रस्सी पर सूखते कपड़े, | दौड़ता हुआ एक बच्चा।",
+    "तुम पहाड़ों से आई हो? | कपड़े फैलाती एक स्त्री ने पूछा।",
+    "हम यहाँ हर रात | उन्हीं के सपने देखते हैं।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में नौवाँ भाव | सबसे ऊँचे बिंदु के ठीक बाद का | आकाश है।",
+    "दूर की यात्रा, आस्था, अध्ययन, | अर्थ की खोज।",
+    "और शुक्र प्रेम और सौंदर्य है, | वह तारा जो सूर्योदय से पहले | या सूर्यास्त के बाद दिखता है।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी इसे | देव का स्थान कहते थे, जहाँ सूर्य का हर्ष है: | दिन में, मंदिरों के निकट जीवन | और स्वप्नों के व्याख्याता; | रात में, अनुष्ठानों के प्रति भक्ति।",
+    "भारत में यह धर्म भाव है, | सही मार्ग का भाव: | पिता, गुरु, भाग्य। | यहाँ सुख और कर्तव्य | साथ चलते हैं।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान यहाँ देखता है | दूर की चीज़ों का आकर्षण, | और आदर्श गढ़ लेने का जोखिम।",
+    "फिर भी प्रेम | साधारण दिनों में भी जीता है।",
+    "गूढ़ परंपरा | सौंदर्य में एक प्रार्थना देखती है,",
+    "और दूर जाने में | समझने का एक रास्ता।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "नौवें भाव का शुक्र | आपसे यह नहीं कहता | कि दूर के सपने देखें।",
+    "वह कहता है: जाइए, और समझिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "नक़्शे बनाने वाली मुस्कुराई।",
+    "और अपने नक़्शे पर, आख़िरकार, | उसने सच्चा रास्ता खींचा।",
+    "हर प्रेम एक अनजान देश है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | नौवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the clear mountain air.",
+  "p2": "Here she is hushed and dreamy, in love with something far away, alone at night by a lamp.",
+  "p3": "Here she is brighter and resolved, with the quiet thrill of leaving; the last sentence is slow and patient, like walking.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, surprised and tender; the woman's words are kind and smiling, and the last sentence is said softly, with wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and at peace, with a smile in her voice; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,247 @@
+{
+ "id": "venere-casa9",
+ "lang": "ja",
+ "planet": "venere",
+ "house": 9,
+ "accent": [
+  156,
+  222,
+  136
+ ],
+ "title": [
+  "金星",
+  "第9ハウス"
+ ],
+ "labels": {
+  "place": "第9ハウス",
+  "placeKeys": "旅 · 信仰 · 意味",
+  "planet": "金星",
+  "planetKeys": "愛 · 優美 · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "神殿、夢、祭儀",
+  "t2": "ジョーティシュ",
+  "t2Text": "喜びと務めは並んで歩む",
+  "psy": "心理",
+  "psyText": "愛はふつうの日々にも",
+  "eso": "秘教",
+  "esoText": "遠くへ行くのは、わかるため",
+  "cta1": "あなたの金星は第9ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.45,
+   "delay": 1.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    2
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は第九ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| 遠い国での愛の話だと。",
+    "でも、考えたことはありますか。| たどり着いたら、何があるのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、| 見たことのない土地の地図を | 描く女の人がいました。",
+    "山の峠に住み、| 通りかかる旅人の話に | 耳をかたむけていました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "なかでもいちばん好きな話は、| ふもとの平野にある | 遠い都のことでした。",
+    "毎晩、ランプの明かりで、| その都をもっと輝かしく | 描きました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある朝、| もう待てなくなりました。",
+    "地図をくるくると巻いて、| 都へと旅立ちました。",
+    "道は山をくねくねと下り、| 何日も何日も続きました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "都は、ふつうの日々で | できていました。| パン、干した洗濯物、| 走りまわる子ども。",
+    "山から来たのですか、| と洗濯物を干す女の人が | たずねました。",
+    "ここではみんな、| 毎晩あの山の夢を見るのですよ。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第九ハウスは、| いちばん高い点を | 過ぎたばかりの空です。",
+    "遠い旅、信仰、学び、| 意味の探求。",
+    "そして金星は、愛と美。| 日の出前か日没後に | 見える星です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、ここを | 神の場所、太陽が喜ぶところと | 呼びました。| 昼生まれなら神殿のそばの暮らし、| 夢を解く人。| 夜生まれなら祭儀への献身。",
+    "インドでは、ダルマのハウス、| 正しい道のハウスです。| 父、師、幸運。| ここでは喜びと務めが | 並んで歩みます。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 遠いものへのあこがれと、| 理想化しやすさです。",
+    "けれど愛は、| ふつうの日々にも生きています。",
+    "秘教の伝統は、| 美を祈りとして見ます。",
+    "そして遠くへ行くことを、| わかるための道として。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第九ハウスの金星は、| 遠くを夢見てほしいのでは | ありません。",
+    "行って、わかってほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "地図を描く人は、ほほえみました。",
+    "そして地図の上に、ようやく、| ほんとうの道を描きました。",
+    "どの愛も、異国の地だ。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 第九ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm, with a touch of wonder, enjoying the clear mountain air.",
+  "p2": "Here she is hushed and dreamy, in love with something far away, alone at night by a lamp.",
+  "p3": "Here she is brighter and resolved, with the quiet thrill of leaving; the last sentence is slow and patient, like walking.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, surprised and tender; the woman's words are kind and smiling, and the last sentence is said softly, with wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, a little brighter for the Indian view.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and at peace, with a smile in her voice; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
