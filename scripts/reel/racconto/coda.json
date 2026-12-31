@@ -123,13 +123,37 @@
   {
    "id": "venere-casa7",
    "stato": {
-    "in_lavorazione": "2026-12-31 19:46 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2026-12-31"
    }
   },
   {
    "id": "venere-casa8",
    "stato": {
-    "in_lavorazione": "2026-12-31 19:46 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2026-12-31"
    }
   },
   {
