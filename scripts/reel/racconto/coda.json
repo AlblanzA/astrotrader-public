@@ -226,10 +226,16 @@
    }
   },
   {
-   "id": "venere-toro"
+   "id": "venere-toro",
+   "stato": {
+    "in_lavorazione": "2026-12-31 22:48 UTC"
+   }
   },
   {
-   "id": "venere-gemelli"
+   "id": "venere-gemelli",
+   "stato": {
+    "in_lavorazione": "2026-12-31 22:48 UTC"
+   }
   },
   {
    "id": "venere-cancro"
