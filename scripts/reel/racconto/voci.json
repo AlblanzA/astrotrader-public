@@ -59,7 +59,7 @@
    "pronuncia"
   ],
   "timbro": "timbri/ja.wav",
-  "stato": "da provare in fabbrica",
+  "stato": "quarta prova (31/12/2026): controlli superati (154,9 s, 96% sulla lettura in kana), ma la misura per scena non era attiva (whisper in giapponese dà poche «parole») e nella trascrizione l'ultima frase della parabola è letta male. Corretto il controllo, video rifatto: in produzione solo dopo il rapporto.",
   "origine_timbro": "voce disegnata con Qwen",
   "produzione": false
  },
@@ -70,9 +70,9 @@
    "pronuncia"
   ],
   "timbro": "timbri/zh.wav",
-  "stato": "da provare in fabbrica",
+  "stato": "in produzione dal 31/12/2026: quarta prova superata su venere-casa12 (150,0 s; parole ritrovate 94% a parità di scrittura; scene fra 0,88 e 0,98). Mai ascoltata da un madrelingua.",
   "origine_timbro": "voce disegnata con Qwen (testo ritrascritto bene; il riconoscitore di lingua la scambia per coreano)",
-  "produzione": false
+  "produzione": true
  },
  "ru": {
   "catena": [

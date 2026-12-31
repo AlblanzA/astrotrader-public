@@ -114,7 +114,7 @@ i0 = 0; fin = -1
 for s, t_ in zip(scenes, TS_):
     n = len(t_); mb = [pair[i] for i in range(i0, i0 + n) if i in pair]; dopo = [pair[i] for i in range(i0 + n, len(A_)) if i in pair]
     detto = (dopo[0] if dopo else len(B_)) - (fin + 1)   # parole dette fra l'ultima della scena prima e la prima della scena dopo
-    s['n'] = n; s['cop'] = round(min(len(mb) / max(1, n), len(mb) / max(1, detto)), 3) if len(ws) > 20 else 1.0
+    s['n'] = n; s['cop'] = round(min(len(mb) / max(1, n), len(mb) / max(1, detto)), 3) if len(B_) > 20 else 1.0
     if mb: fin = mb[-1]
     i0 += n
 print('SCENE', ' '.join(f"{s['id']}:{s['cop']:.2f}" for s in scenes))
