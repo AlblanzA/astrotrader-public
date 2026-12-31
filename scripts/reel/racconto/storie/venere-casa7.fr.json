@@ -1,0 +1,233 @@
+{
+ "id": "venere-casa7",
+ "lang": "fr",
+ "planet": "venere",
+ "house": 7,
+ "accent": [
+  196,
+  150,
+  236
+ ],
+ "title": [
+  "Vénus",
+  "en maison 7"
+ ],
+ "labels": {
+  "place": "Maison 7",
+  "placeKeys": "mariage · associés · accords",
+  "planet": "Vénus",
+  "planetKeys": "grâce · harmonie · amour",
+  "t1": "Hellénistique",
+  "t1Text": "de nuit, vieillesse heureuse",
+  "t2": "Jyotish",
+  "t2Text": "bon conjoint, et disputes",
+  "psy": "Psychologique",
+  "psyText": "l'autre comme miroir",
+  "eso": "Ésotérique",
+  "esoText": "l'harmonie, c'est deux notes",
+  "cta1": "As-tu Vénus en maison 7 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en maison sept ?",
+    "On t'a sûrement dit | que l'amour est ton destin.",
+    "Mais quand tu regardes l'autre, | est-ce lui que tu vois, ou toi ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui vivait au bord d'une gorge. | Chaque soir, elle appelait vers l'autre rive.",
+    "Et une voix répondait toujours, | douce, et toujours d'accord. | C'était son propre écho."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Elle aimait cette voix. | Elle ne disait que | ce qu'elle voulait entendre."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Puis, un soir, au couchant, | la réponse revint différente.",
+    "Sur l'autre falaise | se tenait un étranger.",
+    "Et tous les deux | n'étaient d'accord sur rien."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Elle se détourna. | Un écho, c'est plus facile, pensa-t-elle.",
+    "Mais l'étranger posa une planche | au-dessus du vide, vers elle.",
+    "Et elle en posa une aussi."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison sept | est le ciel juste au-dessus de l'horizon ouest, | là où les astres se couchent.",
+    "Mariage, associés, accords, | et même les rivaux déclarés.",
+    "Et Vénus est grâce, harmonie, | le plaisir d'aller vers l'autre."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | l'appelaient le couchant, le lieu du mariage : | la nuit, une vieillesse heureuse.",
+    "En Inde, c'est la maison du conjoint : | les classiques voient un bon compagnon, | mais aussi passion et disputes."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit le plaisir | de se rejoindre à mi-chemin, | et un risque :",
+    "l'autre peut devenir un miroir.",
+    "La tradition ésotérique | voit l'amour comme une musique :",
+    "l'harmonie est faite | de deux notes."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en maison sept | ne te demande pas un écho.",
+    "Elle te demande d'aller vers l'autre."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Planche après planche, | ils se rejoignirent au milieu du pont.",
+    "L'écho ne revint jamais. | Il ne lui manqua pas.",
+    "En face de nous, | toujours quelqu'un."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en maison sept ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the golden evening; the last sentence comes with a small knowing smile.",
+  "p2": "Here she is soft and dreamy, a little too content, almost a whisper.",
+  "p3": "Here she is surprised and a little tense, as the sunset turns red; the last sentence is rueful.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the last sentence is tender and quiet.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is warm and relieved, like the calm after sunset; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,233 @@
+{
+ "id": "venere-casa7",
+ "lang": "ja",
+ "planet": "venere",
+ "house": 7,
+ "accent": [
+  196,
+  150,
+  236
+ ],
+ "title": [
+  "金星",
+  "第7ハウス"
+ ],
+ "labels": {
+  "place": "第7ハウス",
+  "placeKeys": "結婚 · パートナー · 契約",
+  "planet": "金星",
+  "planetKeys": "優美 · 調和 · 愛",
+  "t1": "ヘレニズム",
+  "t1Text": "夜生まれは幸せな老年",
+  "t2": "ジョーティシュ",
+  "t2Text": "よき伴侶と、口論も",
+  "psy": "心理",
+  "psyText": "相手は鏡になる",
+  "eso": "秘教",
+  "esoText": "和音は二つの音でできる",
+  "cta1": "あなたの金星は第7ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は第七ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| 愛のために生まれた人だと。",
+    "でも、相手を見つめるとき、| 見ているのは相手ですか、自分ですか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、谷のふちに | ひとりの女が住んでいました。| 女は毎晩、向こう岸へ呼びかけました。",
+    "すると、いつも声が返ってきました。| やさしく、けっして逆らわない声。| それは自分のこだまでした。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "女はその声が好きでした。| 聞きたいことだけを、| 言ってくれるからです。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ところがある夕暮れ、| 返ってきた答えは違っていました。",
+    "向こうの崖に、| 見知らぬ人が立っていたのです。",
+    "ふたりの考えは、| 何ひとつ合いませんでした。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "女は背を向けました。| こだまのほうが楽だ、と思いました。",
+    "けれど見知らぬ人は、板を一枚、| 崖のふちから女のほうへ渡しました。",
+    "女も、一枚渡しました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第七ハウスは、| 西の地平線のすぐ上の空。| 星が沈むところです。",
+    "結婚、パートナー、契約、| そして表立ったライバル。",
+    "そして金星は、優美さと調和、| 歩み寄る喜びです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| ここを日没、結婚の場所と呼びました。| 夜生まれなら、幸せな老年です。",
+    "インドでは配偶者のハウス。| 古典はよき伴侶とともに、| 情熱と口論も見ています。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、歩み寄る喜びと、| ひとつの危うさです。",
+    "相手が鏡になってしまうこと。",
+    "秘教の伝統は、| 愛をひとつの音楽として見ます。",
+    "和音は、| 二つの音でできている。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第七ハウスの金星は、| こだまを求めません。",
+    "相手に歩み寄ってほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "一枚、また一枚。| ふたりは橋のまんなかで出会いました。",
+    "こだまは二度と返りませんでした。| 女は寂しくありませんでした。",
+    "向かいには、| いつも誰かがいる。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 第七ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the golden evening; the last sentence comes with a small knowing smile.",
+  "p2": "Here she is soft and dreamy, a little too content, almost a whisper.",
+  "p3": "Here she is surprised and a little tense, as the sunset turns red; the last sentence is rueful.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the last sentence is tender and quiet.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is warm and relieved, like the calm after sunset; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,233 @@
+{
+ "id": "venere-casa7",
+ "lang": "it",
+ "planet": "venere",
+ "house": 7,
+ "accent": [
+  196,
+  150,
+  236
+ ],
+ "title": [
+  "Venere",
+  "in casa 7"
+ ],
+ "labels": {
+  "place": "Casa 7",
+  "placeKeys": "matrimonio · soci · accordi",
+  "planet": "Venere",
+  "planetKeys": "grazia · armonia · amore",
+  "t1": "Ellenistica",
+  "t1Text": "di notte, una vecchiaia felice",
+  "t2": "Jyotish",
+  "t2Text": "un buon coniuge, e litigi",
+  "psy": "Psicologica",
+  "psyText": "l'altro come specchio",
+  "eso": "Esoterica",
+  "esoText": "l'armonia è fatta di due note",
+  "cta1": "Hai Venere in casa 7?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in casa sette?",
+    "Ti avranno detto | che l'amore è il tuo destino.",
+    "Ma quando guardi l'altro, | vedi lui, o vedi te?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che viveva sull'orlo di una gola. | Ogni sera chiamava verso l'altra parte.",
+    "E una voce rispondeva sempre, | dolce, e sempre d'accordo. | Era la sua eco."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Lei amava quella voce. | Diceva soltanto | ciò che voleva sentire."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Poi, un tramonto, | la risposta tornò diversa.",
+    "Sull'altra rupe | c'era uno straniero.",
+    "E i due | non erano d'accordo su niente."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Lei si voltò. | Un'eco è più facile, pensò.",
+    "Ma lo straniero posò un'asse | oltre il bordo, verso di lei.",
+    "E lei ne posò una."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa sette | è il cielo appena sopra l'orizzonte a ovest, | dove gli astri tramontano.",
+    "Matrimonio, soci, accordi, | e anche i rivali dichiarati.",
+    "E Venere è grazia, armonia, | il piacere di venirsi incontro."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi | lo chiamavano il tramonto, il luogo delle nozze: | di notte, una vecchiaia felice.",
+    "In India è la casa del coniuge: | i classici vedono un buon compagno, | ma anche passione e litigi."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede il piacere | di venirsi incontro, | e un rischio:",
+    "l'altro può diventare uno specchio.",
+    "La tradizione esoterica | vede l'amore come una musica:",
+    "l'armonia è fatta | di due note."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in casa sette | non ti chiede un'eco.",
+    "Ti chiede di andare incontro all'altro."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Asse dopo asse, | si incontrarono a metà del ponte.",
+    "L'eco non tornò più. | A lei non mancò.",
+    "Di fronte a noi, | sempre qualcuno."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in casa sette?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the golden evening; the last sentence comes with a small knowing smile.",
+  "p2": "Here she is soft and dreamy, a little too content, almost a whisper.",
+  "p3": "Here she is surprised and a little tense, as the sunset turns red; the last sentence is rueful.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the last sentence is tender and quiet.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is warm and relieved, like the calm after sunset; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

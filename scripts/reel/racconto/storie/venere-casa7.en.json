@@ -1,0 +1,233 @@
+{
+ "id": "venere-casa7",
+ "lang": "en",
+ "planet": "venere",
+ "house": 7,
+ "accent": [
+  196,
+  150,
+  236
+ ],
+ "title": [
+  "Venus",
+  "in the 7th house"
+ ],
+ "labels": {
+  "place": "7th house",
+  "placeKeys": "marriage · partners · agreements",
+  "planet": "Venus",
+  "planetKeys": "grace · harmony · love",
+  "t1": "Hellenistic",
+  "t1Text": "by night, a happy old age",
+  "t2": "Jyotish",
+  "t2Text": "a good spouse, and quarrels",
+  "psy": "Psychological",
+  "psyText": "the other as a mirror",
+  "eso": "Esoteric",
+  "esoText": "harmony is made of two notes",
+  "cta1": "Is your Venus in the 7th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Venus in your seventh house?",
+    "You were probably told | you were made for love.",
+    "But when you look at the other, | do you see them, or yourself?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who lived on the edge of a gorge. | Every evening she called across it.",
+    "And a voice always answered, | sweet, and never disagreeing. | It was her own echo."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "She loved that voice. | It said only | what she wanted to hear."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Then one sunset | the answer came back different.",
+    "On the other cliff | stood a stranger.",
+    "And the two of them | could not agree on anything."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "She turned away. | An echo is easier, she thought.",
+    "But the stranger laid a plank | over the edge, towards her.",
+    "And she laid one too."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the seventh house | is the sky just above the western horizon, | where the lights go down.",
+    "Marriage, partners, agreements, | and open rivals too.",
+    "And Venus is grace, harmony, | the pleasure of coming together."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | called it the setting, the place of marriage: | by night, a happy old age.",
+    "In India it is the house of the spouse: | the classics see a good companion, | but also passion and quarrels."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees the pleasure | of meeting halfway, | and a risk:",
+    "the other can become a mirror.",
+    "The esoteric tradition | sees love as a music:",
+    "harmony is made | of two notes."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in the seventh house | does not ask you for an echo.",
+    "It asks you to meet the other halfway."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Plank after plank, | they met in the middle of the bridge.",
+    "The echo never came back. | She did not miss it.",
+    "Facing us, | always someone."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in the seventh house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the golden evening; the last sentence comes with a small knowing smile.",
+  "p2": "Here she is soft and dreamy, a little too content, almost a whisper.",
+  "p3": "Here she is surprised and a little tense, as the sunset turns red; the last sentence is rueful.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the last sentence is tender and quiet.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is warm and relieved, like the calm after sunset; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,233 @@
+{
+ "id": "venere-casa7",
+ "lang": "zh",
+ "planet": "venere",
+ "house": 7,
+ "accent": [
+  196,
+  150,
+  236
+ ],
+ "title": [
+  "金星",
+  "在第7宮"
+ ],
+ "labels": {
+  "place": "第7宮",
+  "placeKeys": "婚姻 · 夥伴 · 契約",
+  "planet": "金星",
+  "planetKeys": "優雅 · 和諧 · 愛",
+  "t1": "希臘化",
+  "t1Text": "夜生者，晚年幸福",
+  "t2": "吠陀占星",
+  "t2Text": "配偶良善，也易爭吵",
+  "psy": "心理",
+  "psyText": "他人如鏡",
+  "eso": "秘傳",
+  "esoText": "和諧由兩個音符構成",
+  "cta1": "你的金星在第7宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在第七宮嗎？",
+    "也許有人告訴過你，| 你是為愛而生的。",
+    "可是當你望著對方，| 你看見的是他，還是自己？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人，| 住在峽谷的邊上。| 每個傍晚，她都向對岸呼喊。",
+    "總有一個聲音回答她，| 溫柔，從不反對。| 那是她自己的回聲。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "她愛那個聲音。| 它只說 | 她想聽的話。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "直到一個黃昏，| 回答變得不一樣了。",
+    "對面的崖上，| 站著一個陌生人。",
+    "兩個人，| 什麼都談不攏。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "她轉過身去。| 回聲容易多了，她想。",
+    "可是陌生人把一塊木板 | 伸出崖邊，朝著她。",
+    "她也放下了一塊。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第七宮 | 是西方地平線之上的天空，| 星辰將落之處。",
+    "婚姻、夥伴、契約，| 還有公開的對手。",
+    "而金星是優雅與和諧，| 是彼此走近的喜悅。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師 | 稱這裡為日落，是婚姻之地：| 夜間出生的人，晚年幸福。",
+    "在印度，這是配偶之宮：| 經典說配偶良善，| 但也多情而易爭吵。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看見的是 | 各退一步的喜悅，| 也看見一種危險：",
+    "對方可能變成一面鏡子。",
+    "秘傳的傳統 | 把愛看作一種音樂：",
+    "和諧，| 由兩個音符構成。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第七宮的金星，| 要的不是回聲。",
+    "它要你走向對方。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "一塊又一塊木板，| 他們在橋的中央相遇。",
+    "回聲再也沒有回來。| 她並不想念它。",
+    "在我們對面，| 總有一個人。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在第七宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the golden evening; the last sentence comes with a small knowing smile.",
+  "p2": "Here she is soft and dreamy, a little too content, almost a whisper.",
+  "p3": "Here she is surprised and a little tense, as the sunset turns red; the last sentence is rueful.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the last sentence is tender and quiet.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is warm and relieved, like the calm after sunset; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

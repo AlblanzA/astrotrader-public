@@ -1,0 +1,233 @@
+{
+ "id": "venere-casa7",
+ "lang": "hi",
+ "planet": "venere",
+ "house": 7,
+ "accent": [
+  196,
+  150,
+  236
+ ],
+ "title": [
+  "शुक्र",
+  "सातवें भाव में"
+ ],
+ "labels": {
+  "place": "सातवाँ भाव",
+  "placeKeys": "विवाह · साझेदार · समझौते",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · सामंजस्य · प्रेम",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "रात में, सुखी बुढ़ापा",
+  "t2": "ज्योतिष",
+  "t2Text": "अच्छा जीवनसाथी, और कलह",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "दूसरा, एक दर्पण",
+  "eso": "गूढ़",
+  "esoText": "सामंजस्य: दो स्वर",
+  "cta1": "क्या आपका शुक्र सातवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र सातवें भाव में है?",
+    "आपसे कहा गया होगा | कि आप प्रेम के लिए बने हैं।",
+    "पर जब आप दूसरे को देखते हैं, | तो उसे देखते हैं, या ख़ुद को?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक स्त्री | गहरी घाटी के किनारे रहती थी। | हर शाम वह उस पार पुकारती थी।",
+    "और एक आवाज़ हमेशा जवाब देती, | मीठी, और हर बात पर सहमत। | वह उसकी अपनी गूँज थी।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "उसे वह आवाज़ प्यारी थी। | वह वही कहती थी | जो वह सुनना चाहती थी।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "फिर एक शाम, सूर्यास्त के समय, | जवाब कुछ और ही आया।",
+    "उस पार की चट्टान पर | एक अजनबी खड़ा था।",
+    "और उन दोनों की | किसी बात पर सहमति न थी।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "उसने मुँह फेर लिया। | गूँज ज़्यादा आसान है, उसने सोचा।",
+    "पर अजनबी ने एक तख़्ता | खाई के ऊपर, उसकी ओर रखा।",
+    "और उसने भी एक रख दिया।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में सातवाँ भाव | पश्चिमी क्षितिज के ठीक ऊपर का आकाश है, | जहाँ तारे अस्त होते हैं।",
+    "विवाह, साझेदार, समझौते, | और खुले प्रतिद्वंद्वी भी।",
+    "और शुक्र है लालित्य, सामंजस्य, | एक-दूसरे की ओर बढ़ने का सुख।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | इसे अस्त कहते थे, विवाह का स्थान: | रात के जन्म में, सुखी बुढ़ापा।",
+    "भारत में यह जीवनसाथी का भाव है: | शास्त्र अच्छा जीवनसाथी देखते हैं, | पर आसक्ति और कलह भी।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान देखता है | आधे रास्ते मिलने का सुख, | और एक ख़तरा:",
+    "दूसरा एक दर्पण बन सकता है।",
+    "गूढ़ परंपरा | प्रेम को एक संगीत मानती है:",
+    "सामंजस्य | दो स्वरों से बनता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "सातवें भाव का शुक्र | आपसे गूँज नहीं माँगता।",
+    "वह चाहता है कि आप दूसरे की ओर बढ़ें।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "एक-एक तख़्ता जोड़ते हुए, | वे पुल के बीच में मिले।",
+    "गूँज फिर कभी नहीं लौटी। | उसे उसकी कमी नहीं खली।",
+    "हमारे सामने | हमेशा कोई होता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | सातवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the golden evening; the last sentence comes with a small knowing smile.",
+  "p2": "Here she is soft and dreamy, a little too content, almost a whisper.",
+  "p3": "Here she is surprised and a little tense, as the sunset turns red; the last sentence is rueful.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the last sentence is tender and quiet.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is warm and relieved, like the calm after sunset; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

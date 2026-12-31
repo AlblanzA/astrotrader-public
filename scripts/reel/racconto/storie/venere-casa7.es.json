@@ -1,0 +1,233 @@
+{
+ "id": "venere-casa7",
+ "lang": "es",
+ "planet": "venere",
+ "house": 7,
+ "accent": [
+  196,
+  150,
+  236
+ ],
+ "title": [
+  "Venus",
+  "en casa 7"
+ ],
+ "labels": {
+  "place": "Casa 7",
+  "placeKeys": "matrimonio · socios · acuerdos",
+  "planet": "Venus",
+  "planetKeys": "gracia · armonía · amor",
+  "t1": "Helenística",
+  "t1Text": "de noche, una vejez feliz",
+  "t2": "Jyotish",
+  "t2Text": "buen cónyuge, y riñas",
+  "psy": "Psicológica",
+  "psyText": "el otro como espejo",
+  "eso": "Esotérica",
+  "esoText": "la armonía son dos notas",
+  "cta1": "¿Tienes Venus en casa 7?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes Venus en la casa siete?",
+    "Te habrán dicho | que el amor es tu destino.",
+    "Pero cuando miras al otro, | ¿lo ves a él, o te ves a ti?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | que vivía al borde de un desfiladero. | Cada tarde llamaba hacia el otro lado.",
+    "Y una voz siempre respondía, | dulce, y siempre de acuerdo. | Era su propio eco."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ella amaba esa voz. | Decía solamente | lo que quería oír."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Hasta que un atardecer | la respuesta volvió distinta.",
+    "En el otro risco | había un forastero.",
+    "Y los dos | no estaban de acuerdo en nada."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ella se dio la vuelta. | Un eco es más fácil, pensó.",
+    "Pero el forastero tendió una tabla | sobre el vacío, hacia ella.",
+    "Y ella tendió otra."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología la casa siete | es el cielo justo sobre el horizonte oeste, | donde los astros se ponen.",
+    "Matrimonio, socios, acuerdos, | y también los rivales declarados.",
+    "Y Venus es gracia, armonía, | el placer de encontrarse."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos | la llamaban el ocaso, el lugar de las bodas: | de noche, una vejez feliz.",
+    "En la India es la casa del cónyuge: | los clásicos ven un buen compañero, | pero también pasión y riñas."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve el placer | de encontrarse a medio camino, | y un riesgo:",
+    "el otro puede volverse un espejo.",
+    "La tradición esotérica | ve el amor como una música:",
+    "la armonía está hecha | de dos notas."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus en la casa siete | no te pide un eco.",
+    "Te pide salir al encuentro del otro."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Tabla tras tabla, | se encontraron en mitad del puente.",
+    "El eco no volvió nunca. | Ella no lo echó de menos.",
+    "Frente a nosotros, | siempre alguien."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes Venus | en la casa siete?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the golden evening; the last sentence comes with a small knowing smile.",
+  "p2": "Here she is soft and dreamy, a little too content, almost a whisper.",
+  "p3": "Here she is surprised and a little tense, as the sunset turns red; the last sentence is rueful.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the last sentence is tender and quiet.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is warm and relieved, like the calm after sunset; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

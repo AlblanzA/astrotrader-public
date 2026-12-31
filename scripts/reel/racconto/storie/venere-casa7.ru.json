@@ -1,0 +1,233 @@
+{
+ "id": "venere-casa7",
+ "lang": "ru",
+ "planet": "venere",
+ "house": 7,
+ "accent": [
+  196,
+  150,
+  236
+ ],
+ "title": [
+  "Венера",
+  "в 7-м доме"
+ ],
+ "labels": {
+  "place": "7-й дом",
+  "placeKeys": "брак · партнёры · соглашения",
+  "planet": "Венера",
+  "planetKeys": "изящество · гармония · любовь",
+  "t1": "Эллинистическая",
+  "t1Text": "ночью — добрая старость",
+  "t2": "Джйотиш",
+  "t2Text": "хороший супруг и ссоры",
+  "psy": "Психологическая",
+  "psyText": "другой как зеркало",
+  "eso": "Эзотерическая",
+  "esoText": "гармония — это две ноты",
+  "cta1": "Ваша Венера в 7-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в седьмом доме?",
+    "Вам, наверное, говорили, | что любовь — ваша судьба.",
+    "Но когда вы смотрите на другого, | кого вы видите: его или себя?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина | на краю ущелья. | Каждый вечер она звала на ту сторону.",
+    "И голос всегда отвечал, | нежный и во всём согласный. | Это было её собственное эхо."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Она любила этот голос. | Он говорил только то, | что она хотела слышать."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Но однажды на закате | ответ вернулся другим.",
+    "На той скале | стоял незнакомец.",
+    "И они двое | ни в чём не были согласны."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Она отвернулась. | С эхом проще, подумала она.",
+    "Но незнакомец положил доску | над пропастью, в её сторону.",
+    "И она положила свою."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии седьмой дом — | это небо над самым западным горизонтом, | где заходят светила.",
+    "Брак, партнёры, соглашения | и даже открытые соперники.",
+    "А Венера — это изящество, гармония, | радость идти навстречу."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | называли его закатом, местом брака: | ночью — счастливая старость.",
+    "В Индии это дом супруга: | классики видят хорошего спутника, | но и страсть, и ссоры."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит радость | встречи на полпути | и одну опасность:",
+    "другой может стать зеркалом.",
+    "Эзотерическая традиция | видит в любви музыку:",
+    "гармония — | это две ноты."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в седьмом доме | не просит у вас эха.",
+    "Она просит пойти навстречу другому."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Доска за доской, | они встретились на середине моста.",
+    "Эхо больше не вернулось. | Она по нему не скучала.",
+    "Напротив нас | всегда кто-то есть."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в седьмом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the golden evening; the last sentence comes with a small knowing smile.",
+  "p2": "Here she is soft and dreamy, a little too content, almost a whisper.",
+  "p3": "Here she is surprised and a little tense, as the sunset turns red; the last sentence is rueful.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder; the last sentence is tender and quiet.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is warm and relieved, like the calm after sunset; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
