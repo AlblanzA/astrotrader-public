@@ -193,7 +193,10 @@
    }
   },
   {
-   "id": "venere-casa11"
+   "id": "venere-casa11",
+   "stato": {
+    "in_lavorazione": "2026-12-31 21:46 UTC"
+   }
   },
   {
    "id": "venere-casa12",
@@ -217,7 +220,10 @@
    }
   },
   {
-   "id": "venere-ariete"
+   "id": "venere-ariete",
+   "stato": {
+    "in_lavorazione": "2026-12-31 21:46 UTC"
+   }
   },
   {
    "id": "venere-toro"
