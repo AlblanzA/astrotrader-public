@@ -1,0 +1,188 @@
+{
+ "id": "venere-casa4",
+ "lang": "zh",
+ "planet": "venere",
+ "house": 4,
+ "accent": [
+  176,
+  196,
+  128
+ ],
+ "title": [
+  "金星",
+  "在第4宮"
+ ],
+ "labels": {
+  "place": "第4宮",
+  "placeKeys": "家 · 父母 · 根源",
+  "planet": "金星",
+  "planetKeys": "和諧 · 優雅 · 美",
+  "t1": "希臘化",
+  "t1Text": "夜生則隨歲月受讚譽",
+  "t2": "吠陀占星",
+  "t2Text": "幸福之宮，金星有力",
+  "psy": "心理",
+  "psyText": "不惜代價的和平會掩蓋傷痛",
+  "eso": "秘傳",
+  "esoText": "看不見的，托起其餘一切",
+  "cta1": "你的金星在第4宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 2,
+   "g": 0.7,
+   "delay": 1.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在第四宮嗎？",
+    "也許有人告訴過你，| 你生來就該有個安寧的家。",
+    "可是你有沒有想過，| 那份安寧是用什麼換來的？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有個女人，| 她的家是村裡 | 最漂亮的。",
+    "每天晚上，餐桌擺好，| 燈點亮，| 從來沒有人提高嗓門。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "只要有什麼東西裂了，| 她就把它拿到地窖去，| 從此不再提起。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天晚飯時，| 女兒說：| 媽媽，我不同意。",
+    "一隻杯子滑落，| 摔碎在地上。",
+    "整個屋子 | 都屏住了呼吸。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "女人撿起了碎片。| 可是這一次，| 她沒有走下樓梯。",
+    "她在桌邊坐下，| 把碎片重新接好，| 用一道金線。",
+    "現在說給我聽吧，她說。| 我在聽。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第四宮 | 是天空的最低點，| 就在我們腳下。",
+    "家、父母、出身，| 還有私人生活。",
+    "而金星是和諧、是優雅，| 是對美好事物的愛。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師 | 在這裡看到的是，夜生的人風度優雅，| 隨著歲月愈受稱讚。",
+    "在印度，| 這是幸福之宮，| 金星在此有力。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是一個悉心照料的家，| 以及它的風險：",
+    "不惜代價的和平，| 會掩蓋傷痛。",
+    "秘傳的傳統 | 把家看作一條根：",
+    "看不見的，| 托起其餘一切。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第四宮的金星 | 不要求完美的家。",
+    "它要的是一個真實的家。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "修好的杯子留在了桌上，| 那道金線，誰都看得見。",
+    "而這個屋子，| 終於有了家的聲音。",
+    "桌上一朵花，| 便已足夠。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在第四宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and admiring, describing a quiet and orderly evening.",
+  "p2": "Here she is hushed and secretive, almost a whisper, going down into the dark.",
+  "p3": "Here she is tense and quiet; the daughter's words are firm but gentle; the last sentence is a held breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the mother's last words are warm and open.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "id": "venere-casa4",
+ "lang": "fr",
+ "planet": "venere",
+ "house": 4,
+ "accent": [
+  176,
+  196,
+  128
+ ],
+ "title": [
+  "Vénus",
+  "en maison 4"
+ ],
+ "labels": {
+  "place": "Maison 4",
+  "placeKeys": "foyer · parents · racines",
+  "planet": "Vénus",
+  "planetKeys": "harmonie · grâce · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "de nuit, loués avec les années",
+  "t2": "Jyotish",
+  "t2Text": "foyer heureux, Vénus est forte",
+  "psy": "Psychologique",
+  "psyText": "la paix à tout prix cache la peine",
+  "eso": "Ésotérique",
+  "esoText": "l'invisible porte tout le reste",
+  "cta1": "As-tu Vénus en maison 4 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 2,
+   "g": 0.7,
+   "delay": 1.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en maison quatre ?",
+    "On t'a sans doute dit | que tu es fait pour un foyer paisible.",
+    "Mais t'es-tu déjà demandé | de quoi cette paix est faite ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui tenait la plus jolie maison | du village.",
+    "Chaque soir, la table était mise, | la lampe allumée, | et personne n'élevait jamais la voix."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Et chaque fois que quelque chose se fêlait, | elle le descendait à la cave, | et n'en parlait plus jamais."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un soir, au dîner, | sa fille dit : | Maman, je ne suis pas d'accord.",
+    "Une tasse glissa, | et se brisa sur le sol.",
+    "Toute la maison | retint son souffle."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "La femme ramassa les morceaux. | Mais cette fois, | elle ne descendit pas l'escalier.",
+    "Elle s'assit à la table | et les réunit, | d'un fil d'or.",
+    "Maintenant, dis-moi, dit-elle. | Je t'écoute."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison quatre | est le point le plus bas du ciel, | juste sous nos pieds.",
+    "Le foyer, les parents, les origines, | la vie privée.",
+    "Et Vénus, c'est l'harmonie, la grâce, | l'amour des belles choses."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | voyaient ici, de nuit, des êtres pleins de grâce, | de plus en plus loués avec les années.",
+    "En Inde, | c'est la maison du bonheur, | et Vénus y est forte."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit un foyer soigné, | et son risque :",
+    "la paix à tout prix | peut cacher ce qui blesse.",
+    "La tradition ésotérique | voit le foyer comme une racine :",
+    "ce qui ne se voit pas | porte tout le reste."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en maison quatre | ne te demande pas un foyer parfait.",
+    "Elle te demande un foyer vrai."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "La tasse réparée resta sur la table, | son fil d'or bien en vue.",
+    "Et la maison, enfin, | eut le son d'un foyer.",
+    "Une fleur sur la table | suffit."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en maison quatre ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and admiring, describing a quiet and orderly evening.",
+  "p2": "Here she is hushed and secretive, almost a whisper, going down into the dark.",
+  "p3": "Here she is tense and quiet; the daughter's words are firm but gentle; the last sentence is a held breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the mother's last words are warm and open.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "id": "venere-casa4",
+ "lang": "ja",
+ "planet": "venere",
+ "house": 4,
+ "accent": [
+  176,
+  196,
+  128
+ ],
+ "title": [
+  "金星",
+  "第4ハウス"
+ ],
+ "labels": {
+  "place": "第4ハウス",
+  "placeKeys": "家 · 親 · ルーツ",
+  "planet": "金星",
+  "planetKeys": "調和 · 優美 · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "夜なら年とともに称えられる",
+  "t2": "ジョーティシュ",
+  "t2Text": "幸福のハウス、金星は強い",
+  "psy": "心理",
+  "psyText": "何が何でもの平和は痛みを隠す",
+  "eso": "秘教",
+  "esoText": "見えないものがすべてを支える",
+  "cta1": "あなたの金星は第4ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 2,
+   "g": 0.7,
+   "delay": 1.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は第四ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| 穏やかな家庭に向いていると。",
+    "でも、考えたことはありますか。| その穏やかさが何でできているのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、村でいちばん美しい家を | 守っている女の人がいました。",
+    "毎晩、食卓はととのえられ、| ランプがともり、| 誰も声を荒らげませんでした。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "何かにひびが入ると、| 女の人はそれを地下室へ運び、| 二度と口にしませんでした。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある晩の食事のとき、| 娘が言いました。| お母さん、私はそうは思わない。",
+    "カップがひとつ滑り落ち、| 床で割れました。",
+    "家じゅうが、| 息をのみました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "女の人はかけらを拾いました。| けれど今度は、| 階段を下りませんでした。",
+    "食卓につき、| かけらをもう一度つなぎました。| 金の継ぎ目で。",
+    "さあ、話して、と女の人は言いました。| 聞いているから。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第四ハウスは、| 空のいちばん低い点、| 私たちの足の下にあります。",
+    "家、親、ルーツ、| そして私生活。",
+    "そして金星は、調和と優美さ、| 美しいものへの愛です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| ここに、夜生まれなら優美な人を見ました。| 年とともに称えられていく人です。",
+    "インドでは、| ここは幸福のハウス。| 金星はここで強くなります。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、手入れされた家と、| その危うさです。",
+    "何が何でもの平和は、| 痛みを隠してしまいます。",
+    "秘教の伝統は、| 家をひとつの根として見ます。",
+    "見えないものが、| すべてを支えている。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第四ハウスの金星は、| 完璧な家を求めません。",
+    "本当の家であってほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "直したカップは食卓に残りました。| 金の継ぎ目は、誰の目にも見えます。",
+    "そして家は、ようやく | 家らしい音がしました。",
+    "食卓に花が一輪 | あれば足りる。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 第四ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and admiring, describing a quiet and orderly evening.",
+  "p2": "Here she is hushed and secretive, almost a whisper, going down into the dark.",
+  "p3": "Here she is tense and quiet; the daughter's words are firm but gentle; the last sentence is a held breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the mother's last words are warm and open.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

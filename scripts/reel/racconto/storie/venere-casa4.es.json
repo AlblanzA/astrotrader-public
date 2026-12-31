@@ -1,0 +1,188 @@
+{
+ "id": "venere-casa4",
+ "lang": "es",
+ "planet": "venere",
+ "house": 4,
+ "accent": [
+  176,
+  196,
+  128
+ ],
+ "title": [
+  "Venus",
+  "en casa 4"
+ ],
+ "labels": {
+  "place": "Casa 4",
+  "placeKeys": "hogar · padres · raíces",
+  "planet": "Venus",
+  "planetKeys": "armonía · gracia · belleza",
+  "t1": "Helenística",
+  "t1Text": "de noche, elogio con los años",
+  "t2": "Jyotish",
+  "t2Text": "hogar feliz, Venus es fuerte",
+  "psy": "Psicológica",
+  "psyText": "paz a toda costa, dolor oculto",
+  "eso": "Esotérica",
+  "esoText": "lo que no se ve sostiene lo demás",
+  "cta1": "¿Tienes Venus en casa 4?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 2,
+   "g": 0.7,
+   "delay": 1.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes Venus en la casa cuatro?",
+    "Te habrán dicho | que naciste para un hogar en paz.",
+    "Pero ¿te has preguntado alguna vez | de qué está hecha esa paz?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | que tenía la casa más bonita | del pueblo.",
+    "Cada noche la mesa estaba puesta, | la lámpara encendida, | y nadie levantaba nunca la voz."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Y cada vez que algo se agrietaba, | ella lo bajaba al sótano, | y no volvía a hablar de ello."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una noche, durante la cena, | su hija dijo: | Madre, no estoy de acuerdo.",
+    "Una taza resbaló, | y se rompió contra el suelo.",
+    "La casa entera | contuvo el aliento."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "La mujer recogió los pedazos. | Pero esta vez | no bajó la escalera.",
+    "Se sentó a la mesa | y los unió de nuevo, | con un hilo de oro.",
+    "Ahora dime, dijo. | Te escucho."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa cuatro | es el punto más bajo del cielo, | justo bajo nuestros pies.",
+    "Hogar, padres, orígenes, | la vida privada.",
+    "Y Venus es la armonía, la gracia, | el amor por las cosas bellas."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos | veían aquí, de noche, personas llenas de gracia, | cada vez más elogiadas con los años.",
+    "En la India | esta es la casa de la felicidad, | y aquí Venus es fuerte."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve un hogar cuidado, | y su riesgo:",
+    "la paz a toda costa | puede ocultar lo que duele.",
+    "La tradición esotérica | ve el hogar como una raíz:",
+    "lo que no se ve | sostiene lo demás."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus en la casa cuatro | no te pide un hogar perfecto.",
+    "Te pide un hogar de verdad."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "La taza reparada se quedó en la mesa, | con su hilo de oro a la vista.",
+    "Y la casa, por fin, | sonó como un hogar.",
+    "Basta una flor | en la mesa."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes Venus | en la casa cuatro?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and admiring, describing a quiet and orderly evening.",
+  "p2": "Here she is hushed and secretive, almost a whisper, going down into the dark.",
+  "p3": "Here she is tense and quiet; the daughter's words are firm but gentle; the last sentence is a held breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the mother's last words are warm and open.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "id": "venere-casa4",
+ "lang": "hi",
+ "planet": "venere",
+ "house": 4,
+ "accent": [
+  176,
+  196,
+  128
+ ],
+ "title": [
+  "शुक्र",
+  "चौथे भाव में"
+ ],
+ "labels": {
+  "place": "चौथा भाव",
+  "placeKeys": "घर · माता-पिता · जड़ें",
+  "planet": "शुक्र",
+  "planetKeys": "सामंजस्य · लालित्य · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "रात में, बढ़ती प्रशंसा",
+  "t2": "ज्योतिष",
+  "t2Text": "सुख का भाव, शुक्र बलवान",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "हर क़ीमत की शांति दर्द छिपाती है",
+  "eso": "गूढ़",
+  "esoText": "जो दिखता नहीं, वही थामता है",
+  "cta1": "क्या आपका शुक्र चौथे भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 2,
+   "g": 0.7,
+   "delay": 1.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र चौथे भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप शांत घर के लिए बने हैं।",
+    "पर क्या आपने कभी सोचा है | कि वह शांति किस चीज़ से बनी है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक स्त्री थी | जिसका घर गाँव में | सबसे सुंदर था।",
+    "हर शाम मेज़ सजी होती, | लैंप जलता, | और कोई कभी ऊँची आवाज़ में नहीं बोलता।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "और जब भी कोई चीज़ चटक जाती, | वह उसे तहख़ाने में ले जाती, | और फिर कभी उसकी बात नहीं करती।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक शाम खाने पर | उसकी बेटी ने कहा: | माँ, मैं सहमत नहीं हूँ।",
+    "एक प्याला फिसला, | और फ़र्श पर टूट गया।",
+    "पूरे घर ने | साँस रोक ली।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "स्त्री ने टुकड़े उठाए। | पर इस बार | वह सीढ़ियाँ नहीं उतरी।",
+    "वह मेज़ पर बैठी | और उन्हें फिर जोड़ दिया, | सोने की एक रेखा से।",
+    "अब बताओ, उसने कहा। | मैं सुन रही हूँ।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में चौथा भाव | आकाश का सबसे निचला बिंदु है, | ठीक हमारे पैरों के नीचे।",
+    "घर, माता-पिता, मूल, | और निजी जीवन।",
+    "और शुक्र है सामंजस्य, लालित्य, | और सुंदर चीज़ों का प्रेम।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | यहाँ, रात के जन्म में, लालित्य से भरे लोग देखते थे, | जिनकी प्रशंसा वर्षों के साथ बढ़ती है।",
+    "भारत में | यह सुख का भाव है, | और यहाँ शुक्र बलवान है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान एक सँवारा हुआ घर देखता है, | और उसका जोखिम:",
+    "हर क़ीमत पर शांति | दर्द को छिपा सकती है।",
+    "गूढ़ परंपरा | घर को एक जड़ मानती है:",
+    "जो दिखता नहीं, | वही बाकी को थामता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "चौथे भाव का शुक्र | परिपूर्ण घर नहीं माँगता।",
+    "वह एक सच्चा घर माँगता है।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "जुड़ा हुआ प्याला मेज़ पर ही रहा, | उसकी सुनहरी रेखा सबके सामने।",
+    "और वह घर, आख़िरकार, | घर जैसा सुनाई दिया।",
+    "मेज़ पर एक फूल | काफ़ी है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | चौथे भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and admiring, describing a quiet and orderly evening.",
+  "p2": "Here she is hushed and secretive, almost a whisper, going down into the dark.",
+  "p3": "Here she is tense and quiet; the daughter's words are firm but gentle; the last sentence is a held breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the mother's last words are warm and open.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

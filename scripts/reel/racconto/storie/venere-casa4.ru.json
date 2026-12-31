@@ -1,0 +1,188 @@
+{
+ "id": "venere-casa4",
+ "lang": "ru",
+ "planet": "venere",
+ "house": 4,
+ "accent": [
+  176,
+  196,
+  128
+ ],
+ "title": [
+  "Венера",
+  "в 4-м доме"
+ ],
+ "labels": {
+  "place": "4-й дом",
+  "placeKeys": "дом · родители · корни",
+  "planet": "Венера",
+  "planetKeys": "гармония · изящество · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "ночью — похвала с годами",
+  "t2": "Джйотиш",
+  "t2Text": "дом счастья, сила Венеры",
+  "psy": "Психологическая",
+  "psyText": "мир любой ценой прячет боль",
+  "eso": "Эзотерическая",
+  "esoText": "невидимое держит остальное",
+  "cta1": "Ваша Венера в 4-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 2,
+   "g": 0.7,
+   "delay": 1.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в четвёртом доме?",
+    "Вам наверняка говорили, | что вы созданы для спокойного дома.",
+    "Но задумывались ли вы, | из чего состоит этот покой?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | у которой был самый красивый дом | в деревне.",
+    "Каждый вечер стол был накрыт, | лампа зажжена, | и никто никогда не повышал голоса."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "А когда что-нибудь давало трещину, | она уносила это в погреб | и больше об этом не говорила."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды вечером, за ужином, | дочь сказала: | Мама, я не согласна.",
+    "Чашка выскользнула | и разбилась об пол.",
+    "Весь дом | затаил дыхание."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Женщина собрала осколки. | Но в этот раз | она не спустилась по лестнице.",
+    "Она села за стол | и соединила их снова | золотым швом.",
+    "А теперь расскажи, сказала она. | Я слушаю."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии четвёртый дом — | это самая низкая точка неба, | прямо у нас под ногами.",
+    "Дом, родители, истоки, | частная жизнь.",
+    "А Венера — это гармония, изящество, | любовь к прекрасному."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | видели здесь, ночью, людей, полных изящества, | которых с годами хвалят всё больше.",
+    "В Индии | это дом счастья, | и здесь Венера сильна."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит ухоженный дом | и его риск:",
+    "мир любой ценой | может скрывать то, что болит.",
+    "Эзотерическая традиция | видит в доме корень:",
+    "невидимое | держит всё остальное."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в четвёртом доме | не просит идеального дома.",
+    "Она просит настоящего."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Склеенная чашка осталась на столе, | и её золотой шов был на виду.",
+    "И дом наконец | зазвучал как дом.",
+    "Достаточно цветка | на столе."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в четвёртом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, calm and admiring, describing a quiet and orderly evening.",
+  "p2": "Here she is hushed and secretive, almost a whisper, going down into the dark.",
+  "p3": "Here she is tense and quiet; the daughter's words are firm but gentle; the last sentence is a held breath.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the mother's last words are warm and open.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
