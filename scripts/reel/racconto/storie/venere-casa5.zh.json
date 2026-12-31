@@ -1,0 +1,211 @@
+{
+ "id": "venere-casa5",
+ "lang": "zh",
+ "planet": "venere",
+ "house": 5,
+ "accent": [
+  240,
+  128,
+  110
+ ],
+ "title": [
+  "金星",
+  "在第5宮"
+ ],
+ "labels": {
+  "place": "第5宮",
+  "placeKeys": "子女 · 戀愛 · 遊戲",
+  "planet": "金星",
+  "planetKeys": "優雅 · 喜悅 · 美",
+  "t1": "希臘化",
+  "t1Text": "喜樂之位：桂冠與勝利",
+  "t2": "吠陀占星",
+  "t2Text": "睿智，有子女",
+  "psy": "心理",
+  "psyText": "情感渴望被慶祝",
+  "eso": "秘傳",
+  "esoText": "用愛創造的，會活下去",
+  "cta1": "你的金星在第5宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 1.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在第五宮嗎？",
+    "也許有人告訴過你，| 你生來就是要發光、要贏。",
+    "可是，你有多久 | 沒有單純為了快樂做一件事？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人，| 她做的風箏 | 是整條海岸最美的。",
+    "每年的風之節，| 她的風箏飛得最高，| 她把桂冠帶回家。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "可是一整年，| 她的風箏都掛在牆上，| 免得被人弄破。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天早晨，| 一個孩子敲了她的門。| 你能教我做一個嗎？",
+    "他做出來的風箏歪歪的，| 拖著一條碎布尾巴。",
+    "它永遠贏不了什麼。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "他們還是把它帶上了沙丘。| 它搖晃，往下掉…",
+    "然後，風接住了它。",
+    "孩子放聲大笑。| 她發現自己也在笑，| 這是多年來的第一次。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第五宮 | 位於地平線之下，| 日落的一側。",
+    "子女、戀愛、遊戲，| 以及我們所創造的一切。",
+    "而金星是優雅與喜悅，| 是日月之外 | 天空中最亮的星。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師 | 稱這裡為好運之位，| 金星在此得喜樂：| 桂冠，與競技的勝利。",
+    "在印度，| 這是子女之宮，| 金星在此慷慨施予。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到浪漫、藝術與遊戲：| 情感渴望被慶祝。",
+    "當最初的魔力退去，| 愛才開始創造。",
+    "秘傳的傳統 | 把喜悅看作一顆種子：",
+    "你用愛創造的，| 會在別人身上活下去。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第五宮的金星 | 不要求你贏。",
+    "它要你盡情玩耍。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "從那天起，| 風箏離開了那面牆。",
+    "每個起風的早晨，| 海岸都鋪滿了顏色。",
+    "喜悅會留下痕跡。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在第五宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and admiring, with the sea wind in her voice.",
+  "p2": "Here she is quieter and a little wistful, almost a whisper, in a still room.",
+  "p3": "Here she is gentle and amused; the child's question is small and hopeful; the last sentence is flat and a little sad.",
+  "p4": "Here she tells the most moving moment of the tale: first holding her breath, then opening into wonder and warm, quiet laughter.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and free, like a windy morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

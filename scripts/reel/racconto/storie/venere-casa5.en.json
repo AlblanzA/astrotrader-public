@@ -1,0 +1,211 @@
+{
+ "id": "venere-casa5",
+ "lang": "en",
+ "planet": "venere",
+ "house": 5,
+ "accent": [
+  240,
+  128,
+  110
+ ],
+ "title": [
+  "Venus",
+  "in the 5th house"
+ ],
+ "labels": {
+  "place": "5th house",
+  "placeKeys": "children · love · play",
+  "planet": "Venus",
+  "planetKeys": "grace · delight · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "its joy: crowns, victories",
+  "t2": "Jyotish",
+  "t2Text": "wisdom, children",
+  "psy": "Psychological",
+  "psyText": "love wants to be celebrated",
+  "eso": "Esoteric",
+  "esoText": "what you create lives on",
+  "cta1": "Is your Venus in the 5th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 1.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Venus in your fifth house?",
+    "You were probably told | you were born to shine and to win.",
+    "But when did you last | do something just for the joy of it?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who made the finest kites | on the whole coast.",
+    "Every year, at the feast of the wind, | hers flew the highest, | and she carried home the crown."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "But the whole year through | her kites hung on the wall, | so that no one could tear them."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One morning | a child knocked at her door. | Will you teach me to make one?",
+    "His kite came out crooked, | with a tail of rags.",
+    "It would never win anything."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "They took it to the dune anyway. | It wobbled, it dipped…",
+    "and then the wind took it.",
+    "The child laughed out loud. | And she found herself laughing too, | for the first time in years."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the fifth house | lies below the horizon, | on the sunset side.",
+    "Children, love, play, | all that we create.",
+    "And Venus is grace and delight, | the brightest light in the sky | after the Sun and the Moon."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | called this the place of Good Fortune, | where Venus has its joy: | crowns, and victories in contests.",
+    "In India | this is the house of children, | where Venus gives without counting."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees romance, art and play: | affection wants to be celebrated.",
+    "And when the first magic fades, | love begins to create something.",
+    "The esoteric tradition | sees joy as a seed:",
+    "what you create with love | goes on living in others."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in the fifth house | does not ask you to win.",
+    "It asks you to play."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "From that day on | the kites left the wall.",
+    "And every windy morning | the shore filled with colours.",
+    "Joy leaves a trace."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in the fifth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and admiring, with the sea wind in her voice.",
+  "p2": "Here she is quieter and a little wistful, almost a whisper, in a still room.",
+  "p3": "Here she is gentle and amused; the child's question is small and hopeful; the last sentence is flat and a little sad.",
+  "p4": "Here she tells the most moving moment of the tale: first holding her breath, then opening into wonder and warm, quiet laughter.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and free, like a windy morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

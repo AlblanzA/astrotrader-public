@@ -1,0 +1,211 @@
+{
+ "id": "venere-casa5",
+ "lang": "it",
+ "planet": "venere",
+ "house": 5,
+ "accent": [
+  240,
+  128,
+  110
+ ],
+ "title": [
+  "Venere",
+  "in casa 5"
+ ],
+ "labels": {
+  "place": "Casa 5",
+  "placeKeys": "figli · amori · gioco",
+  "planet": "Venere",
+  "planetKeys": "grazia · piacere · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "la sua gioia: corone, vittorie",
+  "t2": "Jyotish",
+  "t2Text": "saggezza, figli",
+  "psy": "Psicologica",
+  "psyText": "l'affetto vuole essere festeggiato",
+  "eso": "Esoterica",
+  "esoText": "ciò che crei continua a vivere",
+  "cta1": "Hai Venere in casa 5?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 1.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in casa cinque?",
+    "Ti avranno detto | che sei al mondo per brillare e per vincere.",
+    "Ma da quanto tempo | non fai una cosa solo per la gioia di farla?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che faceva gli aquiloni più belli | di tutta la costa.",
+    "Ogni anno, alla festa del vento, | il suo volava più in alto di tutti, | e lei portava a casa la corona."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ma per tutto l'anno | i suoi aquiloni restavano appesi al muro, | perché nessuno li strappasse."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un mattino | un bambino bussò alla sua porta. | Mi insegni a farne uno?",
+    "Il suo aquilone venne fuori storto, | con una coda di stracci.",
+    "Non avrebbe mai vinto niente."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Lo portarono lo stesso sulla duna. | Traballò, scese…",
+    "e poi il vento lo prese.",
+    "Il bambino rise forte. | E lei si ritrovò a ridere con lui, | per la prima volta dopo anni."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa cinque | sta sotto l'orizzonte, | dalla parte del tramonto.",
+    "Figli, amori, gioco, | tutto ciò che creiamo.",
+    "E Venere è grazia e piacere, | la luce più brillante del cielo | dopo il Sole e la Luna."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi | lo chiamavano il luogo della Buona Fortuna, | dove Venere ha la sua gioia: | corone, e vittorie nelle gare.",
+    "In India | questa è la casa dei figli, | e qui Venere dona senza contare."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede amori, arte e gioco: | l'affetto vuole essere festeggiato.",
+    "E quando la prima magia sfuma, | l'amore comincia a creare qualcosa.",
+    "La tradizione esoterica | vede la gioia come un seme:",
+    "ciò che crei con amore | continua a vivere negli altri."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in casa cinque | non ti chiede di vincere.",
+    "Ti chiede di giocare."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Da quel giorno | gli aquiloni lasciarono il muro.",
+    "E ogni mattina di vento | la riva si riempiva di colori.",
+    "La gioia lascia una traccia."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in casa cinque?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and admiring, with the sea wind in her voice.",
+  "p2": "Here she is quieter and a little wistful, almost a whisper, in a still room.",
+  "p3": "Here she is gentle and amused; the child's question is small and hopeful; the last sentence is flat and a little sad.",
+  "p4": "Here she tells the most moving moment of the tale: first holding her breath, then opening into wonder and warm, quiet laughter.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and free, like a windy morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

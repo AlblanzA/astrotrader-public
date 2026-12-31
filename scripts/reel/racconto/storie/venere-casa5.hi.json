@@ -1,0 +1,211 @@
+{
+ "id": "venere-casa5",
+ "lang": "hi",
+ "planet": "venere",
+ "house": 5,
+ "accent": [
+  240,
+  128,
+  110
+ ],
+ "title": [
+  "शुक्र",
+  "पाँचवें भाव में"
+ ],
+ "labels": {
+  "place": "पाँचवाँ भाव",
+  "placeKeys": "संतान · प्रेम · खेल",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आनंद · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "इसका हर्ष: मुकुट, विजय",
+  "t2": "ज्योतिष",
+  "t2Text": "बुद्धि, संतान",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "स्नेह उत्सव चाहता है",
+  "eso": "गूढ़",
+  "esoText": "प्रेम से रचा हुआ जीवित रहता है",
+  "cta1": "क्या आपका शुक्र पाँचवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 1.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र पाँचवें भाव में है?",
+    "शायद आपसे कहा गया होगा | कि आप चमकने और जीतने के लिए जन्मे हैं।",
+    "पर आपने आख़िरी बार कब | कुछ सिर्फ़ ख़ुशी के लिए किया था?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक स्त्री थी | जो पूरे तट की | सबसे सुंदर पतंगें बनाती थी।",
+    "हर साल हवा के उत्सव में | उसकी पतंग सबसे ऊँची उड़ती, | और वह मुकुट घर ले आती।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "पर साल भर | उसकी पतंगें दीवार पर टँगी रहतीं, | ताकि कोई उन्हें फाड़ न दे।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक सुबह | एक बच्चे ने उसका दरवाज़ा खटखटाया। | क्या आप मुझे पतंग बनाना सिखाएँगी?",
+    "उसकी पतंग टेढ़ी बनी, | चिथड़ों की पूँछ वाली।",
+    "वह कभी कुछ नहीं जीत सकती थी।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "फिर भी वे उसे टीले पर ले गए। | वह डगमगाई, नीचे झुकी…",
+    "और फिर हवा ने उसे थाम लिया।",
+    "बच्चा खिलखिलाकर हँस पड़ा। | और उसने पाया कि वह भी हँस रही है, | बरसों बाद पहली बार।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में पाँचवाँ भाव | क्षितिज के नीचे है, | सूर्यास्त की ओर।",
+    "संतान, प्रेम, खेल, | और हमारी हर रचना।",
+    "और शुक्र है लालित्य और आनंद, | सूर्य और चंद्रमा के बाद | आकाश का सबसे चमकीला प्रकाश।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | इसे सौभाग्य का स्थान कहते थे, | जहाँ शुक्र का हर्ष है: | मुकुट, और स्पर्धाओं में विजय।",
+    "भारत में | यह संतान का भाव है, | और यहाँ शुक्र बिना गिने देता है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान प्रेम, कला और खेल देखता है: | स्नेह उत्सव चाहता है।",
+    "और जब पहला जादू फीका पड़ता है, | तब प्रेम कुछ रचना शुरू करता है।",
+    "गूढ़ परंपरा | आनंद को एक बीज मानती है:",
+    "जो आप प्रेम से रचते हैं, | वह दूसरों में जीवित रहता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "पाँचवें भाव का शुक्र | जीतने को नहीं कहता।",
+    "वह खेलने को कहता है।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "उस दिन से | पतंगों ने दीवार छोड़ दी।",
+    "और हर हवादार सुबह | किनारा रंगों से भर जाता।",
+    "आनंद अपनी छाप छोड़ता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | पाँचवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and admiring, with the sea wind in her voice.",
+  "p2": "Here she is quieter and a little wistful, almost a whisper, in a still room.",
+  "p3": "Here she is gentle and amused; the child's question is small and hopeful; the last sentence is flat and a little sad.",
+  "p4": "Here she tells the most moving moment of the tale: first holding her breath, then opening into wonder and warm, quiet laughter.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and free, like a windy morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

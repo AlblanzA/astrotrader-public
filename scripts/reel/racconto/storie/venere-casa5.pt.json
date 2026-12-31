@@ -1,0 +1,211 @@
+{
+ "id": "venere-casa5",
+ "lang": "pt",
+ "planet": "venere",
+ "house": 5,
+ "accent": [
+  240,
+  128,
+  110
+ ],
+ "title": [
+  "Vênus",
+  "na casa 5"
+ ],
+ "labels": {
+  "place": "Casa 5",
+  "placeKeys": "filhos · amores · jogo",
+  "planet": "Vênus",
+  "planetKeys": "graça · prazer · beleza",
+  "t1": "Helenística",
+  "t1Text": "seu júbilo: coroas, vitórias",
+  "t2": "Jyotish",
+  "t2Text": "sabedoria, filhos",
+  "psy": "Psicológica",
+  "psyText": "o afeto quer ser celebrado",
+  "eso": "Esotérica",
+  "esoText": "o que você cria segue vivo",
+  "cta1": "Você tem Vênus na casa 5?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 1.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Vênus na casa cinco?",
+    "Devem ter lhe dito | que você veio ao mundo para brilhar e vencer.",
+    "Mas há quanto tempo | você não faz algo só pela alegria de fazer?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que fazia as pipas mais bonitas | de todo o litoral.",
+    "Todo ano, na festa do vento, | a dela voava mais alto que todas, | e ela levava a coroa para casa."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mas o ano inteiro | suas pipas ficavam penduradas na parede, | para que ninguém as rasgasse."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Certa manhã | um menino bateu à sua porta. | Você me ensina a fazer uma?",
+    "A pipa dele saiu torta, | com uma rabiola de trapos.",
+    "Nunca ganharia nada."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Levaram a pipa para a duna mesmo assim. | Ela balançou, desceu…",
+    "e então o vento a levou.",
+    "O menino riu alto. | E ela se viu rindo com ele, | pela primeira vez em anos."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa cinco | fica abaixo do horizonte, | do lado do poente.",
+    "Filhos, amores, jogo, | tudo o que criamos.",
+    "E Vênus é graça e prazer, | a luz mais brilhante do céu | depois do Sol e da Lua."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos | chamavam este o lugar da Boa Fortuna, | onde Vênus tem o seu júbilo: | coroas, e vitórias em disputas.",
+    "Na Índia | esta é a casa dos filhos, | e aqui Vênus dá sem contar."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê romance, arte e jogo: | o afeto quer ser celebrado.",
+    "E quando a primeira magia se apaga, | o amor começa a criar algo.",
+    "A tradição esotérica | vê a alegria como uma semente:",
+    "o que você cria com amor | continua vivo nos outros."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vênus na casa cinco | não pede que você vença.",
+    "Ela pede que você brinque."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Daquele dia em diante | as pipas deixaram a parede.",
+    "E a cada manhã de vento | a praia se enchia de cores.",
+    "A alegria deixa um rastro."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem Vênus | na casa cinco?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and admiring, with the sea wind in her voice.",
+  "p2": "Here she is quieter and a little wistful, almost a whisper, in a still room.",
+  "p3": "Here she is gentle and amused; the child's question is small and hopeful; the last sentence is flat and a little sad.",
+  "p4": "Here she tells the most moving moment of the tale: first holding her breath, then opening into wonder and warm, quiet laughter.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and free, like a windy morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

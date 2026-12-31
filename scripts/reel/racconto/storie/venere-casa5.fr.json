@@ -1,0 +1,211 @@
+{
+ "id": "venere-casa5",
+ "lang": "fr",
+ "planet": "venere",
+ "house": 5,
+ "accent": [
+  240,
+  128,
+  110
+ ],
+ "title": [
+  "Vénus",
+  "en maison 5"
+ ],
+ "labels": {
+  "place": "Maison 5",
+  "placeKeys": "enfants · amours · jeu",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "sa joie : couronnes, victoires",
+  "t2": "Jyotish",
+  "t2Text": "sagesse, enfants",
+  "psy": "Psychologique",
+  "psyText": "l'affection veut être fêtée",
+  "eso": "Ésotérique",
+  "esoText": "ce que tu crées vit encore",
+  "cta1": "As-tu Vénus en maison 5 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 1.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en maison cinq ?",
+    "On t'a sans doute dit | que tu es au monde pour briller et gagner.",
+    "Mais depuis quand | n'as-tu rien fait juste pour la joie ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui faisait les plus beaux cerfs-volants | de toute la côte.",
+    "Chaque année, à la fête du vent, | le sien volait plus haut que tous, | et elle rapportait la couronne."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mais toute l'année | ses cerfs-volants restaient au mur, | pour que personne ne les déchire."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un matin, | un enfant frappa à sa porte. | Tu m'apprends à en faire un ?",
+    "Le sien sortit tout tordu, | avec une queue de chiffons.",
+    "Il ne gagnerait jamais rien."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ils l'emmenèrent quand même sur la dune. | Il vacilla, il piqua…",
+    "et puis le vent le prit.",
+    "L'enfant éclata de rire. | Et elle se surprit à rire avec lui, | pour la première fois depuis des années."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison cinq | se trouve sous l'horizon, | du côté du couchant.",
+    "Enfants, amours, jeu, | tout ce que nous créons.",
+    "Et Vénus, c'est la grâce et le plaisir, | la lumière la plus brillante du ciel | après le Soleil et la Lune."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | l'appelaient le lieu de la Bonne Fortune, | où Vénus a sa joie : | couronnes, et victoires aux concours.",
+    "En Inde, | c'est la maison des enfants, | et Vénus y donne sans compter."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit romance, art et jeu : | l'affection veut être fêtée.",
+    "Et quand la première magie s'estompe, | l'amour commence à créer.",
+    "La tradition ésotérique | voit la joie comme une graine :",
+    "ce que tu crées avec amour | continue de vivre chez les autres."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en maison cinq | ne te demande pas de gagner.",
+    "Elle te demande de jouer."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Depuis ce jour, | les cerfs-volants ont quitté le mur.",
+    "Et chaque matin de vent, | le rivage se remplissait de couleurs.",
+    "La joie laisse une trace."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en maison cinq ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and admiring, with the sea wind in her voice.",
+  "p2": "Here she is quieter and a little wistful, almost a whisper, in a still room.",
+  "p3": "Here she is gentle and amused; the child's question is small and hopeful; the last sentence is flat and a little sad.",
+  "p4": "Here she tells the most moving moment of the tale: first holding her breath, then opening into wonder and warm, quiet laughter.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and free, like a windy morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

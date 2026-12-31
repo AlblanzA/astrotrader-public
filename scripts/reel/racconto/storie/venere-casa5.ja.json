@@ -1,0 +1,211 @@
+{
+ "id": "venere-casa5",
+ "lang": "ja",
+ "planet": "venere",
+ "house": 5,
+ "accent": [
+  240,
+  128,
+  110
+ ],
+ "title": [
+  "金星",
+  "第5ハウス"
+ ],
+ "labels": {
+  "place": "第5ハウス",
+  "placeKeys": "子ども · 恋 · 遊び",
+  "planet": "金星",
+  "planetKeys": "優美 · 喜び · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "「喜び」：冠と勝利",
+  "t2": "ジョーティシュ",
+  "t2Text": "知恵、子ども",
+  "psy": "心理",
+  "psyText": "愛情は祝われたがる",
+  "eso": "秘教",
+  "esoText": "愛で創ったものは生き続ける",
+  "cta1": "あなたの金星は第5ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 1.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は第五ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| 輝くため、勝つために生まれたと。",
+    "でも、最後にいつ、| ただ楽しいから何かをしましたか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、| 海辺でいちばん美しい凧を | 作る女の人がいました。",
+    "毎年、風のお祭りで、| 彼女の凧はいちばん高く飛び、| 冠を家に持ち帰りました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "けれど一年じゅう、| 凧は壁に掛けられたままでした。| 誰にも破かれないように。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある朝、| ひとりの子どもが戸をたたきました。| 凧の作り方を教えてくれる？",
+    "できあがった凧は曲がっていて、| しっぽは、ぼろ布でした。",
+    "これでは、何にも勝てません。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "それでもふたりは、| 砂丘へ持っていきました。| 凧はふらつき、落ちかけて…",
+    "そのとき、風がつかまえました。",
+    "子どもは声をあげて笑いました。| 気がつくと、彼女も笑っていました。| 何年ぶりかのことでした。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第五ハウスは、| 地平線の下、| 日の沈む側にあります。",
+    "子ども、恋、遊び、| 私たちが生み出すすべて。",
+    "そして金星は、優美さと喜び。| 太陽と月に次いで、| 空でいちばん明るい光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| ここを幸運の場所と呼びました。| 金星が喜びを得るところ、| 冠と、競技の勝利です。",
+    "インドでは、| ここは子どものハウス。| 金星は惜しみなく与えます。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、恋と芸術と遊び。| 愛情は祝われたがります。",
+    "最初の魔法が薄れたとき、| 愛は何かを創りはじめます。",
+    "秘教の伝統は、| 喜びをひとつの種として見ます。",
+    "愛をこめて創ったものは、| 人の中で生き続けます。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第五ハウスの金星は、| 勝つことを求めません。",
+    "遊んでほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "その日から、| 凧は壁を離れました。",
+    "風の吹く朝には、| 浜辺が色でいっぱいになりました。",
+    "喜びは、跡を残します。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 第五ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and admiring, with the sea wind in her voice.",
+  "p2": "Here she is quieter and a little wistful, almost a whisper, in a still room.",
+  "p3": "Here she is gentle and amused; the child's question is small and hopeful; the last sentence is flat and a little sad.",
+  "p4": "Here she tells the most moving moment of the tale: first holding her breath, then opening into wonder and warm, quiet laughter.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and free, like a windy morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

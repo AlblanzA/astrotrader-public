@@ -1,0 +1,211 @@
+{
+ "id": "venere-casa5",
+ "lang": "ru",
+ "planet": "venere",
+ "house": 5,
+ "accent": [
+  240,
+  128,
+  110
+ ],
+ "title": [
+  "Венера",
+  "в 5-м доме"
+ ],
+ "labels": {
+  "place": "5-й дом",
+  "placeKeys": "дети · любовь · игра",
+  "planet": "Венера",
+  "planetKeys": "изящество · радость · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "её радость: венки, победы",
+  "t2": "Джйотиш",
+  "t2Text": "мудрость, дети",
+  "psy": "Психологическая",
+  "psyText": "чувству нужен праздник",
+  "eso": "Эзотерическая",
+  "esoText": "созданное живёт дальше",
+  "cta1": "Ваша Венера в 5-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "g": 0.7,
+   "delay": 1.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в пятом доме?",
+    "Вам наверняка говорили, | что вы родились блистать и побеждать.",
+    "Но когда вы в последний раз | делали что-то просто ради радости?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | которая делала лучших воздушных змеев | на всём побережье.",
+    "Каждый год на празднике ветра | её змей взлетал выше всех, | и она уносила домой венок."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Но весь год | её змеи висели на стене, | чтобы никто их не порвал."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды утром | в её дверь постучал мальчик. | Научите меня делать такого?",
+    "Его змей вышел кривым, | с хвостом из тряпочек.",
+    "Такой никогда ничего не выиграет."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Они всё равно понесли его на дюну. | Он качнулся, нырнул…",
+    "и тут его подхватил ветер.",
+    "Мальчик звонко рассмеялся. | И она вдруг засмеялась вместе с ним, | впервые за много лет."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии пятый дом | лежит под горизонтом, | со стороны заката.",
+    "Дети, любовь, игра, | всё, что мы создаём.",
+    "А Венера — это изящество и радость, | самый яркий свет на небе | после Солнца и Луны."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | называли это место Доброй Судьбой: | здесь радуется Венера. | Венки и победы в состязаниях.",
+    "В Индии | это дом детей, | и здесь Венера даёт не считая."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит романтику, искусство, игру: | чувству нужен праздник.",
+    "А когда первое волшебство тает, | любовь начинает творить.",
+    "Эзотерическая традиция | видит в радости семя:",
+    "то, что создано с любовью, | продолжает жить в других."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в пятом доме | не просит побеждать.",
+    "Она просит играть."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "С того дня | змеи покинули стену.",
+    "И каждое ветреное утро | берег наполнялся красками.",
+    "Радость оставляет след."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в пятом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and admiring, with the sea wind in her voice.",
+  "p2": "Here she is quieter and a little wistful, almost a whisper, in a still room.",
+  "p3": "Here she is gentle and amused; the child's question is small and hopeful; the last sentence is flat and a little sad.",
+  "p4": "Here she tells the most moving moment of the tale: first holding her breath, then opening into wonder and warm, quiet laughter.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and free, like a windy morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
