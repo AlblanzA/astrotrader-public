@@ -121,10 +121,16 @@
    }
   },
   {
-   "id": "venere-casa7"
+   "id": "venere-casa7",
+   "stato": {
+    "in_lavorazione": "2026-12-31 19:46 UTC"
+   }
   },
   {
-   "id": "venere-casa8"
+   "id": "venere-casa8",
+   "stato": {
+    "in_lavorazione": "2026-12-31 19:46 UTC"
+   }
   },
   {
    "id": "venere-casa9"
