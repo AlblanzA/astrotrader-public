@@ -1,0 +1,230 @@
+{
+ "id": "venere-ariete",
+ "lang": "zh",
+ "planet": "venere",
+ "sign": "ariete",
+ "accent": [
+  240,
+  104,
+  84
+ ],
+ "title": [
+  "金星",
+  "在白羊座"
+ ],
+ "labels": {
+  "place": "白羊座",
+  "placeKeys": "開端 · 衝勁 · 勇氣",
+  "planet": "金星",
+  "planetKeys": "優雅 · 愉悅 · 美",
+  "t1": "希臘化",
+  "t1Text": "落陷，卻光彩照人",
+  "t2": "吠陀占星",
+  "t2Text": "是提醒，不是定罪",
+  "psy": "心理",
+  "psyText": "敢於說出口的渴望",
+  "eso": "秘傳",
+  "esoText": "學著長久燃燒的火花",
+  "cta1": "你的金星在白羊座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "g": 0.7
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 0.2
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在白羊座嗎？",
+    "也許有人告訴過你，| 你愛的是征服。",
+    "可是你有沒有想過，| 開始之後是什麼？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有個女孩，| 山谷裡數她跑得最快，| 天一亮就帶著網出門。",
+    "只要看見一隻鳥，| 她就能抓到。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "可是一到傍晚，她就膩了：| 籠子裡關滿了鳥，| 卻沒有一隻唱歌。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "有一年春天，來了一隻紅鳥，| 她怎麼也抓不到。",
+    "她追了好多天，| 追遍了整片白樺林。",
+    "等她終於把牠握在手裡，| 牠也像別的鳥一樣沉默了。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "於是她張開了手。",
+    "鳥沒有飛走，| 牠停在了樹枝上。",
+    "而她也第一次 | 留了下來，| 一動不動。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，白羊座 | 是第一個星座：| 屬火，是火星的廟。",
+    "開端、衝勁、| 勇氣。",
+    "而金星是優雅、是愉悅，| 是對美的品味。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師看來，| 白羊座是火星的廟，| 與天秤座相對：| 對金星來說，後世稱此為落陷。| 然而金星在這裡的界，| 從六度到十二度，| 快活、靈巧、光彩照人。",
+    "在印度，白羊的宮主是火星，| 金星對它持中立。| 經典裡有一句嚴厲的詩，| 講規矩之外的戀情 | 和它索取的代價：| 經文是提醒，不是定罪。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到率真、| 愛的勇氣、| 敢於說出口的渴望；",
+    "也看到陰影：| 把愛當成征服，| 得到之後便厭倦。",
+    "秘傳的傳統 | 看到異鄉裡的一點火花：| 在這裡，愛先邁出一步。",
+    "這點火花要學的，| 是成為不熄的火。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "白羊座的金星 | 並不要求你去征服。",
+    "它請你在開始後，依然保持好奇。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她發現，一首歌 | 要整個春天才學得會。",
+    "她把別的籠子 | 一個一個打開了。",
+    "追逐並不是故事的全部。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在白羊座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and quick, with the freshness of an early spring morning.",
+  "p2": "Here she is quieter and a little flat, almost a sigh, like someone who is bored at the end of the day.",
+  "p3": "Here she builds the chase with growing energy, a little breathless; the last sentence falls suddenly quiet and disappointed.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like birdsong; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

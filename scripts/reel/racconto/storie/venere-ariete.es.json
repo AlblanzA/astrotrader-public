@@ -1,0 +1,230 @@
+{
+ "id": "venere-ariete",
+ "lang": "es",
+ "planet": "venere",
+ "sign": "ariete",
+ "accent": [
+  240,
+  104,
+  84
+ ],
+ "title": [
+  "Venus",
+  "en Aries"
+ ],
+ "labels": {
+  "place": "Aries",
+  "placeKeys": "inicio · impulso · valor",
+  "planet": "Venus",
+  "planetKeys": "gracia · placer · belleza",
+  "t1": "Helenística",
+  "t1Text": "en exilio, y aun así radiante",
+  "t2": "Jyotish",
+  "t2Text": "advierte, no condena",
+  "psy": "Psicológica",
+  "psyText": "un deseo que dice su nombre",
+  "eso": "Esotérica",
+  "esoText": "la chispa que aprende a durar",
+  "cta1": "¿Tienes Venus en Aries?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "g": 0.7
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 0.2
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes Venus en Aries?",
+    "Te habrán dicho | que amas la conquista.",
+    "Pero ¿te has preguntado | qué viene después del comienzo?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una muchacha, | la más veloz del valle, | que salía al alba con su red.",
+    "Pájaro que veía, | pájaro que atrapaba."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Y al caer la tarde ya estaba aburrida: | sus jaulas, llenas de pájaros | que no cantaban."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una primavera llegó un pájaro rojo, | y no pudo atraparlo.",
+    "Lo persiguió durante días, | por todo el bosque de abedules.",
+    "Y cuando por fin lo tuvo en la mano, | calló como los demás."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Entonces abrió la mano.",
+    "El pájaro no se fue. | Se posó en una rama.",
+    "Y por primera vez | ella también se quedó, | quieta."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Aries | es el primer signo: | fuego, domicilio de Marte.",
+    "Inicio, impulso, | valor.",
+    "Y Venus es la gracia, el placer, | el gusto por lo bello."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | Aries es domicilio de Marte, | opuesto a Libra: | para Venus, un lugar que luego se llamó exilio. | Y aun así, aquí sus términos, | de seis a doce grados, | son alegres, hábiles, radiantes.",
+    "En la India es Shukra en Mesha: | el señor es Mangala, Marte, | con quien Shukra es neutral. | Un verso severo de los clásicos | habla de amores fuera de las reglas | y del precio que piden: | el texto advierte, no condena."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve espontaneidad, | valor en el amor, | un deseo que dice su nombre;",
+    "y una sombra: | el amor como conquista, | el tedio una vez logrado.",
+    "La tradición esotérica | ve una chispa en tierra enemiga: | aquí el amor da el primer paso.",
+    "A la chispa se le pide | volverse un fuego que permanece."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus en Aries | no te pide conquistar.",
+    "Te pide seguir curioso | después del comienzo."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Un canto, descubrió, | se aprende en una primavera entera.",
+    "Una a una, | abrió las otras jaulas.",
+    "La persecución no es toda la historia."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes Venus | en Aries?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and quick, with the freshness of an early spring morning.",
+  "p2": "Here she is quieter and a little flat, almost a sigh, like someone who is bored at the end of the day.",
+  "p3": "Here she builds the chase with growing energy, a little breathless; the last sentence falls suddenly quiet and disappointed.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like birdsong; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

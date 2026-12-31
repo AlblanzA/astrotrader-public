@@ -1,0 +1,230 @@
+{
+ "id": "venere-ariete",
+ "lang": "fr",
+ "planet": "venere",
+ "sign": "ariete",
+ "accent": [
+  240,
+  104,
+  84
+ ],
+ "title": [
+  "Vénus",
+  "en Bélier"
+ ],
+ "labels": {
+  "place": "Bélier",
+  "placeKeys": "début · élan · courage",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "en exil, et pourtant radieuse",
+  "t2": "Jyotish",
+  "t2Text": "il avertit, sans condamner",
+  "psy": "Psychologique",
+  "psyText": "un désir qui dit son nom",
+  "eso": "Ésotérique",
+  "esoText": "l'étincelle qui apprend à durer",
+  "cta1": "As-tu Vénus en Bélier ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "g": 0.7
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 0.2
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en Bélier ?",
+    "On t'a sans doute dit | que tu aimes la conquête.",
+    "Mais t'es-tu déjà demandé | ce qui vient après le début ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une jeune fille, | la plus rapide de la vallée, | qui sortait à l'aube avec son filet.",
+    "Chaque oiseau qu'elle voyait, | elle l'attrapait."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Et le soir venu, elle s'ennuyait déjà : | ses cages pleines d'oiseaux | qui ne chantaient pas."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un printemps vint un oiseau rouge, | et elle ne put l'attraper.",
+    "Elle le poursuivit des jours durant | à travers le bois de bouleaux.",
+    "Et quand enfin elle le tint, | il se tut comme les autres."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Alors elle ouvrit la main.",
+    "L'oiseau ne s'envola pas. | Il se posa sur une branche.",
+    "Et pour la première fois, | elle resta, elle aussi, | sans bouger."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Bélier | est le premier signe : | feu, domicile de Mars.",
+    "Début, élan, | courage.",
+    "Et Vénus, c'est la grâce, le plaisir, | le goût du beau."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | le Bélier est le domicile de Mars, | face à la Balance : | pour Vénus, un lieu nommé plus tard l'exil. | Et pourtant, ici, ses termes, | de six à douze degrés, | sont gais, habiles, radieux.",
+    "En Inde, c'est Shukra en Mesha : | le maître est Mangala, Mars, | envers qui Shukra est neutre. | Un verset sévère des classiques | parle d'amours hors des règles | et du prix qu'elles demandent : | le texte avertit, il ne condamne pas."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit la spontanéité, | le courage en amour, | un désir qui dit son nom ;",
+    "et une ombre : | l'amour vu comme conquête, | l'ennui une fois gagné.",
+    "La tradition ésotérique | voit une étincelle en terre ennemie : | ici, l'amour fait le premier pas.",
+    "À l'étincelle, on demande | de devenir un feu qui demeure."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en Bélier | ne te demande pas de conquérir.",
+    "Elle te demande de rester curieux | après le début."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Un chant, comprit-elle, | s'apprend en tout un printemps.",
+    "Une à une, | elle ouvrit les autres cages.",
+    "La poursuite n'est pas toute l'histoire."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en Bélier ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and quick, with the freshness of an early spring morning.",
+  "p2": "Here she is quieter and a little flat, almost a sigh, like someone who is bored at the end of the day.",
+  "p3": "Here she builds the chase with growing energy, a little breathless; the last sentence falls suddenly quiet and disappointed.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like birdsong; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

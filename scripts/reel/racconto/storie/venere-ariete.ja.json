@@ -1,0 +1,230 @@
+{
+ "id": "venere-ariete",
+ "lang": "ja",
+ "planet": "venere",
+ "sign": "ariete",
+ "accent": [
+  240,
+  104,
+  84
+ ],
+ "title": [
+  "金星",
+  "牡羊座"
+ ],
+ "labels": {
+  "place": "牡羊座",
+  "placeKeys": "始まり · 勢い · 勇気",
+  "planet": "金星",
+  "planetKeys": "優美 · 喜び · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "デトリメント、でも輝く",
+  "t2": "ジョーティシュ",
+  "t2Text": "戒めであり、裁きではない",
+  "psy": "心理",
+  "psyText": "名を告げる望み",
+  "eso": "秘教",
+  "esoText": "燃えつづけることを学ぶ火花",
+  "cta1": "あなたの金星は牡羊座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "g": 0.7
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 0.2
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は牡羊座にありますか。",
+    "きっと言われたことがあるでしょう。| 手に入れるまでが好きなのだと。",
+    "でも、考えたことはありますか。| 始まりのあとに何が来るのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、谷でいちばん | 足の速い娘がいました。| 娘は夜明けに、網を持って出かけました。",
+    "見つけた鳥は、| 一羽のこらず捕まえました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "けれど夕方には、もう退屈。| 鳥かごは鳥でいっぱいなのに、| 一羽も歌いません。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある春、赤い鳥がやって来ました。| どうしても捕まえられません。",
+    "娘は何日も、| 白樺の森じゅうを追いかけました。",
+    "やっと手の中に捕まえると、| 赤い鳥も、ほかの鳥のように | 黙ってしまいました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "そこで娘は、手をひらきました。",
+    "鳥は飛び去りませんでした。| 枝にとまったのです。",
+    "そして娘もはじめて、| そこにとどまり、| じっとしていました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で牡羊座は、| 最初のサイン。| 火のサインで、火星のドミサイルです。",
+    "始まり、勢い、| 勇気。",
+    "そして金星は、優美さと喜び、| 美しいものを好む心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 牡羊座は火星のドミサイル、| 天秤座の向かいです。| 金星には、後に | デトリメントと呼ばれる場所。| それでも、ここでの金星のターム、| 六度から十二度は、| 陽気で巧み、輝かしいのです。",
+    "インドでは、メーシャのシュクラ。| 主はマンガラ、つまり火星で、| シュクラは彼に中立です。| 古典の厳しい詩句は、| 掟の外の恋と、| それが求める代価を語ります。| 戒めるのであって、| 裁くのではありません。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、率直さ、| 恋の勇気、| 名を告げる望み。",
+    "そして影。| 征服としての恋、| 手に入れたあとの退屈。",
+    "秘教の伝統は、| 異国に散る火花を見ます。| ここで愛は先に動くのです。",
+    "火花に求められるのは、| 燃えつづける火になること。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "牡羊座の金星は、| 征服を求めません。",
+    "始まりのあとも、好奇心を保ってほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "歌は、ひと春かけて | おぼえるものだと知りました。",
+    "ほかの鳥かごも、| ひとつずつ開けました。",
+    "追いかけることが、| 物語のすべてではない。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 牡羊座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and quick, with the freshness of an early spring morning.",
+  "p2": "Here she is quieter and a little flat, almost a sigh, like someone who is bored at the end of the day.",
+  "p3": "Here she builds the chase with growing energy, a little breathless; the last sentence falls suddenly quiet and disappointed.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like birdsong; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

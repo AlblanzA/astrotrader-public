@@ -1,0 +1,230 @@
+{
+ "id": "venere-ariete",
+ "lang": "en",
+ "planet": "venere",
+ "sign": "ariete",
+ "accent": [
+  240,
+  104,
+  84
+ ],
+ "title": [
+  "Venus",
+  "in Aries"
+ ],
+ "labels": {
+  "place": "Aries",
+  "placeKeys": "beginning · impulse · courage",
+  "planet": "Venus",
+  "planetKeys": "grace · pleasure · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "in exile, yet radiant",
+  "t2": "Jyotish",
+  "t2Text": "it warns, it does not condemn",
+  "psy": "Psychological",
+  "psyText": "desire that says its name",
+  "eso": "Esoteric",
+  "esoText": "a spark learning to be a fire",
+  "cta1": "Is your Venus in Aries?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "g": 0.7
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 0.2
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Venus in Aries?",
+    "You were probably told | you love the chase.",
+    "But have you ever asked | what comes after the beginning?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a girl, | the fastest in the valley, | out at dawn with her net.",
+    "Every bird she saw, | she caught."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "By evening she was already bored: | her cages hung full of birds | that would not sing."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One spring a red bird came, | and she could not catch it.",
+    "She chased it for days, | through the birch wood.",
+    "And when at last she held it, | it fell silent like the others."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "So she opened her hand.",
+    "The bird did not fly away. | It settled on a branch.",
+    "And for the first time | she stayed too, | quite still."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Aries | is the first sign: | fire, the domicile of Mars.",
+    "Beginnings, impulse, | courage.",
+    "And Venus is grace, pleasure, | the taste for beauty."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | Aries is the domicile of Mars, | opposite Libra: | for Venus, a place later called exile. | Yet her bounds here, | from six to twelve degrees, | are cheerful, clever, radiant.",
+    "In India it is Shukra in Mesha: | the lord is Mangala, Mars, | and Shukra is neutral to him. | A stern verse of the classics | tells of loves outside the rules | and the price they ask: | the text warns, it does not condemn."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees spontaneity, | courage in love, | desire that says its name;",
+    "and a shadow: | love as a conquest, | boredom once it is won.",
+    "The esoteric tradition | sees a spark in enemy country: | here love makes the first move.",
+    "The spark must learn | to be a fire that stays."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in Aries | does not ask you to conquer.",
+    "It asks you to stay curious | after the beginning."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "A song, she found, | takes a whole spring to learn.",
+    "One by one, | she opened the other cages.",
+    "The chase is not the whole story."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in Aries?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and quick, with the freshness of an early spring morning.",
+  "p2": "Here she is quieter and a little flat, almost a sigh, like someone who is bored at the end of the day.",
+  "p3": "Here she builds the chase with growing energy, a little breathless; the last sentence falls suddenly quiet and disappointed.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like birdsong; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

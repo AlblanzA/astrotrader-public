@@ -1,0 +1,230 @@
+{
+ "id": "venere-ariete",
+ "lang": "it",
+ "planet": "venere",
+ "sign": "ariete",
+ "accent": [
+  240,
+  104,
+  84
+ ],
+ "title": [
+  "Venere",
+  "in Ariete"
+ ],
+ "labels": {
+  "place": "Ariete",
+  "placeKeys": "inizio · slancio · coraggio",
+  "planet": "Venere",
+  "planetKeys": "grazia · piacere · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "in esilio, eppure radiosa",
+  "t2": "Jyotish",
+  "t2Text": "avverte, non condanna",
+  "psy": "Psicologica",
+  "psyText": "il desiderio che dice il suo nome",
+  "eso": "Esoterica",
+  "esoText": "la scintilla che impara a durare",
+  "cta1": "Hai Venere in Ariete?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "g": 0.7
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 0.2
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in Ariete?",
+    "Ti avranno detto | che ami la conquista.",
+    "Ma ti sei mai chiesto | che cosa viene dopo l'inizio?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una ragazza, | la più veloce della valle, | che usciva all'alba con il retino.",
+    "Ogni uccello che vedeva, | lo prendeva."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "E la sera era già annoiata: | le gabbie piene di uccelli | che non cantavano."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una primavera arrivò un uccello rosso, | e lei non riuscì a prenderlo.",
+    "Lo inseguì per giorni, | per tutto il bosco di betulle.",
+    "E quando infine lo ebbe in mano, | tacque come gli altri."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Allora aprì la mano.",
+    "L'uccello non volò via. | Si posò su un ramo.",
+    "E per la prima volta | restò anche lei, | ferma."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia l'Ariete | è il primo segno: | fuoco, domicilio di Marte.",
+    "Inizio, slancio, | coraggio.",
+    "E Venere è la grazia, il piacere, | il gusto per ciò che è bello."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | l'Ariete è domicilio di Marte, | opposto alla Bilancia: | per Venere, un luogo chiamato poi esilio. | Eppure qui i suoi termini, | da sei a dodici gradi, | sono allegri, abili, radiosi.",
+    "In India è Shukra in Mesha: | il signore è Mangala, Marte, | verso cui Shukra è neutrale. | Un verso severo dei classici | parla di amori fuori dalle regole | e del prezzo che chiedono: | il testo avverte, non condanna."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede spontaneità, | coraggio in amore, | un desiderio che dice il proprio nome;",
+    "e un'ombra: | l'amore come conquista, | la noia una volta ottenuto.",
+    "La tradizione esoterica | vede una scintilla in terra nemica: | qui l'amore fa la prima mossa.",
+    "Alla scintilla è chiesto | di farsi fuoco che resta."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in Ariete | non ti chiede di conquistare.",
+    "Ti chiede di restare curioso | dopo l'inizio."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Un canto, scoprì, | si impara in una primavera intera.",
+    "Una a una, | aprì le altre gabbie.",
+    "L'inseguimento non è tutta la storia."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in Ariete?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and quick, with the freshness of an early spring morning.",
+  "p2": "Here she is quieter and a little flat, almost a sigh, like someone who is bored at the end of the day.",
+  "p3": "Here she builds the chase with growing energy, a little breathless; the last sentence falls suddenly quiet and disappointed.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like birdsong; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

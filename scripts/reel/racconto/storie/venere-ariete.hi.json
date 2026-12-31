@@ -1,0 +1,230 @@
+{
+ "id": "venere-ariete",
+ "lang": "hi",
+ "planet": "venere",
+ "sign": "ariete",
+ "accent": [
+  240,
+  104,
+  84
+ ],
+ "title": [
+  "शुक्र",
+  "मेष में"
+ ],
+ "labels": {
+  "place": "मेष",
+  "placeKeys": "आरंभ · आवेग · साहस",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आनंद · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "निर्वासन, फिर भी दीप्त",
+  "t2": "ज्योतिष",
+  "t2Text": "चेतावनी है, दंड नहीं",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "अपना नाम कहने वाली चाह",
+  "eso": "गूढ़",
+  "esoText": "टिकना सीखती चिंगारी",
+  "cta1": "क्या आपका शुक्र मेष में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "g": 0.7
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 0.2
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र मेष में है?",
+    "आपसे शायद कहा गया होगा | कि आपको जीतना पसंद है।",
+    "पर क्या आपने कभी सोचा है | कि शुरुआत के बाद क्या आता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक लड़की थी, | घाटी में सबसे तेज़ दौड़ने वाली, | जो भोर में अपना जाल लेकर निकलती थी।",
+    "जो भी चिड़िया दिखती, | वह उसे पकड़ लेती।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "और शाम होते-होते वह ऊब चुकी होती: | पिंजरे चिड़ियों से भरे थे, | पर कोई गाती नहीं थी।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक वसंत में एक लाल चिड़िया आई, | और लड़की उसे पकड़ न सकी।",
+    "वह कई दिनों तक उसके पीछे दौड़ी, | भोजपत्र के पूरे जंगल में।",
+    "और जब आख़िर वह उसके हाथ में आई, | तो वह भी बाक़ियों की तरह चुप हो गई।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "तब उसने अपना हाथ खोल दिया।",
+    "चिड़िया उड़ी नहीं। | वह एक डाल पर बैठ गई।",
+    "और पहली बार | लड़की भी रुक गई, | बिलकुल स्थिर।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में मेष | पहली राशि है: | अग्नि तत्व, मंगल की स्वराशि।",
+    "आरंभ, आवेग, | साहस।",
+    "और शुक्र है लालित्य, आनंद, | और सुंदर चीज़ों की रुचि।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | मेष मंगल की स्वराशि है, | तुला के सामने: | शुक्र के लिए यह स्थान बाद में निर्वासन कहलाया। | फिर भी यहाँ उसकी सीमा, | छह से बारह अंश तक, | प्रसन्न, चतुर और दीप्त है।",
+    "भारत में यह मेष का शुक्र है: | राशि का स्वामी मंगल है, | जिसके प्रति शुक्र सम है। | शास्त्रों का एक कठोर श्लोक | नियमों से बाहर के प्रेम की बात करता है, | और उसके माँगे हुए मूल्य की: | ग्रंथ चेताता है, दोषी नहीं ठहराता।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान सहजता देखता है, | प्रेम में साहस, | अपना नाम कहने वाली चाह;",
+    "और एक छाया: | प्रेम को विजय मानना, | पाते ही ऊब जाना।",
+    "गूढ़ परंपरा | पराई भूमि में एक चिंगारी देखती है: | यहाँ प्रेम पहला क़दम उठाता है।",
+    "और उस चिंगारी से कहा जाता है | कि वह टिकने वाली आग बने।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "मेष का शुक्र | आपसे जीतने को नहीं कहता।",
+    "वह कहता है: आरंभ के बाद भी | जिज्ञासु बने रहिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "उसने जाना कि एक गीत सीखने में | पूरा वसंत लगता है।",
+    "एक-एक करके | उसने बाक़ी पिंजरे भी खोल दिए।",
+    "पीछा करना पूरी कहानी नहीं है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | मेष में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and quick, with the freshness of an early spring morning.",
+  "p2": "Here she is quieter and a little flat, almost a sigh, like someone who is bored at the end of the day.",
+  "p3": "Here she builds the chase with growing energy, a little breathless; the last sentence falls suddenly quiet and disappointed.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like birdsong; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

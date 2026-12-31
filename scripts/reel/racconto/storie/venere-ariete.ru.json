@@ -1,0 +1,230 @@
+{
+ "id": "venere-ariete",
+ "lang": "ru",
+ "planet": "venere",
+ "sign": "ariete",
+ "accent": [
+  240,
+  104,
+  84
+ ],
+ "title": [
+  "Венера",
+  "в Овне"
+ ],
+ "labels": {
+  "place": "Овен",
+  "placeKeys": "начало · порыв · смелость",
+  "planet": "Венера",
+  "planetKeys": "изящество · удовольствие · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "в изгнании, но сияет",
+  "t2": "Джйотиш",
+  "t2Text": "предостерегает, не судит",
+  "psy": "Психологическая",
+  "psyText": "желание, названное вслух",
+  "eso": "Эзотерическая",
+  "esoText": "искра учится быть огнём",
+  "cta1": "Ваша Венера в Овне?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "g": 0.7
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 0.2
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в Овне?",
+    "Вам наверняка говорили, | что вы любите завоёвывать.",
+    "Но задумывались ли вы, | что бывает после начала?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была девушка, | самая быстрая в долине. | На рассвете она выходила с сачком.",
+    "Какую птицу ни увидит — | ту и поймает."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "А к вечеру ей уже было скучно: | в клетках сидело много птиц, | и ни одна не пела."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды весной прилетела красная птица, | и поймать её девушка не смогла.",
+    "Она гналась за ней много дней | через всю берёзовую рощу.",
+    "А когда наконец взяла её в руки, | птица умолкла, как и остальные."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Тогда она разжала ладонь.",
+    "Птица не улетела. | Она села на ветку.",
+    "И впервые | девушка тоже осталась — | и замерла."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Овен — | первый знак: | огонь, обитель Марса.",
+    "Начало, порыв, | смелость.",
+    "А Венера — это изящество, удовольствие, | вкус к прекрасному."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Овен — обитель Марса, | напротив Весов: | для Венеры это место позже назвали изгнанием. | И всё же её термы здесь, | от шести до двенадцати градусов, | веселы, ловки, сияющи.",
+    "В Индии это Шукра в Меше: | хозяин знака — Мангала, Марс, | к которому Шукра нейтрален. | Строгая строфа классиков | говорит о любви вне правил | и о цене, которую она просит: | текст предостерегает, а не осуждает."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит непосредственность, | смелость в любви, | желание, названное вслух;",
+    "и тень: | любовь как завоевание, | скуку после победы.",
+    "Эзотерическая традиция | видит искру на чужой земле: | здесь любовь делает первый шаг.",
+    "Искру просят | стать огнём, который не гаснет."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в Овне | не просит завоёвывать.",
+    "Она просит любопытства | и после начала."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Песне, поняла она, | учатся целую весну.",
+    "Одну за другой | она открыла остальные клетки.",
+    "Погоня — ещё не вся история."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в Овне?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and quick, with the freshness of an early spring morning.",
+  "p2": "Here she is quieter and a little flat, almost a sigh, like someone who is bored at the end of the day.",
+  "p3": "Here she builds the chase with growing energy, a little breathless; the last sentence falls suddenly quiet and disappointed.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like birdsong; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
