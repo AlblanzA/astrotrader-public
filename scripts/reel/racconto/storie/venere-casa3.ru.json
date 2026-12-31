@@ -1,0 +1,201 @@
+{
+ "id": "venere-casa3",
+ "lang": "ru",
+ "planet": "venere",
+ "house": 3,
+ "accent": [
+  132,
+  196,
+  208
+ ],
+ "title": [
+  "Венера",
+  "в 3-м доме"
+ ],
+ "labels": {
+  "place": "3-й дом",
+  "placeKeys": "братья и сёстры · соседи · слова",
+  "planet": "Венера",
+  "planetKeys": "изящество · обаяние · близость",
+  "t1": "Эллинистическая",
+  "t1Text": "гостья Богини",
+  "t2": "Джйотиш",
+  "t2Text": "дом усилия, мало лёгкости",
+  "psy": "Психологическая",
+  "psyText": "мир с ближними: каждый день",
+  "eso": "Эзотерическая",
+  "esoText": "слово — мост из света",
+  "cta1": "Ваша Венера в 3-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в третьем доме?",
+    "Вам наверняка говорили, | что вы хорошо владеете словом.",
+    "Но задумывались ли вы, | кому написать труднее всего?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была девушка, которая писала письма | для всего городка, | чтобы отправлять их за море.",
+    "Говорили, что её слова | заставят улыбнуться даже незнакомца."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "А через переулок жила её сестра, | и они | не разговаривали уже много лет."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды ночью она села | написать ей.",
+    "Лист за листом, | и всё звучало не так.",
+    "Для чужих красивые слова находились легко. | Для сестры — ни одного."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "На рассвете она взяла клочок бумаги | и написала всего два слова:",
+    "Доброе утро.",
+    "Она прикрепила его к верёвке, | натянутой между двумя окнами, | и потянула."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии третий дом | лежит под горизонтом, | рядом с самой глубокой точкой неба.",
+    "Братья и сёстры, соседи, слова, | близкие поездки.",
+    "А Венера — это изящество, обаяние, | желание быть рядом."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | называли его местом Богини: | здесь Венера у неё в гостях.",
+    "В Индии классики холодны: | это дом усилия, | а Венера любит лёгкость."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит обаяние, | которое живёт в словах, | и мир с теми, кто рядом:",
+    "талант | и ежедневный выбор.",
+    "Эзотерическая традиция | видит в каждом слове | мост из света:",
+    "самый близкий мост | требует от нас больше всего."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в третьем доме | не просит красивых слов.",
+    "Она просит доброго слова для тех, кто рядом."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "В тот вечер верёвка вернулась. | На ней висел маленький хлеб, | ещё тёплый.",
+    "А через переулок | было открыто окно.",
+    "Доброе сообщение | меняет день."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в третьем доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the lively evening in the alley.",
+  "p2": "Here she is quiet and a little sad, almost a whisper, looking at a closed window.",
+  "p3": "Here she is hushed and tired, alone late at night; the last sentence is plain and a little rueful.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the two words are said simply, like a small gift.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a warm evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "id": "venere-casa3",
+ "lang": "zh",
+ "planet": "venere",
+ "house": 3,
+ "accent": [
+  132,
+  196,
+  208
+ ],
+ "title": [
+  "金星",
+  "在第3宮"
+ ],
+ "labels": {
+  "place": "第3宮",
+  "placeKeys": "手足 · 鄰里 · 言語",
+  "planet": "金星",
+  "planetKeys": "優雅 · 魅力 · 親近",
+  "t1": "希臘化",
+  "t1Text": "女神的客人",
+  "t2": "吠陀占星",
+  "t2Text": "努力之宮，少安逸",
+  "psy": "心理",
+  "psyText": "與身邊人和睦，是每日的選擇",
+  "eso": "秘傳",
+  "esoText": "言語是一座光之橋",
+  "cta1": "你的金星在第3宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在第三宮嗎？",
+    "也許有人告訴過你，| 你很會說話。",
+    "可是你有沒有想過，| 給誰寫信最難？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有個姑娘，替全鎮的人寫信，| 一封一封，| 寄到大海的另一邊。",
+    "人們說，她的字句 | 能讓陌生人微笑。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "可是巷子對面住著她的姐姐，| 兩個人 | 已經多年沒有說話。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天夜裡，她坐下來，| 想給姐姐寫信。",
+    "寫了一張又一張，| 怎麼寫都不對。",
+    "給陌生人，好聽的話信手拈來。| 給姐姐，卻一句也沒有。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "天亮時，她拿起一小片紙，| 只寫了兩個字：",
+    "早安。",
+    "她把紙條夾在 | 兩扇窗之間的繩子上，| 拉動了繩子。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第三宮 | 位於地平線之下，| 緊鄰天空的最深處。",
+    "兄弟姐妹、鄰里、言語，| 還有近處的旅行。",
+    "而金星是優雅、是魅力，| 是想要親近的心。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師 | 稱這裡為女神之位：| 金星在此是她的客人。",
+    "在印度，經典頗為冷淡：| 這是努力之宮，| 而金星喜愛安逸。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是 | 藉言語傳遞的魅力，| 以及與身邊人的和睦：",
+    "這是天賦，| 也是每日的選擇。",
+    "秘傳的傳統 | 把每一句話 | 看作一座光之橋：",
+    "最近的那座橋，| 對我們要求最多。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第三宮的金星 | 並不要求你說漂亮的話。",
+    "它請你對身邊的人說一句溫柔的話。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "那天傍晚，繩子轉了回來。| 上面掛著一個小麵包，| 還是熱的。",
+    "而巷子對面，| 一扇窗開著。",
+    "一句善意的訊息，| 能改變一天。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在第三宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the lively evening in the alley.",
+  "p2": "Here she is quiet and a little sad, almost a whisper, looking at a closed window.",
+  "p3": "Here she is hushed and tired, alone late at night; the last sentence is plain and a little rueful.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the two words are said simply, like a small gift.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a warm evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

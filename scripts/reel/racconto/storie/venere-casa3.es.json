@@ -1,0 +1,201 @@
+{
+ "id": "venere-casa3",
+ "lang": "es",
+ "planet": "venere",
+ "house": 3,
+ "accent": [
+  132,
+  196,
+  208
+ ],
+ "title": [
+  "Venus",
+  "en casa 3"
+ ],
+ "labels": {
+  "place": "Casa 3",
+  "placeKeys": "hermanos · vecinos · palabras",
+  "planet": "Venus",
+  "planetKeys": "gracia · encanto · cercanía",
+  "t1": "Helenística",
+  "t1Text": "huésped de la Diosa",
+  "t2": "Jyotish",
+  "t2Text": "casa de esfuerzo, poca holgura",
+  "psy": "Psicológica",
+  "psyText": "paz con los cercanos, cada día",
+  "eso": "Esotérica",
+  "esoText": "la palabra es un puente de luz",
+  "cta1": "¿Tienes Venus en casa 3?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes Venus en la casa tres?",
+    "Te habrán dicho | que tienes don de palabra.",
+    "Pero ¿te has preguntado alguna vez | a quién cuesta más escribirle?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una muchacha que escribía cartas | para todo el pueblo, | para enviarlas al otro lado del mar.",
+    "Decían que sus palabras | hacían sonreír hasta a un desconocido."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Pero al otro lado del callejón vivía su hermana, | y las dos | llevaban años sin hablarse."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una noche se sentó | a escribirle.",
+    "Una hoja tras otra, | y nada sonaba bien.",
+    "Las palabras bonitas le salían fáciles para los extraños. | Para su hermana, ninguna."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Al amanecer tomó un trocito de papel | y escribió solo dos palabras:",
+    "Buenos días.",
+    "Lo colgó de la cuerda | tendida entre las dos ventanas, | y tiró de ella."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa tres | queda bajo el horizonte, | junto al punto más profundo del cielo.",
+    "Hermanos, vecinos, palabras, | los viajes cercanos.",
+    "Y Venus es la gracia, el encanto, | el deseo de cercanía."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos | la llamaban el lugar de la Diosa: | aquí Venus es su huésped.",
+    "En la India los clásicos son fríos: | esta es una casa de esfuerzo, | y Venus ama la comodidad."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve un encanto | que pasa por las palabras, | y la paz con quienes tenemos cerca:",
+    "un talento, | y también una elección diaria.",
+    "La tradición esotérica | ve en cada palabra | un puente de luz:",
+    "el puente más cercano | es el que más nos pide."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus en la casa tres | no te pide palabras bonitas.",
+    "Te pide una palabra amable, cerca de casa."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Aquella tarde la cuerda volvió. | De ella colgaba un panecillo, | todavía caliente.",
+    "Y al otro lado del callejón, | una ventana estaba abierta.",
+    "Un mensaje amable | cambia un día."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes Venus | en la casa tres?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the lively evening in the alley.",
+  "p2": "Here she is quiet and a little sad, almost a whisper, looking at a closed window.",
+  "p3": "Here she is hushed and tired, alone late at night; the last sentence is plain and a little rueful.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the two words are said simply, like a small gift.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a warm evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

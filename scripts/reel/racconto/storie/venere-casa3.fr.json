@@ -1,0 +1,201 @@
+{
+ "id": "venere-casa3",
+ "lang": "fr",
+ "planet": "venere",
+ "house": 3,
+ "accent": [
+  132,
+  196,
+  208
+ ],
+ "title": [
+  "Vénus",
+  "en maison 3"
+ ],
+ "labels": {
+  "place": "Maison 3",
+  "placeKeys": "fratrie · voisins · paroles",
+  "planet": "Vénus",
+  "planetKeys": "grâce · charme · proximité",
+  "t1": "Hellénistique",
+  "t1Text": "l'hôte de la Déesse",
+  "t2": "Jyotish",
+  "t2Text": "maison d'effort, peu d'aisance",
+  "psy": "Psychologique",
+  "psyText": "la paix tout près, chaque jour",
+  "eso": "Ésotérique",
+  "esoText": "la parole est un pont de lumière",
+  "cta1": "As-tu Vénus en maison 3 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en maison trois ?",
+    "On t'a sans doute dit | que tu sais manier les mots.",
+    "Mais t'es-tu déjà demandé | à qui il est le plus difficile d'écrire ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une jeune fille qui écrivait des lettres | pour tout le village, | à envoyer de l'autre côté de la mer.",
+    "On disait que ses mots | faisaient sourire même un inconnu."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mais de l'autre côté de la ruelle vivait sa sœur, | et toutes les deux | ne se parlaient plus depuis des années."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Une nuit, elle s'assit | pour lui écrire.",
+    "Page après page, | rien ne sonnait juste.",
+    "Les belles phrases venaient toutes seules pour les inconnus. | Pour sa sœur, aucune."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "À l'aube, elle prit un bout de papier | et n'écrivit qu'un seul mot :",
+    "Bonjour.",
+    "Elle l'accrocha au fil | tendu entre les deux fenêtres, | et tira la corde."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison trois | se trouve sous l'horizon, | près du point le plus profond du ciel.",
+    "Frères et sœurs, voisins, paroles, | les petits voyages.",
+    "Et Vénus, c'est la grâce, le charme, | l'envie d'être proche."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | l'appelaient le lieu de la Déesse : | ici, Vénus est son hôte.",
+    "En Inde, les classiques sont froids : | c'est une maison d'effort, | et Vénus aime l'aisance."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit un charme | qui passe par les mots, | et la paix avec ceux qui nous entourent :",
+    "un talent, | et aussi un choix quotidien.",
+    "La tradition ésotérique | voit dans chaque parole | un pont de lumière :",
+    "le pont le plus proche | est celui qui nous demande le plus."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en maison trois | ne te demande pas de belles phrases.",
+    "Elle te demande un mot gentil, tout près."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ce soir-là, le fil revint. | Un petit pain y était accroché, | encore chaud.",
+    "Et de l'autre côté de la ruelle, | une fenêtre était ouverte.",
+    "Un message aimable | change une journée."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en maison trois ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the lively evening in the alley.",
+  "p2": "Here she is quiet and a little sad, almost a whisper, looking at a closed window.",
+  "p3": "Here she is hushed and tired, alone late at night; the last sentence is plain and a little rueful.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the two words are said simply, like a small gift.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a warm evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

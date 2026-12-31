@@ -1,0 +1,201 @@
+{
+ "id": "venere-casa3",
+ "lang": "hi",
+ "planet": "venere",
+ "house": 3,
+ "accent": [
+  132,
+  196,
+  208
+ ],
+ "title": [
+  "शुक्र",
+  "तीसरे भाव में"
+ ],
+ "labels": {
+  "place": "तीसरा भाव",
+  "placeKeys": "भाई-बहन · पड़ोसी · शब्द",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आकर्षण · निकटता",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "देवी का अतिथि",
+  "t2": "ज्योतिष",
+  "t2Text": "प्रयास का भाव, कम सुख",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "अपनों से शांति, रोज़ का चुनाव",
+  "eso": "गूढ़",
+  "esoText": "शब्द प्रकाश का पुल है",
+  "cta1": "क्या आपका शुक्र तीसरे भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र तीसरे भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप शब्दों के धनी हैं।",
+    "पर क्या आपने कभी सोचा है | कि किसे लिखना सबसे कठिन है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक लड़की पूरे क़स्बे के लिए | चिट्ठियाँ लिखती थी, | जो समुद्र पार भेजी जाती थीं।",
+    "लोग कहते थे कि उसके शब्द | किसी अजनबी को भी मुस्कुरा देते हैं।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "पर गली के उस पार उसकी बहन रहती थी, | और दोनों ने | बरसों से बात नहीं की थी।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक रात वह बैठी | बहन को चिट्ठी लिखने।",
+    "पन्ने पर पन्ना, | पर कुछ भी ठीक नहीं लगा।",
+    "अजनबियों के लिए सुंदर शब्द आसानी से आ जाते थे। | बहन के लिए एक भी नहीं।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "भोर में उसने काग़ज़ का एक टुकड़ा लिया | और बस दो शब्द लिखे:",
+    "शुभ प्रभात।",
+    "उसने उसे दोनों खिड़कियों के बीच | बँधी डोरी पर टाँगा, | और डोरी खींच दी।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में तीसरा भाव | क्षितिज के नीचे है, | आकाश के सबसे गहरे बिंदु के पास।",
+    "भाई-बहन, पड़ोसी, शब्द, | और छोटी यात्राएँ।",
+    "और शुक्र है लालित्य, आकर्षण, | और पास आने की चाह।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | इसे देवी का स्थान कहते थे: | यहाँ शुक्र उनका अतिथि है।",
+    "भारत में शास्त्र यहाँ ठंडे हैं: | यह प्रयास का भाव है, | और शुक्र को सुख प्रिय है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान वह आकर्षण देखता है | जो शब्दों से बहता है, | और अपनों के साथ शांति:",
+    "एक प्रतिभा, | और रोज़ का चुनाव भी।",
+    "गूढ़ परंपरा | हर शब्द को | प्रकाश का पुल मानती है:",
+    "सबसे पास का पुल | हमसे सबसे अधिक माँगता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "तीसरे भाव का शुक्र | सुंदर शब्द नहीं माँगता।",
+    "वह अपनों के लिए एक स्नेहभरा शब्द माँगता है।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "उस शाम डोरी लौट आई। | उस पर एक छोटी रोटी टँगी थी, | अब भी गरम।",
+    "और गली के उस पार | एक खिड़की खुली थी।",
+    "एक स्नेहभरा संदेश | दिन बदल देता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | तीसरे भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the lively evening in the alley.",
+  "p2": "Here she is quiet and a little sad, almost a whisper, looking at a closed window.",
+  "p3": "Here she is hushed and tired, alone late at night; the last sentence is plain and a little rueful.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the two words are said simply, like a small gift.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a warm evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

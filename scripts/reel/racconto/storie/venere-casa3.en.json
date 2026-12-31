@@ -1,0 +1,201 @@
+{
+ "id": "venere-casa3",
+ "lang": "en",
+ "planet": "venere",
+ "house": 3,
+ "accent": [
+  132,
+  196,
+  208
+ ],
+ "title": [
+  "Venus",
+  "in the 3rd house"
+ ],
+ "labels": {
+  "place": "3rd house",
+  "placeKeys": "siblings · neighbours · words",
+  "planet": "Venus",
+  "planetKeys": "grace · charm · closeness",
+  "t1": "Hellenistic",
+  "t1Text": "a guest of the Goddess",
+  "t2": "Jyotish",
+  "t2Text": "a house of effort, little ease",
+  "psy": "Psychological",
+  "psyText": "peace nearby, a daily choice",
+  "eso": "Esoteric",
+  "esoText": "a word is a bridge of light",
+  "cta1": "Is your Venus in the 3rd house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Venus in your third house?",
+    "You were probably told | you have a way with words.",
+    "But have you ever asked | who is the hardest to write to?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a girl who wrote letters | for a whole town, | to send across the sea.",
+    "People said her words | could make a stranger smile."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "But across the alley lived her sister, | and the two of them | had not spoken in years."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One night she sat down | to write to her.",
+    "Page after page, | and nothing sounded right.",
+    "Fine words came easily for strangers. | For her sister, none."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "At dawn she took a scrap of paper | and wrote just two words:",
+    "Good morning.",
+    "She pinned it to the line | between the two windows, | and pulled the rope."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the third house | lies below the horizon, | next to the deepest point of the sky.",
+    "Siblings, neighbours, words, | the journeys close to home.",
+    "And Venus is grace, charm, | the wish to be close."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | called it the place of the Goddess: | here Venus is her guest.",
+    "In India the classics are cold: | this is a house of effort, | and Venus loves ease."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees charm | that travels through words, | and peace with those nearby:",
+    "a talent, | and also a daily choice.",
+    "The esoteric tradition | sees every word | as a bridge of light:",
+    "the closest bridge | asks the most of us."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in the third house | does not ask you for fine words.",
+    "It asks you for a kind one, close to home."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "That evening the line came back. | On it hung a small loaf of bread, | still warm.",
+    "And across the alley, | a window stood open.",
+    "A kind message | changes a day."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in the third house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the lively evening in the alley.",
+  "p2": "Here she is quiet and a little sad, almost a whisper, looking at a closed window.",
+  "p3": "Here she is hushed and tired, alone late at night; the last sentence is plain and a little rueful.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of tenderness; the two words are said simply, like a small gift.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a warm evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
