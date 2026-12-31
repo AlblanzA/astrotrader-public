@@ -1,0 +1,244 @@
+{
+ "id": "venere-casa11",
+ "lang": "ru",
+ "planet": "venere",
+ "house": 11,
+ "accent": [
+  220,
+  208,
+  96
+ ],
+ "title": [
+  "Венера",
+  "в 11-м доме"
+ ],
+ "labels": {
+  "place": "11-й дом",
+  "placeKeys": "друзья · сообщества · надежды",
+  "planet": "Венера",
+  "planetKeys": "изящество · удовольствие · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "достаток с помощью друзей",
+  "t2": "Джйотиш",
+  "t2Text": "плоды растут со временем",
+  "psy": "Психологическая",
+  "psyText": "кто рад, когда радуюсь я?",
+  "eso": "Эзотерическая",
+  "esoText": "раздели радость — удвоишь",
+  "cta1": "Ваша Венера в 11-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 9,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.8
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Ваша Венера в одиннадцатом доме?",
+    "Вам, наверное, говорили, | что вам везёт с друзьями.",
+    "Но впускаете ли вы их | в то, на что надеетесь?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | и был у неё виноградник | на крутом холме с террасами.",
+    "Она хотела собрать урожай одна, | чтобы вино | было только её."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Но виноград созревал | быстрее, чем успевали две её руки. | Ночь за ночью она отставала."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды вечером, под вечерней звездой, | она остановилась без сил | среди полных ещё рядов.",
+    "С холма по ту сторону долины | донеслась песня:",
+    "это соседи | собирали виноград вместе."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Она зажгла фонарь | и подняла его высоко.",
+    "Они пришли с корзинами, | всё ещё с песней.",
+    "И из рук в руки | урожай поднялся на холм."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии одиннадцатый дом — | это восточное небо, | идущее к вершине.",
+    "Друзья, сообщества, поддержка, | то, на что мы надеемся.",
+    "А Венера — это изящество, удовольствие, | вкус к прекрасному."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | называли его местом Доброго Духа: | с Венерой, вечерней звездой, | достаток растёт понемногу | с помощью друзей.",
+    "В Индии это дом приобретений: | удобства, приятное общество | и плоды, что растут со временем."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит чувство, | которое любит компанию, | и тихий вопрос:",
+    "кто рад, когда радуюсь я?",
+    "Эзотерическая традиция | видит в радости свет, | который растёт, переходя из рук в руки:",
+    "разделённая радость | удваивается."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в одиннадцатом доме | не ждёт побед в одиночку.",
+    "Она просит делиться надеждами."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "В тот год вино удалось. | Но запомнила она | полный стол и песни.",
+    "А следующей осенью | она первой перешла долину | со своей корзиной.",
+    "Никто не поднимается в одиночку."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в одиннадцатом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the golden light of a harvest evening.",
+  "p2": "Here she is quicker and a little breathless, worried, as someone who cannot keep up.",
+  "p3": "Here she is hushed and tired, almost a whisper; the last sentence carries a small surprise and a touch of longing.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, and then warm and glad as the neighbors arrive.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and content, like the end of a good feast; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

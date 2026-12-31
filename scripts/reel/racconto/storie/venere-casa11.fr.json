@@ -1,0 +1,244 @@
+{
+ "id": "venere-casa11",
+ "lang": "fr",
+ "planet": "venere",
+ "house": 11,
+ "accent": [
+  220,
+  208,
+  96
+ ],
+ "title": [
+  "Vénus",
+  "en maison 11"
+ ],
+ "labels": {
+  "place": "Maison 11",
+  "placeKeys": "amis · groupes · espoirs",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "biens qui croissent entre amis",
+  "t2": "Jyotish",
+  "t2Text": "fruits mûris avec le temps",
+  "psy": "Psychologique",
+  "psyText": "qui se réjouit de ma joie ?",
+  "eso": "Ésotérique",
+  "esoText": "la joie partagée est doublée",
+  "cta1": "As-tu Vénus en maison 11 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 9,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.8
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Vénus dans ta maison onze ?",
+    "On t'a sûrement dit | que tu as de la chance en amitié.",
+    "Mais laisses-tu tes amis entrer | dans ce que tu espères ?",
+    "Laisse-moi te raconter une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui avait une vigne | sur une colline raide, en terrasses.",
+    "Elle voulait vendanger seule, | pour que le vin | soit tout à elle."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mais le raisin mûrissait | plus vite que ses deux mains. | Nuit après nuit, elle prenait du retard."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un soir, sous l'étoile du soir, | elle s'arrêta, épuisée, | entre les rangs encore chargés.",
+    "De la colline d'en face | montait un chant :",
+    "ses voisins, | qui vendangeaient ensemble."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Elle alluma sa lanterne | et la leva bien haut.",
+    "Ils vinrent avec leurs paniers, | en chantant encore.",
+    "Et de main en main | la vendange gravit la colline."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison onze | est le ciel de l'est, | qui monte vers le sommet.",
+    "Amis, groupes, soutiens, | les choses que l'on espère.",
+    "Et Vénus est grâce, plaisir, | le goût de ce qui est beau."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | l'appelaient le lieu du Bon Génie : | avec Vénus en étoile du soir, | des biens qui croissent peu à peu | avec l'aide des amis.",
+    "En Inde, c'est la maison des gains : | agréments, compagnie plaisante, | et des fruits qui grandissent avec le temps."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit une affection | qui aime la compagnie, | et une question à voix basse :",
+    "qui se réjouit quand je me réjouis ?",
+    "La tradition ésotérique | voit la joie comme une lumière | qui grandit en passant de main en main :",
+    "la joie partagée | est doublée."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en maison onze | ne te demande pas | de réussir sans personne.",
+    "Elle te demande de partager tes espoirs."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Cette année-là, le vin fut bon. | Mais elle se souvint surtout | de la tablée, et des chants.",
+    "L'automne suivant, | elle fut la première à traverser la vallée | avec son panier.",
+    "Personne ne monte seul."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en maison onze ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, enjoying the golden light of a harvest evening.",
+  "p2": "Here she is quicker and a little breathless, worried, as someone who cannot keep up.",
+  "p3": "Here she is hushed and tired, almost a whisper; the last sentence carries a small surprise and a touch of longing.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, and then warm and glad as the neighbors arrive.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and content, like the end of a good feast; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
