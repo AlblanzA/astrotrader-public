@@ -1,0 +1,266 @@
+{
+ "id": "luna-gemelli",
+ "lang": "ja",
+ "planet": "luna",
+ "sign": "gemelli",
+ "accent": [
+  255,
+  216,
+  92
+ ],
+ "title": [
+  "月",
+  "双子座"
+ ],
+ "labels": {
+  "place": "双子座",
+  "placeKeys": "言葉 · 好奇心 · 仲間",
+  "planet": "月",
+  "planetKeys": "感情 · 直感 · 安心",
+  "t1": "ヘレニズム",
+  "t1Text": "双体のサイン、変わりやすい",
+  "t2": "ジョーティシュ",
+  "t2Text": "息子の家の客",
+  "psy": "心理",
+  "psyText": "語る才能",
+  "eso": "秘教",
+  "esoText": "すべてを見る光",
+  "cta1": "あなたの月は双子座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "k": "birds",
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 7,
+   "gap": 0.45,
+   "g": 0.35
+  },
+  {
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "k": "wind",
+   "g": 0.5
+  },
+  {
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "k": "wind",
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.45
+  },
+  {
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "k": "crickets",
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.1
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "gap": 0.5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 1.6,
+   "n": 5,
+   "g": 0.45
+  },
+  {
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "k": "crickets",
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は双子座にありますか。",
+    "きっと言われたでしょう。| おしゃべりだと。",
+    "でも、説明はするのに、| 感じていないことはありませんか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、ふたつの国のあいだに、| 小さな駅がありました。| そこで若い通訳が働いていました。| ふたつの言葉を、| すべて知っていました。",
+    "誰かが泣けば、| わけを伝えます。| 誰かが冗談を言えば、| みんなを笑わせました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "ある朝、双子の兄が | 汽車に乗り、| 遠くの町へ旅立ちました。",
+    "あなたは大丈夫？と人が聞きます。| 人は旅立つもの、自然なことよ。| 上手に説明しました。| ふたつの言葉で。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある晩、おばあさんが降りてきました。| 誰も知らない国の人です。| そして娘の隣に座りました。",
+    "娘はひとつの言葉を試し、| もうひとつも試しました。| どちらも通じません。| はじめて、| 言葉がなくなりました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "娘は黙りました。| すると何かが、| 胸から目へと、| のぼってきました。",
+    "おばあさんは何も聞かず、| そっと手を取りました。",
+    "兄に会いたい。娘は言いました。| そして今度は、| 何もつけ加えませんでした。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で双子座は、| 風のサイン。| 水星のドミサイルです。",
+    "言葉、好奇心、| 仲間。",
+    "そして月は、感情と直感、| 安心を求める心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| ここは双体のサイン。| 変わりやすく、多才で、| 音楽を愛します。",
+    "インドでは、主は水星。| 月の実の息子です。| 古典は言います。鋭い知性、| 甘い話しぶり、| 人の心を読む力だと。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、好奇心と軽やかさ、| 聞いて語る才能です。",
+    "そして影。| 感情を生きないために、| 説明してしまうこと。",
+    "秘教の伝統は、| 双子座の満月を見つめます。| 北の空で、いちばん高い月。",
+    "すべてを、| 見る光です。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "双子座の月は、| 黙れとは言いません。",
+    "その気持ちに、とどまって。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "娘は今も、みんなと話します。| でも心が動いたときは、| 立ち止まり、| 耳をすますのです。",
+    "ある晩、兄が帰ってきました。| まず、抱きしめます。| それから話しました。| 朝になるまで。",
+    "言葉は橋。| 隠れ家ではありません。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 双子座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and light, amused by this quick girl who has a word for everything.",
+  "p2": "Here she is tender at the departure; then brisk, a little too bright, as if nothing had happened.",
+  "p3": "Here she is hushed and curious; then surprised, and the last words slow down and stop.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper, very slow, with deep breaths; 'I miss him' is simple and bare, and the last sentence is at peace.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

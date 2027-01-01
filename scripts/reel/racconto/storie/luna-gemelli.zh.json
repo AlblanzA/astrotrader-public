@@ -1,0 +1,266 @@
+{
+ "id": "luna-gemelli",
+ "lang": "zh",
+ "planet": "luna",
+ "sign": "gemelli",
+ "accent": [
+  255,
+  216,
+  92
+ ],
+ "title": [
+  "月亮",
+  "在雙子座"
+ ],
+ "labels": {
+  "place": "雙子座",
+  "placeKeys": "話語 · 好奇 · 陪伴",
+  "planet": "月亮",
+  "planetKeys": "情感 · 直覺 · 安全感",
+  "t1": "希臘化",
+  "t1Text": "雙體星座，善變",
+  "t2": "吠陀占星",
+  "t2Text": "在自己兒子家作客",
+  "psy": "心理",
+  "psyText": "講述的天賦",
+  "eso": "秘傳",
+  "esoText": "看見一切的光",
+  "cta1": "你的月亮在雙子座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "k": "birds",
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 7,
+   "gap": 0.45,
+   "g": 0.35
+  },
+  {
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "k": "wind",
+   "g": 0.5
+  },
+  {
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "k": "wind",
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.45
+  },
+  {
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "k": "crickets",
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.1
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "gap": 0.5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 1.6,
+   "n": 5,
+   "g": 0.45
+  },
+  {
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "k": "crickets",
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在雙子座嗎？",
+    "人們常說，| 你的話太多。",
+    "可是有沒有一件事，| 你只解釋，卻不去感受？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一座車站，| 在兩個國家之間。| 那裡有一位年輕的翻譯。| 兩種語言，| 她都精通。",
+    "有人哭了，| 她就解釋為什麼。| 有人說笑，| 她就讓大家都笑起來。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "一天早晨，她的雙胞胎哥哥 | 坐上火車，| 去很遠的地方生活。",
+    "那你呢？人們問。| 人總會離開，很自然，她說。| 她解釋得很好，| 用兩種語言。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天晚上，下來一位老婦人，| 來自無人知道的國家，| 坐在她身邊。",
+    "姑娘試了一種語言，| 又試了另一種。| 都沒有用。| 第一次，| 她沒有話可說。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "於是她安靜下來。| 有什麼升了起來，| 從胸口，| 一直到眼睛。",
+    "老婦人什麼也沒問。| 她握住了她的手。",
+    "我想他，她終於說。| 這一次，| 她沒有再多說。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，雙子座 | 是風象星座，| 是水星的廟。",
+    "話語、好奇、| 陪伴。",
+    "而月亮是情感，是直覺，| 是對安全感的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中，| 這是雙體星座：| 善變、多才，| 喜愛音樂。",
+    "在印度，宮主是水星，| 它是月亮自己的兒子。| 經典說：頭腦敏銳，| 言語甜美，| 善於看出他人心思。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到好奇、輕盈，| 善聽也善講的天賦。",
+    "也有陰影：| 用解釋情緒，| 來逃避情緒。",
+    "秘傳的傳統 | 望著雙子座的滿月，| 北方天空裡最高的月亮：",
+    "那是 | 看見一切的光。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "雙子座的月亮 | 並不要求你沉默。",
+    "它請你留在感受裡。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她還是和每個人說話。| 但當什麼觸動了她，| 她會停下來，| 聽一聽。",
+    "一天晚上，哥哥回來了。| 她先抱住他。| 然後聊天，| 聊到天亮。",
+    "語言是橋，| 不是藏身處。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在雙子座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and light, amused by this quick girl who has a word for everything.",
+  "p2": "Here she is tender at the departure; then brisk, a little too bright, as if nothing had happened.",
+  "p3": "Here she is hushed and curious; then surprised, and the last words slow down and stop.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper, very slow, with deep breaths; 'I miss him' is simple and bare, and the last sentence is at peace.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

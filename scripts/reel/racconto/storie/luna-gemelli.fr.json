@@ -1,0 +1,266 @@
+{
+ "id": "luna-gemelli",
+ "lang": "fr",
+ "planet": "luna",
+ "sign": "gemelli",
+ "accent": [
+  255,
+  216,
+  92
+ ],
+ "title": [
+  "Lune",
+  "en Gémeaux"
+ ],
+ "labels": {
+  "place": "Gémeaux",
+  "placeKeys": "parole · curiosité · compagnie",
+  "planet": "Lune",
+  "planetKeys": "émotions · instinct · sécurité",
+  "t1": "Hellénistique",
+  "t1Text": "bicorporelle, changeante",
+  "t2": "Jyotish",
+  "t2Text": "l'hôte de son propre fils",
+  "psy": "Psychologique",
+  "psyText": "le don de raconter",
+  "eso": "Ésotérique",
+  "esoText": "une lumière qui voit tout",
+  "cta1": "As-tu la Lune en Gémeaux ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "k": "birds",
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 7,
+   "gap": 0.45,
+   "g": 0.35
+  },
+  {
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "k": "wind",
+   "g": 0.5
+  },
+  {
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "k": "wind",
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.45
+  },
+  {
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "k": "crickets",
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.1
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "gap": 0.5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 1.6,
+   "n": 5,
+   "g": 0.45
+  },
+  {
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "k": "crickets",
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en Gémeaux ?",
+    "On t'a sans doute dit | que tu parles trop.",
+    "Mais y a-t-il une chose | que tu expliques sans la sentir ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une gare | entre deux pays. | Une jeune interprète y travaillait. | Elle connaissait chaque mot | dans les deux langues.",
+    "Si quelqu'un pleurait, | elle expliquait pourquoi. | Si quelqu'un plaisantait, | elle faisait rire les autres."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Un matin, son frère jumeau | prit le train | pour aller vivre au loin.",
+    "Et toi ? lui demanda-t-on. | Les gens partent, c'est naturel, dit-elle. | Elle l'expliqua très bien, | en deux langues."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un soir, une vieille dame descendit, | venue d'un pays inconnu de tous, | et s'assit près d'elle.",
+    "La jeune femme essaya une langue, | puis l'autre. | Aucune ne marchait. | Pour la première fois, | elle n'avait plus de mots."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Alors elle resta silencieuse. | Et quelque chose monta, | de la poitrine | jusqu'aux yeux.",
+    "La vieille dame ne demanda rien. | Elle lui prit la main.",
+    "Il me manque, dit-elle enfin. | Et cette fois, | elle n'ajouta rien."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, les Gémeaux | sont un signe d'air, | domicile de Mercure.",
+    "La parole, la curiosité, | la compagnie.",
+    "Et la Lune, c'est l'émotion, l'instinct, | le besoin d'être en sécurité."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | c'est un signe bicorporel : | changeant, versatile, | ami de la musique.",
+    "En Inde, son maître est Mercure, | le propre fils de la Lune. | Les classiques disent : esprit vif, | parole douce, | et l'art de lire les autres."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit la curiosité, | la légèreté, | le don d'écouter et de raconter.",
+    "Et une ombre : | expliquer ses émotions | pour ne pas les vivre.",
+    "La tradition ésotérique | regarde la pleine Lune en Gémeaux, | la plus haute dans le ciel du nord :",
+    "une lumière | qui voit tout."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en Gémeaux | ne te demande pas de te taire.",
+    "Elle te demande de ressentir jusqu'au bout."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Elle parle encore avec tous. | Mais quand une chose la touche, | elle s'arrête | et elle écoute.",
+    "Un soir, son frère revient. | D'abord, elle le serre dans ses bras. | Puis ils parlent | jusqu'au matin.",
+    "La parole est un pont, | pas une cachette."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en Gémeaux ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and light, amused by this quick girl who has a word for everything.",
+  "p2": "Here she is tender at the departure; then brisk, a little too bright, as if nothing had happened.",
+  "p3": "Here she is hushed and curious; then surprised, and the last words slow down and stop.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper, very slow, with deep breaths; 'I miss him' is simple and bare, and the last sentence is at peace.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

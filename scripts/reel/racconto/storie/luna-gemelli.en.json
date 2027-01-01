@@ -1,0 +1,266 @@
+{
+ "id": "luna-gemelli",
+ "lang": "en",
+ "planet": "luna",
+ "sign": "gemelli",
+ "accent": [
+  255,
+  216,
+  92
+ ],
+ "title": [
+  "The Moon",
+  "in Gemini"
+ ],
+ "labels": {
+  "place": "Gemini",
+  "placeKeys": "words · curiosity · company",
+  "planet": "Moon",
+  "planetKeys": "feelings · instinct · safety",
+  "t1": "Hellenistic",
+  "t1Text": "double-bodied, changeable",
+  "t2": "Jyotish",
+  "t2Text": "a guest of its own son",
+  "psy": "Psychological",
+  "psyText": "the gift of telling",
+  "eso": "Esoteric",
+  "esoText": "a light that sees everything",
+  "cta1": "Is your Moon in Gemini?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "k": "birds",
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 7,
+   "gap": 0.45,
+   "g": 0.35
+  },
+  {
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "k": "wind",
+   "g": 0.5
+  },
+  {
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "k": "wind",
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.45
+  },
+  {
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "k": "crickets",
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.1
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "gap": 0.5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 1.6,
+   "n": 5,
+   "g": 0.45
+  },
+  {
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "k": "crickets",
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in Gemini?",
+    "You were probably told | that you talk too much.",
+    "But is there something | you explain, and never feel?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a station | between two countries. | A young interpreter worked there. | She knew every word | in both languages.",
+    "When someone wept, | she explained why. | When someone joked, | she made the others laugh."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "One morning her twin brother | took the train | to go and live far away.",
+    "And you? they asked. | People leave, it's natural, she said. | She explained it well, | in two languages."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One evening an old woman got off, | from a country no one knew, | and sat beside her.",
+    "The girl tried one language, | then the other. | Neither worked. | For the first time, | she had no words."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "So she stayed quiet. | And something rose, | from her chest | to her eyes.",
+    "The old woman did not ask. | She took her hand.",
+    "I miss him, she said at last. | And this time | she added nothing."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Gemini | is an air sign, | the domicile of Mercury.",
+    "Words, curiosity, | company.",
+    "And the Moon is feeling, instinct, | the need to be safe."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | this is a double-bodied sign: | changeable, versatile, | fond of music.",
+    "In India its lord is Mercury, | the Moon's own son. | The classics say: a sharp mind, | sweet speech, | and skill in reading others."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees curiosity, lightness, | the gift of listening and retelling.",
+    "And a shadow: | explaining emotions | so as not to live them.",
+    "The esoteric tradition | watches the full Moon in Gemini, | the highest in the northern sky:",
+    "a light | that sees everything."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in Gemini | does not ask you to be silent.",
+    "It asks you to stay with what you feel."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She still speaks with everyone. | But when something touches her, | she stops | and listens.",
+    "One evening her brother returns. | First she hugs him. | Then they talk | until morning.",
+    "Words are a bridge, | not a hiding place."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in Gemini?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and light, amused by this quick girl who has a word for everything.",
+  "p2": "Here she is tender at the departure; then brisk, a little too bright, as if nothing had happened.",
+  "p3": "Here she is hushed and curious; then surprised, and the last words slow down and stop.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper, very slow, with deep breaths; 'I miss him' is simple and bare, and the last sentence is at peace.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

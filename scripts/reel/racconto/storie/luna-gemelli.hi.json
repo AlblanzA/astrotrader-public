@@ -1,0 +1,266 @@
+{
+ "id": "luna-gemelli",
+ "lang": "hi",
+ "planet": "luna",
+ "sign": "gemelli",
+ "accent": [
+  255,
+  216,
+  92
+ ],
+ "title": [
+  "चंद्रमा",
+  "मिथुन में"
+ ],
+ "labels": {
+  "place": "मिथुन",
+  "placeKeys": "शब्द · जिज्ञासा · संगति",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · सहज-बोध · सुरक्षा",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "द्विस्वभाव, परिवर्तनशील",
+  "t2": "ज्योतिष",
+  "t2Text": "अपने ही पुत्र का अतिथि",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "सुनाने का गुण",
+  "eso": "गूढ़",
+  "esoText": "सब देखने वाला प्रकाश",
+  "cta1": "क्या आपका चंद्रमा मिथुन में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "k": "birds",
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 7,
+   "gap": 0.45,
+   "g": 0.35
+  },
+  {
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "k": "wind",
+   "g": 0.5
+  },
+  {
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "k": "wind",
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.45
+  },
+  {
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "k": "crickets",
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.1
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "gap": 0.5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 1.6,
+   "n": 5,
+   "g": 0.45
+  },
+  {
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "k": "crickets",
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा मिथुन में है?",
+    "आपसे शायद कहा गया होगा | कि आप बहुत बोलते हैं।",
+    "पर क्या कुछ ऐसा है | जो आप समझाते हैं, महसूस नहीं करते?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "दो देशों के बीच | एक स्टेशन था। | वहाँ एक युवा दुभाषिया काम करती थी। | वह दोनों भाषाओं का | हर शब्द जानती थी।",
+    "कोई रोता, | तो वह कारण समझाती। | कोई मज़ाक करता, | तो वह सबको हँसा देती।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "एक सुबह उसका जुड़वाँ भाई | रेलगाड़ी में बैठा | और दूर रहने चला गया।",
+    "और तुम? लोगों ने पूछा। | लोग जाते हैं, यह स्वाभाविक है। | उसने अच्छी तरह समझाया, | दो भाषाओं में।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक शाम एक बूढ़ी औरत उतरी, | ऐसे देश से जिसे कोई नहीं जानता था, | और उसके पास बैठ गई।",
+    "लड़की ने एक भाषा आज़माई, | फिर दूसरी। | कोई काम न आई। | पहली बार | उसके पास शब्द नहीं थे।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "तब वह चुप रही। | और कुछ ऊपर उठा, | सीने से | आँखों तक।",
+    "बूढ़ी औरत ने कुछ नहीं पूछा। | उसका हाथ थाम लिया।",
+    "मुझे उसकी याद आती है, उसने कहा। | और इस बार | उसने कुछ नहीं जोड़ा।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में मिथुन | वायु तत्व की राशि है, | बुध की स्वराशि।",
+    "शब्द, जिज्ञासा, | संगति।",
+    "और चंद्रमा है भावना, सहज-बोध, | और सुरक्षा की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | यह द्विस्वभाव राशि है: | परिवर्तनशील, बहुमुखी, | संगीत की प्रेमी।",
+    "भारत में इसका स्वामी बुध है, | चंद्रमा का अपना पुत्र। | शास्त्र कहते हैं: तीक्ष्ण बुद्धि, | मधुर वाणी, | और दूसरों का मन पढ़ने का कौशल।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान जिज्ञासा और हल्कापन देखता है, | सुनने और सुनाने का गुण।",
+    "और एक छाया: | भावनाओं को समझाना, | ताकि उन्हें जीना न पड़े।",
+    "गूढ़ परंपरा | मिथुन की पूर्णिमा को देखती है, | उत्तरी आकाश में सबसे ऊँची:",
+    "वह प्रकाश | जो सब देखता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "मिथुन का चंद्रमा | चुप रहने को नहीं कहता।",
+    "वह कहता है, जो महसूस हो, उसमें ठहरिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह अब भी सबसे बात करती है। | पर जब कुछ मन को छूता है, | वह रुकती है | और सुनती है।",
+    "एक शाम उसका भाई लौट आता है। | पहले वह उसे गले लगाती है। | फिर वे बातें करते हैं, | सुबह होने तक।",
+    "शब्द पुल है, | छिपने की जगह नहीं।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | मिथुन में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and light, amused by this quick girl who has a word for everything.",
+  "p2": "Here she is tender at the departure; then brisk, a little too bright, as if nothing had happened.",
+  "p3": "Here she is hushed and curious; then surprised, and the last words slow down and stop.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper, very slow, with deep breaths; 'I miss him' is simple and bare, and the last sentence is at peace.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

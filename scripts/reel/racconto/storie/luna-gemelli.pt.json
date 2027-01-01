@@ -1,0 +1,266 @@
+{
+ "id": "luna-gemelli",
+ "lang": "pt",
+ "planet": "luna",
+ "sign": "gemelli",
+ "accent": [
+  255,
+  216,
+  92
+ ],
+ "title": [
+  "Lua",
+  "em Gêmeos"
+ ],
+ "labels": {
+  "place": "Gêmeos",
+  "placeKeys": "palavra · curiosidade · companhia",
+  "planet": "Lua",
+  "planetKeys": "emoções · instinto · segurança",
+  "t1": "Helenística",
+  "t1Text": "bicorpórea, mutável",
+  "t2": "Jyotish",
+  "t2Text": "hóspede do próprio filho",
+  "psy": "Psicológica",
+  "psyText": "o dom de contar",
+  "eso": "Esotérica",
+  "esoText": "uma luz que vê tudo",
+  "cta1": "Sua Lua está em Gêmeos?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "k": "birds",
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 7,
+   "gap": 0.45,
+   "g": 0.35
+  },
+  {
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "k": "wind",
+   "g": 0.5
+  },
+  {
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "k": "wind",
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.45
+  },
+  {
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "k": "crickets",
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.1
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "gap": 0.5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 1.6,
+   "n": 5,
+   "g": 0.45
+  },
+  {
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "k": "crickets",
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua em Gêmeos?",
+    "Devem ter lhe dito | que você fala demais.",
+    "Mas há alguma coisa | que você explica, e nunca sente?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma estação | entre dois países. | Ali trabalhava uma jovem intérprete. | Ela conhecia cada palavra | nas duas línguas.",
+    "Se alguém chorava, | ela explicava por quê. | Se alguém brincava, | ela fazia os outros rirem."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Certa manhã, seu irmão gêmeo | pegou o trem | para ir morar longe.",
+    "E você? perguntaram. | As pessoas partem, é natural, disse ela. | Explicou muito bem, | em duas línguas."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma noite desceu uma velha senhora, | de um país que ninguém conhecia, | e sentou-se ao lado dela.",
+    "A moça tentou uma língua, | depois a outra. | Nenhuma servia. | Pela primeira vez, | ela não tinha palavras."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Então ficou em silêncio. | E alguma coisa subiu, | do peito | até os olhos.",
+    "A velha senhora não perguntou nada. | Pegou a mão dela.",
+    "Sinto falta dele, disse enfim. | E desta vez | não acrescentou nada."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Gêmeos | é um signo de ar, | domicílio de Mercúrio.",
+    "A palavra, a curiosidade, | a companhia.",
+    "E a Lua é emoção, instinto, | a necessidade de se sentir em segurança."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos, | é um signo bicorpóreo: | mutável, versátil, | amante da música.",
+    "Na Índia, o senhor é Mercúrio, | o próprio filho da Lua. | Os clássicos dizem: mente afiada, | fala doce, | e habilidade em ler os outros."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê curiosidade, leveza, | o dom de ouvir e contar.",
+    "E uma sombra: | explicar as emoções | para não vivê-las.",
+    "A tradição esotérica | olha para a Lua cheia em Gêmeos, | a mais alta no céu do norte:",
+    "uma luz | que vê tudo."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua em Gêmeos | não pede que você se cale.",
+    "Pede que fique no que sente."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ela ainda fala com todos. | Mas, quando algo a toca, | ela para | e escuta.",
+    "Uma noite, seu irmão volta. | Primeiro ela o abraça. | Depois conversam | até de manhã.",
+    "A palavra é ponte, | não esconderijo."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | em Gêmeos?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and light, amused by this quick girl who has a word for everything.",
+  "p2": "Here she is tender at the departure; then brisk, a little too bright, as if nothing had happened.",
+  "p3": "Here she is hushed and curious; then surprised, and the last words slow down and stop.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper, very slow, with deep breaths; 'I miss him' is simple and bare, and the last sentence is at peace.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
