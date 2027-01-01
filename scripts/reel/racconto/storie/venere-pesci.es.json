@@ -1,0 +1,247 @@
+{
+ "id": "venere-pesci",
+ "lang": "es",
+ "planet": "venere",
+ "sign": "pesci",
+ "accent": [
+  110,
+  236,
+  214
+ ],
+ "title": [
+  "Venus",
+  "en Piscis"
+ ],
+ "labels": {
+  "place": "Piscis",
+  "placeKeys": "compasión · música · empatía",
+  "planet": "Venus",
+  "planetKeys": "gracia · placer · belleza",
+  "t1": "Helenística",
+  "t1Text": "exaltada: huésped de honor",
+  "t2": "Jyotish",
+  "t2Text": "Venus fuerte: arte, devoción",
+  "psy": "Psicológica",
+  "psyText": "una empatía que siente al otro",
+  "eso": "Esotérica",
+  "esoText": "amar se vuelve compasión",
+  "cta1": "¿Tienes Venus en Piscis?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.3,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes Venus en Piscis?",
+    "Te habrán dicho | que amas sin límites.",
+    "Pero ¿te has preguntado | qué queda para ti?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | que cuidaba el faro.",
+    "Cada noche su luz | giraba sobre el mar, | y las barcas volvían a casa."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "No sabía decir que no.",
+    "A quien llamara | con una lámpara vacía, | ella le echaba aceite | de la gran lámpara.",
+    "Están a oscuras, decía. | ¿Cómo voy a negarme?",
+    "Y cada noche el haz | llegaba un poco menos lejos."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una noche de tormenta | la llama se apagó.",
+    "Y allá afuera, | en el mar negro, | había una barca.",
+    "A ella no le quedaba nada que dar."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Entonces los oyó en la escalera: | los vecinos, uno tras otro, | cada uno con su lamparita.",
+    "Cada uno devolvió | unas gotas.",
+    "La gran luz volvió a encenderse,",
+    "y la barca volvió a casa."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Piscis | es un signo de agua, mutable: | domicilio de Júpiter.",
+    "La compasión, la música, | la empatía.",
+    "Y Venus es gracia, | placer, belleza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los antiguos, | Venus está aquí en exaltación. | La exaltación se llamaba altura: | el planeta es como | un huésped de honor en el signo. | Aquí Venus da lo mejor: | afecto, gracia, armonía.",
+    "En la India, Shukra | está exaltada en Meena. | Se lee como una Venus fuerte: | gusto, devoción, arte, afecto. | La casa decide | dónde se ve."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve música, poesía, | cuidado, perdón, | una empatía que siente al otro;",
+    "y una sombra: | idealizar, rescatar, | confundir afecto con sacrificio.",
+    "La tradición esotérica dice: | amar se vuelve compasión. | Aquí el amor está | en su punto más alto."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus en Piscis | no te pide que des menos.",
+    "Te pide amar sin perderte."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Todavía da su aceite | a quien llama.",
+    "Pero primero llena | la gran lámpara.",
+    "Fundirse, sin disolverse."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes Venus | en Piscis?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm and unhurried, like a clear night by the sea.",
+  "p2": "Here she is tender and a little worried: fond at first, the quoted words are soft and earnest, and the last sentence is quiet and slightly sad.",
+  "p3": "Here she is hushed and grave, slower, with a pause after each sentence; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last two sentences open with relief and warmth.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a calm dawn over the sea; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

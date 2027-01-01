@@ -1,0 +1,247 @@
+{
+ "id": "venere-pesci",
+ "lang": "hi",
+ "planet": "venere",
+ "sign": "pesci",
+ "accent": [
+  110,
+  236,
+  214
+ ],
+ "title": [
+  "शुक्र",
+  "मीन में"
+ ],
+ "labels": {
+  "place": "मीन",
+  "placeKeys": "करुणा · संगीत · सहानुभूति",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आनंद · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "उच्च: सम्मानित अतिथि",
+  "t2": "ज्योतिष",
+  "t2Text": "बलवान शुक्र: कला, भक्ति",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "दूसरे को महसूस करती सहानुभूति",
+  "eso": "गूढ़",
+  "esoText": "प्रेम करुणा बन जाता है",
+  "cta1": "क्या आपका शुक्र मीन में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.3,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र मीन में है?",
+    "आपसे शायद कहा गया होगा | कि आपका प्रेम असीम है।",
+    "पर क्या आपने कभी सोचा है | कि आपके लिए क्या बचता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक थी स्त्री, | जो प्रकाश-स्तंभ सँभालती थी।",
+    "हर रात उसकी रोशनी | समुद्र पर घूमती, | और नावें घर लौट आतीं।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "वह ना कहना नहीं जानती थी।",
+    "जो भी खाली दीया लेकर | द्वार खटखटाता, | वह बड़े दीपक से | उसे तेल दे देती।",
+    "वे अँधेरे में हैं, वह कहती। | मैं मना कैसे करूँ?",
+    "और हर रात किरण | थोड़ी कम दूर पहुँचती।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "तूफ़ान की एक रात | लौ बुझ गई।",
+    "और वहाँ बाहर, | काले समुद्र पर, | एक नाव थी।",
+    "उसके पास देने को | अब कुछ नहीं बचा था।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "तभी उसने सीढ़ियों पर | उनकी आहट सुनी: | पड़ोसी, एक-एक करके, | हर एक के हाथ में छोटा दीया।",
+    "हर एक ने कुछ बूँदें | लौटा दीं।",
+    "बड़ा दीपक फिर जल उठा,",
+    "और नाव घर लौट आई।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में मीन | जल तत्व की द्विस्वभाव राशि है, | गुरु की स्वराशि।",
+    "करुणा, संगीत, | सहानुभूति।",
+    "और शुक्र है लालित्य, | आनंद और सौंदर्य।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | शुक्र यहाँ उच्च का है। | उच्च को ऊँचाई कहा जाता था: | ग्रह उस राशि में | सम्मानित अतिथि जैसा है। | यहाँ शुक्र अपना | सर्वश्रेष्ठ देता है: | स्नेह, सौम्यता, सामंजस्य।",
+    "भारत में शुक्र | मीन में उच्च का होता है। | इसे बलवान शुक्र माना जाता है: | रुचि, भक्ति, कला, स्नेह। | कहाँ दिखेगा, | यह भाव तय करता है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान देखता है | संगीत, कविता, | देखभाल, क्षमा, | दूसरे को महसूस करने वाली | सहानुभूति;",
+    "और एक छाया: | आदर्शीकरण, बचाने की चाह, | स्नेह और बलिदान में भ्रम।",
+    "गूढ़ परंपरा कहती है: | प्रेम करुणा बन जाता है। | यहाँ प्रेम अपने शिखर पर है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "मीन का शुक्र | कम देने को नहीं कहता।",
+    "वह कहता है: स्वयं को खोए बिना | प्रेम कीजिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह आज भी अपना तेल देती है, | जो भी द्वार खटखटाए।",
+    "पर पहले वह | बड़ा दीपक भरती है।",
+    "घुलना, पर विलीन न होना।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | मीन में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm and unhurried, like a clear night by the sea.",
+  "p2": "Here she is tender and a little worried: fond at first, the quoted words are soft and earnest, and the last sentence is quiet and slightly sad.",
+  "p3": "Here she is hushed and grave, slower, with a pause after each sentence; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last two sentences open with relief and warmth.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a calm dawn over the sea; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

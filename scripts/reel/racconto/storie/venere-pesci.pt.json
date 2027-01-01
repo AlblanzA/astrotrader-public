@@ -1,0 +1,247 @@
+{
+ "id": "venere-pesci",
+ "lang": "pt",
+ "planet": "venere",
+ "sign": "pesci",
+ "accent": [
+  110,
+  236,
+  214
+ ],
+ "title": [
+  "Vênus",
+  "em Peixes"
+ ],
+ "labels": {
+  "place": "Peixes",
+  "placeKeys": "compaixão · música · empatia",
+  "planet": "Vênus",
+  "planetKeys": "graça · prazer · beleza",
+  "t1": "Helenística",
+  "t1Text": "exaltada: hóspede de honra",
+  "t2": "Jyotish",
+  "t2Text": "Vênus forte: arte, devoção",
+  "psy": "Psicológica",
+  "psyText": "uma empatia que sente o outro",
+  "eso": "Esotérica",
+  "esoText": "amar vira compaixão",
+  "cta1": "Tem Vênus em Peixes?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.3,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Vênus em Peixes?",
+    "Devem ter lhe dito | que você ama sem limites.",
+    "Mas você já se perguntou | o que sobra para você?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que cuidava do farol.",
+    "Toda noite a sua luz | girava sobre o mar, | e os barcos voltavam para casa."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ela não sabia dizer não.",
+    "A quem batesse à porta | com uma lamparina vazia, | ela dava óleo | da grande lâmpada.",
+    "Estão no escuro, dizia. | Como posso recusar?",
+    "E a cada noite o facho | chegava um pouco menos longe."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Numa noite de tempestade, | a chama se apagou.",
+    "E lá fora, | no mar negro, | havia um barco.",
+    "Ela não tinha mais nada para dar."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Então ela os ouviu na escada: | os vizinhos, um após o outro, | cada um com sua lamparina.",
+    "Cada um devolveu | algumas gotas.",
+    "A grande luz se acendeu de novo,",
+    "e o barco voltou para casa."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Peixes | é um signo de água, mutável: | domicílio de Júpiter.",
+    "A compaixão, a música, | a empatia.",
+    "E Vênus é graça, | prazer, beleza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os antigos, | Vênus está aqui em exaltação. | A exaltação era chamada altura: | o planeta é como | um hóspede de honra no signo. | Aqui Vênus dá o melhor: | afeto, graça, harmonia.",
+    "Na Índia, Shukra | está exaltada em Meena. | Lê-se como uma Vênus forte: | gosto, devoção, arte, afeto. | A casa decide | onde se vê."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê música, poesia, | cuidado, perdão, | uma empatia que sente o outro;",
+    "e uma sombra: | idealizar, salvar, | confundir afeto com sacrifício.",
+    "A tradição esotérica diz: | amar vira compaixão. | Aqui o amor está | no seu ponto mais alto."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vênus em Peixes | não pede que você dê menos.",
+    "Pede que você ame sem se perder."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ela ainda dá o seu óleo | a quem bate à porta.",
+    "Mas primeiro enche | a grande lâmpada.",
+    "Fundir-se, sem se dissolver."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem Vênus | em Peixes?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm and unhurried, like a clear night by the sea.",
+  "p2": "Here she is tender and a little worried: fond at first, the quoted words are soft and earnest, and the last sentence is quiet and slightly sad.",
+  "p3": "Here she is hushed and grave, slower, with a pause after each sentence; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last two sentences open with relief and warmth.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a calm dawn over the sea; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

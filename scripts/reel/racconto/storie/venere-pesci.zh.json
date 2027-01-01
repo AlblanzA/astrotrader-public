@@ -1,0 +1,247 @@
+{
+ "id": "venere-pesci",
+ "lang": "zh",
+ "planet": "venere",
+ "sign": "pesci",
+ "accent": [
+  110,
+  236,
+  214
+ ],
+ "title": [
+  "金星",
+  "在雙魚座"
+ ],
+ "labels": {
+  "place": "雙魚座",
+  "placeKeys": "慈悲 · 音樂 · 同理心",
+  "planet": "金星",
+  "planetKeys": "優雅 · 愉悅 · 美",
+  "t1": "希臘化",
+  "t1Text": "入旺：星座的貴賓",
+  "t2": "吠陀占星",
+  "t2Text": "強而有力的金星",
+  "psy": "心理",
+  "psyText": "能感受他人的同理心",
+  "eso": "秘傳",
+  "esoText": "愛化為慈悲",
+  "cta1": "你的金星在雙魚座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.3,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在雙魚座嗎？",
+    "也許有人告訴過你，| 你愛起來毫無保留。",
+    "可是你有沒有想過，| 留給自己的還剩什麼？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人，| 守著一座燈塔。",
+    "每個夜晚，她的光 | 在海面上轉動，| 船隻便一一回家。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "她不懂得說不。",
+    "誰提著空燈來敲門，| 她就從大燈裡 | 倒油給誰。",
+    "他們在黑暗裡，| 我怎麼能拒絕？",
+    "於是每一夜，| 光束都照得近了一點。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一個暴風雨的夜晚，| 火焰熄滅了。",
+    "而在外面，| 漆黑的海上，| 有一條船。",
+    "她已經沒有什麼可以給了。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "這時，她聽見樓梯上 | 有人來了：| 鄰居們一個接一個，| 每人提著一盞小燈。",
+    "每個人都倒回了 | 幾滴油。",
+    "大燈重新亮了起來，",
+    "那條船也回了家。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，雙魚座 | 是水象的變動星座，| 是木星的廟。",
+    "慈悲、音樂、| 同理心。",
+    "而金星是優雅、| 愉悅與美。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古人看來，| 金星在這裡入旺。| 入旺被稱為「高度」：| 如同星座的貴賓。| 在此展現最好的一面：| 情感、優雅、和諧。",
+    "在印度，| 金星在雙魚座入旺，| 解讀為強而有力的金星：| 品味、虔敬、藝術與情感。| 宮位決定 | 它在哪裡顯現。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到音樂、詩、| 關懷、寬恕，| 能感受他人的同理心；",
+    "也看到陰影：| 理想化、拯救，| 把情感與犧牲混為一談。",
+    "秘傳的傳統說：| 愛化為慈悲。| 在這裡，愛達到最高點。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "雙魚座的金星 | 並不要求你少給一點。",
+    "它請你在愛中不迷失自己。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她依然把油 | 給每一個敲門的人。",
+    "但她先把大燈 | 裝滿。",
+    "交融，而不消融。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在雙魚座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm and unhurried, like a clear night by the sea.",
+  "p2": "Here she is tender and a little worried: fond at first, the quoted words are soft and earnest, and the last sentence is quiet and slightly sad.",
+  "p3": "Here she is hushed and grave, slower, with a pause after each sentence; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last two sentences open with relief and warmth.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a calm dawn over the sea; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

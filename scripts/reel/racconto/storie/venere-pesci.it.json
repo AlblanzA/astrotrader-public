@@ -1,0 +1,247 @@
+{
+ "id": "venere-pesci",
+ "lang": "it",
+ "planet": "venere",
+ "sign": "pesci",
+ "accent": [
+  110,
+  236,
+  214
+ ],
+ "title": [
+  "Venere",
+  "in Pesci"
+ ],
+ "labels": {
+  "place": "Pesci",
+  "placeKeys": "compassione · musica · empatia",
+  "planet": "Venere",
+  "planetKeys": "grazia · piacere · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "esaltata: ospite di riguardo",
+  "t2": "Jyotish",
+  "t2Text": "Venere forte: arte, devozione",
+  "psy": "Psicologica",
+  "psyText": "un'empatia che sente l'altro",
+  "eso": "Esoterica",
+  "esoText": "amare diventa compassione",
+  "cta1": "Hai Venere in Pesci?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.3,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in Pesci?",
+    "Ti avranno detto | che ami senza limiti.",
+    "Ma hai mai pensato | a che cosa resta per te?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che teneva il faro.",
+    "Ogni notte la sua luce | girava sul mare, | e le barche tornavano a casa."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Non sapeva dire di no.",
+    "A chiunque bussasse | con una lampada vuota, | lei versava l'olio | della grande lampada.",
+    "Sono al buio, diceva. | Come posso rifiutare?",
+    "E ogni notte il fascio | arrivava un po' meno lontano."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una notte di tempesta | la fiamma si spense.",
+    "E là fuori, | sul mare nero, | c'era una barca.",
+    "Lei non aveva più niente da dare."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Allora li sentì sulle scale: | i vicini, uno dopo l'altro, | ognuno con la sua piccola lampada.",
+    "Ognuno versò indietro | qualche goccia.",
+    "La grande luce si riaccese,",
+    "e la barca tornò a casa."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia i Pesci | sono un segno d'acqua, mutevole: | domicilio di Giove.",
+    "La compassione, la musica, | l'empatia.",
+    "E Venere è grazia, | piacere, bellezza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli antichi | qui Venere è in esaltazione. | L'esaltazione era detta altezza: | il pianeta è come | un ospite di riguardo nel segno. | Qui Venere dà il meglio: | affetto, grazia, accordo.",
+    "In India Shukra | è esaltata in Meena. | Si legge come una Venere forte: | gusto, devozione, arte, affetto. | La casa decide | dove si vede."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede musica, poesia, | cura, perdono, | un'empatia che sente l'altro;",
+    "e un'ombra: | idealizzare, salvare, | confondere affetto e sacrificio.",
+    "La tradizione esoterica dice: | amare diventa compassione. | Qui l'amore è al suo massimo."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in Pesci | non ti chiede di dare di meno.",
+    "Ti chiede di amare senza perderti."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Dà ancora il suo olio | a chi bussa.",
+    "Ma prima riempie | la grande lampada.",
+    "Fondersi, senza dissolversi."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in Pesci?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm and unhurried, like a clear night by the sea.",
+  "p2": "Here she is tender and a little worried: fond at first, the quoted words are soft and earnest, and the last sentence is quiet and slightly sad.",
+  "p3": "Here she is hushed and grave, slower, with a pause after each sentence; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last two sentences open with relief and warmth.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a calm dawn over the sea; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,247 @@
+{
+ "id": "venere-pesci",
+ "lang": "ja",
+ "planet": "venere",
+ "sign": "pesci",
+ "accent": [
+  110,
+  236,
+  214
+ ],
+ "title": [
+  "金星",
+  "魚座"
+ ],
+ "labels": {
+  "place": "魚座",
+  "placeKeys": "慈悲 · 音楽 · 共感",
+  "planet": "金星",
+  "planetKeys": "優美 · 喜び · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "エグザルテーション、賓客",
+  "t2": "ジョーティシュ",
+  "t2Text": "強い金星：芸術と信愛",
+  "psy": "心理",
+  "psyText": "相手を感じ取る共感",
+  "eso": "秘教",
+  "esoText": "愛は慈悲になる",
+  "cta1": "あなたの金星は魚座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.3,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は魚座にありますか。",
+    "きっと言われたことがあるでしょう。| 限りなく愛する人だと。",
+    "でも、考えたことはありますか。| 自分には何が残るのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかし、灯台を守る | ひとりの女の人がいました。",
+    "夜ごと、その光は | 海の上をめぐり、| 舟は家へ帰ってきました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "彼女は、断ることが | できませんでした。",
+    "空のランプを持って | 戸をたたく人がいれば、| 大きなランプの油を | 分けてあげました。",
+    "暗闇の中にいるのに、| どうして断れるでしょう。",
+    "そして夜ごとに、| 光の届く先は | 少しずつ近くなりました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある嵐の夜、| 炎が消えました。",
+    "そして沖には、| 真っ黒な海の上に、| 一そうの舟がいました。",
+    "彼女にはもう、| あげられるものが | 何もありませんでした。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "そのとき、階段をのぼる | 足音が聞こえました。| 近所の人たちが一人また一人、| 小さなランプを手に。",
+    "みんなが数滴ずつ、| 油を返してくれました。",
+    "大きな灯りは | ふたたびともり、",
+    "舟は家へ帰ってきました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で魚座は、| 水のサインで変通宮。| 木星のドミサイルです。",
+    "慈悲、音楽、| 共感。",
+    "そして金星は、優美さ、| 喜び、美しさです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 金星はここで | エグザルテーション。| それは「高み」と呼ばれ、| 惑星はそのサインの | 賓客のようなものです。| ここで金星は | 最良の姿を見せます。| 愛情、優美、調和。",
+    "インドでは、シュクラは | ミーナで高揚します。| 強い金星と読まれます。| 感性、信愛、芸術、愛情。| どこに現れるかは | ハウスが決めます。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 音楽、詩、ケア、赦し、| 相手を感じ取る共感。",
+    "そして影。| 理想化し、救おうとし、| 愛情と犠牲を混同すること。",
+    "秘教の伝統は言います。| 愛は慈悲になる。| ここで愛は最高に達する。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "魚座の金星は、| 与えすぎとは言いません。",
+    "自分を見失わずに愛すること。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "彼女は今も、戸をたたく人に | 油を分けてあげます。",
+    "けれどその前に、| 大きなランプを満たすのです。",
+    "溶け合っても、消えない。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 魚座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm and unhurried, like a clear night by the sea.",
+  "p2": "Here she is tender and a little worried: fond at first, the quoted words are soft and earnest, and the last sentence is quiet and slightly sad.",
+  "p3": "Here she is hushed and grave, slower, with a pause after each sentence; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last two sentences open with relief and warmth.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a calm dawn over the sea; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

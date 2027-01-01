@@ -1,0 +1,247 @@
+{
+ "id": "venere-pesci",
+ "lang": "ru",
+ "planet": "venere",
+ "sign": "pesci",
+ "accent": [
+  110,
+  236,
+  214
+ ],
+ "title": [
+  "Венера",
+  "в Рыбах"
+ ],
+ "labels": {
+  "place": "Рыбы",
+  "placeKeys": "сострадание · музыка · эмпатия",
+  "planet": "Венера",
+  "planetKeys": "изящество · удовольствие · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "почётная гостья в знаке",
+  "t2": "Джйотиш",
+  "t2Text": "сильная Венера: искусство",
+  "psy": "Психологическая",
+  "psyText": "эмпатия, чувствующая другого",
+  "eso": "Эзотерическая",
+  "esoText": "любовь — сострадание",
+  "cta1": "Ваша Венера в Рыбах?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.3,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в Рыбах?",
+    "Вам наверняка говорили, | что вы любите без границ.",
+    "Но задумывались ли вы, | что остаётся вам самим?",
+    "Я расскажу вам историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | смотрительница маяка.",
+    "Каждую ночь её свет | кружил над морем, | и лодки возвращались домой."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Она не умела говорить «нет».",
+    "Кто бы ни постучал | с пустой лампой, | она наливала ему масла | из большой лампы.",
+    "Они же в темноте. | Как я могу отказать?",
+    "И с каждой ночью луч | становился чуть короче."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды в бурную ночь | пламя погасло.",
+    "А там, | в чёрном море, | была лодка.",
+    "Ей больше нечего было дать."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "И тут она услышала их | на лестнице: | соседи, один за другим, | каждый с маленькой лампой.",
+    "Каждый отлил обратно | по нескольку капель.",
+    "Большой свет зажёгся снова,",
+    "и лодка вернулась домой."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Рыбы — | знак воды, мутабельный: | обитель Юпитера.",
+    "Сострадание, музыка, | эмпатия.",
+    "А Венера — это изящество, | удовольствие, красота."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних | Венера здесь в экзальтации: | почётная гостья в знаке. | Экзальтацию называли высотой. | Здесь она проявляет лучшее: | привязанность, грацию, согласие.",
+    "В Индии Шукра | экзальтирована в Мине. | Её читают как сильную Венеру: | вкус, преданность, | искусство, привязанность. | Дом решает, | где это проявляется."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит музыку, поэзию, | заботу, прощение, | эмпатию, чувствующую другого;",
+    "и тень: | идеализировать, спасать, | путать привязанность с жертвой.",
+    "Эзотерическая традиция говорит: | любовь становится состраданием. | Здесь любовь достигает вершины."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в Рыбах | не просит давать меньше.",
+    "Она просит любить, не теряя себя."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Она по-прежнему даёт масло | тому, кто постучит.",
+    "Но сначала наполняет | большую лампу.",
+    "Слиться, не растворяясь."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в Рыбах?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm and unhurried, like a clear night by the sea.",
+  "p2": "Here she is tender and a little worried: fond at first, the quoted words are soft and earnest, and the last sentence is quiet and slightly sad.",
+  "p3": "Here she is hushed and grave, slower, with a pause after each sentence; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last two sentences open with relief and warmth.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a calm dawn over the sea; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

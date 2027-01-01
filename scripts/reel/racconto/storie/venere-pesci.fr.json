@@ -1,0 +1,247 @@
+{
+ "id": "venere-pesci",
+ "lang": "fr",
+ "planet": "venere",
+ "sign": "pesci",
+ "accent": [
+  110,
+  236,
+  214
+ ],
+ "title": [
+  "Vénus",
+  "en Poissons"
+ ],
+ "labels": {
+  "place": "Poissons",
+  "placeKeys": "compassion · musique · empathie",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "exaltée : un hôte de marque",
+  "t2": "Jyotish",
+  "t2Text": "Vénus forte : art, dévotion",
+  "psy": "Psychologique",
+  "psyText": "une empathie qui ressent l'autre",
+  "eso": "Ésotérique",
+  "esoText": "aimer devient compassion",
+  "cta1": "As-tu Vénus en Poissons ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.1
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.3,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en Poissons ?",
+    "On t'a sans doute dit | que tu aimes sans limites.",
+    "Mais t'es-tu déjà demandé | ce qu'il reste pour toi ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui gardait le phare.",
+    "Chaque nuit, sa lumière | tournait sur la mer, | et les barques rentraient."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Elle ne savait pas dire non.",
+    "À qui frappait | avec une lampe vide, | elle versait l'huile | de la grande lampe.",
+    "Ils sont dans le noir, | disait-elle. | Comment refuser ?",
+    "Et chaque nuit, le faisceau | portait un peu moins loin."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Une nuit de tempête, | la flamme s'éteignit.",
+    "Et là-bas, | sur la mer noire, | il y avait une barque.",
+    "Elle n'avait plus rien à donner."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Alors elle les entendit | dans l'escalier : | les voisins, l'un après l'autre, | chacun avec sa petite lampe.",
+    "Chacun reversa | quelques gouttes.",
+    "La grande lumière se ralluma,",
+    "et la barque rentra."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, les Poissons | sont un signe d'eau, mutable : | domicile de Jupiter.",
+    "La compassion, la musique, | l'empathie.",
+    "Et Vénus est grâce, | plaisir, beauté."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les anciens, | Vénus est ici en exaltation. | L'exaltation se disait hauteur : | la planète est comme | un hôte de marque dans le signe. | Ici, Vénus donne le meilleur : | affection, grâce, harmonie.",
+    "En Inde, Shukra | est exaltée en Meena. | On la lit comme une Vénus forte : | goût, dévotion, art, affection. | La maison décide | où cela se voit."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit | la musique, la poésie, | le soin, le pardon, | une empathie qui ressent l'autre ;",
+    "et une ombre : | idéaliser, sauver, | confondre affection et sacrifice.",
+    "La tradition ésotérique dit : | aimer devient compassion. | Ici, l'amour est à son sommet."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en Poissons | ne te demande pas | de donner moins.",
+    "Elle te demande d'aimer sans te perdre."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Elle donne encore son huile | à qui frappe.",
+    "Mais d'abord, elle remplit | la grande lampe.",
+    "Fusionner, sans se dissoudre."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en Poissons ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, warm and unhurried, like a clear night by the sea.",
+  "p2": "Here she is tender and a little worried: fond at first, the quoted words are soft and earnest, and the last sentence is quiet and slightly sad.",
+  "p3": "Here she is hushed and grave, slower, with a pause after each sentence; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last two sentences open with relief and warmth.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a calm dawn over the sea; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
