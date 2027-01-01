@@ -334,10 +334,16 @@
    }
   },
   {
-   "id": "venere-scorpione"
+   "id": "venere-scorpione",
+   "stato": {
+    "in_lavorazione": "2027-01-01 02:46 UTC"
+   }
   },
   {
-   "id": "venere-sagittario"
+   "id": "venere-sagittario",
+   "stato": {
+    "in_lavorazione": "2027-01-01 02:46 UTC"
+   }
   },
   {
    "id": "venere-capricorno"
