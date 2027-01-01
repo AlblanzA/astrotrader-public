@@ -1,0 +1,263 @@
+{
+ "id": "luna-casa5",
+ "lang": "hi",
+ "planet": "luna",
+ "house": 5,
+ "accent": [
+  236,
+  146,
+  255
+ ],
+ "title": [
+  "चंद्रमा",
+  "पाँचवें भाव में"
+ ],
+ "labels": {
+  "place": "पाँचवाँ भाव",
+  "placeKeys": "संतान · प्रेम · खेल",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावना · लय · देखभाल",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "सौभाग्य का स्थान",
+  "t2": "ज्योतिष",
+  "t2Text": "तीव्र बुद्धि, मृदु चाल",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "खेलता हुआ मन",
+  "eso": "गूढ़",
+  "esoText": "बुद्धि कोमल भी हो सकती है",
+  "cta1": "क्या आपका चंद्रमा पाँचवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.6,
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.8
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा पाँचवें भाव में है?",
+    "आपसे ज़रूर कहा गया होगा | कि आनंद ही आपका घर है।",
+    "पर जब आनंद न हो, | तब आप क्या करते हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक थी औरत, | जो एक टीले पर | घोड़ों वाला छोटा झूला चलाती थी।",
+    "जब उसका मन हल्का होता, | वह हत्था घुमाती: | घोड़े ऊपर-नीचे होते, | और बच्चे हँसते।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "पर जब मन भारी होता, | वह झूले को कपड़े से ढक देती।",
+    "आज नहीं, वह कहती। | आज मन ख़ुश नहीं है।",
+    "बच्चे इंतज़ार करते, | फिर घर लौट जाते। | जल्द ही झूला ज़्यादातर दिन ढका रहने लगा।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक धूसर शाम | एक नन्ही बच्ची कपड़े के नीचे घुसी | और एक घोड़े पर चढ़ गई।",
+    "हँसना ज़रूरी नहीं, | उसने कहा। | बस घुमाओ।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "औरत ने कपड़ा हटाया | और धीरे-धीरे घुमाने लगी, | आँखें नम थीं।",
+    "दीये एक-एक करके जले, | और चाँद निकल आया।",
+    "वह उसका सबसे सुंदर चक्कर था।",
+    "बच्चे लौट आए, | और घुमाते-घुमाते | मन का बोझ पिघल गया।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "पाँचवाँ भाव | क्षितिज के नीचे है, | सूर्यास्त की ओर।",
+    "संतान, प्रेम, खेल, | और हमारी हर रचना।",
+    "और चंद्रमा है भावना, | लय, देखभाल।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी इसे | सौभाग्य का स्थान कहते थे, | जहाँ शुक्र का हर्ष है। | चंद्रमा यहाँ हो, तो वे देखते थे | संतान से मिलने वाला आनंद, | और दूर से आते शुभ समाचार।",
+    "भारत में यह पुत्र भाव है, | संतान का भाव। | शास्त्र इसमें जोड़ते हैं तीव्र बुद्धि, | मृदु चाल, | और सलाहकार की भूमिका।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान देखता है भावनाएँ | जो व्यक्त होना चाहती हैं: | प्रेम में, कला में, बच्चों के साथ।",
+    "प्रेम ज्वार-सा चढ़ता-उतरता है: | जो बचता है, वह है खेल पाना।",
+    "गूढ़ परंपरा कहती है: | जिसे हम पालते हैं, वही हमें आगे ले जाता है, | और बुद्धि कोमल भी हो सकती है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "पाँचवें भाव का चंद्रमा | ख़ुश रहने को नहीं कहता।",
+    "वह कहता है: अपनी भावनाओं से खेलिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "तब से झूला हर दिन घूमता है: | उजले दिनों में तेज़, | धूसर दिनों में धीमा।",
+    "और वह कपड़ा | अब उसका झंडा है।",
+    "भीतर का बच्चा सब याद रखता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | पाँचवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a clear day on a hilltop with children laughing.",
+  "p2": "Here she is subdued and a little heavy-hearted; the woman's words are flat and tired; the last sentence is quiet and sad.",
+  "p3": "Here she is hushed, on a grey evening; the little girl's words are simple, clear and kind, without any hurry.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last sentence is a soft relief.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a small smile at the question about the cloth; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

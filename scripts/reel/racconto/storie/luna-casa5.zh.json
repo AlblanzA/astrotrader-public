@@ -1,0 +1,263 @@
+{
+ "id": "luna-casa5",
+ "lang": "zh",
+ "planet": "luna",
+ "house": 5,
+ "accent": [
+  236,
+  146,
+  255
+ ],
+ "title": [
+  "月亮",
+  "在第5宮"
+ ],
+ "labels": {
+  "place": "第5宮",
+  "placeKeys": "子女 · 戀愛 · 遊戲",
+  "planet": "月亮",
+  "planetKeys": "感受 · 節律 · 照料",
+  "t1": "希臘化",
+  "t1Text": "「好運」之位",
+  "t2": "吠陀占星",
+  "t2Text": "聰慧過人，步履輕柔",
+  "psy": "心理",
+  "psyText": "會玩耍的心",
+  "eso": "秘傳",
+  "esoText": "智慧也可以溫柔",
+  "cta1": "你的月亮在第5宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.6,
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.8
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在第五宮嗎？",
+    "也許有人告訴過你，| 喜悅就是你的家。",
+    "可是喜悅不在的時候，| 你怎麼辦？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人，| 在山坡上守著一座 | 小小的旋轉木馬。",
+    "心裡輕快的時候，| 她就搖動搖柄：| 木馬一起一伏，| 孩子們笑了。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "可是心裡沉重的時候，| 她就用布把它蓋上。",
+    "今天不行，她說。| 今天我不快樂。",
+    "孩子們等了一會兒，| 就回家了。| 不久，它幾乎天天蓋著。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一個灰濛濛的傍晚，| 有個小女孩鑽到布下面，| 爬上了一匹木馬。",
+    "你不用笑，| 她說。| 轉起來就好。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "她揭開那塊布，| 慢慢地搖，| 眼裡含著淚。",
+    "小燈一盞一盞亮起來，| 月亮升起來了。",
+    "那是她轉過最美的一圈。",
+    "孩子們回來了。| 她搖著搖著，| 心裡的重量化開了。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "第五宮 | 位於地平線之下，| 日落的一側。",
+    "子女、戀愛、遊戲，| 以及我們所創造的一切。",
+    "而月亮是感受、| 節律與照料。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古人稱這裡為 | 「好運」之位，| 金星在此得其喜樂。| 月亮在此，| 古人看到子女帶來的喜悅，| 以及遠方傳來的好訊息。",
+    "在印度，這是子女之宮。| 經典又添上聰慧過人、| 步履輕柔，| 以及謀臣的角色。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是 | 渴望表達的情感：| 在愛裡、在藝術裡、| 與孩子相處時。",
+    "戀情如潮漲潮落，| 留下來的是玩耍的能力。",
+    "秘傳的傳統說：| 我們所養育的，延續著我們；| 智慧也可以溫柔。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第五宮的月亮 | 並不要求你快樂。",
+    "它請你去玩耍，帶著你的感受。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "從那以後，它天天都轉：| 晴朗的日子轉得快，| 灰暗的日子轉得慢。",
+    "而那塊布，| 如今成了它的旗子。",
+    "內心的孩子，記性很好。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在第五宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a clear day on a hilltop with children laughing.",
+  "p2": "Here she is subdued and a little heavy-hearted; the woman's words are flat and tired; the last sentence is quiet and sad.",
+  "p3": "Here she is hushed, on a grey evening; the little girl's words are simple, clear and kind, without any hurry.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last sentence is a soft relief.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a small smile at the question about the cloth; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

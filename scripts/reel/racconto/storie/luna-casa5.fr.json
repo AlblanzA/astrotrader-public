@@ -1,0 +1,263 @@
+{
+ "id": "luna-casa5",
+ "lang": "fr",
+ "planet": "luna",
+ "house": 5,
+ "accent": [
+  236,
+  146,
+  255
+ ],
+ "title": [
+  "Lune",
+  "en maison 5"
+ ],
+ "labels": {
+  "place": "Maison 5",
+  "placeKeys": "enfants · amours · jeu",
+  "planet": "Lune",
+  "planetKeys": "ressenti · rythme · soin",
+  "t1": "Hellénistique",
+  "t1Text": "le lieu de la Bonne Fortune",
+  "t2": "Jyotish",
+  "t2Text": "esprit vif, démarche douce",
+  "psy": "Psychologique",
+  "psyText": "un cœur qui joue",
+  "eso": "Ésotérique",
+  "esoText": "l'intelligence peut être tendre",
+  "cta1": "As-tu la Lune en maison 5 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.6,
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.8
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en maison cinq ?",
+    "On t'a sans doute dit | que la joie est ta maison.",
+    "Mais que fais-tu | quand elle n'est pas là ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui tenait un petit manège | sur une colline.",
+    "Quand elle avait le cœur léger, | elle tournait la manivelle : | les chevaux montaient et descendaient, | et les enfants riaient."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mais quand son cœur pesait, | elle le couvrait d'une bâche.",
+    "Pas aujourd'hui, disait-elle. | Je ne suis pas gaie.",
+    "Les enfants attendaient, | puis rentraient chez eux. | Bientôt, il fut couvert presque chaque jour."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un soir gris, | une fillette se glissa sous la bâche | et grimpa sur un cheval.",
+    "Pas besoin de rire, | dit-elle. | Tourne, c'est tout."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Elle retira la bâche | et tourna, doucement, | les yeux humides.",
+    "Les lumières s'allumèrent une à une, | et la lune se leva.",
+    "Ce fut son plus beau tour.",
+    "Les enfants revinrent, | et tandis qu'elle tournait, | le poids se dénoua."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "La maison cinq | est sous l'horizon, | du côté du couchant.",
+    "Enfants, amours, jeu, | tout ce que nous créons.",
+    "Et la Lune, c'est le ressenti, | le rythme, le soin."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les anciens l'appelaient | le lieu de la Bonne Fortune, | où Vénus a sa joie. | Avec la Lune ici, ils voyaient | la joie qui vient des enfants, | et de bonnes nouvelles de loin.",
+    "En Inde, c'est Putra Bhava, | la maison des enfants. | Les classiques ajoutent un esprit vif, | une démarche douce, | et le rôle du conseiller."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit des émotions | qui veulent s'exprimer : | en amour, dans l'art, avec les enfants.",
+    "Les amours montent et descendent | comme une marée : | ce qui reste, c'est de savoir jouer.",
+    "La tradition ésotérique dit : | ce que nous élevons nous prolonge, | et l'intelligence peut être tendre."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en maison cinq | ne te demande pas la gaieté.",
+    "Elle te demande de jouer avec ce que tu ressens."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Depuis, il tourne chaque jour : | vite les jours clairs, | lentement les jours gris.",
+    "Et la bâche | est devenue son drapeau.",
+    "L'enfant intérieur a bonne mémoire."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en maison cinq ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a clear day on a hilltop with children laughing.",
+  "p2": "Here she is subdued and a little heavy-hearted; the woman's words are flat and tired; the last sentence is quiet and sad.",
+  "p3": "Here she is hushed, on a grey evening; the little girl's words are simple, clear and kind, without any hurry.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last sentence is a soft relief.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a small smile at the question about the cloth; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "id": "luna-casa5",
+ "lang": "ru",
+ "planet": "luna",
+ "house": 5,
+ "accent": [
+  236,
+  146,
+  255
+ ],
+ "title": [
+  "Луна",
+  "в 5-м доме"
+ ],
+ "labels": {
+  "place": "5-й дом",
+  "placeKeys": "дети · любовь · игра",
+  "planet": "Луна",
+  "planetKeys": "чувства · ритм · забота",
+  "t1": "Эллинистическая",
+  "t1Text": "место Доброй Судьбы",
+  "t2": "Джйотиш",
+  "t2Text": "острый ум, мягкая походка",
+  "psy": "Психологическая",
+  "psyText": "сердце, которое играет",
+  "eso": "Эзотерическая",
+  "esoText": "ум может быть нежным",
+  "cta1": "Ваша Луна в 5-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.6,
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.8
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в пятом доме?",
+    "Вам наверняка говорили, | что радость — ваш дом.",
+    "Но что вы делаете, | когда радости нет?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | которая держала маленькую карусель | на холме.",
+    "Когда на сердце было легко, | она крутила ручку: | лошадки поднимались и опускались, | и дети смеялись."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Но когда на сердце было тяжело, | она накрывала карусель полотном.",
+    "Не сегодня, говорила она. | Сегодня мне невесело.",
+    "Дети ждали, | а потом шли домой. | Скоро она стояла накрытой почти каждый день."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Одним серым вечером | девочка пролезла под полотно | и забралась на лошадку.",
+    "Смеяться не обязательно, | сказала она. | Просто крути."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Она сняла полотно | и стала крутить, медленно, | со слезами на глазах.",
+    "Огоньки зажглись один за другим, | и взошла луна.",
+    "Это был её самый красивый круг.",
+    "Дети вернулись, | и пока она крутила, | тяжесть растаяла."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Пятый дом | лежит под горизонтом, | со стороны заката.",
+    "Дети, любовь, игра, | всё, что мы создаём.",
+    "А Луна — это чувства, | ритм, забота."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние называли его | местом Доброй Судьбы, | где радуется Венера. | С Луной здесь они видели | радость, которую приносят дети, | и добрые вести издалека.",
+    "В Индии это Путра-бхава, | дом детей. | Классики добавляют острый ум, | мягкую походку | и роль советника."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит чувства, | которые просят выхода: | в любви, в искусстве, с детьми.",
+    "Влюблённости приходят и уходят, | как прилив: | остаётся умение играть.",
+    "Эзотерическая традиция говорит: | то, что мы растим, продолжает нас, | и ум может быть нежным."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в пятом доме | не просит вас веселиться.",
+    "Она просит играть с тем, что вы чувствуете."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "С тех пор она крутится каждый день: | быстро в ясные дни, | медленно в серые.",
+    "А полотно | теперь её флаг.",
+    "У внутреннего ребёнка хорошая память."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в пятом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a clear day on a hilltop with children laughing.",
+  "p2": "Here she is subdued and a little heavy-hearted; the woman's words are flat and tired; the last sentence is quiet and sad.",
+  "p3": "Here she is hushed, on a grey evening; the little girl's words are simple, clear and kind, without any hurry.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last sentence is a soft relief.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a small smile at the question about the cloth; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

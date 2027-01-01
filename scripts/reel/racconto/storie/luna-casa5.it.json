@@ -1,0 +1,263 @@
+{
+ "id": "luna-casa5",
+ "lang": "it",
+ "planet": "luna",
+ "house": 5,
+ "accent": [
+  236,
+  146,
+  255
+ ],
+ "title": [
+  "Luna",
+  "in casa 5"
+ ],
+ "labels": {
+  "place": "Casa 5",
+  "placeKeys": "figli · amori · gioco",
+  "planet": "Luna",
+  "planetKeys": "sentire · ritmo · cura",
+  "t1": "Ellenistica",
+  "t1Text": "il luogo della Buona Fortuna",
+  "t2": "Jyotish",
+  "t2Text": "mente acuta, passo leggero",
+  "psy": "Psicologica",
+  "psyText": "un cuore che gioca",
+  "eso": "Esoterica",
+  "esoText": "l'intelligenza può essere tenera",
+  "cta1": "Hai la Luna in casa 5?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.6,
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.8
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in casa cinque?",
+    "Ti avranno detto | che la gioia è casa tua.",
+    "Ma che cosa fai | quando la gioia non c'è?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che teneva una piccola giostra | su un poggio.",
+    "Quando aveva il cuore leggero | girava la manovella: | i cavalli salivano e scendevano, | e i bambini ridevano."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ma quando il cuore le pesava | la copriva con un telo.",
+    "Oggi no, diceva. | Oggi non sono allegra.",
+    "I bambini aspettavano, | poi tornavano a casa. | Presto fu coperta quasi ogni giorno."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una sera grigia | una bambina si infilò sotto il telo | e salì su un cavallo.",
+    "Non devi ridere, | disse. | Gira e basta."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Lei tolse il telo | e girò, piano, | con gli occhi lucidi.",
+    "I lumini si accesero a uno a uno, | e sorse la luna.",
+    "Fu il suo giro più bello.",
+    "I bambini tornarono, | e mentre girava | il peso si sciolse."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "La casa cinque | sta sotto l'orizzonte, | dalla parte del tramonto.",
+    "Figli, amori, gioco, | tutto ciò che creiamo.",
+    "E la Luna è il sentire, | il ritmo, la cura."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli antichi lo chiamavano | il luogo della Buona Fortuna, | dove Venere ha la sua gioia. | Con la Luna qui vedevano | la gioia che viene dai figli, | e buone notizie da lontano.",
+    "In India è Putra Bhava, | la casa dei figli. | I classici aggiungono una mente acuta, | un'andatura dolce, | e il ruolo del consigliere."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede emozioni | che chiedono di esprimersi: | in amore, nell'arte, con i bambini.",
+    "Gli amori salgono e scendono | come una marea: | ciò che resta è saper giocare.",
+    "La tradizione esoterica dice: | ciò che cresciamo ci porta avanti, | e l'intelligenza può essere tenera."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in casa cinque | non ti chiede allegria.",
+    "Ti chiede di giocare con ciò che senti."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Da allora gira ogni giorno: | veloce nei giorni chiari, | lenta in quelli grigi.",
+    "E il telo, | adesso, è la sua bandiera.",
+    "Il bambino interiore ha buona memoria."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in casa cinque?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a clear day on a hilltop with children laughing.",
+  "p2": "Here she is subdued and a little heavy-hearted; the woman's words are flat and tired; the last sentence is quiet and sad.",
+  "p3": "Here she is hushed, on a grey evening; the little girl's words are simple, clear and kind, without any hurry.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last sentence is a soft relief.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a small smile at the question about the cloth; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

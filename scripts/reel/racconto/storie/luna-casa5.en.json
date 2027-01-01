@@ -1,0 +1,263 @@
+{
+ "id": "luna-casa5",
+ "lang": "en",
+ "planet": "luna",
+ "house": 5,
+ "accent": [
+  236,
+  146,
+  255
+ ],
+ "title": [
+  "Moon",
+  "in the 5th house"
+ ],
+ "labels": {
+  "place": "5th house",
+  "placeKeys": "children · love · play",
+  "planet": "Moon",
+  "planetKeys": "feeling · rhythm · care",
+  "t1": "Hellenistic",
+  "t1Text": "the place of Good Fortune",
+  "t2": "Jyotish",
+  "t2Text": "a keen mind, a gentle step",
+  "psy": "Psychological",
+  "psyText": "a heart that plays",
+  "eso": "Esoteric",
+  "esoText": "intelligence can be tender",
+  "cta1": "Is your Moon in the 5th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.6,
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.8
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in the fifth house?",
+    "You were surely told | that joy is your home.",
+    "But what do you do | when joy is away?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | with a little carousel | on a hill.",
+    "When her heart was light | she turned the crank: | the horses rose and fell, | and the children laughed."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "But when her heart was heavy | she covered it with a cloth.",
+    "Not today, she said. | I am not cheerful.",
+    "The children waited, | then went home. | Soon it was covered most days."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One grey evening | a girl slipped under the cloth | and climbed onto a horse.",
+    "You don't have to laugh, | she said. | Just turn."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "She pulled the cloth away | and turned, slowly, | her eyes wet.",
+    "The lamps came on, one by one, | and the moon rose.",
+    "It was her most beautiful ride.",
+    "The children came back, | and as she turned, | the weight melted away."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "The fifth house | lies below the horizon, | on the sunset side.",
+    "Children, love, play, | all that we create.",
+    "And the Moon is feeling, | rhythm, care."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancients called it | the place of Good Fortune, | where Venus has its joy. | With the Moon here they saw | joy through children, | and good news from afar.",
+    "In India it is Putra Bhava, | the house of children. | The classics add a keen mind, | a gentle step, | and the role of the adviser."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees emotions | that ask to be expressed: | in love, in art, with children.",
+    "Love rises and falls like a tide: | what lasts is the ability to play.",
+    "The esoteric tradition says: | what we raise carries us forward, | and intelligence can be tender."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in the fifth house | does not ask you to be cheerful.",
+    "It asks you to play with what you feel."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Since then it turns every day: | fast on bright days, | slow on grey ones.",
+    "And the cloth | is its flag now.",
+    "The inner child has good memory."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in the fifth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a clear day on a hilltop with children laughing.",
+  "p2": "Here she is subdued and a little heavy-hearted; the woman's words are flat and tired; the last sentence is quiet and sad.",
+  "p3": "Here she is hushed, on a grey evening; the little girl's words are simple, clear and kind, without any hurry.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last sentence is a soft relief.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a small smile at the question about the cloth; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "id": "luna-casa5",
+ "lang": "ja",
+ "planet": "luna",
+ "house": 5,
+ "accent": [
+  236,
+  146,
+  255
+ ],
+ "title": [
+  "月",
+  "第5ハウス"
+ ],
+ "labels": {
+  "place": "第5ハウス",
+  "placeKeys": "子ども · 恋 · 遊び",
+  "planet": "月",
+  "planetKeys": "感情 · リズム · いたわり",
+  "t1": "ヘレニズム",
+  "t1Text": "「幸運」の場所",
+  "t2": "ジョーティシュ",
+  "t2Text": "高い知性、しなやかな歩み",
+  "psy": "心理",
+  "psyText": "遊ぶ心",
+  "eso": "秘教",
+  "esoText": "知性はやさしくもなれる",
+  "cta1": "あなたの月は第5ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.6,
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.8
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は第五ハウスにありますか。",
+    "きっと言われたでしょう。| 喜びがあなたの居場所だと。",
+    "でも、喜びのない日は | どうしますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、丘の上で | 小さな回転木馬を | 守る女がいました。",
+    "心が軽い日は | ハンドルを回します。| 木馬は上がっては下がり、| 子どもたちは笑いました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "でも心が重い日は、| 木馬に布をかけました。",
+    "今日はだめ。| 今日は楽しくないの。",
+    "子どもたちは待って、| やがて帰りました。| 布の日ばかりになりました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある灰色の夕暮れ、| 女の子が布の下にもぐり、| 木馬にまたがりました。",
+    "笑わなくていいよ、| と女の子。| ただ回して。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "女は布をはずし、| 涙ぐみながら、| ゆっくり回しました。",
+    "灯りがひとつずつともり、| 月が昇りました。",
+    "いちばん美しいひと回りでした。",
+    "子どもたちが戻り、| 回すうちに、| 重さはほどけていきました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "第五ハウスは、| 地平線の下、| 日没の側にあります。",
+    "子ども、恋、遊び、| 私たちが生み出すもの。",
+    "そして月は、感情とリズム、| いたわりです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の人はここを | 「幸運」の場所と呼びました。| 金星が喜びを得るところです。| 月がここにあると、| 子どもがもたらす喜びと、| 遠くからのよい知らせを見ました。",
+    "インドではプトラ・バーヴァ、| 子どものハウス。| 古典は高い知性と | しなやかな歩みを加え、| 助言者の役割も挙げます。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 表に出たがる感情。| 恋に、芸術に、| 子どもとの時間に。",
+    "恋は潮のように満ち引きし、| 残るのは遊べる力です。",
+    "秘教の伝統は言います。| 育てたものが私たちを先へ運び、| 知性はやさしくもなれる。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第五ハウスの月は、| 陽気さを求めません。",
+    "感じたままで遊んでほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "それから木馬は毎日回ります。| 晴れた日は速く、| 灰色の日はゆっくり。",
+    "あの布は今、| 木馬の旗です。",
+    "内なる子どもは、よく覚えている。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 第五ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a clear day on a hilltop with children laughing.",
+  "p2": "Here she is subdued and a little heavy-hearted; the woman's words are flat and tired; the last sentence is quiet and sad.",
+  "p3": "Here she is hushed, on a grey evening; the little girl's words are simple, clear and kind, without any hurry.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the last sentence is a soft relief.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a small smile at the question about the cloth; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
