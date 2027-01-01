@@ -252,15 +252,37 @@
   {
    "id": "venere-toro",
    "stato": {
-    "in_lavorazione": "2027-01-01 05:47 UTC",
-    "nota": "ripreso: era in lavorazione dal 2026-12-31 22:48 UTC senza parabola nel repo"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-01"
    }
   },
   {
    "id": "venere-gemelli",
    "stato": {
-    "in_lavorazione": "2027-01-01 05:47 UTC",
-    "nota": "ripreso: era in lavorazione dal 2026-12-31 22:48 UTC senza parabola nel repo"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-01"
    }
   },
   {
