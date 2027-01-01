@@ -1,0 +1,241 @@
+{
+ "id": "venere-gemelli",
+ "lang": "ja",
+ "planet": "venere",
+ "sign": "gemelli",
+ "accent": [
+  250,
+  228,
+  120
+ ],
+ "title": [
+  "金星",
+  "双子座"
+ ],
+ "labels": {
+  "place": "双子座",
+  "placeKeys": "言葉 · 機知 · 好奇心",
+  "planet": "金星",
+  "planetKeys": "優美 · 喜び · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "水星の客",
+  "t2": "ジョーティシュ",
+  "t2Text": "学びを積んだ優雅さ",
+  "psy": "心理",
+  "psyText": "会話に恋をする",
+  "eso": "秘教",
+  "esoText": "二つの顔、一つの星",
+  "cta1": "あなたの金星は双子座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    2
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は双子座にありますか。",
+    "きっと言われたことがあるでしょう。| 言葉で人を引きつけるのだと。",
+    "でも、考えたことはありますか。| 黙ったとき、何が起きるのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "ある人形つかいの女が、| 二体の人形を連れて、| 村から村へ旅をしました。",
+    "人形たちは冗談を言い合い、| 広場は笑いに包まれました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "彼女は人形を休ませません。| 冗談のあとに、また冗談。",
+    "こわかったのです。| 人形が黙れば、| みんな帰ってしまうと。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある晩、せりふの途中で、| 一体の人形がたずねました。| ねえ、わたしのこと好き？",
+    "冗談は浮かびません。| 二体は向かい合ったまま、| 黙っていました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "人々が帰るのを、彼女は待ちました。",
+    "誰も動きません。| 広場は息をひそめました。",
+    "やがて一体の人形が、ゆっくりと、| もう一体に頭をもたせかけました。",
+    "みんなが近くに寄りました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で双子座は、| 風のサイン。| 水星のドミサイルです。",
+    "言葉、機知、| 好奇心。",
+    "そして金星は、優美さ、| 喜び、美しさです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 双子座は水星のドミサイル。| 金星はここでは客です。| 魅力は言葉を通って伝わります。| ここでの金星のタームは、| 詩的で陽気で、人に愛されます。",
+    "インドでは、ミトゥナのシュクラ。| 主は水星のブダで、| シュクラの友です。| 古典は、宮廷に仕え、| 音楽と芸術に通じると語ります。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは軽やかさ、機知、| 恋のなかの友情。",
+    "そして影。| 退屈をこわがること。",
+    "秘教の伝統は言います。| 明けの明星と宵の明星には、| 二つの名がありました。",
+    "けれど、二つは同じ星でした。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "双子座の金星は、| 黙れとは言いません。",
+    "二つの文の間の沈黙を聴いてほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "その夜からも、| 人形たちは冗談を言いました。",
+    "けれど、せりふとせりふの間に、| 彼女はひと呼吸置きました。| すると人々は身を乗り出しました。",
+    "好奇心は、優しさの一つの形。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 双子座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and playful, quick and amused, like a lively evening in a village square.",
+  "p2": "Here she is quick and a little breathless at first; the second sentence is quieter, a worried confession.",
+  "p3": "Here she slows down, hushed and surprised; the puppet's question is small and sincere; the last sentence is almost whispered.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and playful again, but unhurried, leaving small pauses; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

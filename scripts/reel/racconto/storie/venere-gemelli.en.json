@@ -1,0 +1,241 @@
+{
+ "id": "venere-gemelli",
+ "lang": "en",
+ "planet": "venere",
+ "sign": "gemelli",
+ "accent": [
+  250,
+  228,
+  120
+ ],
+ "title": [
+  "Venus",
+  "in Gemini"
+ ],
+ "labels": {
+  "place": "Gemini",
+  "placeKeys": "words · wit · curiosity",
+  "planet": "Venus",
+  "planetKeys": "grace · pleasure · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "a guest of Mercury",
+  "t2": "Jyotish",
+  "t2Text": "grace that has studied",
+  "psy": "Psychological",
+  "psyText": "falling for a conversation",
+  "eso": "Esoteric",
+  "esoText": "two faces, one star",
+  "cta1": "Is your Venus in Gemini?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    2
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Venus in Gemini?",
+    "You were surely told | you charm with words.",
+    "But have you ever asked | what happens when you stop?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "A puppeteer went | from village to village | with her two puppets.",
+    "They bantered and teased, | and the square laughed."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "She never let them pause: | one quip, then the next.",
+    "Her fear: if they fell quiet, | people would leave."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One evening, mid-sentence, | one puppet asked: | do you love me?",
+    "No quip came. | The two stood still, | face to face, silent."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "She waited for them to leave.",
+    "No one moved. | The square held its breath.",
+    "Then, slowly, one puppet | leaned its head on the other.",
+    "And everyone drew near."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Gemini | is an air sign, | domicile of Mercury.",
+    "Words, wit, | curiosity.",
+    "And Venus is grace, | pleasure, beauty."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancients, Gemini | is Mercury's domicile: | Venus is a guest here, | and charm goes through the word. | Her bounds are poetic, | cheerful, loved by the public.",
+    "In India, Shukra in Mithuna. | Its lord is Budha, Mercury, | Shukra's friend. | The classics tell | of service at court, | of music and the arts."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees lightness, wit, | friendship within love;",
+    "and a shadow: | fear of being bored.",
+    "The esoteric tradition says: | morning star and evening star | had two names.",
+    "Yet the two were one."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in Gemini | does not ask you to talk less.",
+    "It asks you to hear the silence | between two lines."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "After that night, | the puppets still joked.",
+    "But between two lines | she left a pause, | and people leaned closer.",
+    "Curiosity is a form of tenderness."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in Gemini?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and playful, quick and amused, like a lively evening in a village square.",
+  "p2": "Here she is quick and a little breathless at first; the second sentence is quieter, a worried confession.",
+  "p3": "Here she slows down, hushed and surprised; the puppet's question is small and sincere; the last sentence is almost whispered.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and playful again, but unhurried, leaving small pauses; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

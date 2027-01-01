@@ -1,0 +1,241 @@
+{
+ "id": "venere-gemelli",
+ "lang": "ru",
+ "planet": "venere",
+ "sign": "gemelli",
+ "accent": [
+  250,
+  228,
+  120
+ ],
+ "title": [
+  "Венера",
+  "в Близнецах"
+ ],
+ "labels": {
+  "place": "Близнецы",
+  "placeKeys": "слово · остроумие · любопытство",
+  "planet": "Венера",
+  "planetKeys": "изящество · удовольствие · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "гостья Меркурия",
+  "t2": "Джйотиш",
+  "t2Text": "изящество здесь училось",
+  "psy": "Психологическая",
+  "psyText": "влюбиться в разговор",
+  "eso": "Эзотерическая",
+  "esoText": "два лица, одна звезда",
+  "cta1": "Ваша Венера в Близнецах?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    2
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в Близнецах?",
+    "Вам наверняка говорили, | что вы очаровываете словами.",
+    "Но задумывались ли вы, | что бывает, когда вы молчите?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Одна кукольница ходила | из деревни в деревню | с двумя марионетками.",
+    "Они шутили и дразнили друг друга, | и площадь смеялась."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Она не давала им умолкнуть: | шутка, за ней другая.",
+    "Она боялась: если они замолчат, | люди разойдутся."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды вечером, посреди фразы, | одна кукла спросила: | а ты меня любишь?",
+    "Шутка не пришла. | Обе замерли | лицом к лицу, в тишине."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Она ждала, что люди уйдут.",
+    "Никто не двинулся. | Площадь затаила дыхание.",
+    "Потом одна кукла медленно | склонила голову к другой.",
+    "И все подошли ближе."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Близнецы — | знак воздуха, | обитель Меркурия.",
+    "Слово, остроумие, | любопытство.",
+    "А Венера — это изящество, | удовольствие, красота."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних Близнецы — | обитель Меркурия: | Венера здесь гостья, | и обаяние идёт через слово. | Её термы здесь поэтичны, | веселы, любимы публикой.",
+    "В Индии это Шукра в Митхуне. | Хозяин знака — Будха, Меркурий, | друг Шукры. | Классики говорят | о службе при дворе, | о музыке и искусствах."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит лёгкость, остроумие, | дружбу внутри любви;",
+    "и тень: | страх скуки.",
+    "Эзотерическая традиция говорит: | у утренней и вечерней звезды | было два имени.",
+    "Но это одна звезда."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в Близнецах | не просит говорить меньше.",
+    "Она просит слушать тишину | между двумя фразами."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "После того вечера | куклы шутили по-прежнему.",
+    "Но между репликами | она оставляла паузу, | и люди подавались ближе.",
+    "Любопытство — это вид нежности."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в Близнецах?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and playful, quick and amused, like a lively evening in a village square.",
+  "p2": "Here she is quick and a little breathless at first; the second sentence is quieter, a worried confession.",
+  "p3": "Here she slows down, hushed and surprised; the puppet's question is small and sincere; the last sentence is almost whispered.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and playful again, but unhurried, leaving small pauses; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

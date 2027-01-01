@@ -1,0 +1,241 @@
+{
+ "id": "venere-gemelli",
+ "lang": "it",
+ "planet": "venere",
+ "sign": "gemelli",
+ "accent": [
+  250,
+  228,
+  120
+ ],
+ "title": [
+  "Venere",
+  "in Gemelli"
+ ],
+ "labels": {
+  "place": "Gemelli",
+  "placeKeys": "parola · spirito · curiosità",
+  "planet": "Venere",
+  "planetKeys": "grazia · piacere · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "ospite di Mercurio",
+  "t2": "Jyotish",
+  "t2Text": "la grazia ha studiato",
+  "psy": "Psicologica",
+  "psyText": "innamorarsi di una conversazione",
+  "eso": "Esoterica",
+  "esoText": "due volti, una sola stella",
+  "cta1": "Hai Venere in Gemelli?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    2
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in Gemelli?",
+    "Ti avranno detto | che incanti con le parole.",
+    "Ma ti sei mai chiesto | che cosa accade quando taci?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Una burattinaia andava | di paese in paese | con le sue due marionette.",
+    "Si punzecchiavano, scherzavano, | e la piazza rideva."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Non le lasciava mai in pausa: | una battuta, poi un'altra.",
+    "Aveva una paura: se tacevano, | la gente se ne sarebbe andata."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una sera, a metà frase, | una marionetta chiese: | e tu, mi vuoi bene?",
+    "Nessuna battuta le venne. | Le due rimasero ferme, | faccia a faccia, in silenzio."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Aspettò che la gente se ne andasse.",
+    "Nessuno si mosse. | La piazza tratteneva il fiato.",
+    "Poi, piano, una marionetta | posò la testa sull'altra.",
+    "E tutti si fecero più vicini."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia i Gemelli | sono un segno d'aria, | domicilio di Mercurio.",
+    "Parola, spirito, | curiosità.",
+    "E Venere è grazia, | piacere, bellezza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli antichi i Gemelli | sono domicilio di Mercurio: | Venere qui è ospite, | e il fascino passa dalla parola. | Qui i suoi termini sono poetici, | allegri, amati dal pubblico.",
+    "In India è Shukra in Mithuna. | Il signore è Budha, Mercurio, | amico di Shukra. | I classici parlano | di servizio a corte, | di musica e di arti."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede leggerezza, spirito, | amicizia dentro l'amore;",
+    "e un'ombra: | la paura di annoiarsi.",
+    "La tradizione esoterica dice: | stella del mattino e stella della sera | avevano due nomi.",
+    "Eppure le due erano una sola."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in Gemelli | non ti chiede di parlare meno.",
+    "Ti chiede di ascoltare il silenzio | fra due frasi."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Dopo quella sera | le marionette scherzavano ancora.",
+    "Ma fra una battuta e l'altra | lei lasciava una pausa, | e la gente si sporgeva.",
+    "La curiosità è una forma di tenerezza."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in Gemelli?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and playful, quick and amused, like a lively evening in a village square.",
+  "p2": "Here she is quick and a little breathless at first; the second sentence is quieter, a worried confession.",
+  "p3": "Here she slows down, hushed and surprised; the puppet's question is small and sincere; the last sentence is almost whispered.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and playful again, but unhurried, leaving small pauses; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "id": "venere-gemelli",
+ "lang": "hi",
+ "planet": "venere",
+ "sign": "gemelli",
+ "accent": [
+  250,
+  228,
+  120
+ ],
+ "title": [
+  "शुक्र",
+  "मिथुन में"
+ ],
+ "labels": {
+  "place": "मिथुन",
+  "placeKeys": "शब्द · हाज़िरजवाबी · जिज्ञासा",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आनंद · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "बुध का अतिथि",
+  "t2": "ज्योतिष",
+  "t2Text": "पढ़ा-लिखा लालित्य",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "बातचीत से प्रेम हो जाना",
+  "eso": "गूढ़",
+  "esoText": "दो चेहरे, एक ही तारा",
+  "cta1": "क्या आपका शुक्र मिथुन में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    2
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र मिथुन में है?",
+    "आपसे शायद कहा गया होगा | कि आप शब्दों से मोह लेते हैं।",
+    "पर क्या आपने कभी सोचा है | कि चुप होने पर क्या होता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक कठपुतली वाली थी, | जो दो कठपुतलियाँ लिए | गाँव-गाँव घूमती थी।",
+    "वे एक-दूसरे को छेड़तीं, हँसातीं, | और पूरा चौक हँसता।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "वह उन्हें रुकने नहीं देती थी: | एक चुटकुला, फिर दूसरा।",
+    "उसे एक डर था: वे चुप हुईं, | तो लोग चले जाएँगे।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक शाम, बात के बीच में, | एक कठपुतली ने पूछा: | और तुम, मुझे चाहती हो?",
+    "कोई चुटकुला नहीं सूझा। | दोनों आमने-सामने, | चुपचाप खड़ी रहीं।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "वह लोगों के जाने की राह देखती रही।",
+    "कोई नहीं हिला। | पूरा चौक साँस रोके रहा।",
+    "फिर, धीरे से, एक कठपुतली ने | दूसरी पर सिर टिका दिया।",
+    "और सब पास आ गए।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में मिथुन | वायु तत्व की राशि है, | बुध की स्वराशि।",
+    "शब्द, हाज़िरजवाबी, | जिज्ञासा।",
+    "और शुक्र है लालित्य, | आनंद और सौंदर्य।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | मिथुन बुध की स्वराशि है। | शुक्र यहाँ अतिथि है, | और आकर्षण शब्द से होकर जाता है। | यहाँ उसकी सीमा काव्यमय, | प्रसन्न और लोकप्रिय है।",
+    "भारत में यह मिथुन का शुक्र है। | राशि का स्वामी बुध है, | शुक्र का मित्र। | शास्त्र राज-सेवा | और संगीत व कलाओं की | विद्या की बात करते हैं।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान हल्कापन देखता है, | हाज़िरजवाबी, प्रेम के भीतर मित्रता;",
+    "और एक छाया: | ऊब जाने का डर।",
+    "गूढ़ परंपरा कहती है: | भोर के तारे और साँझ के तारे के | दो नाम थे।",
+    "पर दोनों एक ही थे।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "मिथुन का शुक्र | कम बोलने को नहीं कहता।",
+    "वह कहता है: दो वाक्यों के बीच का | मौन सुनिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "उस रात के बाद भी | कठपुतलियाँ हँसी-मज़ाक करती रहीं।",
+    "पर दो संवादों के बीच | वह ज़रा ठहर जाती, | और लोग आगे झुक आते।",
+    "जिज्ञासा कोमलता का एक रूप है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | मिथुन में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and playful, quick and amused, like a lively evening in a village square.",
+  "p2": "Here she is quick and a little breathless at first; the second sentence is quieter, a worried confession.",
+  "p3": "Here she slows down, hushed and surprised; the puppet's question is small and sincere; the last sentence is almost whispered.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and playful again, but unhurried, leaving small pauses; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

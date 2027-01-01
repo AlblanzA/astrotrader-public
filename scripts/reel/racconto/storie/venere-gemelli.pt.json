@@ -1,0 +1,241 @@
+{
+ "id": "venere-gemelli",
+ "lang": "pt",
+ "planet": "venere",
+ "sign": "gemelli",
+ "accent": [
+  250,
+  228,
+  120
+ ],
+ "title": [
+  "Vênus",
+  "em Gêmeos"
+ ],
+ "labels": {
+  "place": "Gêmeos",
+  "placeKeys": "palavra · espírito · curiosidade",
+  "planet": "Vênus",
+  "planetKeys": "graça · prazer · beleza",
+  "t1": "Helenística",
+  "t1Text": "hóspede de Mercúrio",
+  "t2": "Jyotish",
+  "t2Text": "aqui a graça estudou",
+  "psy": "Psicológica",
+  "psyText": "apaixonar-se por uma conversa",
+  "eso": "Esotérica",
+  "esoText": "dois rostos, uma só estrela",
+  "cta1": "Tem Vênus em Gêmeos?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    2
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Vênus em Gêmeos?",
+    "Devem ter lhe dito | que você encanta com as palavras.",
+    "Mas você já se perguntou | o que acontece quando se cala?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Uma bonequeira ia | de vila em vila | com suas duas marionetes.",
+    "Elas se provocavam, brincavam, | e a praça ria."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ela nunca as deixava em pausa: | uma piada, depois outra.",
+    "Tinha um medo: se elas se calassem, | as pessoas iriam embora."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma noite, no meio de uma frase, | uma marionete perguntou: | e você, gosta de mim?",
+    "Nenhuma piada lhe veio. | As duas ficaram paradas, | frente a frente, em silêncio."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ela esperou que as pessoas fossem embora.",
+    "Ninguém se mexeu. | A praça prendia a respiração.",
+    "Então, devagar, uma marionete | encostou a cabeça na outra.",
+    "E todos chegaram mais perto."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Gêmeos | é um signo de ar, | domicílio de Mercúrio.",
+    "Palavra, espírito, | curiosidade.",
+    "E Vênus é graça, | prazer, beleza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os antigos, Gêmeos | é domicílio de Mercúrio: | Vênus aqui é hóspede, | e o encanto passa pela palavra. | Aqui os seus termos são poéticos, | alegres, amados pelo público.",
+    "Na Índia é Shukra em Mithuna. | O senhor é Budha, Mercúrio, | amigo de Shukra. | Os clássicos falam | de serviço na corte, | de música e de artes."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê leveza, espírito, | amizade dentro do amor;",
+    "e uma sombra: | o medo de se entediar.",
+    "A tradição esotérica diz: | estrela da manhã e estrela da tarde | tinham dois nomes.",
+    "E no entanto eram uma só."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vênus em Gêmeos | não pede que você fale menos.",
+    "Pede que ouça o silêncio | entre duas frases."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Depois daquela noite | as marionetes ainda brincavam.",
+    "Mas entre uma piada e outra | ela deixava uma pausa, | e as pessoas se inclinavam.",
+    "A curiosidade é uma forma de ternura."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem Vênus | em Gêmeos?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and playful, quick and amused, like a lively evening in a village square.",
+  "p2": "Here she is quick and a little breathless at first; the second sentence is quieter, a worried confession.",
+  "p3": "Here she slows down, hushed and surprised; the puppet's question is small and sincere; the last sentence is almost whispered.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and playful again, but unhurried, leaving small pauses; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

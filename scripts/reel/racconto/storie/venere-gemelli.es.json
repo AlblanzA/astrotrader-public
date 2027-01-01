@@ -1,0 +1,241 @@
+{
+ "id": "venere-gemelli",
+ "lang": "es",
+ "planet": "venere",
+ "sign": "gemelli",
+ "accent": [
+  250,
+  228,
+  120
+ ],
+ "title": [
+  "Venus",
+  "en Géminis"
+ ],
+ "labels": {
+  "place": "Géminis",
+  "placeKeys": "palabra · ingenio · curiosidad",
+  "planet": "Venus",
+  "planetKeys": "gracia · placer · belleza",
+  "t1": "Helenística",
+  "t1Text": "huésped de Mercurio",
+  "t2": "Jyotish",
+  "t2Text": "la gracia ha estudiado",
+  "psy": "Psicológica",
+  "psyText": "enamorarse de una conversación",
+  "eso": "Esotérica",
+  "esoText": "dos rostros, una sola estrella",
+  "cta1": "¿Tienes Venus en Géminis?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    2
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes Venus en Géminis?",
+    "Te habrán dicho | que encantas con las palabras.",
+    "Pero ¿te has preguntado | qué pasa cuando callas?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Una titiritera iba | de pueblo en pueblo | con sus dos marionetas.",
+    "Se pinchaban, bromeaban, | y la plaza reía."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Nunca las dejaba en pausa: | una broma, y luego otra.",
+    "Tenía un miedo: si callaban, | la gente se iría."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una noche, a mitad de una frase, | una marioneta preguntó: | y tú, ¿me quieres?",
+    "No le vino ninguna broma. | Las dos se quedaron quietas, | cara a cara, en silencio."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ella esperó a que la gente se fuera.",
+    "Nadie se movió. | La plaza contenía el aliento.",
+    "Luego, despacio, una marioneta | apoyó la cabeza en la otra.",
+    "Y todos se acercaron."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Géminis | es un signo de aire, | domicilio de Mercurio.",
+    "Palabra, ingenio, | curiosidad.",
+    "Y Venus es gracia, | placer, belleza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los antiguos, Géminis | es domicilio de Mercurio: | Venus es aquí huésped, | y el encanto pasa por la palabra. | Aquí sus términos son poéticos, | alegres, queridos por el público.",
+    "En la India es Shukra en Mithuna. | El señor es Budha, Mercurio, | amigo de Shukra. | Los clásicos hablan | de servicio en la corte, | de música y de artes."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve ligereza, ingenio, | amistad dentro del amor;",
+    "y una sombra: | el miedo a aburrirse.",
+    "La tradición esotérica dice: | estrella de la mañana y de la tarde | tenían dos nombres.",
+    "Y sin embargo eran una sola."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus en Géminis | no te pide hablar menos.",
+    "Te pide escuchar el silencio | entre dos frases."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Desde aquella noche | las marionetas seguían bromeando.",
+    "Pero entre una broma y otra | ella dejaba una pausa, | y la gente se inclinaba.",
+    "La curiosidad es una forma de ternura."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes Venus | en Géminis?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and playful, quick and amused, like a lively evening in a village square.",
+  "p2": "Here she is quick and a little breathless at first; the second sentence is quieter, a worried confession.",
+  "p3": "Here she slows down, hushed and surprised; the puppet's question is small and sincere; the last sentence is almost whispered.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and playful again, but unhurried, leaving small pauses; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

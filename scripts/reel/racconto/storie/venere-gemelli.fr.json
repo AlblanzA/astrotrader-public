@@ -1,0 +1,241 @@
+{
+ "id": "venere-gemelli",
+ "lang": "fr",
+ "planet": "venere",
+ "sign": "gemelli",
+ "accent": [
+  250,
+  228,
+  120
+ ],
+ "title": [
+  "Vénus",
+  "en Gémeaux"
+ ],
+ "labels": {
+  "place": "Gémeaux",
+  "placeKeys": "parole · esprit · curiosité",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "l'invitée de Mercure",
+  "t2": "Jyotish",
+  "t2Text": "ici, la grâce a étudié",
+  "psy": "Psychologique",
+  "psyText": "tomber amoureux d'une conversation",
+  "eso": "Ésotérique",
+  "esoText": "deux visages, une seule étoile",
+  "cta1": "As-tu Vénus en Gémeaux ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    2
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en Gémeaux ?",
+    "On t'a sans doute dit | que tu charmes par les mots.",
+    "Mais t'es-tu déjà demandé | ce qui se passe quand tu te tais ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Une marionnettiste allait | de village en village | avec ses deux marionnettes.",
+    "Elles se taquinaient, | et la place riait."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Elle ne les laissait jamais souffler : | une réplique, puis une autre.",
+    "Sa peur : si elles se taisaient, | les gens s'en iraient."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un soir, au milieu d'une phrase, | une marionnette demanda : | et toi, tu m'aimes ?",
+    "Aucune réplique ne lui vint. | Les deux restèrent immobiles, | face à face, en silence."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Elle attendit que les gens s'en aillent.",
+    "Personne ne bougea. | La place retenait son souffle.",
+    "Puis, doucement, une marionnette | posa sa tête contre l'autre.",
+    "Et tous se rapprochèrent."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, les Gémeaux | sont un signe d'air, | domicile de Mercure.",
+    "Parole, esprit, | curiosité.",
+    "Et Vénus est grâce, | plaisir, beauté."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les anciens, les Gémeaux | sont le domicile de Mercure : | Vénus y est invitée, | et le charme passe par la parole. | Ici, ses termes sont poétiques, | gais, aimés du public.",
+    "En Inde, c'est Shukra en Mithuna. | Le maître est Budha, Mercure, | ami de Shukra. | Les classiques parlent | de service à la cour, | de musique et d'arts."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit légèreté, esprit, | amitié au sein de l'amour ;",
+    "et une ombre : | la peur de s'ennuyer.",
+    "La tradition ésotérique dit : | étoile du matin et étoile du soir | avaient deux noms.",
+    "Pourtant, elles n'étaient qu'une."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en Gémeaux | ne te demande pas de te taire.",
+    "Elle te demande le silence | entre deux phrases."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Après ce soir-là, | les marionnettes plaisantaient encore.",
+    "Mais entre deux répliques | elle laissait une pause, | et les gens se penchaient.",
+    "La curiosité est une forme de tendresse."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en Gémeaux ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and playful, quick and amused, like a lively evening in a village square.",
+  "p2": "Here she is quick and a little breathless at first; the second sentence is quieter, a worried confession.",
+  "p3": "Here she slows down, hushed and surprised; the puppet's question is small and sincere; the last sentence is almost whispered.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and playful again, but unhurried, leaving small pauses; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
