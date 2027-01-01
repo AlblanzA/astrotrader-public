@@ -684,10 +684,16 @@
    }
   },
   {
-   "id": "luna-toro"
+   "id": "luna-toro",
+   "stato": {
+    "in_lavorazione": "2027-01-01T22:47Z"
+   }
   },
   {
-   "id": "luna-gemelli"
+   "id": "luna-gemelli",
+   "stato": {
+    "in_lavorazione": "2027-01-01T22:47Z"
+   }
   },
   {
    "id": "luna-cancro"
