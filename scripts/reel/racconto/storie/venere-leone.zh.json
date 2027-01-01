@@ -1,0 +1,241 @@
+{
+ "id": "venere-leone",
+ "lang": "zh",
+ "planet": "venere",
+ "sign": "leone",
+ "accent": [
+  250,
+  142,
+  48
+ ],
+ "title": [
+  "金星",
+  "在獅子座"
+ ],
+ "labels": {
+  "place": "獅子座",
+  "placeKeys": "溫暖 · 慷慨 · 慶祝",
+  "planet": "金星",
+  "planetKeys": "優雅 · 愉悅 · 美",
+  "t1": "希臘化",
+  "t1Text": "太陽的客人",
+  "t2": "吠陀占星",
+  "t2Text": "時代的詩句",
+  "psy": "心理",
+  "psyText": "盛大地去愛",
+  "eso": "秘傳",
+  "esoText": "一句讚美是一道小小的光",
+  "cta1": "你的金星在獅子座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.45,
+   "delay": 1.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.8,
+   "g": 0.65
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.75
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在獅子座嗎？",
+    "也許有人告訴過你，| 你喜歡被人欣賞。",
+    "可是你有沒有想過，| 你欣賞的是誰？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "每天傍晚，在沙漠的營地裡，| 大家圍著篝火坐成一圈，| 看她跳舞。",
+    "金手鐲映著火光，| 她光彩照人。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "她喜歡被人注視。| 可是別人跳舞的時候，| 她總是轉過身去。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天夜裡，在圈子外面，| 她看見黑暗中有個影子。",
+    "一個害羞的女孩獨自跳著舞，| 在沒有人看得見的地方。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "舞者停了下來。",
+    "她從火裡取出一根燃著的木柴，| 走出圈子，| 把火光舉到女孩面前。",
+    "跳吧，她說。| 我想看你跳。",
+    "於是，她第一次 | 坐了下來，靜靜地看。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，獅子座 | 是火象星座，| 是太陽的廟。",
+    "溫暖、慷慨、| 慶祝。",
+    "而金星是優雅、| 愉悅與美。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師看來，| 獅子座是太陽的廟，| 金星在這裡是客人。| 它是固定星座：| 情意說得明白，也守得忠誠。| 金星在這裡的界，| 從六度到十一度，| 有才華，喜愛華美。",
+    "在印度，獅子的宮主是太陽，| 金星把它列為敵星。| 經典說，配偶出色：| 這是那個時代的詩句。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到慷慨、溫暖，| 懂得慶祝；",
+    "也看到陰影：| 想成為中心。",
+    "秘傳的傳統說：| 一句讚美是一道小小的光。",
+    "是黃金，卻戴得優雅：| 送出去的光，| 不會減少。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "獅子座的金星 | 並不要求你獨自發光。",
+    "它請你欣賞別人，一如別人欣賞你。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "從那一夜起，篝火旁 | 有了許多火光。",
+    "分享出去的火，| 不會變小。",
+    "愛不是一個人的王座。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在獅子座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and glowing, with the wonder of a feast night around a great fire.",
+  "p2": "Here she is admiring at first, then cooler and a little proud, as someone who looks away.",
+  "p3": "Here she lowers her voice, hushed and curious, as if peering into the dark; the second sentence is tender.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, joy rising gently like a feast at dawn; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "id": "venere-leone",
+ "lang": "fr",
+ "planet": "venere",
+ "sign": "leone",
+ "accent": [
+  250,
+  142,
+  48
+ ],
+ "title": [
+  "Vénus",
+  "en Lion"
+ ],
+ "labels": {
+  "place": "Lion",
+  "placeKeys": "chaleur · générosité · fête",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "l'invitée du Soleil",
+  "t2": "Jyotish",
+  "t2Text": "un verset de son temps",
+  "psy": "Psychologique",
+  "psyText": "aimer en grand",
+  "eso": "Ésotérique",
+  "esoText": "un compliment est une petite lumière",
+  "cta1": "As-tu Vénus en Lion ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.45,
+   "delay": 1.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.8,
+   "g": 0.65
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.75
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en Lion ?",
+    "On t'a sans doute dit | que tu aimes être admiré.",
+    "Mais t'es-tu déjà demandé | qui tu admires, toi ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Chaque soir, au campement, | on s'asseyait en cercle près du feu | pour la regarder danser.",
+    "Ses bracelets d'or | prenaient la flamme, | et elle resplendissait."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Elle aimait être regardée. | Mais quand les autres dansaient, | elle tournait le dos."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Une nuit, au-delà du cercle, | elle vit une ombre dans le noir.",
+    "Une jeune fille timide | dansait seule, | là où nul ne pouvait la voir."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "La danseuse s'arrêta.",
+    "Elle prit un tison au feu, | sortit du cercle | et le leva devant la jeune fille.",
+    "Danse, dit-elle. | Je veux te regarder.",
+    "Et pour la première fois, | elle s'assit, et regarda."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Lion | est un signe de feu, | domicile du Soleil.",
+    "Chaleur, générosité, | fête.",
+    "Et Vénus est grâce, | plaisir, beauté."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les anciens, le Lion | est le domicile du Soleil : | Vénus y est invitée. | Signe solide : l'affection se déclare, | et reste fidèle. | Ici, ses termes, | de six à onze degrés, | sont doués, amis du luxe.",
+    "En Inde, c'est Shukra en Simha. | Le maître est Surya, le Soleil, | que Shukra compte parmi ses ennemis. | Les classiques parlent | d'un conjoint excellent : | un verset de son temps."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit générosité, | chaleur, sens de la fête ;",
+    "et une ombre : | vouloir être le centre.",
+    "La tradition ésotérique dit : | un compliment est une petite lumière.",
+    "De l'or, porté avec grâce : | une lumière donnée | ne s'use pas."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en Lion | ne te demande pas de briller seul.",
+    "Elle te demande d'admirer | autant qu'on t'admire."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Depuis cette nuit, autour du feu, | les lumières furent nombreuses.",
+    "Un feu partagé | ne devient pas plus petit.",
+    "L'amour n'est pas un trône pour un seul."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en Lion ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and glowing, with the wonder of a feast night around a great fire.",
+  "p2": "Here she is admiring at first, then cooler and a little proud, as someone who looks away.",
+  "p3": "Here she lowers her voice, hushed and curious, as if peering into the dark; the second sentence is tender.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, joy rising gently like a feast at dawn; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

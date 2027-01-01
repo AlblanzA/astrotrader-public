@@ -1,0 +1,241 @@
+{
+ "id": "venere-leone",
+ "lang": "ru",
+ "planet": "venere",
+ "sign": "leone",
+ "accent": [
+  250,
+  142,
+  48
+ ],
+ "title": [
+  "Венера",
+  "во Льве"
+ ],
+ "labels": {
+  "place": "Лев",
+  "placeKeys": "тепло · щедрость · праздник",
+  "planet": "Венера",
+  "planetKeys": "изящество · удовольствие · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "гостья Солнца",
+  "t2": "Джйотиш",
+  "t2Text": "строфа своего времени",
+  "psy": "Психологическая",
+  "psyText": "любить с размахом",
+  "eso": "Эзотерическая",
+  "esoText": "комплимент — маленький свет",
+  "cta1": "Ваша Венера во Льве?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.45,
+   "delay": 1.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.8,
+   "g": 0.65
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.75
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера во Льве?",
+    "Вам наверняка говорили, | что вы любите восхищение.",
+    "Но задумывались ли вы, | кем восхищаетесь вы сами?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Каждый вечер в стане | все садились в круг у костра | и смотрели, как она танцует.",
+    "Золотые браслеты ловили пламя, | и она сияла."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Она любила, когда на неё смотрят. | Но когда танцевали другие, | она отворачивалась."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды ночью, за кругом, | она увидела тень в темноте.",
+    "Робкая девушка | танцевала одна, | там, где никто не видит."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Танцовщица остановилась.",
+    "Она взяла из костра головню, | вышла из круга | и подняла огонь перед девушкой.",
+    "Танцуй, сказала она. | Я хочу смотреть на тебя.",
+    "И впервые | она села, и стала смотреть."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Лев — | знак огня, | обитель Солнца.",
+    "Тепло, щедрость, | праздник.",
+    "А Венера — это изящество, | удовольствие, красота."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних Лев — | обитель Солнца: | Венера здесь гостья. | Твёрдый знак: | привязанность объявляют вслух, | и она верна. | Её термы здесь, | от шести до одиннадцати градусов, | одарены и любят роскошь.",
+    "В Индии это Шукра в Симхе. | Хозяин знака — Сурья, Солнце, | которого Шукра считает врагом. | Классики говорят | о превосходном супруге: | строфа своего времени."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит щедрость, | тепло, чувство праздника;",
+    "и тень: | желание быть центром.",
+    "Эзотерическая традиция говорит: | комплимент — это маленький свет.",
+    "Золото, но с изяществом: | подаренный свет | не убывает."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера во Льве | не просит сиять в одиночку.",
+    "Она просит восхищаться, | как восхищаются вами."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "С той ночи у костра | огней стало много.",
+    "Костёр, которым делятся, | не становится меньше.",
+    "Любовь — не трон для одного."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | во Льве?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and glowing, with the wonder of a feast night around a great fire.",
+  "p2": "Here she is admiring at first, then cooler and a little proud, as someone who looks away.",
+  "p3": "Here she lowers her voice, hushed and curious, as if peering into the dark; the second sentence is tender.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, joy rising gently like a feast at dawn; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

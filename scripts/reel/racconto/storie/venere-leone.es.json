@@ -1,0 +1,241 @@
+{
+ "id": "venere-leone",
+ "lang": "es",
+ "planet": "venere",
+ "sign": "leone",
+ "accent": [
+  250,
+  142,
+  48
+ ],
+ "title": [
+  "Venus",
+  "en Leo"
+ ],
+ "labels": {
+  "place": "Leo",
+  "placeKeys": "calidez · generosidad · fiesta",
+  "planet": "Venus",
+  "planetKeys": "gracia · placer · belleza",
+  "t1": "Helenística",
+  "t1Text": "huésped del Sol",
+  "t2": "Jyotish",
+  "t2Text": "un verso de su tiempo",
+  "psy": "Psicológica",
+  "psyText": "amar a lo grande",
+  "eso": "Esotérica",
+  "esoText": "un cumplido es una pequeña luz",
+  "cta1": "¿Tienes Venus en Leo?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.45,
+   "delay": 1.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.8,
+   "g": 0.65
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.75
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes Venus en Leo?",
+    "Te habrán dicho | que amas ser admirado.",
+    "Pero ¿te has preguntado | a quién admiras tú?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Cada noche, en el campamento, | se sentaban en círculo junto al fuego | para verla bailar.",
+    "Sus pulseras de oro | atrapaban la llama, | y ella resplandecía."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Le encantaba que la miraran. | Pero cuando bailaban los demás, | les daba la espalda."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una noche, más allá del círculo, | vio una sombra en la oscuridad.",
+    "Una muchacha tímida | bailaba sola, | donde nadie podía verla."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "La bailarina se detuvo.",
+    "Tomó un tizón del fuego, | salió del círculo | y lo alzó ante la muchacha.",
+    "Baila, le dijo. | Quiero mirarte.",
+    "Y por primera vez | se sentó, y miró."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Leo | es un signo de fuego, | domicilio del Sol.",
+    "Calidez, generosidad, | fiesta.",
+    "Y Venus es gracia, | placer, belleza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los antiguos, Leo | es domicilio del Sol: | Venus es aquí huésped. | Signo sólido: el afecto se declara, | y es fiel. | Aquí sus términos, | de seis a once grados, | son talentosos, amantes del lujo.",
+    "En la India es Shukra en Simha. | El señor es Surya, el Sol, | a quien Shukra cuenta como enemigo. | Los clásicos hablan | de una pareja excelente: | un verso de su tiempo."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve generosidad, | calidez, sentido de la fiesta;",
+    "y una sombra: | querer ser el centro.",
+    "La tradición esotérica dice: | un cumplido es una pequeña luz.",
+    "Oro, llevado con gracia: | una luz que se regala | no se gasta."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus en Leo | no te pide brillar a solas.",
+    "Te pide admirar | tanto como eres admirado."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Desde aquella noche, junto al fuego, | las luces fueron muchas.",
+    "Un fuego compartido | no se hace más pequeño.",
+    "El amor no es un trono para uno solo."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes Venus | en Leo?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and glowing, with the wonder of a feast night around a great fire.",
+  "p2": "Here she is admiring at first, then cooler and a little proud, as someone who looks away.",
+  "p3": "Here she lowers her voice, hushed and curious, as if peering into the dark; the second sentence is tender.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, joy rising gently like a feast at dawn; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

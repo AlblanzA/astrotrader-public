@@ -1,0 +1,241 @@
+{
+ "id": "venere-leone",
+ "lang": "hi",
+ "planet": "venere",
+ "sign": "leone",
+ "accent": [
+  250,
+  142,
+  48
+ ],
+ "title": [
+  "शुक्र",
+  "सिंह में"
+ ],
+ "labels": {
+  "place": "सिंह",
+  "placeKeys": "ऊष्मा · उदारता · उत्सव",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आनंद · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "सूर्य का अतिथि",
+  "t2": "ज्योतिष",
+  "t2Text": "अपने समय का श्लोक",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "भव्यता से प्रेम करना",
+  "eso": "गूढ़",
+  "esoText": "एक प्रशंसा छोटा-सा प्रकाश है",
+  "cta1": "क्या आपका शुक्र सिंह में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.45,
+   "delay": 1.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.8,
+   "g": 0.65
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.75
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र सिंह में है?",
+    "आपसे शायद कहा गया होगा | कि आपको सराहा जाना पसंद है।",
+    "पर क्या आपने कभी सोचा है | कि आप किसे सराहते हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "हर शाम, रेगिस्तान के डेरे में, | सब आग के चारों ओर घेरे में बैठते | और उसका नृत्य देखते।",
+    "उसके सोने के कंगन लौ में चमकते, | और वह दमक उठती।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "उसे देखा जाना अच्छा लगता था। | पर जब दूसरे नाचते, | वह पीठ फेर लेती।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक रात, घेरे के बाहर, | उसे अँधेरे में एक परछाईं दिखी।",
+    "एक शर्मीली लड़की अकेली नाच रही थी, | जहाँ कोई उसे देख न सके।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "नर्तकी रुक गई।",
+    "उसने आग से एक जलती लकड़ी उठाई, | घेरे से बाहर निकली, | और रोशनी लड़की के सामने उठाई।",
+    "नाचो, उसने कहा। | मैं तुम्हें देखना चाहती हूँ।",
+    "और पहली बार | वह बैठ गई, और देखती रही।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में सिंह | अग्नि तत्व की राशि है, | सूर्य की स्वराशि।",
+    "ऊष्मा, उदारता, | उत्सव।",
+    "और शुक्र है लालित्य, | आनंद और सौंदर्य।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | सिंह सूर्य की स्वराशि है। | शुक्र यहाँ अतिथि है। | यह स्थिर राशि है। | यहाँ स्नेह खुलकर कहा जाता है, | और निष्ठावान रहता है। | यहाँ शुक्र की सीमा, | छह से ग्यारह अंश तक, | प्रतिभाशाली और वैभव-प्रेमी है।",
+    "भारत में यह सिंह का शुक्र है। | राशि का स्वामी सूर्य है, | जिसे शुक्र शत्रु मानता है। | शास्त्र उत्तम जीवनसाथी | की बात करते हैं। | यह अपने समय का श्लोक है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान उदारता देखता है, | ऊष्मा और उत्सव का भाव;",
+    "और एक छाया: | केंद्र बने रहना चाहना।",
+    "गूढ़ परंपरा कहती है: | एक प्रशंसा छोटा-सा प्रकाश है।",
+    "सोना, पर शालीनता से पहना हुआ। | दिया हुआ प्रकाश | घटता नहीं।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "सिंह का शुक्र | अकेले चमकने को नहीं कहता।",
+    "वह कहता है: जितनी प्रशंसा मिले, | उतनी करिए भी।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "उस रात से, आग के चारों ओर | बहुत-सी रोशनियाँ जलने लगीं।",
+    "बाँटी हुई आग | छोटी नहीं होती।",
+    "प्रेम अकेले का सिंहासन नहीं है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | सिंह में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and glowing, with the wonder of a feast night around a great fire.",
+  "p2": "Here she is admiring at first, then cooler and a little proud, as someone who looks away.",
+  "p3": "Here she lowers her voice, hushed and curious, as if peering into the dark; the second sentence is tender.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, joy rising gently like a feast at dawn; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

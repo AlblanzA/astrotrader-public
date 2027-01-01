@@ -1,0 +1,241 @@
+{
+ "id": "venere-leone",
+ "lang": "ja",
+ "planet": "venere",
+ "sign": "leone",
+ "accent": [
+  250,
+  142,
+  48
+ ],
+ "title": [
+  "金星",
+  "獅子座"
+ ],
+ "labels": {
+  "place": "獅子座",
+  "placeKeys": "温かさ · 気前のよさ · 祝祭",
+  "planet": "金星",
+  "planetKeys": "優美 · 喜び · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "太陽の客",
+  "t2": "ジョーティシュ",
+  "t2Text": "その時代の詩句",
+  "psy": "心理",
+  "psyText": "大きく愛する",
+  "eso": "秘教",
+  "esoText": "ほめ言葉は、小さな光",
+  "cta1": "あなたの金星は獅子座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.45,
+   "delay": 1.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.8,
+   "g": 0.65
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.75
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は獅子座にありますか。",
+    "きっと言われたことがあるでしょう。| 称賛されるのが好きなのだと。",
+    "でも、考えたことはありますか。| あなたは誰を称賛しているのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "毎晩、砂漠の野営地では、| みんなが焚き火を囲んで座り、| 彼女の踊りを見つめました。",
+    "金の腕輪が炎を映し、| 彼女は輝いていました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "見つめられるのが好きでした。| けれど、ほかの人が踊るとき、| 彼女は背を向けました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夜、輪の外の闇に、| ひとつの影が見えました。",
+    "内気な娘がひとり、| 誰にも見えない場所で | 踊っていたのです。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "踊り子は足を止めました。",
+    "焚き火から燃えさしを取り、| 輪の外へ出て、| 娘の前に明かりを掲げました。",
+    "踊って、と彼女は言いました。| あなたを見ていたいの。",
+    "そして初めて、| 彼女は腰を下ろし、見つめました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で獅子座は、| 火のサイン。| 太陽のドミサイルです。",
+    "温かさ、気前のよさ、| 祝う心。",
+    "そして金星は、優美さ、| 喜び、美しさです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 獅子座は太陽のドミサイル。| 金星はここでは客です。| 固定宮なので、| 愛情ははっきり告げられ、| 誠実に続きます。| ここでの金星のターム、| 六度から十一度は、| 才能があり、豪華さを好みます。",
+    "インドでは、シンハのシュクラ。| 主はスーリヤ、つまり太陽で、| シュクラは彼を敵に数えます。| 古典は、すぐれた伴侶を語ります。| その時代の詩句です。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、気前のよさ、| 温かさ、祝う心。",
+    "そして影。| 中心にいたがること。",
+    "秘教の伝統は言います。| ほめ言葉は、小さな光。",
+    "黄金を、優雅に身につける。| 贈った光は、| 減りません。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "獅子座の金星は、| ひとりで輝くことを求めません。",
+    "称賛されるだけ、あなたも称賛してほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "その夜から、焚き火のまわりに | たくさんの明かりが灯りました。",
+    "分かち合う火は、| 小さくなりません。",
+    "愛は一人のための玉座ではない。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 獅子座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and glowing, with the wonder of a feast night around a great fire.",
+  "p2": "Here she is admiring at first, then cooler and a little proud, as someone who looks away.",
+  "p3": "Here she lowers her voice, hushed and curious, as if peering into the dark; the second sentence is tender.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, joy rising gently like a feast at dawn; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

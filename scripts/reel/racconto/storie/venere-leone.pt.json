@@ -1,0 +1,241 @@
+{
+ "id": "venere-leone",
+ "lang": "pt",
+ "planet": "venere",
+ "sign": "leone",
+ "accent": [
+  250,
+  142,
+  48
+ ],
+ "title": [
+  "Vênus",
+  "em Leão"
+ ],
+ "labels": {
+  "place": "Leão",
+  "placeKeys": "calor · generosidade · festa",
+  "planet": "Vênus",
+  "planetKeys": "graça · prazer · beleza",
+  "t1": "Helenística",
+  "t1Text": "hóspede do Sol",
+  "t2": "Jyotish",
+  "t2Text": "um verso do seu tempo",
+  "psy": "Psicológica",
+  "psyText": "amar em grande",
+  "eso": "Esotérica",
+  "esoText": "um elogio é uma pequena luz",
+  "cta1": "Você tem Vênus em Leão?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.45,
+   "delay": 1.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.8,
+   "g": 0.65
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.75
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Vênus em Leão?",
+    "Devem ter lhe dito | que você ama ser admirado.",
+    "Mas você já se perguntou | quem você admira?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Toda noite, no acampamento, | sentavam-se em roda junto ao fogo | para vê-la dançar.",
+    "Suas pulseiras de ouro | apanhavam a chama, | e ela resplandecia."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ela adorava ser olhada. | Mas quando os outros dançavam, | virava as costas."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma noite, além da roda, | viu uma sombra no escuro.",
+    "Uma moça tímida | dançava sozinha, | onde ninguém podia vê-la."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "A dançarina parou.",
+    "Pegou um tição do fogo, | saiu da roda | e o ergueu diante da moça.",
+    "Dance, disse ela. | Quero olhar você.",
+    "E pela primeira vez | ela se sentou, e olhou."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Leão | é um signo de fogo, | domicílio do Sol.",
+    "Calor, generosidade, | festa.",
+    "E Vênus é graça, | prazer, beleza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os antigos, Leão | é domicílio do Sol: | Vênus aqui é hóspede. | Signo sólido: o afeto se declara, | e é fiel. | Aqui os seus termos, | de seis a onze graus, | são talentosos, amantes do luxo.",
+    "Na Índia é Shukra em Simha. | O senhor é Surya, o Sol, | que Shukra conta entre os inimigos. | Os clássicos falam | de um par excelente: | um verso do seu tempo."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê generosidade, | calor, senso de festa;",
+    "e uma sombra: | querer ser o centro.",
+    "A tradição esotérica diz: | um elogio é uma pequena luz.",
+    "Ouro, usado com graça: | uma luz que se dá | não se gasta."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vênus em Leão | não pede que você brilhe sozinho.",
+    "Pede que admire | tanto quanto é admirado."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Desde aquela noite, em volta do fogo, | as luzes foram muitas.",
+    "Um fogo partilhado | não fica menor.",
+    "O amor não é um trono para um só."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem Vênus | em Leão?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and glowing, with the wonder of a feast night around a great fire.",
+  "p2": "Here she is admiring at first, then cooler and a little proud, as someone who looks away.",
+  "p3": "Here she lowers her voice, hushed and curious, as if peering into the dark; the second sentence is tender.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, joy rising gently like a feast at dawn; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

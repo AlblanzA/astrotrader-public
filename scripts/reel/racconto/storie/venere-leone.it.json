@@ -1,0 +1,241 @@
+{
+ "id": "venere-leone",
+ "lang": "it",
+ "planet": "venere",
+ "sign": "leone",
+ "accent": [
+  250,
+  142,
+  48
+ ],
+ "title": [
+  "Venere",
+  "in Leone"
+ ],
+ "labels": {
+  "place": "Leone",
+  "placeKeys": "calore · generosità · festa",
+  "planet": "Venere",
+  "planetKeys": "grazia · piacere · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "ospite del Sole",
+  "t2": "Jyotish",
+  "t2Text": "un verso del suo tempo",
+  "psy": "Psicologica",
+  "psyText": "amare in grande",
+  "eso": "Esoterica",
+  "esoText": "un complimento è una piccola luce",
+  "cta1": "Hai Venere in Leone?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.45,
+   "delay": 1.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.8,
+   "g": 0.65
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "g": 0.75
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in Leone?",
+    "Ti avranno detto | che ami essere ammirato.",
+    "Ma ti sei mai chiesto | chi ammiri tu?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Ogni sera, nell'accampamento, | sedevano in cerchio attorno al fuoco | per guardarla danzare.",
+    "I bracciali d'oro | coglievano la fiamma, | e lei risplendeva."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Amava essere guardata. | Ma quando danzavano gli altri, | voltava le spalle."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una notte, oltre il cerchio, | vide un'ombra nel buio.",
+    "Una ragazza timida | danzava da sola, | dove nessuno poteva vederla."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "La danzatrice si fermò.",
+    "Prese un tizzone dal fuoco, | uscì dal cerchio | e lo alzò davanti alla ragazza.",
+    "Danza, disse. | Voglio guardarti.",
+    "E per la prima volta | si sedette, e guardò."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia il Leone | è un segno di fuoco, | domicilio del Sole.",
+    "Calore, generosità, | festa.",
+    "E Venere è grazia, | piacere, bellezza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli antichi il Leone | è domicilio del Sole: | Venere qui è ospite. | Segno solido: l'affetto si dichiara, | ed è fedele. | Qui i suoi termini, | da sei a undici gradi, | sono dotati, amanti del lusso.",
+    "In India è Shukra in Simha. | Il signore è Surya, il Sole, | che Shukra conta fra i nemici. | I classici parlano | di un compagno eccellente: | un verso del suo tempo."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede generosità, | calore, senso della festa;",
+    "e un'ombra: | voler essere il centro.",
+    "La tradizione esoterica dice: | un complimento è una piccola luce.",
+    "Oro, portato con grazia: | una luce donata | non si consuma."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in Leone | non ti chiede di brillare da solo.",
+    "Ti chiede di ammirare | quanto sei ammirato."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Da quella notte, attorno al fuoco, | le luci furono molte.",
+    "Un fuoco condiviso | non diventa più piccolo.",
+    "L'amore non è un trono per uno solo."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in Leone?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and glowing, with the wonder of a feast night around a great fire.",
+  "p2": "Here she is admiring at first, then cooler and a little proud, as someone who looks away.",
+  "p3": "Here she lowers her voice, hushed and curious, as if peering into the dark; the second sentence is tender.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered, touched.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: stately and warm for the ancient view, then lighter and a little amused for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, joy rising gently like a feast at dawn; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
