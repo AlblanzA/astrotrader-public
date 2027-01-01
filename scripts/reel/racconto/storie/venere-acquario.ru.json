@@ -1,0 +1,272 @@
+{
+ "id": "venere-acquario",
+ "lang": "ru",
+ "planet": "venere",
+ "sign": "acquario",
+ "accent": [
+  96,
+  224,
+  255
+ ],
+ "title": [
+  "Венера",
+  "в Водолее"
+ ],
+ "labels": {
+  "place": "Водолей",
+  "placeKeys": "свобода · дружба · непохожесть",
+  "planet": "Венера",
+  "planetKeys": "изящество · удовольствие · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "её встречают у порога",
+  "t2": "Джйотиш",
+  "t2Text": "дом друга, где много гостей",
+  "psy": "Психологическая",
+  "psyText": "любовь начинается с дружбы",
+  "eso": "Эзотерическая",
+  "esoText": "здесь любовь даёт простор",
+  "cta1": "Ваша Венера в Водолее?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 1,
+   "g": 0.35,
+   "delay": 0.9
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    3
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в Водолее?",
+    "Вам наверняка говорили, | что в любви вы держите дистанцию.",
+    "Но задумывались ли вы, | к кому вы правда близки?",
+    "Я расскажу вам историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина. | Она летала на воздушном шаре | над деревнями.",
+    "Она махала всем с высоты, | и все её любили."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Но когда кто-нибудь звал её: | спускайся, останься на ужин,",
+    "она сбрасывала мешок с песком | и поднималась выше. | Я принадлежу всем, | говорила она."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "На холме один человек | каждый вечер зажигал фонарь, | всегда на том же месте.",
+    "Она видела его | и пролетала мимо.",
+    "Однажды ночью она глянула вниз: | она знала каждую крышу | и ни одного лица."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Она потянула за шнур, | и шар тихо опустился | на холм.",
+    "Она бросила ему верёвку. | Он поймал её и не потянул: | он просто держал.",
+    "Улетишь, когда захочешь, | сказал он.",
+    "И она, впервые, | осталась до утра."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Водолей — | знак воздуха, фиксированный: | обитель Сатурна.",
+    "Свобода, дружба, | вкус к непохожему.",
+    "А Венера — это изящество, | удовольствие, красота."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних Водолей — | обитель Сатурна. | Но первый декан принадлежит Венере: | её встречают у порога, | с нежданной удачей.",
+    "В Индии это Шукра в Кумбхе: | хозяин знака, Шани, ей друг. | Классики говорят: | приятен всем."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит любовь, | что начинается с дружбы;",
+    "и тень: | исчезать, когда всё серьёзно.",
+    "Эзотерическая традиция говорит: | за восемь лет Венера чертит | в небе звезду: | порядок, который виден | лишь издалека."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в Водолее | не просит отказаться | от свободы.",
+    "Она просит быть близким одному, а не только всем."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "С тех пор она всё так же летает | над деревнями.",
+    "Но каждый вечер шар | опускается на тот же холм.",
+    "Свободный — не значит отсутствующий."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в Водолее?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright, airy and unhurried, like a clear day seen from the sky.",
+  "p2": "Here she is playful at first, then lighter and a little evasive, as someone who slips away with a smile.",
+  "p3": "Here she lowers her voice, calm and a little wistful; the last sentence is hushed and lonely.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the man's words are plain and gentle, and the last sentence opens like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like an open sky at evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

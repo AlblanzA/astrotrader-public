@@ -1,0 +1,272 @@
+{
+ "id": "venere-acquario",
+ "lang": "zh",
+ "planet": "venere",
+ "sign": "acquario",
+ "accent": [
+  96,
+  224,
+  255
+ ],
+ "title": [
+  "金星",
+  "在水瓶座"
+ ],
+ "labels": {
+  "place": "水瓶座",
+  "placeKeys": "自由 · 友誼 · 不同",
+  "planet": "金星",
+  "planetKeys": "優雅 · 愉悅 · 美",
+  "t1": "希臘化",
+  "t1Text": "在門口就受到迎接",
+  "t2": "吠陀占星",
+  "t2Text": "朋友的家，賓客滿堂",
+  "psy": "心理",
+  "psyText": "愛從友誼開始",
+  "eso": "秘傳",
+  "esoText": "在這裡，愛留出空間",
+  "cta1": "你的金星在水瓶座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 1,
+   "g": 0.35,
+   "delay": 0.9
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    3
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在水瓶座嗎？",
+    "也許有人告訴過你，| 你在愛裡總保持距離。",
+    "可是你有沒有想過，| 你真正親近的是誰？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人，| 她乘著熱氣球，| 飛過一座座村莊。",
+    "她從天上向大家揮手，| 人人都喜歡她。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "可是每當有人喊她：| 下來吧，留下吃晚飯，",
+    "她就丟下一袋沙，| 飛得更高。| 我屬於所有人，| 她說。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "山丘上有一個男人，| 每晚點起一盞燈，| 總在同一個地方。",
+    "她看見了，| 又飛了過去。",
+    "一天夜裡，她往下看：| 每片屋頂她都認得，| 卻不認得一張臉。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "她拉動繩索，| 熱氣球輕輕落在山丘上。",
+    "她把纜繩拋給他。| 他接住了，沒有拉，| 只是握著。",
+    "你想走，隨時可以走，| 他說。",
+    "而她，第一次，| 留到了天亮。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，水瓶座 | 是風象的固定星座，| 是土星的廟。",
+    "自由、友誼、| 欣賞與眾不同。",
+    "而金星是優雅、| 愉悅與美。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古人看來，| 水瓶座是土星的廟。| 但第一旬歸金星：| 它在門口就受到迎接，| 還有意外的好運。",
+    "在印度，宮主是土星，| 是金星的朋友。| 經典說：人人喜愛。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到 | 從友誼開始的愛；",
+    "也看到陰影：| 一認真就消失。",
+    "秘傳的傳統說：| 八年裡，金星在天上 | 畫出一顆星：| 只有從遠處 | 才看得見的秩序。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "水瓶座的金星 | 並不要求你放棄自由。",
+    "它請你親近一人，不只是眾人。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "從那以後，她依然 | 飛過一座座村莊。",
+    "但每天傍晚，熱氣球 | 都落在同一座山丘。",
+    "自由不等於缺席。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在水瓶座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright, airy and unhurried, like a clear day seen from the sky.",
+  "p2": "Here she is playful at first, then lighter and a little evasive, as someone who slips away with a smile.",
+  "p3": "Here she lowers her voice, calm and a little wistful; the last sentence is hushed and lonely.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the man's words are plain and gentle, and the last sentence opens like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like an open sky at evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

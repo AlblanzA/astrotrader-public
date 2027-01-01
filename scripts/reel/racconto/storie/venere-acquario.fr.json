@@ -1,0 +1,272 @@
+{
+ "id": "venere-acquario",
+ "lang": "fr",
+ "planet": "venere",
+ "sign": "acquario",
+ "accent": [
+  96,
+  224,
+  255
+ ],
+ "title": [
+  "Vénus",
+  "en Verseau"
+ ],
+ "labels": {
+  "place": "Verseau",
+  "placeKeys": "liberté · amitié · différence",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "accueillie à la porte",
+  "t2": "Jyotish",
+  "t2Text": "chez un ami, beaucoup d'invités",
+  "psy": "Psychologique",
+  "psyText": "l'amour commence en amitié",
+  "eso": "Ésotérique",
+  "esoText": "ici, l'amour laisse de la place",
+  "cta1": "As-tu Vénus en Verseau ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 1,
+   "g": 0.35,
+   "delay": 0.9
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    3
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en Verseau ?",
+    "On t'a sans doute dit | qu'en amour tu es distant.",
+    "Mais t'es-tu déjà demandé | de qui tu es vraiment proche ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui volait en montgolfière | au-dessus des villages.",
+    "D'en haut, | elle saluait tout le monde, | et tout le monde l'aimait."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mais quand quelqu'un lui disait : | descends, reste dîner,",
+    "elle lâchait un sac de lest | et montait plus haut. | Je suis à tout le monde, | disait-elle."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Sur une colline, un homme | allumait chaque soir une lampe, | toujours au même endroit.",
+    "Elle la voyait, | et passait son chemin.",
+    "Une nuit, elle regarda en bas : | elle connaissait chaque toit, | et aucun visage."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Elle tira la corde, | et le ballon descendit doucement | sur la colline.",
+    "Elle lui lança l'amarre. | Il la prit et ne tira pas : | il la tint, simplement.",
+    "Tu peux repartir quand tu veux, | dit-il.",
+    "Et elle, pour la première fois, | resta jusqu'au matin."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Verseau | est un signe d'air, fixe : | domicile de Saturne.",
+    "La liberté, l'amitié, | le goût de ce qui est différent.",
+    "Et Vénus est grâce, | plaisir, beauté."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les anciens, le Verseau | est le domicile de Saturne. | Mais le premier décan est à Vénus : | on l'accueille à la porte, | avec une chance inattendue.",
+    "En Inde, c'est Shukra en Kumbha : | le maître, Shani, est un ami. | Les classiques disent : | aimé de tous."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit un amour | qui commence en amitié ;",
+    "et une ombre : | disparaître | quand cela devient sérieux.",
+    "La tradition ésotérique dit : | en huit ans, Vénus dessine | une étoile dans le ciel : | un ordre qu'on ne voit que de loin."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en Verseau | ne te demande pas | de renoncer à la liberté.",
+    "Elle te demande d'être proche de quelqu'un."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Depuis, elle vole encore | au-dessus des villages.",
+    "Mais chaque soir, le ballon | descend sur la même colline.",
+    "Libre ne veut pas dire absent."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en Verseau ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright, airy and unhurried, like a clear day seen from the sky.",
+  "p2": "Here she is playful at first, then lighter and a little evasive, as someone who slips away with a smile.",
+  "p3": "Here she lowers her voice, calm and a little wistful; the last sentence is hushed and lonely.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the man's words are plain and gentle, and the last sentence opens like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like an open sky at evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "id": "venere-acquario",
+ "lang": "ja",
+ "planet": "venere",
+ "sign": "acquario",
+ "accent": [
+  96,
+  224,
+  255
+ ],
+ "title": [
+  "金星",
+  "水瓶座"
+ ],
+ "labels": {
+  "place": "水瓶座",
+  "placeKeys": "自由 · 友情 · 違い",
+  "planet": "金星",
+  "planetKeys": "優美 · 喜び · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "戸口で迎えられる",
+  "t2": "ジョーティシュ",
+  "t2Text": "客の多い、友の家",
+  "psy": "心理",
+  "psyText": "愛は友情から始まる",
+  "eso": "秘教",
+  "esoText": "ここで愛は余白を残す",
+  "cta1": "あなたの金星は水瓶座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 1,
+   "g": 0.35,
+   "delay": 0.9
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    3
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は水瓶座にありますか。",
+    "きっと言われたことがあるでしょう。| 恋では距離を置く人だと。",
+    "でも、考えたことはありますか。| 本当は誰のそばにいるのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかし、気球に乗って | 村々の上を飛ぶ | 女の人がいました。",
+    "空からみんなに手を振り、| みんなに好かれていました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "けれど誰かが、| 降りておいで、夕食を一緒に、| と声をかけると、",
+    "彼女は砂袋をひとつ落として、| もっと高くのぼりました。| 私はみんなのもの、| と言って。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある丘の上で、ひとりの男が | 毎晩あかりを灯していました。| いつも同じ場所で。",
+    "彼女はそれを見て、| 通りすぎました。",
+    "ある夜、下を見ました。| どの屋根も知っているのに、| 顔はひとつも知りません。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "彼女は綱を引き、| 気球は静かに | 丘へ降りました。",
+    "彼女はロープを投げました。| 男は受けとり、引きません。| ただ、持っていました。",
+    "いつでも発っていい、| と男は言いました。",
+    "そして彼女は初めて、| 朝までそこにいました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で水瓶座は、| 風のサイン、不動のサイン。| 土星のドミサイルです。",
+    "自由、友情、| 違うものを好む心。",
+    "そして金星は、優美さ、| 喜び、美しさです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 水瓶座は土星のドミサイル。| けれど第一デカンは金星のもの。| 戸口で迎えられ、| 思いがけない幸運に恵まれます。",
+    "インドでは、クンバのシュクラ。| 主のシャニは友です。| 古典は語ります。| 誰からも好かれる、と。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 友情から始まる愛。",
+    "そして影。| 真剣になると姿を消すこと。",
+    "秘教の伝統は言います。| 八年で金星は空に | 星を描く。| 遠くからしか見えない秩序です。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "水瓶座の金星は、| 自由を捨てよとは言いません。",
+    "皆だけでなく、一人のそばに。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "それからも彼女は、| 村々の上を飛んでいます。",
+    "けれど毎晩、気球は | 同じ丘に降りるのです。",
+    "自由は、| 不在という意味ではない。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 水瓶座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright, airy and unhurried, like a clear day seen from the sky.",
+  "p2": "Here she is playful at first, then lighter and a little evasive, as someone who slips away with a smile.",
+  "p3": "Here she lowers her voice, calm and a little wistful; the last sentence is hushed and lonely.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the man's words are plain and gentle, and the last sentence opens like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like an open sky at evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "id": "venere-acquario",
+ "lang": "en",
+ "planet": "venere",
+ "sign": "acquario",
+ "accent": [
+  96,
+  224,
+  255
+ ],
+ "title": [
+  "Venus",
+  "in Aquarius"
+ ],
+ "labels": {
+  "place": "Aquarius",
+  "placeKeys": "freedom · friendship · difference",
+  "planet": "Venus",
+  "planetKeys": "grace · pleasure · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "welcomed at the door",
+  "t2": "Jyotish",
+  "t2Text": "a friend's house, many guests",
+  "psy": "Psychological",
+  "psyText": "love begins as friendship",
+  "eso": "Esoteric",
+  "esoText": "here love leaves room",
+  "cta1": "Is your Venus in Aquarius?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 1,
+   "g": 0.35,
+   "delay": 0.9
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    3
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Venus in Aquarius?",
+    "You were surely told | you are distant in love.",
+    "But have you ever asked | who you are truly close to?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who flew a balloon | over the villages.",
+    "She waved to everyone, | and everyone loved her."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "But when someone called, | come down, stay for supper,",
+    "she dropped a sandbag | and rose higher. | I am everyone's, | she said."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "On a hill, each evening, | a man lit a lamp | in the same place.",
+    "She saw it, | and drifted past.",
+    "One night she looked down: | she knew every roof, | and not one face."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "She pulled the cord, | and the balloon came down | on the hill.",
+    "She threw him the rope. | He took it and did not pull: | he only held it.",
+    "Leave whenever you like, | he said.",
+    "And she, for the first time, | stayed until morning."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Aquarius | is a fixed air sign, | Saturn's domicile.",
+    "Freedom, friendship, | what is different.",
+    "And Venus is grace, | pleasure, beauty."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancients, Aquarius | is Saturn's domicile. | But the first decan is hers: | Venus is welcomed at the door, | with unexpected fortune.",
+    "In India, Shukra in Kumbha: | its lord Shani is a friend. | The classics say: | liked by all."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees a love | that begins as friendship;",
+    "and a shadow: | vanishing when it gets serious.",
+    "The esoteric tradition says: | in eight years Venus draws a star: | an order seen only from afar."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in Aquarius | does not ask you | to give up freedom.",
+    "It asks you to be close to one, not only to all."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She still flies | over the villages.",
+    "But every evening | she comes down on the same hill.",
+    "Free does not mean absent."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in Aquarius?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright, airy and unhurried, like a clear day seen from the sky.",
+  "p2": "Here she is playful at first, then lighter and a little evasive, as someone who slips away with a smile.",
+  "p3": "Here she lowers her voice, calm and a little wistful; the last sentence is hushed and lonely.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the man's words are plain and gentle, and the last sentence opens like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like an open sky at evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "id": "venere-acquario",
+ "lang": "hi",
+ "planet": "venere",
+ "sign": "acquario",
+ "accent": [
+  96,
+  224,
+  255
+ ],
+ "title": [
+  "शुक्र",
+  "कुंभ में"
+ ],
+ "labels": {
+  "place": "कुंभ",
+  "placeKeys": "स्वतंत्रता · मित्रता · अनोखापन",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आनंद · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "द्वार पर ही स्वागत",
+  "t2": "ज्योतिष",
+  "t2Text": "मित्र का घर, बहुत अतिथि",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "प्रेम मित्रता से शुरू होता है",
+  "eso": "गूढ़",
+  "esoText": "यहाँ प्रेम जगह छोड़ता है",
+  "cta1": "क्या आपका शुक्र कुंभ में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 1,
+   "g": 0.35,
+   "delay": 0.9
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    3
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र कुंभ में है?",
+    "आपसे शायद कहा गया होगा | कि प्रेम में आप दूर-दूर रहते हैं।",
+    "पर क्या आपने कभी सोचा है | कि आप सचमुच किसके पास हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक थी स्त्री, | जो गरम हवा के गुब्बारे में | गाँवों के ऊपर उड़ती थी।",
+    "वह ऊपर से सबको हाथ हिलाती, | और सब उसे चाहते थे।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "पर जब कोई कहता: | नीचे आओ, खाने पर रुक जाओ,",
+    "तो वह रेत की एक बोरी गिराती | और ऊपर उठ जाती। | मैं तो सबकी हूँ, | वह कहती।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक पहाड़ी पर एक आदमी | हर शाम दीया जलाता था, | हमेशा उसी जगह।",
+    "वह उसे देखती, | और आगे निकल जाती।",
+    "एक रात उसने नीचे देखा: | वह हर छत पहचानती थी, | पर एक भी चेहरा नहीं।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "उसने डोरी खींची, | और गुब्बारा धीरे-धीरे | पहाड़ी पर उतर आया।",
+    "उसने उसकी ओर रस्सी फेंकी। | आदमी ने थामी, पर खींची नहीं: | बस पकड़े रहा।",
+    "जब चाहो, चली जाना, | उसने कहा।",
+    "और वह, पहली बार, | सुबह तक रुकी रही।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में कुंभ | वायु तत्व की स्थिर राशि है, | शनि की स्वराशि।",
+    "स्वतंत्रता, मित्रता, | अलग चीज़ों की पसंद।",
+    "और शुक्र है लालित्य, | आनंद और सौंदर्य।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | कुंभ शनि की स्वराशि है। | पर पहला डेकन शुक्र का है: | द्वार पर ही उसका स्वागत होता है, | अप्रत्याशित सौभाग्य के साथ।",
+    "भारत में यह कुंभ का शुक्र है: | स्वामी शनि उसका मित्र है। | शास्त्र कहते हैं: | सबको प्रिय।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान देखता है | मित्रता से शुरू होता प्रेम;",
+    "और एक छाया: | बात गंभीर होते ही | ग़ायब हो जाना।",
+    "गूढ़ परंपरा कहती है: | आठ वर्षों में शुक्र | आकाश में एक तारा बनाता है: | वह व्यवस्था जो केवल | दूर से दिखती है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "कुंभ का शुक्र | स्वतंत्रता छोड़ने को नहीं कहता।",
+    "वह कहता है: किसी एक के पास रहिए, | केवल सबके नहीं।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "तब से वह आज भी | गाँवों के ऊपर उड़ती है।",
+    "पर हर शाम गुब्बारा | उसी पहाड़ी पर उतरता है।",
+    "स्वतंत्र होना | अनुपस्थित होना नहीं है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | कुंभ में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright, airy and unhurried, like a clear day seen from the sky.",
+  "p2": "Here she is playful at first, then lighter and a little evasive, as someone who slips away with a smile.",
+  "p3": "Here she lowers her voice, calm and a little wistful; the last sentence is hushed and lonely.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the man's words are plain and gentle, and the last sentence opens like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like an open sky at evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

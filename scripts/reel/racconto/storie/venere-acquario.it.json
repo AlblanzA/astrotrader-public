@@ -1,0 +1,272 @@
+{
+ "id": "venere-acquario",
+ "lang": "it",
+ "planet": "venere",
+ "sign": "acquario",
+ "accent": [
+  96,
+  224,
+  255
+ ],
+ "title": [
+  "Venere",
+  "in Acquario"
+ ],
+ "labels": {
+  "place": "Acquario",
+  "placeKeys": "libertà · amicizia · diversità",
+  "planet": "Venere",
+  "planetKeys": "grazia · piacere · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "accolta sulla porta",
+  "t2": "Jyotish",
+  "t2Text": "casa di un amico, molti ospiti",
+  "psy": "Psicologica",
+  "psyText": "l'amore comincia come amicizia",
+  "eso": "Esoterica",
+  "esoText": "qui l'amore lascia spazio",
+  "cta1": "Hai Venere in Acquario?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 1,
+   "g": 0.35,
+   "delay": 0.9
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    3
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in Acquario?",
+    "Ti avranno detto | che in amore sei distante.",
+    "Ma ti sei mai chiesto | a chi sei davvero vicino?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che volava in mongolfiera | sopra i villaggi.",
+    "Salutava tutti dall'alto, | e tutti le volevano bene."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ma quando qualcuno le diceva: | scendi, resta a cena,",
+    "lei lasciava cadere | un sacco di zavorra | e saliva più in alto. | Io sono di tutti, | diceva."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Su una collina un uomo | accendeva ogni sera un lume, | sempre nello stesso posto.",
+    "Lei lo vedeva, | e passava oltre.",
+    "Una notte guardò giù: | conosceva ogni tetto, | e nessun volto."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Tirò la corda, | e la mongolfiera scese piano | sulla collina.",
+    "Gli lanciò la fune. | Lui la prese e non tirò: | la tenne soltanto.",
+    "Puoi ripartire quando vuoi, | disse.",
+    "E lei, per la prima volta, | restò fino al mattino."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia l'Acquario | è un segno d'aria, fisso: | domicilio di Saturno.",
+    "La libertà, l'amicizia, | il gusto per ciò che è diverso.",
+    "E Venere è grazia, | piacere, bellezza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli antichi l'Acquario | è domicilio di Saturno. | Ma il primo decano è di Venere: | è accolta sulla porta, | con fortune inattese.",
+    "In India è Shukra in Kumbha: | il signore, Shani, le è amico. | I classici dicono: | gradito a tutti."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede un amore | che comincia come amicizia;",
+    "e un'ombra: | sparire quando si fa serio.",
+    "La tradizione esoterica dice: | in otto anni Venere disegna | una stella nel cielo: | un ordine che si vede | solo da lontano."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in Acquario | non ti chiede | di rinunciare alla libertà.",
+    "Ti chiede di stare vicino a uno, non solo a tutti."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Da allora vola ancora | sopra i villaggi.",
+    "Ma ogni sera la mongolfiera | scende sulla stessa collina.",
+    "Libero non vuol dire assente."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in Acquario?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright, airy and unhurried, like a clear day seen from the sky.",
+  "p2": "Here she is playful at first, then lighter and a little evasive, as someone who slips away with a smile.",
+  "p3": "Here she lowers her voice, calm and a little wistful; the last sentence is hushed and lonely.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the man's words are plain and gentle, and the last sentence opens like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like an open sky at evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
