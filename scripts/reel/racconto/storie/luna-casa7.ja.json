@@ -1,0 +1,213 @@
+{
+ "id": "luna-casa7",
+ "lang": "ja",
+ "planet": "luna",
+ "house": 7,
+ "accent": [
+  132,
+  206,
+  255
+ ],
+ "title": [
+  "月",
+  "第7ハウス"
+ ],
+ "labels": {
+  "place": "第7ハウス",
+  "placeKeys": "他者 · 結婚 · 契約",
+  "planet": "月",
+  "planetKeys": "感情 · 欲求 · 気分",
+  "t1": "ヘレニズム",
+  "t1Text": "ふさわしい結婚",
+  "t2": "ジョーティシュ",
+  "t2Text": "魅力と情熱、そして嫉妬",
+  "psy": "心理",
+  "psyText": "気分を決めるのは、誰？",
+  "eso": "秘教",
+  "esoText": "月にも、連れが要る",
+  "cta1": "あなたの月は第7ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "oars",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は第七ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| いつも誰かが必要な人だと。",
+    "でも、相手が悲しいとき、| あなたの一日はどうなりますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、ひとりの女が、| 凍った湖でスケートをしていました。| いつも、愛する人と | 手をつないで。",
+    "彼が笑うと、女は飛ぶようでした。| 彼の顔がくもると、| 女の足は重くなりました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "毎朝、| 空を見るより先に、| 女は彼の顔を見ました。| 今日がどんな日か、知るために。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夕方、彼は手を離しました。| 少し座ってくるよ、と言いました。",
+    "女は氷の上に、ひとり。| どうやって一歩を出すのか、| わかりませんでした。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "そのとき、湖に月がのぼりました。| 女はゆっくりと、| 片足で滑り出しました。",
+    "自分だけの円を描きました。| 少しゆがんでいました。| でも、自分の円でした。",
+    "岸から、彼が見ていました。| そして、ほほえみました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第七ハウスは、| 西の地平線、| 星が沈むところです。",
+    "それは、自分以外の人。| 結婚、パートナー、| 契約、表立ったライバル。",
+    "そして月は、感情と欲求、| 行き来する気分です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| ここを、沈むところと呼びました。| 結婚のハウスです。| 夜、月が満ちつつあり、| やさしい星に見られていれば、| 似合いのふたりを見ました。",
+    "インドでは、| 伴侶のハウスです。| 魅力と、深く恋する相手。| ときには、嫉妬も。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 絆の中に | 安定を求める心です。",
+    "危ういのは、| 自分の気分を、| 相手に決めさせてしまうこと。",
+    "秘教の伝統は言います。| 月は、借りた光で | 輝いていると。",
+    "月にさえ、| 連れが要るのです。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第七ハウスの月は、| 孤独を求めません。",
+    "自分の歩みを、守って。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "ふたりは今も、| 毎晩いっしょに滑ります。",
+    "でも、はじめに、それぞれが | 円をひとつ描きます。| やがて、ふたつの円がふれ合い、| ふたりは手をつなぎます。",
+    "近いことは、| 溶け合うことではありません。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 第七ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and light as if gliding; the second sentence lifts with joy, then slows down and grows heavy.",
+  "p2": "Here she is tender and a little worried, speaking softly, as if watching someone's face.",
+  "p3": "Here she is hushed and lost, very quiet, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: slow and amazed, growing in confidence; the last sentence is a warm smile.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

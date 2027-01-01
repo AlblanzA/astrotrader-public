@@ -1,0 +1,213 @@
+{
+ "id": "luna-casa7",
+ "lang": "es",
+ "planet": "luna",
+ "house": 7,
+ "accent": [
+  132,
+  206,
+  255
+ ],
+ "title": [
+  "Luna",
+  "en casa 7"
+ ],
+ "labels": {
+  "place": "Casa 7",
+  "placeKeys": "el otro · matrimonio · acuerdos",
+  "planet": "Luna",
+  "planetKeys": "emociones · necesidades · ánimo",
+  "t1": "Helenística",
+  "t1Text": "bodas bien avenidas",
+  "t2": "Jyotish",
+  "t2Text": "encanto, pasión y celos",
+  "psy": "Psicológica",
+  "psyText": "¿quién decide tu ánimo?",
+  "eso": "Esotérica",
+  "esoText": "hasta la Luna quiere compañía",
+  "cta1": "¿Tienes la Luna en casa 7?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "oars",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en la casa siete?",
+    "Te habrán dicho | que siempre necesitas a alguien.",
+    "Pero cuando el otro está triste, | ¿qué pasa con tu día?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | que patinaba en un lago helado, | siempre de la mano | del hombre al que amaba.",
+    "Cuando él reía, ella volaba. | Cuando él estaba sombrío, | a ella le pesaban los pies."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Cada mañana, | antes incluso de mirar el cielo, | miraba la cara de él, | para saber qué día hacía."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una tarde, él le soltó la mano. | Voy a sentarme un rato, dijo.",
+    "Ella se quedó sola en el hielo. | No sabía | cómo dar un solo paso."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Entonces la luna salió sobre el lago. | Y ella se impulsó, despacio, | con un solo pie.",
+    "Dibujó un círculo, todo suyo. | Estaba un poco torcido. | Pero era suyo.",
+    "Desde la orilla, él la miraba. | Y sonrió."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa siete | es el horizonte del oeste, | donde los astros se ponen.",
+    "Es el otro: | matrimonio, socios, | acuerdos, rivales declarados.",
+    "Y la Luna es emoción, necesidad, | ánimos que van y vienen."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos | llamaban a este lugar el ocaso, | la casa de las bodas. | De noche, con la Luna creciente | y un astro benévolo, | veían una pareja bien avenida.",
+    "En la India | es la casa del cónyuge: | encanto, una pareja muy enamorada, | y a veces celos."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve un corazón | que busca su equilibrio | en un vínculo.",
+    "El riesgo | es dejar que el otro | decida tu ánimo.",
+    "La tradición esotérica recuerda | que la Luna brilla | con luz reflejada:",
+    "también la Luna | necesita compañía."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en la casa siete | no te pide estar a solas.",
+    "Te pide llevar tu propio paso."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Siguen patinando juntos, | cada tarde.",
+    "Pero antes, cada uno | dibuja un círculo. | Luego los dos círculos se tocan, | y ellos se dan la mano.",
+    "Cerca | no significa fundidos."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en la casa siete?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and light as if gliding; the second sentence lifts with joy, then slows down and grows heavy.",
+  "p2": "Here she is tender and a little worried, speaking softly, as if watching someone's face.",
+  "p3": "Here she is hushed and lost, very quiet, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: slow and amazed, growing in confidence; the last sentence is a warm smile.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

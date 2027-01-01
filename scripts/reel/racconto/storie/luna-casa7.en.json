@@ -1,0 +1,213 @@
+{
+ "id": "luna-casa7",
+ "lang": "en",
+ "planet": "luna",
+ "house": 7,
+ "accent": [
+  132,
+  206,
+  255
+ ],
+ "title": [
+  "The Moon",
+  "in the 7th house"
+ ],
+ "labels": {
+  "place": "7th house",
+  "placeKeys": "the other · marriage · agreements",
+  "planet": "Moon",
+  "planetKeys": "feelings · needs · moods",
+  "t1": "Hellenistic",
+  "t1Text": "a well-matched marriage",
+  "t2": "Jyotish",
+  "t2Text": "charm, passion and jealousy",
+  "psy": "Psychological",
+  "psyText": "who decides your mood?",
+  "eso": "Esoteric",
+  "esoText": "even the Moon needs company",
+  "cta1": "Is your Moon in the 7th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "oars",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in the seventh house?",
+    "You were probably told | you always need someone.",
+    "But when they are sad, | what happens to your day?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who skated on a frozen lake, | always hand in hand | with the man she loved.",
+    "When he laughed, she flew. | When he was gloomy, | her feet grew heavy."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Every morning, | before she even looked at the sky, | she looked at his face, | to know what kind of day it was."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One evening he let go of her hand. | I need to sit for a while, he said.",
+    "She stood alone on the ice. | She did not know | how to take a single step."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Then the moon rose over the lake. | And she pushed off, slowly, | on one foot.",
+    "She drew a circle, all her own. | It was a little crooked. | It was hers.",
+    "From the shore, he was watching. | And he smiled."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the seventh house | is the western horizon, | where the stars go down.",
+    "It is the other person: | marriage, partners, | agreements, open rivals.",
+    "And the Moon is feeling, need, | the moods that come and go."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | called this place the setting, | the house of marriage. | By night, with a waxing Moon | and a kindly star, | they saw a couple well matched.",
+    "In India | it is the house of the spouse: | charm, a partner deeply in love, | and sometimes jealousy."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees a heart | that looks for its balance | in a bond.",
+    "The risk | is letting the other | decide your mood.",
+    "The esoteric tradition remembers | that the Moon shines | with borrowed light:",
+    "even the Moon | needs company."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in the seventh house | does not ask you to stand alone.",
+    "It asks you to keep your own step."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "They still skate together, | every evening.",
+    "But first, each one | draws a circle. | Then the two circles touch, | and they take each other's hand.",
+    "Close | is not the same as merged."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in the seventh house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and light as if gliding; the second sentence lifts with joy, then slows down and grows heavy.",
+  "p2": "Here she is tender and a little worried, speaking softly, as if watching someone's face.",
+  "p3": "Here she is hushed and lost, very quiet, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: slow and amazed, growing in confidence; the last sentence is a warm smile.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

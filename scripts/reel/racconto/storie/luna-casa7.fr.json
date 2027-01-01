@@ -1,0 +1,213 @@
+{
+ "id": "luna-casa7",
+ "lang": "fr",
+ "planet": "luna",
+ "house": 7,
+ "accent": [
+  132,
+  206,
+  255
+ ],
+ "title": [
+  "Lune",
+  "en maison 7"
+ ],
+ "labels": {
+  "place": "Maison 7",
+  "placeKeys": "l'autre · mariage · accords",
+  "planet": "Lune",
+  "planetKeys": "émotions · besoins · humeurs",
+  "t1": "Hellénistique",
+  "t1Text": "des noces bien assorties",
+  "t2": "Jyotish",
+  "t2Text": "charme, passion et jalousie",
+  "psy": "Psychologique",
+  "psyText": "qui décide de ton humeur ?",
+  "eso": "Ésotérique",
+  "esoText": "même la Lune veut compagnie",
+  "cta1": "As-tu la Lune en maison 7 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "oars",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en maison sept ?",
+    "On t'a sans doute dit | que tu as toujours besoin de quelqu'un.",
+    "Mais quand l'autre est triste, | que devient ta journée ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui patinait sur un lac gelé, | toujours main dans la main | avec l'homme qu'elle aimait.",
+    "Quand il riait, elle volait. | Quand il était sombre, | ses pieds à elle devenaient lourds."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Chaque matin, | avant même de regarder le ciel, | elle regardait son visage, | pour savoir quel temps il faisait."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un soir, il lâcha sa main. | Je vais m'asseoir un peu, dit-il.",
+    "Elle resta seule sur la glace. | Elle ne savait plus | faire un seul pas."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Puis la lune se leva sur le lac. | Et elle s'élança, doucement, | sur un seul pied.",
+    "Elle traça un cercle, rien qu'à elle. | Il était un peu tordu. | Mais c'était le sien.",
+    "Depuis la rive, il la regardait. | Et il sourit."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison sept | est l'horizon de l'ouest, | là où les astres se couchent.",
+    "C'est l'autre : | mariage, associés, | accords, rivaux déclarés.",
+    "Et la Lune, c'est l'émotion, le besoin, | les humeurs qui vont et viennent."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | appelaient ce lieu le couchant, | la maison des noces. | La nuit, avec une Lune croissante | et un astre bienveillant, | ils voyaient un couple bien assorti.",
+    "En Inde, | c'est la maison du conjoint : | du charme, un partenaire très épris, | et parfois de la jalousie."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit un cœur | qui cherche son équilibre | dans un lien.",
+    "Le risque, | c'est de laisser l'autre | décider de ton humeur.",
+    "La tradition ésotérique rappelle | que la Lune brille | d'une lumière reflétée :",
+    "même la Lune | a besoin de compagnie."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en maison sept | ne te demande pas la solitude.",
+    "Elle te demande de garder ton pas."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ils patinent encore ensemble, | chaque soir.",
+    "Mais d'abord, chacun | trace un cercle. | Puis les deux cercles se touchent, | et ils se prennent la main.",
+    "Proches | ne veut pas dire confondus."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en maison sept ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and light as if gliding; the second sentence lifts with joy, then slows down and grows heavy.",
+  "p2": "Here she is tender and a little worried, speaking softly, as if watching someone's face.",
+  "p3": "Here she is hushed and lost, very quiet, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: slow and amazed, growing in confidence; the last sentence is a warm smile.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

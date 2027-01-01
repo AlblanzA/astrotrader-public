@@ -1,0 +1,213 @@
+{
+ "id": "luna-casa7",
+ "lang": "pt",
+ "planet": "luna",
+ "house": 7,
+ "accent": [
+  132,
+  206,
+  255
+ ],
+ "title": [
+  "Lua",
+  "na casa 7"
+ ],
+ "labels": {
+  "place": "Casa 7",
+  "placeKeys": "o outro · casamento · acordos",
+  "planet": "Lua",
+  "planetKeys": "emoções · necessidades · humor",
+  "t1": "Helenística",
+  "t1Text": "núpcias bem combinadas",
+  "t2": "Jyotish",
+  "t2Text": "encanto, paixão e ciúme",
+  "psy": "Psicológica",
+  "psyText": "quem decide o seu humor?",
+  "eso": "Esotérica",
+  "esoText": "até a Lua quer companhia",
+  "cta1": "Você tem a Lua na casa 7?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "oars",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua na casa sete?",
+    "Devem ter lhe dito | que você sempre precisa de alguém.",
+    "Mas quando o outro está triste, | o que acontece com o seu dia?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que patinava num lago congelado, | sempre de mãos dadas | com o homem que amava.",
+    "Quando ele ria, ela voava. | Quando ele ficava sombrio, | os pés dela pesavam."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Toda manhã, | antes mesmo de olhar o céu, | ela olhava o rosto dele, | para saber que dia fazia."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma tarde, ele soltou a mão dela. | Vou me sentar um pouco, disse.",
+    "Ela ficou sozinha no gelo. | Não sabia | dar um único passo."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Então a lua nasceu sobre o lago. | E ela tomou impulso, devagar, | num pé só.",
+    "Desenhou um círculo, todo seu. | Era um pouco torto. | Mas era dela.",
+    "Da margem, ele a olhava. | E sorriu."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa sete | é o horizonte do oeste, | onde os astros se põem.",
+    "É o outro: | casamento, sócios, | acordos, rivais declarados.",
+    "E a Lua é emoção, necessidade, | humores que vão e vêm."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos | chamavam este lugar de poente, | a casa das núpcias. | De noite, com a Lua crescente | e um astro benévolo, | viam um casal bem combinado.",
+    "Na Índia | é a casa do cônjuge: | encanto, um parceiro apaixonado, | e às vezes ciúme."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê um coração | que busca o seu equilíbrio | num vínculo.",
+    "O risco | é deixar que o outro | decida o seu humor.",
+    "A tradição esotérica lembra | que a Lua brilha | com luz refletida:",
+    "até a Lua | precisa de companhia."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua na casa sete | não lhe pede que fique só.",
+    "Pede que siga o seu passo."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Eles ainda patinam juntos, | toda tarde.",
+    "Mas antes, cada um | desenha um círculo. | Depois os dois círculos se tocam, | e eles se dão as mãos.",
+    "Perto | não quer dizer fundidos."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | na casa sete?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and light as if gliding; the second sentence lifts with joy, then slows down and grows heavy.",
+  "p2": "Here she is tender and a little worried, speaking softly, as if watching someone's face.",
+  "p3": "Here she is hushed and lost, very quiet, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: slow and amazed, growing in confidence; the last sentence is a warm smile.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

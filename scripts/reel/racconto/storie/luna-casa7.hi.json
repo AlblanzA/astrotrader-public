@@ -1,0 +1,213 @@
+{
+ "id": "luna-casa7",
+ "lang": "hi",
+ "planet": "luna",
+ "house": 7,
+ "accent": [
+  132,
+  206,
+  255
+ ],
+ "title": [
+  "चंद्रमा",
+  "सातवें भाव में"
+ ],
+ "labels": {
+  "place": "सातवाँ भाव",
+  "placeKeys": "दूसरा · विवाह · समझौते",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · ज़रूरतें · मिज़ाज",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "उपयुक्त विवाह",
+  "t2": "ज्योतिष",
+  "t2Text": "आकर्षण, आसक्ति, ईर्ष्या",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "आपका मन कौन तय करता है?",
+  "eso": "गूढ़",
+  "esoText": "चंद्रमा को भी साथ चाहिए",
+  "cta1": "क्या आपका चंद्रमा सातवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "oars",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा सातवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आपको हमेशा कोई चाहिए।",
+    "पर जब दूसरा उदास होता है, | तो आपके दिन का क्या होता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक औरत | जमी हुई झील पर स्केटिंग करती थी, | हमेशा उसका हाथ थामे | जिससे वह प्यार करती थी।",
+    "जब वह हँसता, तो वह उड़ने लगती। | जब वह उदास होता, | तो उसके पैर भारी हो जाते।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "हर सुबह, | आसमान देखने से भी पहले, | वह उसका चेहरा देखती, | यह जानने के लिए कि दिन कैसा है।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक शाम उसने उसका हाथ छोड़ दिया। | मैं थोड़ी देर बैठता हूँ, उसने कहा।",
+    "वह बर्फ़ पर अकेली खड़ी रह गई। | उसे नहीं पता था | कि एक क़दम भी कैसे रखे।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "तभी झील के ऊपर चाँद निकला। | और वह धीरे से आगे फिसली, | एक पैर पर।",
+    "उसने एक घेरा बनाया, सिर्फ़ अपना। | वह थोड़ा टेढ़ा था। | पर उसका अपना था।",
+    "किनारे से वह उसे देख रहा था। | और वह मुस्कुराया।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में सातवाँ भाव | पश्चिम का क्षितिज है, | जहाँ तारे अस्त होते हैं।",
+    "यह दूसरा व्यक्ति है: | विवाह, साझेदार, | समझौते, खुले प्रतिद्वंद्वी।",
+    "और चंद्रमा है भावना, ज़रूरत, | और आता-जाता मिज़ाज।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | इस जगह को अस्त का स्थान कहते थे, | विवाह का भाव। | रात में, जब चंद्रमा बढ़ रहा हो | और कोई शुभ ग्रह उसे देखे, | तो वे एक सुंदर जोड़ी देखते थे।",
+    "भारत में | यह जीवनसाथी का भाव है: | आकर्षण, गहरे प्रेम वाला साथी, | और कभी-कभी ईर्ष्या।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान एक ऐसा दिल देखता है | जो रिश्ते में | अपना संतुलन खोजता है।",
+    "जोखिम यह है | कि आपका मन कैसा हो, | यह दूसरा तय करे।",
+    "गूढ़ परंपरा याद दिलाती है | कि चंद्रमा | परावर्तित प्रकाश से चमकता है:",
+    "चंद्रमा को भी | साथ चाहिए।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "सातवें भाव का चंद्रमा | अकेले रहने को नहीं कहता।",
+    "वह कहता है, अपनी चाल बनाए रखिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वे अब भी साथ स्केटिंग करते हैं, | हर शाम।",
+    "पर पहले, हर एक | अपना घेरा बनाता है। | फिर दोनों घेरे छूते हैं, | और वे हाथ थाम लेते हैं।",
+    "निकट होना, | एक हो जाना नहीं।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | सातवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and light as if gliding; the second sentence lifts with joy, then slows down and grows heavy.",
+  "p2": "Here she is tender and a little worried, speaking softly, as if watching someone's face.",
+  "p3": "Here she is hushed and lost, very quiet, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: slow and amazed, growing in confidence; the last sentence is a warm smile.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
