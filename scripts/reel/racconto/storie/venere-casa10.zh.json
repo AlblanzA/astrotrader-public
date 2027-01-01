@@ -237,7 +237,7 @@
    "id": "cta",
    "lines": [
     "你的金星 | 在第十宮嗎？",
-    "在評論裡寫下它的星座。"
+    "請在評論裡寫下它的星座。"
    ]
   }
  ],
@@ -256,5 +256,9 @@
   "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
   "p5": "Here she is bright and relieved, like a clear morning after rain; the last sentence is tender and sure.",
   "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "semi": {
+  "cta": 19,
+  "p4": 23
  }
 }
