@@ -274,10 +274,16 @@
    }
   },
   {
-   "id": "venere-vergine"
+   "id": "venere-vergine",
+   "stato": {
+    "in_lavorazione": "2027-01-01 00:50 UTC"
+   }
   },
   {
-   "id": "venere-bilancia"
+   "id": "venere-bilancia",
+   "stato": {
+    "in_lavorazione": "2027-01-01 00:50 UTC"
+   }
   },
   {
    "id": "venere-scorpione"
