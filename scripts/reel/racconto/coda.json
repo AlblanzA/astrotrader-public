@@ -650,13 +650,37 @@
   {
    "id": "luna-casa12",
    "stato": {
-    "in_lavorazione": "2027-01-01 20:50 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-01"
    }
   },
   {
    "id": "luna-ariete",
    "stato": {
-    "in_lavorazione": "2027-01-01 20:50 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-01"
    }
   },
   {
