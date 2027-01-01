@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa3",
+ "lang": "hi",
+ "planet": "luna",
+ "house": 3,
+ "accent": [
+  150,
+  166,
+  236
+ ],
+ "title": [
+  "चंद्रमा",
+  "तीसरे भाव में"
+ ],
+ "labels": {
+  "place": "तीसरा भाव",
+  "placeKeys": "भाई-बहन · पड़ोसी · शब्द",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · स्मृति · ज़रूरतें",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "चंद्रमा का हर्ष",
+  "t2": "ज्योतिष",
+  "t2Text": "साहस और परिश्रम",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "भावना कही जानी चाहिए",
+  "eso": "गूढ़",
+  "esoText": "कहा हुआ हल्का होता है",
+  "cta1": "क्या आपका चंद्रमा तीसरे भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 12,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा तीसरे भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आपसे बात करना आसान है।",
+    "पर क्या आपने कभी सोचा है | कि आपकी बात कौन सुनता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक औरत | दो गाँवों के बीच | शाम की गाड़ी चलाती थी।",
+    "रास्ते में | सब उसे अपने दिन का हाल सुनाते थे। | वह सुनती, और सब सँभालकर रखती।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "वह जानती थी कौन प्रेम में है, | कौन शोक में है, | और कौन डरा हुआ है।",
+    "उसके बारे में | कोई कुछ नहीं जानता था।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक रात, जब गाड़ी ख़ाली थी, | उसे बहुत भारीपन लगा, | और वह कारण नहीं बता सकी।",
+    "गधे ने भी | आगे चलने से मना कर दिया।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "कोई रास्ते पर आ रहा था, | हाथ में लालटेन लिए। | वह उसकी बहन थी।",
+    "और तुम? उसने पूछा। | तुम्हारा दिन कैसा रहा?",
+    "यह उससे कभी किसी ने नहीं पूछा था। | वह बोलती रही, | जब तक चाँद डूब न गया।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में तीसरा भाव | क्षितिज के नीचे है, | आकाश के सबसे गहरे बिंदु के पास।",
+    "भाई-बहन, पड़ोसी, शब्द, | और छोटी यात्राएँ।",
+    "और चंद्रमा है भावना, स्मृति, | और अपनेपन की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | इसे देवी का स्थान कहते थे: | यहाँ चंद्रमा को हर्ष मिलता है।",
+    "भारत में | यह साहस और परिश्रम का भाव है: | कोमलता भी लड़ना जानती है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान ऐसा मन देखता है | जो भावना से सोचता है:",
+    "भावनाओं को | कहा जाना ज़रूरी है।",
+    "गूढ़ परंपरा | चंद्रमा में | वह अतीत देखती है जो हम ढोते हैं:",
+    "बोल देने पर | वह हल्का हो जाता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "तीसरे भाव का चंद्रमा | और सुनने को नहीं कहता।",
+    "वह कहता है, अपने मन की बात कहिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "गाड़ी अब भी हर शाम चलती है, | और वह अब भी सुनती है।",
+    "पर घर लौटते हुए | उसकी बारी होती है।",
+    "कही गई कहानी | बचाई गई भावना है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | तीसरे भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, affectionate and lively, like a cart rolling home at dusk.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is plain and a little lonely.",
+  "p3": "Here she is slow and heavy-hearted, hushed; the last sentence has a touch of tender humor.",
+  "p4": "Here she tells the most moving moment of the tale: quiet and full of wonder; the sister's question is simple and warm, and the last sentence opens like a long breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure."
+ }
+}

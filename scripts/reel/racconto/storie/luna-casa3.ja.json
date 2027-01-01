@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa3",
+ "lang": "ja",
+ "planet": "luna",
+ "house": 3,
+ "accent": [
+  150,
+  166,
+  236
+ ],
+ "title": [
+  "月",
+  "第3ハウス"
+ ],
+ "labels": {
+  "place": "第3ハウス",
+  "placeKeys": "きょうだい · 隣人 · 言葉",
+  "planet": "月",
+  "planetKeys": "感情 · 記憶 · 欲求",
+  "t1": "ヘレニズム",
+  "t1Text": "月の喜びの場所",
+  "t2": "ジョーティシュ",
+  "t2Text": "きょうだい、勇気、努力",
+  "psy": "心理",
+  "psyText": "感情は語られたがる",
+  "eso": "秘教",
+  "esoText": "語られた過去は軽くなる",
+  "cta1": "あなたの月は第3ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 12,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は第三ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| あなたには話しやすいと。",
+    "でも、考えたことはありますか。| あなたの話は、誰が聞くのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、ふたつの村のあいだで | 夕方の荷車を走らせる | ひとりの女がいました。",
+    "道すがら、| みんながその日のことを話しました。| 女は聞いて、ぜんぶ胸にしまいました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "誰が恋をしているか、| 誰が悲しんでいるか、| 誰がこわがっているか、知っていました。",
+    "女のことは、| 誰も何も知りませんでした。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夜、荷車はからっぽなのに、| とても重く感じました。| なぜなのか、言えませんでした。",
+    "ロバさえも、| もう進もうとしません。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "誰かが道をやって来ました。| あかりを持って。| それは姉でした。",
+    "あなたは。と姉は聞きました。| あなたの一日は、どうだったの。",
+    "そう聞かれたのは、はじめてでした。| 女は話しました。| 月が沈むまで。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第三ハウスは、| 地平線の下、| 空のいちばん深い点の隣です。",
+    "きょうだい、隣人、言葉、| 近くへの旅。",
+    "そして月は、感情と記憶、| 近くにいたいという願いです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| ここを女神の場所と呼びました。| 月が喜びを得るところです。",
+    "インドでは、| 勇気と努力のハウスです。| やさしさもまた、闘えるのです。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 感情で考える心です。",
+    "感情は、| 語られることを必要とします。",
+    "秘教の伝統は、| 月に、私たちが背負う過去を | 見ます。",
+    "声に出せば、| 軽くなります。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第三ハウスの月は、| もっと聞いてとは言いません。",
+    "あなたの気持ちを、話してほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "荷車は今も、毎日夕方に走ります。| 女は今も、話を聞きます。",
+    "けれど帰り道は、| 女が話す番です。",
+    "語られた物語は、| 守られた感情です。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 第三ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, affectionate and lively, like a cart rolling home at dusk.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is plain and a little lonely.",
+  "p3": "Here she is slow and heavy-hearted, hushed; the last sentence has a touch of tender humor.",
+  "p4": "Here she tells the most moving moment of the tale: quiet and full of wonder; the sister's question is simple and warm, and the last sentence opens like a long breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure."
+ }
+}

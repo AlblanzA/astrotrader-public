@@ -1,0 +1,259 @@
+{
+ "id": "luna-casa2",
+ "lang": "ja",
+ "planet": "luna",
+ "house": 2,
+ "accent": [
+  232,
+  150,
+  128
+ ],
+ "title": [
+  "月",
+  "第2ハウス"
+ ],
+ "labels": {
+  "place": "第2ハウス",
+  "placeKeys": "お金 · 持ち物 · 価値",
+  "planet": "月",
+  "planetKeys": "感情 · 記憶 · 欲求",
+  "t1": "ヘレニズム",
+  "t1Text": "夜なら年とともに増す財",
+  "t2": "ジョーティシュ",
+  "t2Text": "やさしい声、大きな家族",
+  "psy": "心理",
+  "psyText": "貯めて安心、使って慰め",
+  "eso": "秘教",
+  "esoText": "昔の空腹へのたくわえ",
+  "cta1": "あなたの月は第2ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "gap": 1.1,
+   "g": 0.3,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は第二ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| 安心のことを考えすぎだと。",
+    "でも、考えたことはありますか。| どれだけあれば足りるのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、海辺で塩を集める | ひとりの女がいました。| 月の光の下で。",
+    "子どものころ、女は | からっぽの食卓を知りました。| だから塩を高く積みました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "毎晩、女は | 白い山を見張りました。",
+    "山が高くなるほど、| 眠れなくなりました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夜、雨が降りました。",
+    "女は山から山へ走りました。| 塩の山はひとつ、またひとつと | とけて、海に帰りました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "夜明けに、近所の人たちが来ました。| 机と、スープの鍋を持って。",
+    "食べてごらん、とおばあさんが言いました。| これはあなたの塩。| 去年の冬にくれたでしょう。",
+    "女は食べました。| そしてそのまま、食卓で | 眠ってしまいました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第二ハウスは、| 第一ハウスのすぐあとに昇る空。| 私たちを支えるものです。",
+    "お金、持ち物、資源、| 大切にしているもの。",
+    "そして月は、感情と記憶、| 安心したいという願いです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| ここに、夜生まれなら目立つ人と、| 年とともに増す財を見ました。",
+    "インドでは、| このハウスは言葉も表します。| やさしい声と、大きな家族。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、お金と感情が | いっしょに上がり下がりすること。",
+    "貯めると安心し、| 使うと慰められる。",
+    "秘教の伝統は、| 月に、過去の記憶を | 見ます。",
+    "ときに私たちは、昔の空腹のために | たくわえるのです。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第二ハウスの月は、| もっとためてとは言いません。",
+    "いつ足りるのかと、たずねます。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "月は欠けて、また満ちました。| 塩も戻ってきました。",
+    "女は今も塩を集めています。| けれど夜は、| 眠ります。",
+    "足りている、というのは | ひとつの感覚です。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 第二ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and hushed like a summer night by the sea; the memory of the empty table is quiet and bare.",
+  "p2": "Here she is low and watchful, a little tired, like someone awake in the middle of the night.",
+  "p3": "Here she is urgent at first, then slower and slower, until the last words almost dissolve.",
+  "p4": "Here she tells the most moving moment of the tale: kind and slow; the old woman's words are simple and smiling, and the last sentence is a whisper.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is peaceful and relieved, like a calm night; the last sentence is tender and sure."
+ }
+}

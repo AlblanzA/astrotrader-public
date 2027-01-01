@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa3",
+ "lang": "zh",
+ "planet": "luna",
+ "house": 3,
+ "accent": [
+  150,
+  166,
+  236
+ ],
+ "title": [
+  "月亮",
+  "在第3宮"
+ ],
+ "labels": {
+  "place": "第3宮",
+  "placeKeys": "手足 · 鄰里 · 言語",
+  "planet": "月亮",
+  "planetKeys": "情感 · 記憶 · 需要",
+  "t1": "希臘化",
+  "t1Text": "月亮的喜樂",
+  "t2": "吠陀占星",
+  "t2Text": "手足、勇氣、努力",
+  "psy": "心理",
+  "psyText": "情感需要說出來",
+  "eso": "秘傳",
+  "esoText": "說出口的過去會變輕",
+  "cta1": "你的月亮在第3宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 12,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在第三宮嗎？",
+    "也許有人告訴過你，| 跟你說話很自在。",
+    "可是你有沒有想過，| 誰來聽你說？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前，有一個女人，| 每天傍晚趕著驢車，| 來往於兩個村子之間。",
+    "一路上，| 人人都對她說起自己的一天。| 她聽著，全都記在心裡。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "她知道誰在戀愛，| 誰在悲傷，| 誰在害怕。",
+    "而她的事，| 沒有人知道。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天夜裡，車上空無一人，| 她卻覺得很沉重，| 說不出為什麼。",
+    "連驢子 | 也不肯再往前走。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "有人沿著路走來，| 提著一盞燈。| 是她的姐姐。",
+    "你呢？姐姐問。| 你今天過得怎麼樣？",
+    "從來沒有人這樣問過她。| 她一直說，| 說到月亮落下。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第三宮 | 在地平線之下，| 緊鄰天空的最深處。",
+    "兄弟姐妹、鄰里、言語，| 還有近處的旅途。",
+    "而月亮是情感、是記憶，| 是對親近的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師 | 稱它為女神之位：| 月亮在這裡得到喜樂。",
+    "在印度，| 這是勇氣與努力之宮：| 溫柔也懂得抗爭。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是 | 一顆用情感思考的心：",
+    "情感 | 需要被說出來。",
+    "秘傳的傳統 | 在月亮裡看到的是 | 我們背負的過去：",
+    "說出口，| 它就變輕了。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第三宮的月亮 | 並不要求你多聽。",
+    "它請你說出自己的感受。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "驢車仍然每天傍晚經過，| 她也仍然在聽。",
+    "但在回家的路上，| 輪到她說了。",
+    "講出的故事，| 是保存下來的情感。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在第三宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, affectionate and lively, like a cart rolling home at dusk.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is plain and a little lonely.",
+  "p3": "Here she is slow and heavy-hearted, hushed; the last sentence has a touch of tender humor.",
+  "p4": "Here she tells the most moving moment of the tale: quiet and full of wonder; the sister's question is simple and warm, and the last sentence opens like a long breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure."
+ }
+}

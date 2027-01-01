@@ -1,0 +1,259 @@
+{
+ "id": "luna-casa2",
+ "lang": "zh",
+ "planet": "luna",
+ "house": 2,
+ "accent": [
+  232,
+  150,
+  128
+ ],
+ "title": [
+  "月亮",
+  "在第2宮"
+ ],
+ "labels": {
+  "place": "第2宮",
+  "placeKeys": "金錢 · 財物 · 價值",
+  "planet": "月亮",
+  "planetKeys": "情感 · 記憶 · 需要",
+  "t1": "希臘化",
+  "t1Text": "夜生則家產漸增",
+  "t2": "吠陀占星",
+  "t2Text": "聲音柔和，家人眾多",
+  "psy": "心理",
+  "psyText": "儲蓄安心，花費寬慰",
+  "eso": "秘傳",
+  "esoText": "為從前的飢餓囤積",
+  "cta1": "你的月亮在第2宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "gap": 1.1,
+   "g": 0.3,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在第二宮嗎？",
+    "也許有人告訴過你，| 你太在意安全感。",
+    "可是你有沒有想過，| 多少才算足夠？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前，有一個女人 | 在海邊收鹽，| 就著月光。",
+    "小時候，她見過 | 空空的飯桌。| 所以她把鹽堆得很高。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "每天夜裡，她都守著 | 那些白色的小山。",
+    "小山越高，| 她睡得越少。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "後來有一天夜裡，下雨了。",
+    "她從一堆跑到另一堆。| 鹽堆一個接一個 | 融化，流回了大海。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "天亮時，鄰居們來了，| 帶著一張桌子和一鍋湯。",
+    "嚐嚐吧，一位老婆婆說。| 這是你的鹽。| 去年冬天你送給我們的。",
+    "她吃了。| 就在桌邊，| 她睡著了。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第二宮 | 是緊接第一宮升起的那片天空：| 支撐我們的東西。",
+    "金錢、財物、資源，| 以及我們所珍視的。",
+    "而月亮是情感、是記憶，| 是對安全的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師 | 在這裡看到的是，夜生的人引人注目，| 家產逐年增長。",
+    "在印度，| 這一宮也代表言語：| 柔和的聲音，眾多的家人。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到金錢和情感 | 一起升，一起落：",
+    "儲蓄使人安心，| 花費使人寬慰。",
+    "秘傳的傳統 | 在月亮裡看到的是 | 過去的記憶：",
+    "有時候我們囤積，| 是為了從前的飢餓。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第二宮的月亮 | 並不要求你囤積更多。",
+    "它問你，什麼時候才算足夠。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "月亮缺了，又圓了。| 鹽也回來了。",
+    "她仍然在收鹽。| 但到了夜裡，| 她睡得很好。",
+    "足夠，| 是一種感受。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在第二宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and hushed like a summer night by the sea; the memory of the empty table is quiet and bare.",
+  "p2": "Here she is low and watchful, a little tired, like someone awake in the middle of the night.",
+  "p3": "Here she is urgent at first, then slower and slower, until the last words almost dissolve.",
+  "p4": "Here she tells the most moving moment of the tale: kind and slow; the old woman's words are simple and smiling, and the last sentence is a whisper.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is peaceful and relieved, like a calm night; the last sentence is tender and sure."
+ }
+}

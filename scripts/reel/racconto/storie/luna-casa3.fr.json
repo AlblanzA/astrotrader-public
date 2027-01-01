@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa3",
+ "lang": "fr",
+ "planet": "luna",
+ "house": 3,
+ "accent": [
+  150,
+  166,
+  236
+ ],
+ "title": [
+  "Lune",
+  "en maison 3"
+ ],
+ "labels": {
+  "place": "Maison 3",
+  "placeKeys": "fratrie · voisins · paroles",
+  "planet": "Lune",
+  "planetKeys": "émotions · mémoire · besoins",
+  "t1": "Hellénistique",
+  "t1Text": "la joie de la Lune",
+  "t2": "Jyotish",
+  "t2Text": "fratrie, courage, effort",
+  "psy": "Psychologique",
+  "psyText": "dire ce que l'on ressent",
+  "eso": "Ésotérique",
+  "esoText": "le passé, dit, devient léger",
+  "cta1": "As-tu la Lune en maison 3 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 12,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en maison trois ?",
+    "On t'a sans doute dit | qu'il est facile de te parler.",
+    "Mais t'es-tu déjà demandé | qui t'écoute, toi ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui conduisait la charrette du soir | entre deux villages.",
+    "En chemin, | chacun lui racontait sa journée. | Elle écoutait, et gardait tout."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Elle savait qui était amoureux, | qui était en deuil, | qui avait peur.",
+    "D'elle, | personne ne savait rien."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Une nuit, la charrette vide, | elle sentit un grand poids, | sans pouvoir dire pourquoi.",
+    "Même l'âne | refusa d'aller plus loin."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Quelqu'un venait sur la route | avec une lanterne. | C'était sa sœur.",
+    "Et toi ? demanda-t-elle. | Comment s'est passée ta journée ?",
+    "Personne ne le lui avait jamais demandé. | Elle parla | jusqu'au coucher de la lune."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison trois | se trouve sous l'horizon, | près du point le plus profond du ciel.",
+    "Frères et sœurs, voisins, paroles, | les petits voyages.",
+    "Et la Lune, c'est l'émotion, la mémoire, | le besoin d'être proche."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | l'appelaient le lieu de la Déesse : | ici, la Lune a sa joie.",
+    "En Inde, | c'est une maison de courage et d'effort : | la tendresse aussi sait se battre."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit un esprit | qui pense avec le cœur :",
+    "les émotions | ont besoin d'être dites.",
+    "La tradition ésotérique | voit dans la Lune | le passé que nous portons :",
+    "dit à voix haute, | il devient léger."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en maison trois | ne te demande pas d'écouter plus.",
+    "Elle te demande de dire comment tu vas."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "La charrette passe encore chaque soir, | et elle écoute encore.",
+    "Mais sur le chemin du retour, | c'est son tour.",
+    "Une histoire racontée | est une émotion sauvée."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en maison trois ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, affectionate and lively, like a cart rolling home at dusk.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is plain and a little lonely.",
+  "p3": "Here she is slow and heavy-hearted, hushed; the last sentence has a touch of tender humor.",
+  "p4": "Here she tells the most moving moment of the tale: quiet and full of wonder; the sister's question is simple and warm, and the last sentence opens like a long breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure."
+ }
+}

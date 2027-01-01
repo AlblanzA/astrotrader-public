@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa3",
+ "lang": "pt",
+ "planet": "luna",
+ "house": 3,
+ "accent": [
+  150,
+  166,
+  236
+ ],
+ "title": [
+  "Lua",
+  "na casa 3"
+ ],
+ "labels": {
+  "place": "Casa 3",
+  "placeKeys": "irmãos · vizinhos · palavras",
+  "planet": "Lua",
+  "planetKeys": "emoções · memória · necessidades",
+  "t1": "Helenística",
+  "t1Text": "o júbilo da Lua",
+  "t2": "Jyotish",
+  "t2Text": "irmãos, coragem, esforço",
+  "psy": "Psicológica",
+  "psyText": "dizer o que se sente",
+  "eso": "Esotérica",
+  "esoText": "o passado, dito, fica leve",
+  "cta1": "Você tem a Lua na casa 3?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 12,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua na casa três?",
+    "Devem ter lhe dito | que é fácil conversar com você.",
+    "Mas você já se perguntou | quem escuta você?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que conduzia a carroça da tarde | entre duas aldeias.",
+    "Pelo caminho | todos lhe contavam o seu dia. | Ela escutava, e guardava tudo."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Sabia quem estava apaixonado, | quem estava de luto, | quem tinha medo.",
+    "Dela, | ninguém sabia nada."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma noite, com a carroça vazia, | ela sentiu um grande peso, | e não sabia dizer por quê.",
+    "Até o burro | não quis mais andar."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Alguém vinha pela estrada | com uma lanterna. | Era a irmã dela.",
+    "E você? perguntou. | Como foi o seu dia?",
+    "Ninguém nunca lhe perguntara isso. | Ela falou | até a lua se pôr."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa três | fica abaixo do horizonte, | junto ao ponto mais profundo do céu.",
+    "Irmãos, vizinhos, palavras, | as viagens curtas.",
+    "E a Lua é emoção, memória, | a necessidade de estar perto."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos | a chamavam de lugar da Deusa: | aqui a Lua tem o seu júbilo.",
+    "Na Índia | é uma casa de coragem e esforço: | a ternura também sabe lutar."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê uma mente | que pensa com o sentimento:",
+    "as emoções | precisam ser ditas.",
+    "A tradição esotérica | vê na Lua | o passado que carregamos:",
+    "dito em voz alta, | ele fica leve."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua na casa três | não pede que você escute mais.",
+    "Ela pede que você diga como está."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "A carroça ainda passa toda tarde, | e ela ainda escuta.",
+    "Mas no caminho de casa, | é a vez dela.",
+    "Uma história contada | é uma emoção salva."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | na casa três?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, affectionate and lively, like a cart rolling home at dusk.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is plain and a little lonely.",
+  "p3": "Here she is slow and heavy-hearted, hushed; the last sentence has a touch of tender humor.",
+  "p4": "Here she tells the most moving moment of the tale: quiet and full of wonder; the sister's question is simple and warm, and the last sentence opens like a long breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure."
+ }
+}

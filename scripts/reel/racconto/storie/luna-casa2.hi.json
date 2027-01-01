@@ -1,0 +1,259 @@
+{
+ "id": "luna-casa2",
+ "lang": "hi",
+ "planet": "luna",
+ "house": 2,
+ "accent": [
+  232,
+  150,
+  128
+ ],
+ "title": [
+  "चंद्रमा",
+  "दूसरे भाव में"
+ ],
+ "labels": {
+  "place": "दूसरा भाव",
+  "placeKeys": "धन · संपत्ति · मूल्य",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · स्मृति · ज़रूरतें",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "रात में बढ़ती संपत्ति",
+  "t2": "ज्योतिष",
+  "t2Text": "कोमल वाणी, बड़ा परिवार",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "बचत से चैन मिलता है",
+  "eso": "गूढ़",
+  "esoText": "पुरानी भूख का संचय",
+  "cta1": "क्या आपका चंद्रमा दूसरे भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "gap": 1.1,
+   "g": 0.3,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा दूसरे भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप सुरक्षा की बहुत चिंता करते हैं।",
+    "पर क्या आपने कभी सोचा है | कि कितना काफ़ी होगा?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक औरत | समुद्र के किनारे नमक बटोरती थी, | चाँद की रोशनी में।",
+    "बचपन में उसने | ख़ाली थाली देखी थी। | इसलिए वह बहुत सारा जमा करती थी।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "हर रात वह | अपनी सफ़ेद पहाड़ियों की रखवाली करती थी।",
+    "वे जितनी ऊँची होतीं, | वह उतना ही कम सोती।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "फिर एक रात बारिश आई।",
+    "वह एक ढेर से दूसरे ढेर तक दौड़ी। | और एक-एक करके | सब पिघलकर समुद्र में लौट गए।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "भोर में पड़ोसी आए, | एक मेज़ और शोरबे का बर्तन लेकर।",
+    "चखो, एक बूढ़ी औरत ने कहा। | यह तुम्हारा ही नमक है। | पिछली सर्दी में तुमने हमें दिया था।",
+    "उसने खाया। | और वहीं, मेज़ पर, | उसे नींद आ गई।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में दूसरा भाव | वह आकाश है जो पहले के ठीक बाद उदय होता है: | जो हमें सहारा देता है।",
+    "धन, संपत्ति, संसाधन, | और वे चीज़ें जिन्हें हम मूल्य देते हैं।",
+    "और चंद्रमा है भावना, स्मृति, | और सुरक्षित महसूस करने की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | यहाँ, रात के जन्म में, प्रमुख लोग देखते थे, | जिनकी संपत्ति वर्षों में बढ़ती है।",
+    "भारत में | यह भाव वाणी का भी है: | कोमल आवाज़, बड़ा परिवार।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान देखता है कि धन और भावनाएँ | साथ-साथ चढ़ते और उतरते हैं:",
+    "बचत से चैन मिलता है, | ख़र्च से दिलासा।",
+    "गूढ़ परंपरा | चंद्रमा में | अतीत की स्मृति देखती है:",
+    "कभी-कभी हम | किसी पुरानी भूख के लिए जमा करते हैं।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "दूसरे भाव का चंद्रमा | और जमा करने को नहीं कहता।",
+    "वह पूछता है, काफ़ी कब होगा।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "चाँद घटा, और फिर लौट आया। | और नमक भी।",
+    "वह अब भी नमक बटोरती है। | पर रात को | वह सोती है।",
+    "पर्याप्त | एक एहसास है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | दूसरे भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and hushed like a summer night by the sea; the memory of the empty table is quiet and bare.",
+  "p2": "Here she is low and watchful, a little tired, like someone awake in the middle of the night.",
+  "p3": "Here she is urgent at first, then slower and slower, until the last words almost dissolve.",
+  "p4": "Here she tells the most moving moment of the tale: kind and slow; the old woman's words are simple and smiling, and the last sentence is a whisper.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is peaceful and relieved, like a calm night; the last sentence is tender and sure."
+ }
+}

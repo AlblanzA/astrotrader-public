@@ -1,0 +1,259 @@
+{
+ "id": "luna-casa2",
+ "lang": "ru",
+ "planet": "luna",
+ "house": 2,
+ "accent": [
+  232,
+  150,
+  128
+ ],
+ "title": [
+  "Луна",
+  "во 2-м доме"
+ ],
+ "labels": {
+  "place": "2-й дом",
+  "placeKeys": "деньги · имущество · ценность",
+  "planet": "Луна",
+  "planetKeys": "чувства · память · потребности",
+  "t1": "Эллинистическая",
+  "t1Text": "ночью достаток растёт",
+  "t2": "Джйотиш",
+  "t2Text": "мягкий голос, родня",
+  "psy": "Психологическая",
+  "psyText": "копить — это покой",
+  "eso": "Эзотерическая",
+  "esoText": "запас от голода",
+  "cta1": "Ваша Луна во 2-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "gap": 1.1,
+   "g": 0.3,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна во втором доме?",
+    "Вам наверняка говорили, | что вы слишком много думаете о безопасности.",
+    "Но задумывались ли вы, | сколько вам было бы достаточно?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | которая собирала соль у моря | при свете луны.",
+    "В детстве она узнала, | что такое пустой стол. | Поэтому соли она копила много."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Каждую ночь она стерегла | свои белые холмы.",
+    "Чем выше они росли, | тем меньше она спала."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "И однажды ночью пришёл дождь.",
+    "Она бегала от холма к холму. | И один за другим | они растаяли и вернулись в море."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "На рассвете пришли соседи | со столом и котелком супа.",
+    "Попробуй, сказала старушка. | Это твоя соль. | Ты дала нам её прошлой зимой.",
+    "Она поела. | И прямо там, за столом, | уснула."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии второй дом — | это небо, которое восходит сразу после первого: | то, что нас поддерживает.",
+    "Деньги, имущество, ресурсы, | то, что мы ценим.",
+    "А Луна — это чувства, память, | потребность в безопасности."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | видели здесь, ночью, людей заметных, | чьё имущество растёт с годами.",
+    "В Индии | этот дом — ещё и речь: | мягкий голос, большая семья."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит, как деньги и чувства | растут и убывают вместе:",
+    "копить — успокаивает, | тратить — утешает.",
+    "Эзотерическая традиция | видит в Луне | память о прошлом:",
+    "иногда мы запасаем | от давнего голода."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна во втором доме | не просит копить больше.",
+    "Она спрашивает, когда уже достаточно."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Луна убыла и вернулась. | И соль тоже.",
+    "Она по-прежнему её собирает. | Но ночью | она спит.",
+    "Достаточно — | это чувство."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | во втором доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and hushed like a summer night by the sea; the memory of the empty table is quiet and bare.",
+  "p2": "Here she is low and watchful, a little tired, like someone awake in the middle of the night.",
+  "p3": "Here she is urgent at first, then slower and slower, until the last words almost dissolve.",
+  "p4": "Here she tells the most moving moment of the tale: kind and slow; the old woman's words are simple and smiling, and the last sentence is a whisper.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is peaceful and relieved, like a calm night; the last sentence is tender and sure."
+ }
+}

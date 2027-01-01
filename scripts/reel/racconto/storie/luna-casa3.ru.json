@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa3",
+ "lang": "ru",
+ "planet": "luna",
+ "house": 3,
+ "accent": [
+  150,
+  166,
+  236
+ ],
+ "title": [
+  "Луна",
+  "в 3-м доме"
+ ],
+ "labels": {
+  "place": "3-й дом",
+  "placeKeys": "родные · соседи · слова",
+  "planet": "Луна",
+  "planetKeys": "чувства · память · потребности",
+  "t1": "Эллинистическая",
+  "t1Text": "радость Луны",
+  "t2": "Джйотиш",
+  "t2Text": "смелость и усилие",
+  "psy": "Психологическая",
+  "psyText": "высказать чувства",
+  "eso": "Эзотерическая",
+  "esoText": "сказанное легче нести",
+  "cta1": "Ваша Луна в 3-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 12,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в третьем доме?",
+    "Вам наверняка говорили, | что с вами легко говорить.",
+    "Но задумывались ли вы, | кто слушает вас?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | которая водила вечернюю повозку | между двумя деревнями.",
+    "По дороге | все рассказывали ей о своём дне. | Она слушала и всё хранила."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Она знала, кто влюблён, | кто горюет, | кому страшно.",
+    "О ней самой | никто не знал ничего."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды ночью, в пустой повозке, | она почувствовала большую тяжесть | и не могла сказать почему.",
+    "Даже ослик | не захотел идти дальше."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Кто-то шёл по дороге | с фонарём. | Это была её сестра.",
+    "А ты? спросила она. | Как прошёл твой день?",
+    "Никто никогда её об этом не спрашивал. | Она говорила, | пока не зашла луна."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии третий дом | лежит под горизонтом, | рядом с самой глубокой точкой неба.",
+    "Братья и сёстры, соседи, слова, | близкие поездки.",
+    "А Луна — это чувства, память, | потребность в близости."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | называли его местом Богини: | здесь Луна радуется.",
+    "В Индии | это дом смелости и усилия: | и нежность умеет бороться."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит ум, | который мыслит чувством:",
+    "чувствам нужно, | чтобы их высказали.",
+    "Эзотерическая традиция | видит в Луне | прошлое, которое мы несём:",
+    "сказанное вслух, | оно становится легче."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в третьем доме | не просит слушать больше.",
+    "Она просит сказать, что у вас на душе."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Повозка по-прежнему едет каждый вечер, | и она по-прежнему слушает.",
+    "Но по дороге домой | её очередь.",
+    "Рассказанная история — | спасённое чувство."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в третьем доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, affectionate and lively, like a cart rolling home at dusk.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is plain and a little lonely.",
+  "p3": "Here she is slow and heavy-hearted, hushed; the last sentence has a touch of tender humor.",
+  "p4": "Here she tells the most moving moment of the tale: quiet and full of wonder; the sister's question is simple and warm, and the last sentence opens like a long breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure."
+ }
+}

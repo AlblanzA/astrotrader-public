@@ -1,0 +1,259 @@
+{
+ "id": "luna-casa2",
+ "lang": "pt",
+ "planet": "luna",
+ "house": 2,
+ "accent": [
+  232,
+  150,
+  128
+ ],
+ "title": [
+  "Lua",
+  "na casa 2"
+ ],
+ "labels": {
+  "place": "Casa 2",
+  "placeKeys": "dinheiro · bens · valor",
+  "planet": "Lua",
+  "planetKeys": "emoções · memória · necessidades",
+  "t1": "Helenística",
+  "t1Text": "à noite, bens que crescem",
+  "t2": "Jyotish",
+  "t2Text": "voz suave, família grande",
+  "psy": "Psicológica",
+  "psyText": "poupar acalma, gastar consola",
+  "eso": "Esotérica",
+  "esoText": "guardar por uma fome antiga",
+  "cta1": "Você tem a Lua na casa 2?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "gap": 1.1,
+   "g": 0.3,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua na casa dois?",
+    "Devem ter lhe dito | que você pensa demais em segurança.",
+    "Mas você já se perguntou | quanto seria o bastante?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que recolhia sal à beira do mar, | à luz da lua.",
+    "Quando menina, ela conheceu | a mesa vazia. | Por isso amontoava tanto."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Toda noite ela velava | as suas colinas brancas.",
+    "Quanto mais cresciam, | menos ela dormia."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Então, uma noite, veio a chuva.",
+    "Ela corria de um monte a outro. | E um após o outro | eles se desfizeram e voltaram ao mar."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ao amanhecer vieram os vizinhos, | com uma mesa e uma panela de sopa.",
+    "Prove, disse uma velha senhora. | É o seu sal. | Você nos deu no inverno passado.",
+    "Ela comeu. | E ali mesmo, à mesa, | adormeceu."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa dois | é o céu que nasce logo depois da primeira: | aquilo que nos sustenta.",
+    "Dinheiro, bens, recursos, | as coisas que valorizamos.",
+    "E a Lua é emoção, memória, | a necessidade de se sentir seguro."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos | viam aqui, à noite, pessoas de destaque, | com bens que crescem com os anos.",
+    "Na Índia | esta casa é também a fala: | uma voz suave, uma família grande."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê dinheiro e emoções | subirem e descerem juntos:",
+    "poupar acalma, | gastar consola.",
+    "A tradição esotérica | vê na Lua | a memória do passado:",
+    "às vezes guardamos | por uma fome antiga."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua na casa dois | não pede que você acumule.",
+    "Ela pergunta quando é o bastante."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "A lua minguou, e depois voltou. | E o sal também.",
+    "Ela ainda o recolhe. | Mas à noite, | ela dorme.",
+    "O bastante | é uma sensação."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | na casa dois?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and hushed like a summer night by the sea; the memory of the empty table is quiet and bare.",
+  "p2": "Here she is low and watchful, a little tired, like someone awake in the middle of the night.",
+  "p3": "Here she is urgent at first, then slower and slower, until the last words almost dissolve.",
+  "p4": "Here she tells the most moving moment of the tale: kind and slow; the old woman's words are simple and smiling, and the last sentence is a whisper.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is peaceful and relieved, like a calm night; the last sentence is tender and sure."
+ }
+}
