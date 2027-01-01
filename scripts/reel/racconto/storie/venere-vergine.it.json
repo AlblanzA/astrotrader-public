@@ -166,7 +166,7 @@
   {
    "id": "trad",
    "lines": [
-    "Per gli astrologi antichi | Venere, umida, è in caduta | nella Vergine, secca. | Eppure qui ha dei sostegni: | i suoi termini, da sette a diciassette gradi, | e di giorno la triplicità di terra.",
+    "Per gli astrologi antichi | Venere, umida, è in caduta | nella Vergine, secca. | Eppure qui ha dei sostegni: | i suoi termini | e di giorno la triplicità di terra.",
     "In India è Neecha Shukra, in Kanya. | Ma il signore è Budha, un amico. | I classici parlano di compiti umili; | e certe condizioni annullano la caduta: | decide il tema intero."
    ]
   },
@@ -203,7 +203,7 @@
   }
  ],
  "engine": "recita",
- "pause_max": 1.0,
+ "pause_max": 0.8,
  "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
  "regia": {
   "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",

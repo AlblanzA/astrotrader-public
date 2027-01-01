@@ -186,8 +186,8 @@
   {
    "id": "trad",
    "lines": [
-    "古代の占星術師にとって、| 獅子座は太陽のドミサイル。| 金星はここでは客です。| 固定宮なので、| 愛情ははっきり告げられ、| 誠実に続きます。| ここでの金星のターム、| 六度から十一度は、| 才能があり、豪華さを好みます。",
-    "インドでは、シンハのシュクラ。| 主はスーリヤ、つまり太陽で、| シュクラは彼を敵に数えます。| 古典は、すぐれた伴侶を語ります。| その時代の詩句です。"
+    "古代の占星術師にとって、| 獅子座は太陽のドミサイル。| 金星はここでは客です。| 不動のサインなので、| 愛情ははっきり告げられ、| 誠実に続きます。| ここでの金星のタームは、| 才能があり、豪華さを好みます。",
+    "インドでは、シンハのシュクラ。| 主は太陽のスーリヤで、| シュクラは彼を敵に数えます。| 古典は、すぐれた伴侶を語ります。| その時代の詩句です。"
    ]
   },
   {
@@ -237,5 +237,8 @@
   "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
   "p5": "Here she is tender and bright, joy rising gently like a feast at dawn; the last sentence comes with a quiet smile.",
   "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "semi": {
+  "trad": 29
  }
 }
