@@ -348,10 +348,16 @@
    }
   },
   {
-   "id": "venere-capricorno"
+   "id": "venere-capricorno",
+   "stato": {
+    "in_lavorazione": "2027-01-01 06:47 UTC"
+   }
   },
   {
-   "id": "venere-acquario"
+   "id": "venere-acquario",
+   "stato": {
+    "in_lavorazione": "2027-01-01 06:47 UTC"
+   }
   },
   {
    "id": "venere-pesci"
