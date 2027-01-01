@@ -1,0 +1,278 @@
+{
+ "id": "venere-sagittario",
+ "lang": "ja",
+ "planet": "venere",
+ "sign": "sagittario",
+ "accent": [
+  170,
+  104,
+  255
+ ],
+ "title": [
+  "金星",
+  "射手座"
+ ],
+ "labels": {
+  "place": "射手座",
+  "placeKeys": "冒険 · 誠実さ · 地平線",
+  "planet": "金星",
+  "planetKeys": "優美 · 喜び · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "一つ屋根の下の二つの吉星",
+  "t2": "ジョーティシュ",
+  "t2Text": "すぐれた資質",
+  "psy": "心理",
+  "psyText": "ともに発見する喜び",
+  "eso": "秘教",
+  "esoText": "ここで愛は狙いを定める",
+  "cta1": "あなたの金星は射手座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 2.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 5,
+   "g": 0.3,
+   "delay": 1.8
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 8,
+   "g": 0.3,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.1
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.45,
+   "delay": 1.15
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "p5",
+    3
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    3
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    3
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は射手座にありますか。",
+    "きっと言われたことがあるでしょう。| 恋では逃げてしまう人だと。",
+    "でも、考えたことはありますか。| 誰のもとへ帰りたいのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかし、弓を引く | ひとりの女の人がいました。| 地平線へ矢を放ち、| 矢が落ちたところまで | 歩いていくのです。",
+    "そしてまた、矢を放ちました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "どの村でも、| 彼女は好かれました。",
+    "そしてどの村でも言いました。| 春には戻ります、と。",
+    "春は戻ってきました。| 彼女は戻りませんでした。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "あまりに遠くまで歩いたので、| 道は世界をひとめぐりしました。",
+    "ある日、矢が落ちたのは | 見覚えのある村でした。",
+    "ある戸口のそばに、| 彼女の古い矢が | 地面に立っていました。| 春が来るたびに結ばれた | リボンをつけて。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "誰かが待っていたのです。| 彼女は戸をたたきました。",
+    "春に、と言ったのに、| と彼女。",
+    "どの春かは言わなかったよ、| と男はほほえみました。",
+    "その晩、彼女はそこにとどまり、| すべての土地の話をしました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で射手座は、| 火のサイン、柔軟のサイン。| 木星のドミサイルです。",
+    "冒険、誠実さ、| 地平線。",
+    "そして金星は、優美さ、| 喜び、美しさです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 射手座は木星のドミサイル。| 金星はそこでは客です。| 二つの吉星が | 一つ屋根の下で出会います。| ここでの金星のタームは、| 名高く、勝利を得、| 敬虔だとされます。",
+    "インドでは、ダヌのシュクラ。| 主はグル、木星です。| 金星は彼に対して中立。| 古典は語ります。| すぐれた資質、と。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 熱意、誠実さ、| ともに発見する喜び。",
+    "そして影。| 早すぎる約束、| いつもよそを見ること。",
+    "秘教の伝統は言います。| ここで愛は狙いを定める。| 旅もまた、一つの告白です。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "射手座の金星は、| 行くなとは言いません。",
+    "行くだけでなく、帰ること。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "彼女は今も、| 自分の矢を追って歩きます。",
+    "けれど最後の一本は、| いつも家のほうへ放つのです。",
+    "そしてときどき、その道を | 二人で歩いています。",
+    "自由と忠実さは、| ともに旅ができる。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 射手座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright, open and unhurried, like a spring morning on a road over the hills; the last brief sentence is light and quick.",
+  "p2": "Here she is warm and fond at first, then light and breezy for the promise; the last sentence is quiet and a little wistful.",
+  "p3": "Here she tells of a great journey, steady and a little dreamy; then she slows down, surprised, and the last sentence is hushed and tender.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; her words are shy, his words are plain and smiling, and the last sentence opens like a warm evening.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like an open road at evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

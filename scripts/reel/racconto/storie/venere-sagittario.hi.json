@@ -1,0 +1,278 @@
+{
+ "id": "venere-sagittario",
+ "lang": "hi",
+ "planet": "venere",
+ "sign": "sagittario",
+ "accent": [
+  170,
+  104,
+  255
+ ],
+ "title": [
+  "शुक्र",
+  "धनु में"
+ ],
+ "labels": {
+  "place": "धनु",
+  "placeKeys": "रोमांच · सच्चाई · क्षितिज",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आनंद · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "एक छत के नीचे दो शुभ ग्रह",
+  "t2": "ज्योतिष",
+  "t2Text": "उत्तम गुण",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "साथ खोजने का आनंद",
+  "eso": "गूढ़",
+  "esoText": "यहाँ प्रेम निशाना साधता है",
+  "cta1": "क्या आपका शुक्र धनु में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 2.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 5,
+   "g": 0.3,
+   "delay": 1.8
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 8,
+   "g": 0.3,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.1
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.45,
+   "delay": 1.15
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "p5",
+    3
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    3
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    3
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र धनु में है?",
+    "आपसे शायद कहा गया होगा | कि प्रेम में आप भाग जाते हैं।",
+    "पर क्या आपने कभी सोचा है | कि आप किसके पास लौटना चाहेंगे?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक थी धनुर्धर स्त्री। | वह क्षितिज की ओर | एक तीर छोड़ती, | और वहाँ तक चलती | जहाँ वह गिरता।",
+    "फिर वह दोबारा तीर छोड़ती।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "हर गाँव में | लोग उसे चाहते थे।",
+    "और हर गाँव में वह कहती: | वसंत में लौटूँगी।",
+    "वसंत लौट आता। | वह नहीं।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "वह इतना चली | कि रास्ता | पूरी दुनिया घूम आया।",
+    "एक दिन उसका तीर | एक जाने-पहचाने गाँव में गिरा।",
+    "एक द्वार के पास | उसका एक पुराना तीर | ज़मीन में गड़ा था, | और उस पर हर वसंत का | एक फीता बँधा था।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "कोई प्रतीक्षा करता रहा था। | उसने द्वार खटखटाया।",
+    "मैंने कहा था, वसंत में, | वह बोली।",
+    "तुमने यह नहीं कहा था, कौन-सा, | वह मुस्कुराया।",
+    "और उस शाम वह रुक गई, | और हर देश की बात सुनाई।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में धनु | अग्नि तत्व की द्विस्वभाव राशि है, | गुरु की स्वराशि।",
+    "रोमांच, सच्चाई, | क्षितिज।",
+    "और शुक्र है लालित्य, | आनंद और सौंदर्य।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | धनु गुरु की स्वराशि है: | शुक्र वहाँ अतिथि है। | दोनों शुभ ग्रह | एक छत के नीचे मिलते हैं। | यहाँ शुक्र की सीमा को | प्रतिष्ठित, विजयी | और श्रद्धालु कहा गया है।",
+    "भारत में यह धनु का शुक्र है: | स्वामी गुरु है, | जिसके प्रति शुक्र सम है। | शास्त्र उत्तम गुणों की | बात करते हैं।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान देखता है उत्साह, | सच्चाई, | साथ मिलकर खोजने का आनंद;",
+    "और एक छाया: | बहुत जल्दी किए वादे, | नज़र हमेशा कहीं और।",
+    "गूढ़ परंपरा कहती है: | यहाँ प्रेम निशाना साधता है। | यात्रा भी एक इज़हार है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "धनु का शुक्र | निकलना छोड़ने को नहीं कहता।",
+    "वह कहता है: केवल निकलिए नहीं, | लौटिए भी।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह आज भी | अपने तीरों के पीछे चलती है।",
+    "पर आख़िरी तीर | वह हमेशा घर की ओर छोड़ती है।",
+    "और कभी-कभी उस रास्ते पर | वे दो होते हैं।",
+    "स्वतंत्रता और निष्ठा | साथ यात्रा कर सकती हैं।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | धनु में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright, open and unhurried, like a spring morning on a road over the hills; the last brief sentence is light and quick.",
+  "p2": "Here she is warm and fond at first, then light and breezy for the promise; the last sentence is quiet and a little wistful.",
+  "p3": "Here she tells of a great journey, steady and a little dreamy; then she slows down, surprised, and the last sentence is hushed and tender.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; her words are shy, his words are plain and smiling, and the last sentence opens like a warm evening.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like an open road at evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

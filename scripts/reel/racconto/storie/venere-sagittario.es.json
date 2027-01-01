@@ -1,0 +1,278 @@
+{
+ "id": "venere-sagittario",
+ "lang": "es",
+ "planet": "venere",
+ "sign": "sagittario",
+ "accent": [
+  170,
+  104,
+  255
+ ],
+ "title": [
+  "Venus",
+  "en Sagitario"
+ ],
+ "labels": {
+  "place": "Sagitario",
+  "placeKeys": "aventura · sinceridad · horizonte",
+  "planet": "Venus",
+  "planetKeys": "gracia · placer · belleza",
+  "t1": "Helenística",
+  "t1Text": "dos benéficos bajo un techo",
+  "t2": "Jyotish",
+  "t2Text": "cualidades excelentes",
+  "psy": "Psicológica",
+  "psyText": "la alegría de descubrir juntos",
+  "eso": "Esotérica",
+  "esoText": "aquí el amor apunta",
+  "cta1": "¿Tienes Venus en Sagitario?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 2.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 5,
+   "g": 0.3,
+   "delay": 1.8
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 8,
+   "g": 0.3,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.1
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.45,
+   "delay": 1.15
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "p5",
+    3
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    3
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    3
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes Venus en Sagitario?",
+    "Te habrán dicho | que en el amor huyes.",
+    "Pero ¿te has preguntado | a quién querrías volver?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una arquera. | Lanzaba una flecha | hacia el horizonte, | y caminaba hasta donde caía.",
+    "Luego volvía a lanzar."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "En cada pueblo | la querían.",
+    "Y en cada pueblo ella decía: | vuelvo en primavera.",
+    "La primavera volvía. | Ella no."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Caminó tanto | que el camino | dio la vuelta al mundo.",
+    "Un día su flecha cayó | en un pueblo que conocía.",
+    "Junto a una puerta | había una vieja flecha suya, | clavada en la tierra, | con una cinta | por cada primavera."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Alguien había esperado. | Ella llamó a la puerta.",
+    "Dije que en primavera, | dijo ella.",
+    "No dijiste cuál, | sonrió él.",
+    "Y aquella noche ella se quedó, | y le contó cada tierra."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Sagitario | es un signo de fuego, mutable: | domicilio de Júpiter.",
+    "La aventura, la sinceridad, | el horizonte.",
+    "Y Venus es gracia, | placer, belleza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los antiguos, Sagitario | es domicilio de Júpiter: | Venus es allí una huésped. | Los dos benéficos se encuentran | bajo un techo. | Sus términos aquí se llaman | ilustres, victoriosos, devotos.",
+    "En la India es Shukra en Dhanu: | el señor es Guru, | con quien Shukra es neutral. | Los clásicos hablan | de cualidades excelentes."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve entusiasmo, | sinceridad, | la alegría de descubrir juntos;",
+    "y una sombra: | promesas hechas demasiado pronto, | mirar siempre a otra parte.",
+    "La tradición esotérica dice: | aquí el amor apunta. | Un viaje también | es una declaración."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus en Sagitario | no te pide | que dejes de partir.",
+    "Te pide volver, no solo partir."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Todavía sigue a sus flechas.",
+    "Pero la última | la lanza siempre hacia casa.",
+    "Y a veces, en el camino, | son dos.",
+    "Libertad y lealtad | pueden viajar juntas."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes Venus | en Sagitario?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright, open and unhurried, like a spring morning on a road over the hills; the last brief sentence is light and quick.",
+  "p2": "Here she is warm and fond at first, then light and breezy for the promise; the last sentence is quiet and a little wistful.",
+  "p3": "Here she tells of a great journey, steady and a little dreamy; then she slows down, surprised, and the last sentence is hushed and tender.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; her words are shy, his words are plain and smiling, and the last sentence opens like a warm evening.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like an open road at evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

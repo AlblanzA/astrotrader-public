@@ -1,0 +1,278 @@
+{
+ "id": "venere-sagittario",
+ "lang": "fr",
+ "planet": "venere",
+ "sign": "sagittario",
+ "accent": [
+  170,
+  104,
+  255
+ ],
+ "title": [
+  "Vénus",
+  "en Sagittaire"
+ ],
+ "labels": {
+  "place": "Sagittaire",
+  "placeKeys": "aventure · sincérité · horizon",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "deux bénéfiques sous un toit",
+  "t2": "Jyotish",
+  "t2Text": "d'excellentes qualités",
+  "psy": "Psychologique",
+  "psyText": "la joie de découvrir ensemble",
+  "eso": "Ésotérique",
+  "esoText": "ici, l'amour vise",
+  "cta1": "As-tu Vénus en Sagittaire ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 2.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 5,
+   "g": 0.3,
+   "delay": 1.8
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 8,
+   "g": 0.3,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.1
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.45,
+   "delay": 1.15
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "p5",
+    3
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    3
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    3
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en Sagittaire ?",
+    "On t'a sans doute dit | qu'en amour tu t'enfuis.",
+    "Mais t'es-tu déjà demandé | vers qui tu voudrais revenir ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une archère. | Elle tirait une flèche | vers l'horizon, | et marchait jusqu'où elle tombait.",
+    "Puis elle tirait de nouveau."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Dans chaque village, | on l'aimait.",
+    "Et dans chaque village, | elle disait : | je reviens au printemps.",
+    "Le printemps revenait. | Pas elle."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Elle marcha si loin | que la route | fit le tour du monde.",
+    "Un jour, sa flèche tomba | dans un village | qu'elle connaissait.",
+    "Près d'une porte, | une vieille flèche à elle, | plantée en terre, | avec un ruban | pour chaque printemps."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Quelqu'un avait attendu. | Elle frappa.",
+    "J'avais dit au printemps, | dit-elle.",
+    "Tu n'avais pas dit lequel, | sourit-il.",
+    "Et ce soir-là, elle resta, | et raconta chaque terre."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Sagittaire | est un signe de feu, mutable : | domicile de Jupiter.",
+    "L'aventure, la sincérité, | l'horizon.",
+    "Et Vénus est grâce, | plaisir, beauté."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les anciens, le Sagittaire | est le domicile de Jupiter : | Vénus y est invitée. | Les deux bénéfiques se retrouvent | sous un toit. | Ses termes ici sont dits | illustres, victorieux, pieux.",
+    "En Inde, c'est Shukra en Dhanu : | le maître est Guru, | envers qui Shukra est neutre. | Les classiques parlent | d'excellentes qualités."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit | l'enthousiasme, la sincérité, | la joie de découvrir ensemble ;",
+    "et une ombre : | des promesses faites trop tôt, | le regard toujours ailleurs.",
+    "La tradition ésotérique dit : | ici, l'amour vise. | Un voyage est aussi | une déclaration."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en Sagittaire | ne te demande pas | de cesser de partir.",
+    "Elle te demande aussi de revenir."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Elle suit encore ses flèches.",
+    "Mais la dernière, | elle la tire toujours | vers la maison.",
+    "Et parfois, sur la route, | ils sont deux.",
+    "Liberté et loyauté | peuvent voyager ensemble."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en Sagittaire ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright, open and unhurried, like a spring morning on a road over the hills; the last brief sentence is light and quick.",
+  "p2": "Here she is warm and fond at first, then light and breezy for the promise; the last sentence is quiet and a little wistful.",
+  "p3": "Here she tells of a great journey, steady and a little dreamy; then she slows down, surprised, and the last sentence is hushed and tender.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; her words are shy, his words are plain and smiling, and the last sentence opens like a warm evening.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like an open road at evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

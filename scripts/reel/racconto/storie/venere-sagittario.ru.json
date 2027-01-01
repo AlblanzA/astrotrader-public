@@ -1,0 +1,278 @@
+{
+ "id": "venere-sagittario",
+ "lang": "ru",
+ "planet": "venere",
+ "sign": "sagittario",
+ "accent": [
+  170,
+  104,
+  255
+ ],
+ "title": [
+  "Венера",
+  "в Стрельце"
+ ],
+ "labels": {
+  "place": "Стрелец",
+  "placeKeys": "приключение · искренность · горизонт",
+  "planet": "Венера",
+  "planetKeys": "изящество · удовольствие · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "гостья Юпитера",
+  "t2": "Джйотиш",
+  "t2Text": "превосходные качества",
+  "psy": "Психологическая",
+  "psyText": "радость открывать вместе",
+  "eso": "Эзотерическая",
+  "esoText": "здесь любовь целится",
+  "cta1": "Ваша Венера в Стрельце?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 2.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 5,
+   "g": 0.3,
+   "delay": 1.8
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 8,
+   "g": 0.3,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.1
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.45,
+   "delay": 1.15
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "p5",
+    3
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    3
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    3
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в Стрельце?",
+    "Вам наверняка говорили, | что в любви вы убегаете.",
+    "Но задумывались ли вы, | к кому вам хочется вернуться?",
+    "Я расскажу вам историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была лучница. | Она пускала стрелу | к горизонту | и шла туда, где та упала.",
+    "А потом стреляла снова."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "В каждой деревне | её любили.",
+    "И в каждой деревне она говорила: | вернусь весной.",
+    "Весна возвращалась. | Она — нет."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Она шла так долго, | что дорога | обогнула весь мир.",
+    "Однажды её стрела упала | в знакомой деревне.",
+    "У одной двери | стояла её старая стрела, | воткнутая в землю, | и на ней по ленте | за каждую весну."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Кто-то ждал. | Она постучала.",
+    "Я же сказала — весной, | сказала она.",
+    "Ты не сказала, какой, | улыбнулся он.",
+    "И в тот вечер она осталась | и рассказала о каждой земле."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Стрелец — | знак огня, мутабельный: | обитель Юпитера.",
+    "Приключение, искренность, | горизонт.",
+    "А Венера — это изящество, | удовольствие, красота."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних Стрелец — | обитель Юпитера: | Венера здесь гостья. | Два благодетеля встречаются | под одной крышей. | Её термы здесь называют | славными, победными, | благочестивыми.",
+    "В Индии это Шукра в Дхану: | хозяин знака — Гуру, | к которому Шукра нейтрален. | Классики говорят | о превосходных качествах."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит воодушевление, | искренность, | радость открывать вместе;",
+    "и тень: | слишком ранние обещания, | взгляд всегда в сторону.",
+    "Эзотерическая традиция говорит: | здесь любовь целится. | Путешествие — тоже признание."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в Стрельце | не просит вас | перестать уходить.",
+    "Она просит возвращаться, а не только уходить."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Она всё так же идёт | за своими стрелами.",
+    "Но последнюю | всегда пускает в сторону дома.",
+    "А иногда по дороге | они идут вдвоём.",
+    "Свобода и верность | могут путешествовать вместе."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в Стрельце?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright, open and unhurried, like a spring morning on a road over the hills; the last brief sentence is light and quick.",
+  "p2": "Here she is warm and fond at first, then light and breezy for the promise; the last sentence is quiet and a little wistful.",
+  "p3": "Here she tells of a great journey, steady and a little dreamy; then she slows down, surprised, and the last sentence is hushed and tender.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; her words are shy, his words are plain and smiling, and the last sentence opens like a warm evening.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like an open road at evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

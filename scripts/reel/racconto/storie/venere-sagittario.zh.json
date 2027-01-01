@@ -1,0 +1,278 @@
+{
+ "id": "venere-sagittario",
+ "lang": "zh",
+ "planet": "venere",
+ "sign": "sagittario",
+ "accent": [
+  170,
+  104,
+  255
+ ],
+ "title": [
+  "金星",
+  "在射手座"
+ ],
+ "labels": {
+  "place": "射手座",
+  "placeKeys": "冒險 · 真誠 · 地平線",
+  "planet": "金星",
+  "planetKeys": "優雅 · 愉悅 · 美",
+  "t1": "希臘化",
+  "t1Text": "兩顆吉星，同一屋簷",
+  "t2": "吠陀占星",
+  "t2Text": "品質出眾",
+  "psy": "心理",
+  "psyText": "一同發現的喜悅",
+  "eso": "秘傳",
+  "esoText": "在這裡，愛瞄準目標",
+  "cta1": "你的金星在射手座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 2.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 5,
+   "g": 0.3,
+   "delay": 1.8
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 8,
+   "g": 0.3,
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.1
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 3,
+   "g": 0.45,
+   "delay": 1.15
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "p5",
+    3
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    3
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    3
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在射手座嗎？",
+    "也許有人告訴過你，| 你在愛裡總是逃開。",
+    "可是你有沒有想過，| 你想回到誰的身邊？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一位女弓箭手。| 她朝地平線射出一支箭，| 然後走到箭落下的地方。",
+    "接著，她再射一箭。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "每一座村莊 | 都喜歡她。",
+    "在每一座村莊，她都說：| 春天我就回來。",
+    "春天回來了。| 她沒有。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "她走了那麼遠，| 路繞了世界一圈。",
+    "有一天，她的箭落在 | 一座她認得的村莊。",
+    "一扇門旁，| 插著她的一支舊箭，| 每過一個春天，| 箭上就多一條絲帶。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "有人一直在等。| 她敲了門。",
+    "我說過春天回來，| 她說。",
+    "你沒說是哪一個春天，| 他笑了。",
+    "那天晚上，她留了下來，| 講起每一片土地。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，射手座 | 是火象的變動星座，| 是木星的廟。",
+    "冒險、真誠、| 地平線。",
+    "而金星是優雅、| 愉悅與美。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古人看來，| 射手座是木星的廟：| 金星在這裡是客人。| 兩顆吉星 | 在同一個屋簷下相會。| 金星在此的界，被稱為 | 顯赫、得勝、虔敬。",
+    "在印度，宮主是木星，| 金星對它持中立。| 經典說的是：| 品質出眾。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到熱情、真誠，| 一同發現的喜悅；",
+    "也看到陰影：| 許諾太早，| 總望向別處。",
+    "秘傳的傳統說：| 在這裡，愛瞄準目標。| 一次旅行 | 也是一句告白。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "射手座的金星 | 並不要求你不再出發。",
+    "它請你回來，不只是出發。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她依然跟著自己的箭走。",
+    "但最後一箭，| 她總是射向家的方向。",
+    "有時候，路上 | 是兩個人。",
+    "自由與忠誠 | 可以結伴同行。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在射手座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: bright, open and unhurried, like a spring morning on a road over the hills; the last brief sentence is light and quick.",
+  "p2": "Here she is warm and fond at first, then light and breezy for the promise; the last sentence is quiet and a little wistful.",
+  "p3": "Here she tells of a great journey, steady and a little dreamy; then she slows down, surprised, and the last sentence is hushed and tender.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; her words are shy, his words are plain and smiling, and the last sentence opens like a warm evening.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like an open road at evening; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
