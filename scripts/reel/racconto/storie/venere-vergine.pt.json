@@ -1,0 +1,221 @@
+{
+ "id": "venere-vergine",
+ "lang": "pt",
+ "planet": "venere",
+ "sign": "vergine",
+ "accent": [
+  206,
+  190,
+  150
+ ],
+ "title": [
+  "Vênus",
+  "em Virgem"
+ ],
+ "labels": {
+  "place": "Virgem",
+  "placeKeys": "cuidado · trabalho · detalhe",
+  "planet": "Vênus",
+  "planetKeys": "graça · prazer · beleza",
+  "t1": "Helenística",
+  "t1Text": "em queda, mas não sem casa",
+  "t2": "Jyotish",
+  "t2Text": "a casa do amigo continua aberta",
+  "psy": "Psicológica",
+  "psyText": "o amor nos pequenos gestos",
+  "eso": "Esotérica",
+  "esoText": "uma beleza que tem o que fazer",
+  "cta1": "Você tem Vênus em Virgem?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Vênus em Virgem?",
+    "Devem ter lhe dito | que nada está bom para você.",
+    "Mas quem você deixa | cuidar de você?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma cerzideira | que trabalhava a uma janela. | A vila inteira lhe trazia seus rasgos.",
+    "Seus pontos eram tão finos | que ninguém os encontrava."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mas ela só via defeitos. | Toda noite, à luz do lampião, | desmanchava o próprio trabalho | e recomeçava."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Num inverno, uma menina | deixou um xale sobre a mesa dela: | um presente, feito à mão.",
+    "No meio | havia um ponto torto.",
+    "A cerzideira pegou a agulha | para consertá-lo."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Então olhou mais de perto.",
+    "O ponto torto era o lugar | onde duas mãos pequenas tinham se cansado, | e não tinham desistido.",
+    "Ela pousou a agulha."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Virgem | é o sexto signo: | terra, domicílio de Mercúrio.",
+    "Cuidado, trabalho, | atenção ao detalhe.",
+    "E Vênus é a graça, o prazer, | o gosto pelo belo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos | Vênus, úmida, está em queda | em Virgem, que é seca. | Mas aqui ela tem apoios: | seus termos, de sete a dezessete graus, | e de dia a triplicidade de terra.",
+    "Na Índia é Neecha Shukra, em Kanya. | Mas o senhor é Budha, um amigo. | Os clássicos falam de tarefas humildes; | e certas condições anulam a queda: | quem decide é o mapa inteiro."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê cuidado, modéstia, | uma ajuda na hora certa;",
+    "e uma sombra: | a crítica, | amar só o que se pode melhorar.",
+    "A tradição esotérica | vê uma beleza que tem o que fazer: | aqui o amor arregaça as mangas.",
+    "E às mãos que dão | se pede que aprendam a receber."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vênus em Virgem | não lhe pede perfeição.",
+    "Pede que você aceite o cuidado como ele vem."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "De manhã | ela pôs o xale sobre os ombros, | com o ponto torto e tudo.",
+    "E a menina, | ao passar pela janela, | sorriu.",
+    "Ninguém é amado por ser perfeito."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem Vênus | em Virgem?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and quiet, like an evening by lamplight, with admiration for the fine work.",
+  "p2": "Here she is hushed and a little weary, almost a whisper, alone at night.",
+  "p3": "Here she is tender at first, like snow falling; then a small hesitation, and the last sentence is firm and a little cold.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning; the last sentence is tender and sure, with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

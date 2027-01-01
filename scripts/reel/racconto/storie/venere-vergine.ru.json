@@ -1,0 +1,221 @@
+{
+ "id": "venere-vergine",
+ "lang": "ru",
+ "planet": "venere",
+ "sign": "vergine",
+ "accent": [
+  206,
+  190,
+  150
+ ],
+ "title": [
+  "Венера",
+  "в Деве"
+ ],
+ "labels": {
+  "place": "Дева",
+  "placeKeys": "забота · труд · детали",
+  "planet": "Венера",
+  "planetKeys": "изящество · удовольствие · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "в падении, но не без дома",
+  "t2": "Джйотиш",
+  "t2Text": "дом друга открыт",
+  "psy": "Психологическая",
+  "psyText": "любовь в малых делах",
+  "eso": "Эзотерическая",
+  "esoText": "у красоты есть дела",
+  "cta1": "Ваша Венера в Деве?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в Деве?",
+    "Вам наверняка говорили, | что вам трудно угодить.",
+    "Но кому вы позволяете | заботиться о вас?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была швея. | Она чинила одежду у окна. | Вся деревня несла ей порванные вещи.",
+    "Её стежки были такими тонкими, | что никто не мог их найти."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Но она видела только изъяны. | Каждую ночь, при лампе, | она распускала свою работу | и начинала заново."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды зимой девочка | оставила у неё на столе шаль: | подарок, связанный своими руками.",
+    "Посередине | была кривая петля.",
+    "Швея взяла иглу, | чтобы её исправить."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Потом она пригляделась.",
+    "Кривая петля была тем местом, | где маленькие руки устали, | но не бросили работу.",
+    "Она положила иглу."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Дева — | шестой знак: | земля, обитель Меркурия.",
+    "Забота, труд, | внимание к мелочам.",
+    "А Венера — это изящество, удовольствие, | вкус к прекрасному."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | влажная Венера в падении | в сухой Деве. | Но опоры здесь есть: | её термы, от семи до семнадцати градусов, | и, днём, триплицитет земли.",
+    "В Индии это Нича Шукра, в Канье. | Но хозяин знака — Будха, друг. | Классики говорят о скромных занятиях; | а некоторые условия отменяют падение: | решает вся карта."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит заботу, скромность, | помощь, что приходит вовремя;",
+    "и тень: | критику, | любовь лишь к тому, что можно исправить.",
+    "Эзотерическая традиция | видит красоту, у которой есть дела: | здесь любовь засучивает рукава.",
+    "А руки, что дают, | просят научиться принимать."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в Деве | не просит быть совершенством.",
+    "Она просит принять заботу как есть."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Утром | она накинула шаль на плечи, | вместе с кривой петлёй.",
+    "А девочка, | проходя мимо окна, | улыбнулась.",
+    "Никого не любят за совершенство."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в Деве?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and quiet, like an evening by lamplight, with admiration for the fine work.",
+  "p2": "Here she is hushed and a little weary, almost a whisper, alone at night.",
+  "p3": "Here she is tender at first, like snow falling; then a small hesitation, and the last sentence is firm and a little cold.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning; the last sentence is tender and sure, with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

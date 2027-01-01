@@ -1,0 +1,221 @@
+{
+ "id": "venere-vergine",
+ "lang": "fr",
+ "planet": "venere",
+ "sign": "vergine",
+ "accent": [
+  206,
+  190,
+  150
+ ],
+ "title": [
+  "Vénus",
+  "en Vierge"
+ ],
+ "labels": {
+  "place": "Vierge",
+  "placeKeys": "soin · travail · détail",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "en chute, mais pas sans maison",
+  "t2": "Jyotish",
+  "t2Text": "la maison de l'ami reste ouverte",
+  "psy": "Psychologique",
+  "psyText": "l'amour dans les petits gestes",
+  "eso": "Ésotérique",
+  "esoText": "une beauté qui a du travail",
+  "cta1": "As-tu Vénus en Vierge ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en Vierge ?",
+    "On t'a sans doute dit | que rien ne te convient.",
+    "Mais qui laisses-tu | prendre soin de toi ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une ravaudeuse, | à la fenêtre d'une ruelle. | Tout le village lui apportait ses accrocs.",
+    "Ses points étaient si fins | que personne ne pouvait les trouver."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mais elle ne voyait que les défauts. | Chaque nuit, à la lampe, | elle défaisait son ouvrage | et recommençait."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un hiver, une petite fille | laissa un châle sur sa table : | un cadeau, tricoté à la main.",
+    "Au milieu, | il y avait une maille de travers.",
+    "La ravaudeuse prit son aiguille | pour la reprendre."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Puis elle regarda de plus près.",
+    "La maille de travers, c'était l'endroit | où de petites mains, fatiguées, | n'avaient pas renoncé.",
+    "Elle posa l'aiguille."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la Vierge | est le sixième signe : | terre, domicile de Mercure.",
+    "Soin, travail, | attention au détail.",
+    "Et Vénus, c'est la grâce, le plaisir, | le goût du beau."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | Vénus, humide, est en chute | en Vierge, signe sec. | Pourtant elle y a des appuis : | ses termes, de sept à dix-sept degrés, | et, le jour, la triplicité de terre.",
+    "En Inde, c'est Neecha Shukra, en Kanya. | Mais le maître est Budha, un ami. | Les classiques parlent de tâches humbles ; | certaines conditions annulent la chute : | le thème entier décide."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit le soin, la modestie, | une aide qui vient au bon moment ;",
+    "et une ombre : | la critique, | n'aimer que ce qu'on peut améliorer.",
+    "La tradition ésotérique | voit une beauté qui a du travail : | ici, l'amour retrousse ses manches.",
+    "Et aux mains qui donnent, | on demande d'apprendre à recevoir."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en Vierge | ne te demande pas la perfection.",
+    "Elle te demande d'accueillir le soin offert."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Au matin, | elle mit le châle sur ses épaules, | avec sa maille de travers.",
+    "Et la petite fille, | en passant devant la fenêtre, | sourit.",
+    "Personne n'est aimé parce qu'il est parfait."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en Vierge ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and quiet, like an evening by lamplight, with admiration for the fine work.",
+  "p2": "Here she is hushed and a little weary, almost a whisper, alone at night.",
+  "p3": "Here she is tender at first, like snow falling; then a small hesitation, and the last sentence is firm and a little cold.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning; the last sentence is tender and sure, with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

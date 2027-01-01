@@ -1,0 +1,221 @@
+{
+ "id": "venere-vergine",
+ "lang": "es",
+ "planet": "venere",
+ "sign": "vergine",
+ "accent": [
+  206,
+  190,
+  150
+ ],
+ "title": [
+  "Venus",
+  "en Virgo"
+ ],
+ "labels": {
+  "place": "Virgo",
+  "placeKeys": "cuidado · trabajo · detalle",
+  "planet": "Venus",
+  "planetKeys": "gracia · placer · belleza",
+  "t1": "Helenística",
+  "t1Text": "en caída, pero no sin casa",
+  "t2": "Jyotish",
+  "t2Text": "la casa del amigo sigue abierta",
+  "psy": "Psicológica",
+  "psyText": "el amor en los pequeños gestos",
+  "eso": "Esotérica",
+  "esoText": "una belleza con tarea",
+  "cta1": "¿Tienes Venus en Virgo?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes Venus en Virgo?",
+    "Te habrán dicho | que nada te parece bien.",
+    "Pero ¿a quién dejas | cuidar de ti?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una zurcidora | que trabajaba junto a una ventana. | Todo el pueblo le llevaba sus rotos.",
+    "Sus puntadas eran tan finas | que nadie las encontraba."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Pero ella solo veía defectos. | Cada noche, junto al candil, | deshacía su propia labor | y volvía a empezar."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un invierno una niña | le dejó un chal sobre la mesa: | un regalo, tejido a mano.",
+    "A la mitad | había un punto torcido.",
+    "La zurcidora tomó la aguja | para arreglarlo."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Entonces miró más de cerca.",
+    "El punto torcido era el lugar | donde unas manos pequeñas se habían cansado, | y no se habían rendido.",
+    "Dejó la aguja."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Virgo | es el sexto signo: | tierra, domicilio de Mercurio.",
+    "Cuidado, trabajo, | atención al detalle.",
+    "Y Venus es la gracia, el placer, | el gusto por lo bello."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | Venus, húmeda, está en caída | en Virgo, que es seco. | Pero aquí tiene apoyos: | sus términos, de siete a diecisiete grados, | y de día la triplicidad de tierra.",
+    "En la India es Neecha Shukra, en Kanya. | Pero el señor es Budha, un amigo. | Los clásicos hablan de tareas humildes; | y ciertas condiciones anulan la caída: | decide la carta entera."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve cuidado, modestia, | una ayuda que llega a tiempo;",
+    "y una sombra: | la crítica, | amar solo lo que se puede mejorar.",
+    "La tradición esotérica | ve una belleza con tarea: | aquí el amor se arremanga.",
+    "Y a las manos que dan | se les pide aprender a recibir."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus en Virgo | no te pide la perfección.",
+    "Te pide aceptar el cuidado tal como llega."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Por la mañana | se puso el chal sobre los hombros, | con su punto torcido.",
+    "Y la niña, | al pasar ante la ventana, | sonrió.",
+    "A nadie se le ama por ser perfecto."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes Venus | en Virgo?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and quiet, like an evening by lamplight, with admiration for the fine work.",
+  "p2": "Here she is hushed and a little weary, almost a whisper, alone at night.",
+  "p3": "Here she is tender at first, like snow falling; then a small hesitation, and the last sentence is firm and a little cold.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning; the last sentence is tender and sure, with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

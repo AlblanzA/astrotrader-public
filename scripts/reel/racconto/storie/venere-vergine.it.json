@@ -1,0 +1,221 @@
+{
+ "id": "venere-vergine",
+ "lang": "it",
+ "planet": "venere",
+ "sign": "vergine",
+ "accent": [
+  206,
+  190,
+  150
+ ],
+ "title": [
+  "Venere",
+  "in Vergine"
+ ],
+ "labels": {
+  "place": "Vergine",
+  "placeKeys": "cura · lavoro · dettaglio",
+  "planet": "Venere",
+  "planetKeys": "grazia · piacere · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "in caduta, ma non senza casa",
+  "t2": "Jyotish",
+  "t2Text": "la casa dell'amico resta aperta",
+  "psy": "Psicologica",
+  "psyText": "l'amore nei piccoli gesti",
+  "eso": "Esoterica",
+  "esoText": "una bellezza che ha da fare",
+  "cta1": "Hai Venere in Vergine?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in Vergine?",
+    "Ti avranno detto | che non ti va mai bene niente.",
+    "Ma chi lasci | prendersi cura di te?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una rammendatrice | che lavorava a una finestra. | Tutto il paese le portava i suoi strappi.",
+    "I suoi punti erano così fini | che nessuno li trovava."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ma lei vedeva solo i difetti. | Ogni notte, al lume, | disfaceva il proprio lavoro | e ricominciava."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un inverno una bambina | le lasciò sul tavolo uno scialle: | un regalo, fatto a mano.",
+    "A metà | c'era un punto storto.",
+    "La rammendatrice prese l'ago | per sistemarlo."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Poi guardò più da vicino.",
+    "Il punto storto era il posto | dove due mani piccole si erano stancate, | e non avevano smesso.",
+    "Posò l'ago."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la Vergine | è il sesto segno: | terra, domicilio di Mercurio.",
+    "Cura, lavoro, | attenzione al dettaglio.",
+    "E Venere è la grazia, il piacere, | il gusto per ciò che è bello."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | Venere, umida, è in caduta | nella Vergine, secca. | Eppure qui ha dei sostegni: | i suoi termini, da sette a diciassette gradi, | e di giorno la triplicità di terra.",
+    "In India è Neecha Shukra, in Kanya. | Ma il signore è Budha, un amico. | I classici parlano di compiti umili; | e certe condizioni annullano la caduta: | decide il tema intero."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede cura, modestia, | un aiuto al momento giusto;",
+    "e un'ombra: | la critica, | amare solo ciò che si può migliorare.",
+    "La tradizione esoterica | vede una bellezza che ha da fare: | qui l'amore si rimbocca le maniche.",
+    "E alle mani che danno | è chiesto di imparare a ricevere."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in Vergine | non ti chiede la perfezione.",
+    "Ti chiede di accettare la cura così com'è."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Al mattino | si mise lo scialle sulle spalle, | con il suo punto storto.",
+    "E la bambina, | passando davanti alla finestra, | sorrise.",
+    "Nessuno è amato perché è perfetto."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in Vergine?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and quiet, like an evening by lamplight, with admiration for the fine work.",
+  "p2": "Here she is hushed and a little weary, almost a whisper, alone at night.",
+  "p3": "Here she is tender at first, like snow falling; then a small hesitation, and the last sentence is firm and a little cold.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning; the last sentence is tender and sure, with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

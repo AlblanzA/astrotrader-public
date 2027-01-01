@@ -1,0 +1,221 @@
+{
+ "id": "venere-vergine",
+ "lang": "en",
+ "planet": "venere",
+ "sign": "vergine",
+ "accent": [
+  206,
+  190,
+  150
+ ],
+ "title": [
+  "Venus",
+  "in Virgo"
+ ],
+ "labels": {
+  "place": "Virgo",
+  "placeKeys": "care · work · detail",
+  "planet": "Venus",
+  "planetKeys": "grace · pleasure · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "in fall, yet not without a home",
+  "t2": "Jyotish",
+  "t2Text": "the friend's house stays open",
+  "psy": "Psychological",
+  "psyText": "love in small gestures",
+  "eso": "Esoteric",
+  "esoText": "beauty with work to do",
+  "cta1": "Is your Venus in Virgo?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Venus in Virgo?",
+    "You were told | you are hard to please.",
+    "But who is allowed | to care for you?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a mender | who worked by a window. | The village brought her its torn things.",
+    "Her stitches were so fine | no one could find them."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "But she saw only flaws. | Every night, by the lamp, | she unpicked her work | and began again."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One winter a little girl | left her a shawl: | a gift, knitted by hand.",
+    "Halfway down | there was a crooked stitch.",
+    "She took up her needle | to set it right."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Then she looked closer.",
+    "The crooked stitch was the place | where small hands had grown tired, | and had not given up.",
+    "She put the needle down."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Virgo | is the sixth sign: | earth, the domicile of Mercury.",
+    "Care, work, | attention to detail.",
+    "And Venus is grace, pleasure, | the taste for beauty."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | moist Venus has her fall | in dry Virgo. | Yet she has support: | her bounds, from seven to seventeen degrees, | and by day the earth triplicity.",
+    "In India it is Neecha Shukra, in Kanya. | But the lord is Budha, a friend. | The classics speak of humble tasks; | and some conditions cancel the fall: | the whole chart decides."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees care, modesty, | timely help;",
+    "and a shadow: | criticism, | loving only what can be improved.",
+    "The esoteric tradition | sees beauty with work to do: | here love rolls up its sleeves.",
+    "And the hands that give | must learn to receive."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in Virgo | does not ask you to be perfect.",
+    "It asks you to accept care as it comes."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "In the morning | she put the shawl on her shoulders, | crooked stitch and all.",
+    "And the little girl, | passing the window, | smiled.",
+    "Nobody is loved for being perfect."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in Virgo?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and quiet, like an evening by lamplight, with admiration for the fine work.",
+  "p2": "Here she is hushed and a little weary, almost a whisper, alone at night.",
+  "p3": "Here she is tender at first, like snow falling; then a small hesitation, and the last sentence is firm and a little cold.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning; the last sentence is tender and sure, with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "id": "venere-vergine",
+ "lang": "ja",
+ "planet": "venere",
+ "sign": "vergine",
+ "accent": [
+  206,
+  190,
+  150
+ ],
+ "title": [
+  "金星",
+  "乙女座"
+ ],
+ "labels": {
+  "place": "乙女座",
+  "placeKeys": "気配り · 仕事 · 細部",
+  "planet": "金星",
+  "planetKeys": "優美 · 喜び · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "フォール、でも家はある",
+  "t2": "ジョーティシュ",
+  "t2Text": "友の家は開いたまま",
+  "psy": "心理",
+  "psyText": "小さなしぐさの愛",
+  "eso": "秘教",
+  "esoText": "仕事を抱えた美",
+  "cta1": "あなたの金星は乙女座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は乙女座にありますか。",
+    "きっと言われたでしょう。| 理想が高すぎると。",
+    "でも、誰の優しさなら | 受けとれますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかし、繕い物をする女がいました。| 窓辺が仕事場です。| 村じゅうが破れた物を持ってきました。",
+    "縫い目はあまりに細かく、| 誰にも見つけられません。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "けれど女に見えるのは、ほころびばかり。| 毎晩、ランプのそばで、| 自分の仕事をほどいては、| また縫い直しました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある冬、小さな女の子が | 机の上にショールを置いていきました。| 手編みの贈り物です。",
+    "まんなかあたりに、| ゆがんだ編み目がひとつ。",
+    "女は針を取りました。| 直してあげようと。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "それから、もっと近くで見ました。",
+    "ゆがんだ編み目は、| 小さな手が疲れて、| それでもやめなかった場所でした。",
+    "女は針を置きました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で乙女座は、| 六番目のサイン。| 地のサインで、水星のドミサイルです。",
+    "気配り、仕事、| 細部へのまなざし。",
+    "そして金星は、優美さと喜び、| 美しいものを好む心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 湿った金星は、| 乾いた乙女座ではフォールです。| それでも支えがあります。| 七度から十七度のターム、| そして昼には地のトリプリシティ。",
+    "インドではニーチャ・シュクラ、| カニヤーの金星です。| けれど主はブダ、友人です。| 古典が語るのは、つつましい務め。| 条件しだいでフォールは取り消されます。| 決めるのはチャート全体です。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、気配り、慎ましさ、| 時を得た助け。",
+    "そして影。| 批判、| 直せるものだけを愛すること。",
+    "秘教の伝統は、| 仕事を抱えた美を見ます。| ここで愛は袖をまくるのです。",
+    "与える手に求められるのは、| 受けとることを学ぶこと。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "乙女座の金星は、| 完璧を求めません。",
+    "優しさを、そのまま受けとって。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "朝になると、| 女はショールを肩にかけました。| ゆがんだ編み目もそのままに。",
+    "女の子は窓の前を通りながら、| にっこり笑いました。",
+    "完璧だから愛される人はいません。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 乙女座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and quiet, like an evening by lamplight, with admiration for the fine work.",
+  "p2": "Here she is hushed and a little weary, almost a whisper, alone at night.",
+  "p3": "Here she is tender at first, like snow falling; then a small hesitation, and the last sentence is firm and a little cold.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning; the last sentence is tender and sure, with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

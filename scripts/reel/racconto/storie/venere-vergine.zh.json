@@ -1,0 +1,221 @@
+{
+ "id": "venere-vergine",
+ "lang": "zh",
+ "planet": "venere",
+ "sign": "vergine",
+ "accent": [
+  206,
+  190,
+  150
+ ],
+ "title": [
+  "金星",
+  "在處女座"
+ ],
+ "labels": {
+  "place": "處女座",
+  "placeKeys": "照顧 · 勞作 · 細節",
+  "planet": "金星",
+  "planetKeys": "優雅 · 愉悅 · 美",
+  "t1": "希臘化",
+  "t1Text": "入弱，卻並非無家",
+  "t2": "吠陀占星",
+  "t2Text": "朋友的家門依然敞開",
+  "psy": "心理",
+  "psyText": "小動作裡的愛",
+  "eso": "秘傳",
+  "esoText": "有活要幹的美",
+  "cta1": "你的金星在處女座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在處女座嗎？",
+    "也許有人說過，| 你很難被取悅。",
+    "可是，| 你允許誰來照顧你？",
+    "讓我講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一位縫補的女人，| 在窗邊幹活。| 全村人都把破衣物送來。",
+    "她的針腳細得 | 誰也找不出來。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "可她眼裡只有瑕疵。| 每天夜裡，在燈下，| 她把縫好的拆掉，| 再從頭來過。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一年冬天，一個小女孩 | 在她桌上留下一條披肩：| 一份親手織的禮物。",
+    "織到一半的地方，| 有一針歪了。",
+    "縫補的女人拿起針，| 想把它改正。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "她湊近看了看。",
+    "那歪掉的一針，| 正是一雙小手織累了、| 卻沒有停下的地方。",
+    "她把針放下了。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，處女座 | 是第六個星座：| 屬土，是水星的廟。",
+    "照顧、勞作、| 對細節的用心。",
+    "而金星是優雅、是愉悅，| 是對美的品味。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師看來，| 溼潤的金星 | 在乾燥的處女座入弱。| 然而它仍有依靠：| 從七度到十七度的界，| 以及白天的土象三方。",
+    "在印度，| 處女座的金星同樣入弱。| 但宮主水星，是它的朋友。| 經典說的是卑微的差事；| 而某些條件可以化解入弱：| 要看整張星盤。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到照顧、謙遜、| 及時的幫助；",
+    "也看到陰影：| 挑剔，| 只愛可以改進的東西。",
+    "秘傳的傳統 | 看到有活要幹的美：| 在這裡，愛捲起了袖子。",
+    "而給予的雙手，| 要學會接受。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "處女座的金星 | 並不要求你完美。",
+    "它請你收下照顧，不必把它改好。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "到了早晨，| 她把披肩披在肩上，| 連同那歪掉的一針。",
+    "小女孩從窗前走過，| 笑了。",
+    "沒有人因為完美而被愛。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在處女座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and quiet, like an evening by lamplight, with admiration for the fine work.",
+  "p2": "Here she is hushed and a little weary, almost a whisper, alone at night.",
+  "p3": "Here she is tender at first, like snow falling; then a small hesitation, and the last sentence is firm and a little cold.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning; the last sentence is tender and sure, with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

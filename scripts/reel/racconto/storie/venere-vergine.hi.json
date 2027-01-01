@@ -1,0 +1,221 @@
+{
+ "id": "venere-vergine",
+ "lang": "hi",
+ "planet": "venere",
+ "sign": "vergine",
+ "accent": [
+  206,
+  190,
+  150
+ ],
+ "title": [
+  "शुक्र",
+  "कन्या में"
+ ],
+ "labels": {
+  "place": "कन्या",
+  "placeKeys": "देखभाल · काम · बारीकी",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आनंद · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "नीच, पर बेघर नहीं",
+  "t2": "ज्योतिष",
+  "t2Text": "मित्र का घर खुला रहता है",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "छोटे कामों में प्रेम",
+  "eso": "गूढ़",
+  "esoText": "सौंदर्य के पास काम है",
+  "cta1": "क्या आपका शुक्र कन्या में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र कन्या में है?",
+    "आपसे शायद कहा गया होगा | कि आपको कुछ पसंद नहीं आता।",
+    "पर आप किसे | अपनी देखभाल करने देते हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक रफ़ूगर स्त्री थी। | वह खिड़की के पास काम करती थी। | पूरा गाँव उसे अपने फटे कपड़े देता था।",
+    "उसके टाँके इतने महीन थे | कि कोई उन्हें ढूँढ़ नहीं पाता था।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "पर उसे केवल कमियाँ दिखती थीं। | हर रात, दीये के पास, | वह अपना ही काम उधेड़ देती | और फिर से शुरू करती।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक सर्दी में एक छोटी बच्ची | उसकी मेज़ पर एक शॉल छोड़ गई: | हाथ से बुना हुआ उपहार।",
+    "बीच में | एक टेढ़ा फंदा था।",
+    "रफ़ूगर ने सुई उठाई | उसे ठीक करने के लिए।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "फिर उसने पास से देखा।",
+    "टेढ़ा फंदा वही जगह थी | जहाँ नन्हे हाथ थक गए थे, | पर रुके नहीं थे।",
+    "उसने सुई रख दी।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में कन्या | छठी राशि है: | पृथ्वी तत्व, बुध की स्वराशि।",
+    "देखभाल, काम, | बारीकी पर ध्यान।",
+    "और शुक्र है लालित्य, आनंद, | और सुंदर चीज़ों की रुचि।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | नम शुक्र | शुष्क कन्या में नीच है। | फिर भी यहाँ उसके सहारे हैं: | सात से सत्रह अंश तक उसकी सीमा, | और दिन में पृथ्वी त्रिकोण।",
+    "भारत में यह नीच शुक्र है, कन्या में। | पर स्वामी बुध है, जो मित्र है। | शास्त्र साधारण कामों की बात करते हैं; | और कुछ स्थितियों में नीच भंग होता है: | निर्णय पूरी कुंडली करती है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान देखभाल और विनम्रता देखता है, | समय पर आई मदद;",
+    "और एक छाया: | आलोचना, | केवल सुधर सकने वाली चीज़ से प्रेम।",
+    "गूढ़ परंपरा | काम वाला सौंदर्य देखती है: | यहाँ प्रेम आस्तीनें चढ़ा लेता है।",
+    "और देने वाले हाथों को | लेना भी सीखना है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "कन्या का शुक्र | आपसे पूर्ण होने को नहीं कहता।",
+    "वह कहता है: देखभाल को | जैसी है वैसी स्वीकार कीजिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "सुबह | उसने शॉल कंधों पर ओढ़ ली, | टेढ़े फंदे समेत।",
+    "और बच्ची | खिड़की के सामने से गुज़रते हुए | मुस्कुराई।",
+    "कोई भी पूर्ण होने के कारण प्रिय नहीं होता।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | कन्या में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and quiet, like an evening by lamplight, with admiration for the fine work.",
+  "p2": "Here she is hushed and a little weary, almost a whisper, alone at night.",
+  "p3": "Here she is tender at first, like snow falling; then a small hesitation, and the last sentence is firm and a little cold.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence almost whispered.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and reassuring for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning; the last sentence is tender and sure, with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
