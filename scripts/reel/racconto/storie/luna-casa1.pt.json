@@ -1,0 +1,239 @@
+{
+ "id": "luna-casa1",
+ "lang": "pt",
+ "planet": "luna",
+ "house": 1,
+ "accent": [
+  214,
+  224,
+  250
+ ],
+ "title": [
+  "Lua",
+  "na casa 1"
+ ],
+ "labels": {
+  "place": "Casa 1",
+  "placeKeys": "corpo · caráter · começos",
+  "planet": "Lua",
+  "planetKeys": "sentir · ritmo · cuidado",
+  "t1": "Helenística",
+  "t1Text": "o leme de todo o mapa",
+  "t2": "Jyotish",
+  "t2Text": "antes de tudo, a fase",
+  "psy": "Psicológica",
+  "psyText": "é meu, ou é dos outros?",
+  "eso": "Esotérica",
+  "esoText": "mesma Lua, nunca o mesmo rosto",
+  "cta1": "Você tem a Lua na casa 1?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    3
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua na casa um?",
+    "Devem ter lhe dito | que você sente demais.",
+    "Mas você já se perguntou | de quem é o que você sente?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma moça | que levava o leite | de porta em porta.",
+    "Tinha um vestido branco, | e um rosto | em que se lia tudo."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Em cada casa ela pegava | a cor da sala.",
+    "Onde brigavam, | ficava vermelha.",
+    "Onde choravam, | azul.",
+    "Onde havia festa, | dourada."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "À noite voltava para casa | vestida com as cores de todos.",
+    "E já não sabia | qual era a sua."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Uma noite subiu a colina, | sozinha, | e pousou o balde no chão.",
+    "A lua nasceu, | e no leite parado | ela a viu: | branca, serena.",
+    "As cores dos outros | foram escorrendo, | uma a uma.",
+    "Esta é a minha."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa um | é o céu prestes a nascer no leste: | tudo começa no horizonte.",
+    "O corpo, o caráter, | o jeito de começar.",
+    "E a Lua é o sentir, | o ritmo, o cuidado."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os antigos chamavam este ângulo | de leme de todo o mapa. | Com a Lua aqui, de dia, | viam os pilotos | de grandes navios.",
+    "Na Índia é Tanu Bhava, | a casa do corpo, | onde começa toda leitura. | Antes de tudo se olha a fase: | crescente, constituição forte | e coragem."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê emoções | que se leem no rosto, | e o clima de uma sala | que entra na hora.",
+    "A tarefa: distinguir o que você sente | do que os outros sentem.",
+    "A tradição esotérica diz: | a mesma Lua, | nunca o mesmo rosto. | E ela conhece as marés."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua na casa um | não pede que você sinta menos.",
+    "Ela pede que você saiba o que é seu."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ela ainda entra em cada casa, | e ainda sente tudo.",
+    "Mas na barra do vestido | leva um fio de prata: | sempre sabe qual é a sua.",
+    "A sensibilidade também é um sentido."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | na casa um?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a quiet evening in a hillside village.",
+  "p2": "Here she narrates with gentle wonder, giving each color its own mood: tense for the red, soft and low for the blue, glad for the gold.",
+  "p3": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the girl's last words are soft and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like moonlight on a quiet street; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

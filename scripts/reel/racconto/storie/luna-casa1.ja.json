@@ -1,0 +1,239 @@
+{
+ "id": "luna-casa1",
+ "lang": "ja",
+ "planet": "luna",
+ "house": 1,
+ "accent": [
+  214,
+  224,
+  250
+ ],
+ "title": [
+  "月",
+  "第1ハウス"
+ ],
+ "labels": {
+  "place": "第1ハウス",
+  "placeKeys": "身体 · 気質 · 始まり",
+  "planet": "月",
+  "planetKeys": "感情 · リズム · いたわり",
+  "t1": "ヘレニズム",
+  "t1Text": "チャート全体の舵",
+  "t2": "ジョーティシュ",
+  "t2Text": "まず満ち欠けを見る",
+  "psy": "心理",
+  "psyText": "これは私の？ 人の？",
+  "eso": "秘教",
+  "esoText": "同じ月、同じ顔は二度とない",
+  "cta1": "あなたの月は第1ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    3
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は第一ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| 感じすぎだと。",
+    "でも、考えたことはありますか。| それは誰の気持ちなのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかし、ひとりの娘が、| 家から家へ | ミルクを届けていました。",
+    "白い服を着て、| 心がすべて | 顔に出る娘でした。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "どの家でも、娘は | その部屋の色に染まりました。",
+    "言い争う家では、| 赤に。",
+    "泣いている家では、| 青に。",
+    "祝いの家では、| 金色に。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "夜、みんなの色をまとって | 家に帰ります。",
+    "どれが自分の色なのか、| もうわかりませんでした。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "ある夜、娘はひとりで | 丘にのぼり、| 桶を置きました。",
+    "月が昇り、| 静かなミルクの中に | それが見えました。| 白く、静かに。",
+    "人の色が、| ひとつ、またひとつと | すべり落ちていきました。",
+    "これが、私の色。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第一ハウスは、| 東からまもなく昇る空。| すべては地平線から始まります。",
+    "身体、気質、| 物事の始め方。",
+    "そして月は、感情とリズム、| いたわりです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の人は、このアングルを | チャート全体の舵と呼びました。| 昼生まれで月がここにあれば、| 大きな船の舵取りを | 見たのです。",
+    "インドではタヌ・バーヴァ、| 身体のハウス。| すべての読みの出発点です。| まず月の満ち欠けを見ます。| 満ちていく月なら、| 丈夫な身体と勇気。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 顔に出る感情と、| すぐに入ってくる | 部屋の空気です。",
+    "課題は、自分の気持ちと | 人の気持ちを見分けること。",
+    "秘教の伝統は言います。| 同じ月でも、| 同じ顔は二度とない。| そして月は潮を知っている。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第一ハウスの月は、| 感じすぎとは言いません。",
+    "自分の気持ちを見分けてほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "娘は今も、どの家にも入り、| 今もすべてを感じます。",
+    "でも服の裾には、| 銀の糸が一本。| 自分の色は、いつもわかります。",
+    "感受性も、ひとつの感覚だ。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 第一ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a quiet evening in a hillside village.",
+  "p2": "Here she narrates with gentle wonder, giving each color its own mood: tense for the red, soft and low for the blue, glad for the gold.",
+  "p3": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the girl's last words are soft and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like moonlight on a quiet street; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

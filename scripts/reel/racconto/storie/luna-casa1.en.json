@@ -1,0 +1,239 @@
+{
+ "id": "luna-casa1",
+ "lang": "en",
+ "planet": "luna",
+ "house": 1,
+ "accent": [
+  214,
+  224,
+  250
+ ],
+ "title": [
+  "Moon",
+  "in the 1st house"
+ ],
+ "labels": {
+  "place": "1st house",
+  "placeKeys": "body · character · beginnings",
+  "planet": "Moon",
+  "planetKeys": "feeling · rhythm · care",
+  "t1": "Hellenistic",
+  "t1Text": "the helm of the whole chart",
+  "t2": "Jyotish",
+  "t2Text": "first, look at the phase",
+  "psy": "Psychological",
+  "psyText": "is this mine, or theirs?",
+  "eso": "Esoteric",
+  "esoText": "same Moon, never the same face",
+  "cta1": "Is your Moon in the 1st house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    3
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in the first house?",
+    "You were surely told | you feel too much.",
+    "But have you ever asked | whose feelings you carry?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a girl | who carried milk | from door to door.",
+    "She wore a white dress, | and a face | where everything showed."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "In each house she took on | the color of the room.",
+    "Where they quarreled, | she turned red.",
+    "Where they wept, | blue.",
+    "Where they feasted, | gold."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "At night she went home | in everyone's colors.",
+    "And she could not tell | which one was hers."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "One night she climbed the hill, | alone, | and set her pail down.",
+    "The moon rose, | and in the still milk | she saw it: | white, quiet.",
+    "The colors of the others | slipped away, | one by one.",
+    "This one is mine."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the first house | is the sky about to rise in the east: | everything starts at the horizon.",
+    "The body, character, | how we begin.",
+    "And the Moon is feeling, | rhythm, care."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancients called this angle | the helm of the whole chart. | With the Moon here by day, | they saw the pilots | of great ships.",
+    "In India it is Tanu Bhava, | the house of the body, | where every reading starts. | First comes the phase: | waxing, a strong constitution | and courage."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees emotions | that show on the face, | and a room's mood | coming in at once.",
+    "The task: to tell your feelings | from those of others.",
+    "The esoteric tradition says: | the same Moon, | never the same face. | And it knows the tides."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in the first house | does not ask you to feel less.",
+    "It asks you to know which feelings are yours."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She still enters every house, | and still feels it all.",
+    "But on her hem | she keeps a silver thread: | she always knows her own.",
+    "Sensitivity is a sense, too."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in the first house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a quiet evening in a hillside village.",
+  "p2": "Here she narrates with gentle wonder, giving each color its own mood: tense for the red, soft and low for the blue, glad for the gold.",
+  "p3": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the girl's last words are soft and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like moonlight on a quiet street; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

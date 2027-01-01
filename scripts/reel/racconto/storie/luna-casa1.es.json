@@ -1,0 +1,239 @@
+{
+ "id": "luna-casa1",
+ "lang": "es",
+ "planet": "luna",
+ "house": 1,
+ "accent": [
+  214,
+  224,
+  250
+ ],
+ "title": [
+  "Luna",
+  "en casa 1"
+ ],
+ "labels": {
+  "place": "Casa 1",
+  "placeKeys": "cuerpo · carácter · comienzos",
+  "planet": "Luna",
+  "planetKeys": "sentir · ritmo · cuidado",
+  "t1": "Helenística",
+  "t1Text": "el timón de toda la carta",
+  "t2": "Jyotish",
+  "t2Text": "ante todo, la fase",
+  "psy": "Psicológica",
+  "psyText": "¿es mío, o es de otros?",
+  "eso": "Esotérica",
+  "esoText": "misma Luna, nunca el mismo rostro",
+  "cta1": "¿Tienes la Luna en casa 1?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    3
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en la casa uno?",
+    "Te habrán dicho | que sientes demasiado.",
+    "Pero ¿te has preguntado alguna vez | de quién es lo que sientes?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una muchacha | que llevaba la leche | de puerta en puerta.",
+    "Tenía un vestido blanco, | y una cara | en la que se leía todo."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "En cada casa tomaba | el color de la habitación.",
+    "Donde discutían, | se ponía roja.",
+    "Donde lloraban, | azul.",
+    "Donde había fiesta, | dorada."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Por la noche volvía a casa | con los colores de todos encima.",
+    "Y ya no sabía | cuál era el suyo."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Una noche subió a la colina, | sola, | y dejó el cubo en el suelo.",
+    "Salió la luna, | y en la leche quieta | la vio: | blanca, serena.",
+    "Los colores de los demás | se fueron deslizando, | uno a uno.",
+    "Este es el mío."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa uno | es el cielo que está por salir | en el este: | todo empieza en el horizonte.",
+    "El cuerpo, el carácter, | la manera de empezar.",
+    "Y la Luna es el sentir, | el ritmo, el cuidado."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los antiguos llamaban a este ángulo | el timón de toda la carta. | Con la Luna aquí, de día, | veían a los pilotos | de grandes naves.",
+    "En la India es Tanu Bhava, | la casa del cuerpo, | donde empieza toda lectura. | Ante todo se mira la fase: | creciente, constitución fuerte | y valor."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve emociones | que se leen en el rostro, | y el ánimo de una sala | que entra enseguida.",
+    "La tarea: distinguir lo que sientes tú | de lo que sienten los demás.",
+    "La tradición esotérica dice: | la misma Luna, | nunca el mismo rostro. | Y conoce las mareas."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en la casa uno | no te pide sentir menos.",
+    "Te pide saber qué es tuyo."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Sigue entrando en cada casa, | y lo sigue sintiendo todo.",
+    "Pero en el borde del vestido | lleva un hilo de plata: | siempre sabe cuál es el suyo.",
+    "La sensibilidad también es un sentido."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en la casa uno?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a quiet evening in a hillside village.",
+  "p2": "Here she narrates with gentle wonder, giving each color its own mood: tense for the red, soft and low for the blue, glad for the gold.",
+  "p3": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the girl's last words are soft and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like moonlight on a quiet street; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

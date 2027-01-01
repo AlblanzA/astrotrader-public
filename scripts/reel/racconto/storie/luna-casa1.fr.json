@@ -1,0 +1,239 @@
+{
+ "id": "luna-casa1",
+ "lang": "fr",
+ "planet": "luna",
+ "house": 1,
+ "accent": [
+  214,
+  224,
+  250
+ ],
+ "title": [
+  "Lune",
+  "en maison 1"
+ ],
+ "labels": {
+  "place": "Maison 1",
+  "placeKeys": "corps · caractère · commencements",
+  "planet": "Lune",
+  "planetKeys": "ressenti · rythme · soin",
+  "t1": "Hellénistique",
+  "t1Text": "le gouvernail de tout le thème",
+  "t2": "Jyotish",
+  "t2Text": "avant tout, la phase",
+  "psy": "Psychologique",
+  "psyText": "est-ce à moi, ou aux autres ?",
+  "eso": "Ésotérique",
+  "esoText": "même Lune, jamais le même visage",
+  "cta1": "As-tu la Lune en maison 1 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    3
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en maison un ?",
+    "On t'a sans doute dit | que tu ressens trop.",
+    "Mais t'es-tu déjà demandé | à qui est ce que tu ressens ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une jeune fille | qui portait le lait | de porte en porte.",
+    "Elle avait une robe blanche, | et un visage | où tout se lisait."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Dans chaque maison, elle prenait | la couleur de la pièce.",
+    "Là où l'on se disputait, | elle devenait rouge.",
+    "Là où l'on pleurait, | bleue.",
+    "Là où l'on faisait la fête, | dorée."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Le soir, elle rentrait chez elle | avec les couleurs de tous.",
+    "Et elle ne savait plus | laquelle était la sienne."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Une nuit, elle monta sur la colline, | seule, | et posa son seau.",
+    "La lune se leva, | et dans le lait immobile | elle la vit : | blanche, paisible.",
+    "Les couleurs des autres | glissèrent, | une à une.",
+    "Celle-ci est la mienne."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison un | est le ciel qui va se lever à l'est : | tout commence à l'horizon.",
+    "Le corps, le caractère, | notre façon de commencer.",
+    "Et la Lune, c'est le ressenti, | le rythme, le soin."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les anciens appelaient cet angle | le gouvernail de tout le thème. | Avec la Lune ici, de jour, | ils voyaient les pilotes | de grands navires.",
+    "En Inde, c'est Tanu Bhava, | la maison du corps, | d'où part toute lecture. | Avant tout, on regarde la phase : | croissante, constitution solide | et courage."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit des émotions | qui se lisent sur le visage, | et l'humeur d'une pièce | qui entre aussitôt.",
+    "L'enjeu : distinguer ce que tu ressens | de ce que ressentent les autres.",
+    "La tradition ésotérique dit : | la même Lune, | jamais le même visage. | Et elle connaît les marées."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en maison un | ne te demande pas | de ressentir moins.",
+    "Elle te demande de savoir ce qui est à toi."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Elle entre encore dans chaque maison, | et ressent encore tout.",
+    "Mais à l'ourlet de sa robe | elle garde un fil d'argent : | elle sait toujours | laquelle est la sienne.",
+    "La sensibilité aussi est un sens."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en maison un ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a quiet evening in a hillside village.",
+  "p2": "Here she narrates with gentle wonder, giving each color its own mood: tense for the red, soft and low for the blue, glad for the gold.",
+  "p3": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the girl's last words are soft and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like moonlight on a quiet street; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

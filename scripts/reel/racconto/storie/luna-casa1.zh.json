@@ -1,0 +1,239 @@
+{
+ "id": "luna-casa1",
+ "lang": "zh",
+ "planet": "luna",
+ "house": 1,
+ "accent": [
+  214,
+  224,
+  250
+ ],
+ "title": [
+  "月亮",
+  "在第1宮"
+ ],
+ "labels": {
+  "place": "第1宮",
+  "placeKeys": "身體 · 性格 · 開始",
+  "planet": "月亮",
+  "planetKeys": "感受 · 節律 · 照料",
+  "t1": "希臘化",
+  "t1Text": "整張星盤的船舵",
+  "t2": "吠陀占星",
+  "t2Text": "首先，看月相",
+  "psy": "心理",
+  "psyText": "這是我的，還是別人的？",
+  "eso": "秘傳",
+  "esoText": "同一輪月，不同的臉",
+  "cta1": "你的月亮在第1宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    3
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在第一宮嗎？",
+    "也許有人告訴過你，| 你太敏感了。",
+    "可是你有沒有想過，| 你背著的是誰的感受？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有個姑娘，| 挨家挨戶 | 送牛奶。",
+    "她穿一身白衣，| 什麼心事 | 都寫在臉上。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "每進一戶人家，| 她就染上那間屋子的顏色。",
+    "有人吵架，| 她就變紅。",
+    "有人哭泣，| 變藍。",
+    "有人歡慶，| 變成金色。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "晚上回家時，| 她身上帶著所有人的顏色。",
+    "她再也分不清，| 哪一種是自己的。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "一天夜裡，她獨自 | 爬上山丘，| 放下奶桶。",
+    "月亮升起來了。| 在靜止的牛奶裡，| 她看見了它：| 潔白，安寧。",
+    "別人的顏色 | 一個接一個 | 滑落了。",
+    "這才是我的。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第一宮 | 是東方即將升起的那片天空：| 一切始於地平線。",
+    "身體、性格，| 以及我們如何開始。",
+    "而月亮是感受、| 節律與照料。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古人把這個軸點 | 稱為整張星盤的船舵。| 月亮在此、晝間出生，| 古籍看到的是 | 大船的舵手。",
+    "在印度，這是身體之宮，| 一切解讀由此開始。| 首先要看月相：| 盈月，體魄強健，| 無所畏懼。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是 | 寫在臉上的情緒，| 以及立刻入心的 | 房間裡的氣氛。",
+    "課題是：分清自己的感受 | 與他人的感受。",
+    "秘傳的傳統說：| 同一輪月，| 從不是同一張臉。| 而它懂得潮汐。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第一宮的月亮 | 並不要求你少感受一些。",
+    "它請你分清哪些感受屬於你。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她依然走進每一戶人家，| 依然感受一切。",
+    "但在衣襬上，| 她留著一根銀線：| 她總知道哪一種是自己的。",
+    "敏感，也是一種感官。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在第一宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a quiet evening in a hillside village.",
+  "p2": "Here she narrates with gentle wonder, giving each color its own mood: tense for the red, soft and low for the blue, glad for the gold.",
+  "p3": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the girl's last words are soft and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like moonlight on a quiet street; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

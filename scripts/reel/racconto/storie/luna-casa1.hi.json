@@ -1,0 +1,239 @@
+{
+ "id": "luna-casa1",
+ "lang": "hi",
+ "planet": "luna",
+ "house": 1,
+ "accent": [
+  214,
+  224,
+  250
+ ],
+ "title": [
+  "चंद्रमा",
+  "पहले भाव में"
+ ],
+ "labels": {
+  "place": "पहला भाव",
+  "placeKeys": "शरीर · स्वभाव · शुरुआत",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावना · लय · देखभाल",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "पूरी कुंडली की पतवार",
+  "t2": "ज्योतिष",
+  "t2Text": "सबसे पहले कला देखें",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "यह मेरा है, या औरों का?",
+  "eso": "गूढ़",
+  "esoText": "वही चंद्रमा, चेहरा नया",
+  "cta1": "क्या आपका चंद्रमा पहले भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    3
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा पहले भाव में है?",
+    "आपसे ज़रूर कहा गया होगा | कि आप बहुत ज़्यादा महसूस करते हैं।",
+    "पर क्या आपने कभी सोचा है | कि आप किसकी भावनाएँ ढो रहे हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक लड़की थी | जो घर-घर | दूध पहुँचाती थी।",
+    "उसका लिबास सफ़ेद था, | और चेहरा ऐसा | जिस पर सब कुछ पढ़ा जाता था।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "हर घर में वह | उस कमरे का रंग ओढ़ लेती।",
+    "जहाँ झगड़ा होता, | वह लाल हो जाती।",
+    "जहाँ कोई रोता, | नीली।",
+    "जहाँ उत्सव होता, | सुनहरी।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "शाम को वह घर लौटती, | सबके रंग ओढ़े हुए।",
+    "और जान नहीं पाती | कि उसका अपना रंग कौन-सा है।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "एक रात वह अकेली | पहाड़ी पर चढ़ी | और बाल्टी नीचे रख दी।",
+    "चाँद निकला, | और ठहरे हुए दूध में | उसने उसे देखा: | सफ़ेद, शांत।",
+    "दूसरों के रंग | एक-एक करके | फिसलते चले गए।",
+    "यह वाला मेरा है।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में पहला भाव | पूर्व में उदित होने वाला आकाश है: | सब कुछ क्षितिज से शुरू होता है।",
+    "शरीर, स्वभाव, | और हमारी शुरुआत का ढंग।",
+    "और चंद्रमा है भावना, | लय, देखभाल।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी इस कोण को | पूरी कुंडली की पतवार कहते थे। | दिन के जन्म में चंद्रमा यहाँ हो, | तो वे बड़े जहाज़ों के | नाविक देखते थे।",
+    "भारत में यह तनु भाव है, | शरीर का भाव, | जहाँ से हर फलादेश शुरू होता है। | सबसे पहले कला देखी जाती है: | बढ़ता चंद्रमा, मज़बूत शरीर | और निर्भयता।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान देखता है भावनाएँ | जो चेहरे पर दिखती हैं, | और कमरे का माहौल | जो तुरंत भीतर आ जाता है।",
+    "चुनौती है: अपनी भावनाओं को | दूसरों की भावनाओं से अलग पहचानना।",
+    "गूढ़ परंपरा कहती है: | वही चंद्रमा, | पर चेहरा कभी एक सा नहीं। | और वह ज्वार को जानता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "पहले भाव का चंद्रमा | कम महसूस करने को नहीं कहता।",
+    "वह कहता है: पहचानिए, आपका अपना क्या है।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह अब भी हर घर में जाती है, | और अब भी सब कुछ महसूस करती है।",
+    "पर अपने लिबास की किनारी पर | वह चाँदी का एक धागा रखती है: | उसे अपना रंग हमेशा पता रहता है।",
+    "संवेदनशीलता भी एक इंद्रिय है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | पहले भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a quiet evening in a hillside village.",
+  "p2": "Here she narrates with gentle wonder, giving each color its own mood: tense for the red, soft and low for the blue, glad for the gold.",
+  "p3": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the girl's last words are soft and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like moonlight on a quiet street; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

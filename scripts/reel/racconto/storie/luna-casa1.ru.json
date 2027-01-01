@@ -1,0 +1,239 @@
+{
+ "id": "luna-casa1",
+ "lang": "ru",
+ "planet": "luna",
+ "house": 1,
+ "accent": [
+  214,
+  224,
+  250
+ ],
+ "title": [
+  "Луна",
+  "в 1-м доме"
+ ],
+ "labels": {
+  "place": "1-й дом",
+  "placeKeys": "тело · характер · начало",
+  "planet": "Луна",
+  "planetKeys": "чувства · ритм · забота",
+  "t1": "Эллинистическая",
+  "t1Text": "кормило всей карты",
+  "t2": "Джйотиш",
+  "t2Text": "сначала смотрят фазу",
+  "psy": "Психологическая",
+  "psyText": "это моё или чужое?",
+  "eso": "Эзотерическая",
+  "esoText": "та же Луна, но иное лицо",
+  "cta1": "Ваша Луна в 1-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 3,
+   "g": 0.4,
+   "delay": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    3
+   ],
+   "n": 3,
+   "g": 0.35,
+   "delay": 0.0
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в первом доме?",
+    "Вам наверняка говорили, | что вы слишком чувствительны.",
+    "Но задумывались ли вы, | чьи чувства вы носите в себе?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была девушка, | которая носила молоко | от двери к двери.",
+    "У неё было белое платье | и лицо, | на котором читалось всё."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "В каждом доме она принимала | цвет комнаты.",
+    "Где ссорились, | становилась красной.",
+    "Где плакали, | синей.",
+    "Где был праздник, | золотой."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Вечером она шла домой, | неся на себе цвета всех.",
+    "И уже не знала, | какой из них её."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Однажды ночью она поднялась на холм, | одна, | и поставила ведро.",
+    "Взошла луна, | и в неподвижном молоке | она увидела её: | белую, тихую.",
+    "Чужие цвета | соскользнули | один за другим.",
+    "Вот этот — мой."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии первый дом — | это небо, которое вот-вот взойдёт | на востоке: | всё начинается у горизонта.",
+    "Тело, характер, | то, как мы начинаем.",
+    "А Луна — это чувства, | ритм, забота."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние называли этот угол | кормилом всей карты. | Когда Луна здесь днём, | они видели кормчих | больших кораблей.",
+    "В Индии это Тану-бхава, | дом тела, | с него начинается любое чтение карты. | Прежде всего смотрят на фазу: | растущая — крепкое сложение | и смелость."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит эмоции, | которые читаются на лице, | и настроение комнаты, | которое впитывается сразу.",
+    "Задача — отличать свои чувства | от чужих.",
+    "Эзотерическая традиция говорит: | та же Луна, | но всегда иное лицо. | И она знает приливы."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в первом доме | не просит | чувствовать меньше.",
+    "Она просит знать, какие чувства ваши."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Она по-прежнему входит в каждый дом | и по-прежнему чувствует всё.",
+    "Но по подолу платья | у неё идёт серебряная нить: | она всегда знает, какой цвет её.",
+    "Чуткость — тоже орган чувств."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в первом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, like a quiet evening in a hillside village.",
+  "p2": "Here she narrates with gentle wonder, giving each color its own mood: tense for the red, soft and low for the blue, glad for the gold.",
+  "p3": "Here she is quiet and a little lost, almost a whisper, alone at night.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the girl's last words are soft and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like moonlight on a quiet street; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
