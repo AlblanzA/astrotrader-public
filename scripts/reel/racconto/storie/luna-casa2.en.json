@@ -1,0 +1,259 @@
+{
+ "id": "luna-casa2",
+ "lang": "en",
+ "planet": "luna",
+ "house": 2,
+ "accent": [
+  232,
+  150,
+  128
+ ],
+ "title": [
+  "The Moon",
+  "in the 2nd house"
+ ],
+ "labels": {
+  "place": "2nd house",
+  "placeKeys": "money · goods · worth",
+  "planet": "Moon",
+  "planetKeys": "feelings · memory · needs",
+  "t1": "Hellenistic",
+  "t1Text": "by night, means grow with time",
+  "t2": "Jyotish",
+  "t2Text": "a soft voice, a large family",
+  "psy": "Psychological",
+  "psyText": "saving calms, spending consoles",
+  "eso": "Esoteric",
+  "esoText": "storing against an old hunger",
+  "cta1": "Is your Moon in the 2nd house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "gap": 1.1,
+   "g": 0.3,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in the second house?",
+    "You were surely told | you worry too much about security.",
+    "But have you ever asked | how much would be enough?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who gathered salt by the sea, | by the light of the moon.",
+    "As a child she had known | an empty table. | So she piled it high."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Every night she kept watch | over her white hills.",
+    "The higher they grew, | the less she slept."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Then one night the rain came.",
+    "She ran from hill to hill. | And one by one | they melted back into the sea."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "At dawn the neighbors came, | with a table and a pot of soup.",
+    "Taste it, said an old woman. | It is your salt. | You gave it to us last winter.",
+    "She ate. | And right there, at the table, | she fell asleep."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the second house | is the sky that rises right after the first: | what sustains us.",
+    "Money, goods, resources, | the things we value.",
+    "And the Moon is feeling, memory, | the need to be safe."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | saw here, by night, people in plain view, | whose means grow over the years.",
+    "In India | this house is also speech: | a soft voice, a large family."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees money and feelings | rise and fall together:",
+    "saving calms, | spending consoles.",
+    "The esoteric tradition | sees in the Moon | the memory of the past:",
+    "sometimes we store | against an old hunger."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in the second house | does not ask you to store more.",
+    "It asks you when it is enough."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "The moon waned, and came back. | So did the salt.",
+    "She still gathers it. | But at night, | she sleeps.",
+    "Enough is a feeling."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in the second house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and hushed like a summer night by the sea; the memory of the empty table is quiet and bare.",
+  "p2": "Here she is low and watchful, a little tired, like someone awake in the middle of the night.",
+  "p3": "Here she is urgent at first, then slower and slower, until the last words almost dissolve.",
+  "p4": "Here she tells the most moving moment of the tale: kind and slow; the old woman's words are simple and smiling, and the last sentence is a whisper.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is peaceful and relieved, like a calm night; the last sentence is tender and sure."
+ }
+}

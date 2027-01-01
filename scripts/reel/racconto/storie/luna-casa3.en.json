@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa3",
+ "lang": "en",
+ "planet": "luna",
+ "house": 3,
+ "accent": [
+  150,
+  166,
+  236
+ ],
+ "title": [
+  "The Moon",
+  "in the 3rd house"
+ ],
+ "labels": {
+  "place": "3rd house",
+  "placeKeys": "siblings · neighbors · words",
+  "planet": "Moon",
+  "planetKeys": "feelings · memory · needs",
+  "t1": "Hellenistic",
+  "t1Text": "the joy of the Moon",
+  "t2": "Jyotish",
+  "t2Text": "siblings, courage, effort",
+  "psy": "Psychological",
+  "psyText": "emotions need to be told",
+  "eso": "Esoteric",
+  "esoText": "the past, spoken, grows light",
+  "cta1": "Is your Moon in the 3rd house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 12,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in the third house?",
+    "You were surely told | you are easy to talk to.",
+    "But have you ever asked | who listens to you?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who drove the evening cart | between two villages.",
+    "On the way, | everyone told her about their day. | She listened, and kept it all."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "She knew who was in love, | who was grieving, | who was afraid.",
+    "About her, | no one knew a thing."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One night, with the cart empty, | she felt a great weight, | and could not say why.",
+    "Even the donkey | would go no farther."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Someone came up the road | with a lantern. | It was her sister.",
+    "And you? she asked. | How was your day?",
+    "No one had ever asked her. | She talked | until the moon went down."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the third house | lies below the horizon, | next to the deepest point of the sky.",
+    "Siblings, neighbors, words, | the short journeys.",
+    "And the Moon is feeling, memory, | the need to be close."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | called it the place of the Goddess: | here the Moon has its joy.",
+    "In India | it is a house of courage and effort: | even tenderness can fight."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees a mind | that thinks with feeling:",
+    "emotions need | to be told.",
+    "The esoteric tradition | sees in the Moon | the past we carry:",
+    "spoken aloud, | it grows light."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in the third house | does not ask you to listen more.",
+    "It asks you to say how you feel."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "The cart still runs every evening, | and she still listens.",
+    "But on the way home, | it is her turn.",
+    "A story told | is a feeling saved."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in the third house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, affectionate and lively, like a cart rolling home at dusk.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is plain and a little lonely.",
+  "p3": "Here she is slow and heavy-hearted, hushed; the last sentence has a touch of tender humor.",
+  "p4": "Here she tells the most moving moment of the tale: quiet and full of wonder; the sister's question is simple and warm, and the last sentence opens like a long breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure."
+ }
+}

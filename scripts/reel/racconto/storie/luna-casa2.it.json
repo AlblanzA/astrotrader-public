@@ -1,0 +1,259 @@
+{
+ "id": "luna-casa2",
+ "lang": "it",
+ "planet": "luna",
+ "house": 2,
+ "accent": [
+  232,
+  150,
+  128
+ ],
+ "title": [
+  "Luna",
+  "in casa 2"
+ ],
+ "labels": {
+  "place": "Casa 2",
+  "placeKeys": "denaro · beni · valore",
+  "planet": "Luna",
+  "planetKeys": "emozioni · memoria · bisogni",
+  "t1": "Ellenistica",
+  "t1Text": "di notte, beni che crescono",
+  "t2": "Jyotish",
+  "t2Text": "voce morbida, famiglia grande",
+  "psy": "Psicologica",
+  "psyText": "risparmiare calma, spendere consola",
+  "eso": "Esoterica",
+  "esoText": "la scorta contro un'antica fame",
+  "cta1": "Hai la Luna in casa 2?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "gap": 1.1,
+   "g": 0.3,
+   "delay": 1.0
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in casa due?",
+    "Ti avranno detto | che pensi troppo alla sicurezza.",
+    "Ma ti sei mai chiesto | quanto ti basterebbe?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che raccoglieva il sale in riva al mare, | alla luce della luna.",
+    "Da bambina aveva conosciuto | la tavola vuota. | Per questo ne ammucchiava tanto."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ogni notte vegliava | sulle sue colline bianche.",
+    "Più crescevano, | meno lei dormiva."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Poi, una notte, venne la pioggia.",
+    "Lei correva da un mucchio all'altro. | E uno dopo l'altro | si sciolsero e tornarono al mare."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "All'alba arrivarono i vicini, | con un tavolo e una pentola di minestra.",
+    "Assaggia, disse una vecchia. | È il tuo sale. | Ce lo hai dato l'inverno scorso.",
+    "Lei mangiò. | E proprio lì, a tavola, | si addormentò."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa due | è il cielo che sorge subito dopo la prima: | ciò che ci sostiene.",
+    "Denaro, beni, risorse, | le cose a cui diamo valore.",
+    "E la Luna è emozione, memoria, | il bisogno di sentirsi al sicuro."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi | vedevano qui, di notte, persone in vista, | con beni che crescono negli anni.",
+    "In India | questa casa è anche la parola: | una voce morbida, una famiglia numerosa."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede denaro ed emozioni | salire e scendere insieme:",
+    "risparmiare calma, | spendere consola.",
+    "La tradizione esoterica | vede nella Luna | la memoria del passato:",
+    "a volte mettiamo da parte | contro una fame antica."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in casa due | non ti chiede di accumulare.",
+    "Ti chiede quando è abbastanza."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "La luna calò, e poi tornò. | E così il sale.",
+    "Lei lo raccoglie ancora. | Ma la notte | dorme.",
+    "Abbastanza | è una sensazione."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in casa due?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and hushed like a summer night by the sea; the memory of the empty table is quiet and bare.",
+  "p2": "Here she is low and watchful, a little tired, like someone awake in the middle of the night.",
+  "p3": "Here she is urgent at first, then slower and slower, until the last words almost dissolve.",
+  "p4": "Here she tells the most moving moment of the tale: kind and slow; the old woman's words are simple and smiling, and the last sentence is a whisper.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is peaceful and relieved, like a calm night; the last sentence is tender and sure."
+ }
+}

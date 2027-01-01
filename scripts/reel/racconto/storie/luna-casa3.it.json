@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa3",
+ "lang": "it",
+ "planet": "luna",
+ "house": 3,
+ "accent": [
+  150,
+  166,
+  236
+ ],
+ "title": [
+  "Luna",
+  "in casa 3"
+ ],
+ "labels": {
+  "place": "Casa 3",
+  "placeKeys": "fratelli · vicini · parole",
+  "planet": "Luna",
+  "planetKeys": "emozioni · memoria · bisogni",
+  "t1": "Ellenistica",
+  "t1Text": "la gioia della Luna",
+  "t2": "Jyotish",
+  "t2Text": "fratelli, coraggio, sforzo",
+  "psy": "Psicologica",
+  "psyText": "le emozioni vanno dette",
+  "eso": "Esoterica",
+  "esoText": "il passato, detto, si fa leggero",
+  "cta1": "Hai la Luna in casa 3?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 12,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 14,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in casa tre?",
+    "Ti avranno detto | che con te si parla bene.",
+    "Ma ti sei mai chiesto | chi ascolta te?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che guidava il carro della sera | fra due villaggi.",
+    "Lungo la strada | tutti le raccontavano la giornata. | Lei ascoltava, e teneva tutto."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Sapeva chi era innamorato, | chi era in lutto, | chi aveva paura.",
+    "Di lei, | nessuno sapeva niente."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una notte, con il carro vuoto, | sentì un gran peso, | e non sapeva dire perché.",
+    "Perfino l'asino | non volle più andare avanti."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Qualcuno arrivava lungo la strada | con una lanterna. | Era sua sorella.",
+    "E tu? le chiese. | Com'è andata la tua giornata?",
+    "Nessuno glielo aveva mai chiesto. | Lei parlò | finché la luna tramontò."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa tre | sta sotto l'orizzonte, | accanto al punto più profondo del cielo.",
+    "Fratelli, vicini, parole, | i viaggi brevi.",
+    "E la Luna è emozione, memoria, | il bisogno di vicinanza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi | la chiamavano il luogo della Dea: | qui la Luna ha la sua gioia.",
+    "In India | è una casa di coraggio e di sforzo: | anche la tenerezza sa lottare."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede una mente | che pensa con il sentimento:",
+    "le emozioni | hanno bisogno di essere dette.",
+    "La tradizione esoterica | vede nella Luna | il passato che portiamo con noi:",
+    "detto ad alta voce, | si fa leggero."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in casa tre | non ti chiede di ascoltare di più.",
+    "Ti chiede di dire come stai."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Il carro passa ancora ogni sera, | e lei ascolta ancora.",
+    "Ma sulla via di casa | tocca a lei.",
+    "Una storia raccontata | è un'emozione salvata."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in casa tre?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, affectionate and lively, like a cart rolling home at dusk.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is plain and a little lonely.",
+  "p3": "Here she is slow and heavy-hearted, hushed; the last sentence has a touch of tender humor.",
+  "p4": "Here she tells the most moving moment of the tale: quiet and full of wonder; the sister's question is simple and warm, and the last sentence opens like a long breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure."
+ }
+}

@@ -444,15 +444,25 @@
   {
    "id": "luna-casa2",
    "stato": {
-    "in_lavorazione": "2027-01-01 11:32 UTC",
-    "prova": "modello Opus 5.6"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it"
+    ],
+    "scritto": "2027-01-01",
+    "prova": "Opus 5.6: le altre sette lingue dopo il giudizio del titolare"
    }
   },
   {
    "id": "luna-casa3",
    "stato": {
-    "in_lavorazione": "2027-01-01 11:32 UTC",
-    "prova": "modello Opus 5.6"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it"
+    ],
+    "scritto": "2027-01-01",
+    "prova": "Opus 5.6: le altre sette lingue dopo il giudizio del titolare"
    }
   },
   {
