@@ -202,7 +202,7 @@
   {
    "id": "lesson",
    "lines": [
-    "Vénus en Gémeaux | ne te demande pas de te taire.",
+    "Vénus en Gémeaux | ne te demande pas | de parler moins.",
     "Elle te demande le silence | entre deux phrases."
    ]
   },
@@ -237,5 +237,8 @@
   "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
   "p5": "Here she is bright and playful again, but unhurried, leaving small pauses; the last sentence comes with a quiet smile.",
   "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "semi": {
+  "lesson": 23
  }
 }
