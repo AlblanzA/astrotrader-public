@@ -1,0 +1,242 @@
+{
+ "id": "venere-bilancia",
+ "lang": "en",
+ "planet": "venere",
+ "sign": "bilancia",
+ "accent": [
+  150,
+  160,
+  250
+ ],
+ "title": [
+  "Venus",
+  "in Libra"
+ ],
+ "labels": {
+  "place": "Libra",
+  "placeKeys": "balance · fairness · meeting",
+  "planet": "Venus",
+  "planetKeys": "grace · pleasure · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "domicile, at the world's birth",
+  "t2": "Jyotish",
+  "t2Text": "own sign, moolatrikona",
+  "psy": "Psychological",
+  "psyText": "pleasing everyone?",
+  "eso": "Esoteric",
+  "esoText": "whoever weighs must be honest",
+  "cta1": "Is your Venus in Libra?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 3.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Venus in Libra?",
+    "You were told | you were born for harmony.",
+    "But what is your peace | made of?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a miller | with a windmill on the plain, | and great scales by her door.",
+    "Two neighbours brought | their grain to weigh. | And they always quarrelled."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "So, to keep the peace, | every time she said: | even.",
+    "Even when it was not. | And what she saw, | she never said."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "But that peace was only silence. | Each went home sure | he had been wronged.",
+    "And the quiet between them | grew heavy as a sack."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "One windy day | she took her hand off the scales, | and let them lean.",
+    "This side is heavier, she said. | That is what I see.",
+    "One of them | left without a word."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Libra | is the seventh sign: | air, the domicile of Venus.",
+    "Balance, fairness, | the meeting with the other.",
+    "And Venus is grace, pleasure, | the taste for beauty."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | Libra is the domicile of Venus by day. | In the chart of the world's birth | she stands right here. | Those born in her bounds | love beauty and the crafts.",
+    "In India it is Shukra in Tula: | its own sign, | the seat where it works best. | The classics speak of well-being | won by one's own means, | and no fear."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees elegance, fairness, | the gift of putting people at ease;",
+    "and a shadow: | pleasing everyone, | never saying what you want.",
+    "The esoteric tradition | sees two claws become two pans.",
+    "And whoever weighs | must be honest."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in Libra | does not ask you | to please everyone.",
+    "It asks you to choose, even if it disappoints."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "The next season he came back, | with his sacks on his shoulder.",
+    "Hers were the only scales | they both trusted.",
+    "Harmony is not silence."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in Libra?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, on a breezy day; the last sentence comes with a fond little sigh.",
+  "p2": "Here she is soft and a little too sweet, smoothing things over; the last sentence is quieter, almost a confession.",
+  "p3": "Here she is hushed and heavy-hearted, slower, like the evening when the wind drops.",
+  "p4": "Here she tells the most intense moment of the tale: slow, collected and brave; her own words are plain and steady; the last sentence is quiet and a little sad.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning at harvest time; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

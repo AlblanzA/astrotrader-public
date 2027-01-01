@@ -1,0 +1,242 @@
+{
+ "id": "venere-bilancia",
+ "lang": "pt",
+ "planet": "venere",
+ "sign": "bilancia",
+ "accent": [
+  150,
+  160,
+  250
+ ],
+ "title": [
+  "Vênus",
+  "em Libra"
+ ],
+ "labels": {
+  "place": "Libra",
+  "placeKeys": "equilíbrio · equidade · encontro",
+  "planet": "Vênus",
+  "planetKeys": "graça · prazer · beleza",
+  "t1": "Helenística",
+  "t1Text": "domicílio desde o primeiro dia",
+  "t2": "Jyotish",
+  "t2Text": "signo próprio, moolatrikona",
+  "psy": "Psicológica",
+  "psyText": "agradar a todos?",
+  "eso": "Esotérica",
+  "esoText": "quem pesa precisa ser honesto",
+  "cta1": "Você tem Vênus em Libra?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 3.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Vênus em Libra?",
+    "Devem ter lhe dito | que a harmonia é o seu dom.",
+    "Mas você já se perguntou | de que é feita a sua paz?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma moleira | com um moinho de vento na planície, | e uma grande balança junto à porta.",
+    "Dois vizinhos levavam até ela | o grão para pesar. | E os dois viviam brigando."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Então, para manter a paz, | ela dizia toda vez: | iguais.",
+    "Mesmo quando não eram. | E o que ela mesma via, | nunca dizia."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Mas aquela paz era só silêncio. | Cada um voltava para casa certo | de ter sido prejudicado.",
+    "E o silêncio entre eles | pesava como um saco de grão."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Num dia de vento | ela tirou a mão da balança | e a deixou pender.",
+    "Este lado pesa mais, disse. | É isso que eu vejo.",
+    "Um dos dois | foi embora sem dizer palavra."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Libra | é o sétimo signo: | ar, domicílio de Vênus.",
+    "Equilíbrio, equidade, | o encontro com o outro.",
+    "E Vênus é a graça, o prazer, | o gosto pelo belo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos | Libra é o domicílio diurno de Vênus. | No mapa do nascimento do mundo | ela está justamente aqui. | Quem nasce nos seus termos | ama a beleza e os ofícios.",
+    "Na Índia é Shukra em Tula: | o seu próprio signo, | a sede onde trabalha melhor. | Os clássicos falam de um bem-estar | conquistado com os próprios meios, | de estima entre os seus, e de nenhum medo."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê elegância, equidade, | o dom de deixar as pessoas à vontade;",
+    "e uma sombra: | agradar a todos, | nunca dizer o que se quer.",
+    "A tradição esotérica | vê dois pratos onde havia duas garras: | fazer as pazes com o que fere.",
+    "E quem pesa | precisa ser honesto."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vênus em Libra | não pede que você | agrade a todos.",
+    "Ela pede que você escolha, mesmo decepcionando."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Na estação seguinte ele voltou, | com os sacos no ombro.",
+    "Aquela era a única balança | em que os dois confiavam.",
+    "Harmonia não é silêncio."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem Vênus | em Libra?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, on a breezy day; the last sentence comes with a fond little sigh.",
+  "p2": "Here she is soft and a little too sweet, smoothing things over; the last sentence is quieter, almost a confession.",
+  "p3": "Here she is hushed and heavy-hearted, slower, like the evening when the wind drops.",
+  "p4": "Here she tells the most intense moment of the tale: slow, collected and brave; her own words are plain and steady; the last sentence is quiet and a little sad.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning at harvest time; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

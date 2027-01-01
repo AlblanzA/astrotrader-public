@@ -1,0 +1,242 @@
+{
+ "id": "venere-bilancia",
+ "lang": "ru",
+ "planet": "venere",
+ "sign": "bilancia",
+ "accent": [
+  150,
+  160,
+  250
+ ],
+ "title": [
+  "Венера",
+  "в Весах"
+ ],
+ "labels": {
+  "place": "Весы",
+  "placeKeys": "равновесие · справедливость · встреча",
+  "planet": "Венера",
+  "planetKeys": "изящество · удовольствие · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "обитель с рождения мира",
+  "t2": "Джйотиш",
+  "t2Text": "свой знак, мулатрикона",
+  "psy": "Психологическая",
+  "psyText": "нравиться всем?",
+  "eso": "Эзотерическая",
+  "esoText": "кто взвешивает — честен",
+  "cta1": "Ваша Венера в Весах?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 3.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в Весах?",
+    "Вам наверняка говорили, | что гармония — ваш дар.",
+    "Но задумывались ли вы, | из чего состоит ваш покой?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была мельничиха. | У неё была ветряная мельница на равнине | и большие весы у двери.",
+    "Двое соседей носили к ней | взвешивать зерно. | И эти двое вечно ссорились."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "И вот, чтобы сохранить мир, | она каждый раз говорила: | поровну.",
+    "Даже когда было не поровну. | А что видела она сама, | она не говорила никогда."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Но этот мир был только молчанием. | Каждый уходил домой уверенный, | что его обидели.",
+    "И тишина между ними | тяжелела, как мешок зерна."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "В один ветреный день | она убрала руку с весов | и дала им склониться.",
+    "Эта чаша тяжелее, сказала она. | Вот что я вижу.",
+    "Один из двоих | ушёл, не сказав ни слова."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Весы — | седьмой знак: | воздух, обитель Венеры.",
+    "Равновесие, справедливость, | встреча с другим.",
+    "А Венера — это изящество, удовольствие, | вкус к прекрасному."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Весы — дневная обитель Венеры. | В карте рождения мира | она стоит именно здесь. | Рождённые в её пределах | любят красоту и ремёсла.",
+    "В Индии это Шукра в Туле: | свой знак, | место, где он работает лучше всего. | Классики говорят о достатке, | добытом своими силами, | и о бесстрашии."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит изящество, справедливость, | дар делать так, чтобы людям было легко;",
+    "и тень: | нравиться всем, | никогда не говорить, чего хочешь.",
+    "Эзотерическая традиция | видит, как две клешни стали двумя чашами.",
+    "А кто взвешивает, | должен быть честен."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в Весах | не просит | нравиться всем.",
+    "Она просит выбирать, даже огорчая."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "На следующий год он вернулся, | с мешками на плече.",
+    "Это были единственные весы, | которым верили оба.",
+    "Гармония — это не молчание."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в Весах?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, on a breezy day; the last sentence comes with a fond little sigh.",
+  "p2": "Here she is soft and a little too sweet, smoothing things over; the last sentence is quieter, almost a confession.",
+  "p3": "Here she is hushed and heavy-hearted, slower, like the evening when the wind drops.",
+  "p4": "Here she tells the most intense moment of the tale: slow, collected and brave; her own words are plain and steady; the last sentence is quiet and a little sad.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning at harvest time; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

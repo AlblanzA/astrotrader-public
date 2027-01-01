@@ -1,0 +1,242 @@
+{
+ "id": "venere-bilancia",
+ "lang": "fr",
+ "planet": "venere",
+ "sign": "bilancia",
+ "accent": [
+  150,
+  160,
+  250
+ ],
+ "title": [
+  "Vénus",
+  "en Balance"
+ ],
+ "labels": {
+  "place": "Balance",
+  "placeKeys": "équilibre · équité · rencontre",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "domicile dès le premier jour",
+  "t2": "Jyotish",
+  "t2Text": "son signe, moolatrikona",
+  "psy": "Psychologique",
+  "psyText": "plaire à tout le monde ?",
+  "eso": "Ésotérique",
+  "esoText": "qui pèse doit être honnête",
+  "cta1": "As-tu Vénus en Balance ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 3.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en Balance ?",
+    "On t'a sans doute dit | que l'harmonie est ton don.",
+    "Mais t'es-tu déjà demandé | de quoi ta paix est faite ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une meunière | avec un moulin à vent dans la plaine, | et une grande balance devant sa porte.",
+    "Deux voisins lui apportaient | leur grain à peser. | Et ces deux-là se disputaient toujours."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Alors, pour garder la paix, | elle disait chaque fois : | égal.",
+    "Même quand ce ne l'était pas. | Et ce qu'elle voyait, | elle ne le disait jamais."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Mais cette paix n'était que du silence. | Chacun rentrait chez lui, sûr | d'avoir été lésé.",
+    "Et le silence entre eux | pesait comme un sac de grain."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Un jour de vent, | elle ôta sa main de la balance | et la laissa pencher.",
+    "Ce côté pèse plus, dit-elle. | Voilà ce que je vois.",
+    "L'un des deux | s'en alla sans un mot."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la Balance | est le septième signe : | air, domicile de Vénus.",
+    "Équilibre, équité, | la rencontre avec l'autre.",
+    "Et Vénus, c'est la grâce, le plaisir, | le goût du beau."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | la Balance est le domicile diurne de Vénus. | Dans le thème de naissance du monde, | elle est ici même. | Ceux qui naissent dans ses termes | aiment la beauté et les métiers.",
+    "En Inde, c'est Shukra en Tula : | son propre signe, | le siège où elle œuvre le mieux. | Les classiques parlent d'un bien-être | gagné par ses propres moyens, | et d'aucune peur."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit l'élégance, l'équité, | le don de mettre les gens à l'aise ;",
+    "et une ombre : | plaire à tout le monde, | ne jamais dire ce que l'on veut.",
+    "La tradition ésotérique | voit deux plateaux à la place de deux pinces : | faire la paix avec ce qui pique.",
+    "Et qui pèse | doit être honnête."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en Balance | ne te demande pas | de plaire à tous.",
+    "Elle te demande de choisir, quitte à décevoir."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "La saison suivante, il revint, | ses sacs sur l'épaule.",
+    "C'était la seule balance | à laquelle tous deux se fiaient.",
+    "L'harmonie n'est pas le silence."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en Balance ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, on a breezy day; the last sentence comes with a fond little sigh.",
+  "p2": "Here she is soft and a little too sweet, smoothing things over; the last sentence is quieter, almost a confession.",
+  "p3": "Here she is hushed and heavy-hearted, slower, like the evening when the wind drops.",
+  "p4": "Here she tells the most intense moment of the tale: slow, collected and brave; her own words are plain and steady; the last sentence is quiet and a little sad.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning at harvest time; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

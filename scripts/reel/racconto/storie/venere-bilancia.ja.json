@@ -1,0 +1,242 @@
+{
+ "id": "venere-bilancia",
+ "lang": "ja",
+ "planet": "venere",
+ "sign": "bilancia",
+ "accent": [
+  150,
+  160,
+  250
+ ],
+ "title": [
+  "金星",
+  "天秤座"
+ ],
+ "labels": {
+  "place": "天秤座",
+  "placeKeys": "釣り合い · 公平 · 出会い",
+  "planet": "金星",
+  "planetKeys": "優美 · 喜び · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "世界の始まりからドミサイル",
+  "t2": "ジョーティシュ",
+  "t2Text": "自らのサイン、最良の座",
+  "psy": "心理",
+  "psyText": "みんなに好かれたい？",
+  "eso": "秘教",
+  "esoText": "量る者は正直であれ",
+  "cta1": "あなたの金星は天秤座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 3.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は天秤座にありますか。",
+    "調和の人だと、| 言われたことがあるでしょう。",
+    "でも、その平和は | 何でできているのでしょう。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、平原の風車小屋に | 粉ひきの女がいました。| 戸口には大きな天秤。",
+    "二人の隣人が、| 麦を量ってもらいに来ました。| 二人はいつも言い争っていました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "そこで女は、波風を立てないように、| 毎回こう言いました。| 同じです、と。",
+    "同じでないときも。| 自分の目に見えたことは、| 決して言いませんでした。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "けれどその平和は、ただの沈黙でした。| 二人とも、自分が損をしたと | 信じて帰りました。",
+    "二人のあいだの静けさは、| 麦の袋のように重くなりました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "ある風の強い日、| 女は天秤から手を離し、| 傾くままにしました。",
+    "こちらが重い、と女は言いました。| これが私に見えるものです。",
+    "二人のうちの一人は、| 何も言わずに去りました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で天秤座は、| 七番目のサイン。| 風のサインで、金星のドミサイルです。",
+    "釣り合い、公平、| 他者との出会い。",
+    "そして金星は、優美さと喜び、| 美しいものを好む心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 天秤座は金星の昼のドミサイル。| 世界の誕生図で、| 金星はまさにここに立ちます。| そのバウンドに生まれた人は、| 美と手仕事を愛します。",
+    "インドでは、トゥラーのシュクラ。| 自らのサインであり、| 最もよく働く座でもあります。| 古典は語ります。| 自分の力で得た豊かさ、| そして恐れのなさを。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、優雅さと公平さ、| 人をくつろがせる才能。",
+    "そして影。| みんなに好かれようとして、| 望みを言わないこと。",
+    "秘教の伝統は、| 二つのはさみが二つの皿になるのを見ます。",
+    "そして量る者は、| 正直でなければなりません。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "天秤座の金星は、| 皆に好かれることを | 求めません。",
+    "失望されても、選んでほしい。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "次の季節、彼は戻ってきました。| 肩に麦の袋をかついで。",
+    "二人がそろって信じる天秤は、| そこにしかなかったのです。",
+    "調和は沈黙ではない。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 天秤座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, on a breezy day; the last sentence comes with a fond little sigh.",
+  "p2": "Here she is soft and a little too sweet, smoothing things over; the last sentence is quieter, almost a confession.",
+  "p3": "Here she is hushed and heavy-hearted, slower, like the evening when the wind drops.",
+  "p4": "Here she tells the most intense moment of the tale: slow, collected and brave; her own words are plain and steady; the last sentence is quiet and a little sad.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning at harvest time; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

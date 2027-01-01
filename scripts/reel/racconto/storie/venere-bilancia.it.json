@@ -1,0 +1,242 @@
+{
+ "id": "venere-bilancia",
+ "lang": "it",
+ "planet": "venere",
+ "sign": "bilancia",
+ "accent": [
+  150,
+  160,
+  250
+ ],
+ "title": [
+  "Venere",
+  "in Bilancia"
+ ],
+ "labels": {
+  "place": "Bilancia",
+  "placeKeys": "equilibrio · equità · incontro",
+  "planet": "Venere",
+  "planetKeys": "grazia · piacere · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "domicilio, dal primo giorno",
+  "t2": "Jyotish",
+  "t2Text": "segno proprio, moolatrikona",
+  "psy": "Psicologica",
+  "psyText": "piacere a tutti?",
+  "eso": "Esoterica",
+  "esoText": "chi pesa dev'essere onesto",
+  "cta1": "Hai Venere in Bilancia?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 3.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in Bilancia?",
+    "Ti avranno detto | che l'armonia è il tuo dono.",
+    "Ma ti sei mai chiesto | di che cosa è fatta la tua pace?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una mugnaia | con un mulino a vento nella pianura, | e una grande bilancia davanti alla porta.",
+    "Due vicini le portavano | il grano da pesare. | E quei due litigavano sempre."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Così, per tenere la pace, | lei ogni volta diceva: | pari.",
+    "Anche quando non lo era. | E quello che vedeva lei, | non lo diceva mai."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Ma quella pace era solo silenzio. | Ognuno tornava a casa sicuro | di aver subito un torto.",
+    "E il silenzio fra loro | pesava come un sacco di grano."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Un giorno di vento | tolse la mano dalla bilancia, | e la lasciò pendere.",
+    "Da questa parte pesa di più, disse. | Questo è ciò che vedo.",
+    "Uno dei due | se ne andò senza una parola."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la Bilancia | è il settimo segno: | aria, domicilio di Venere.",
+    "Equilibrio, equità, | l'incontro con l'altro.",
+    "E Venere è la grazia, il piacere, | il gusto per ciò che è bello."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | la Bilancia è il domicilio diurno di Venere. | Nel tema della nascita del mondo | lei sta proprio qui. | Chi nasce nei suoi termini | ama la bellezza e i mestieri.",
+    "In India è Shukra in Tula: | è il suo segno, | la sede in cui lavora meglio. | I classici parlano di un benessere | conquistato con i propri mezzi, | e di nessuna paura."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede l'eleganza, l'equità, | il dono di mettere le persone a proprio agio;",
+    "e un'ombra: | piacere a tutti, | non dire mai ciò che si vuole.",
+    "La tradizione esoterica | vede due chele diventare due piatti.",
+    "E chi pesa | dev'essere onesto."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in Bilancia | non ti chiede | di piacere a tutti.",
+    "Ti chiede di scegliere, anche se delude."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "La stagione dopo lui tornò, | con i sacchi in spalla.",
+    "Quella era l'unica bilancia | di cui si fidavano tutti e due.",
+    "Armonia non è silenzio."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in Bilancia?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, on a breezy day; the last sentence comes with a fond little sigh.",
+  "p2": "Here she is soft and a little too sweet, smoothing things over; the last sentence is quieter, almost a confession.",
+  "p3": "Here she is hushed and heavy-hearted, slower, like the evening when the wind drops.",
+  "p4": "Here she tells the most intense moment of the tale: slow, collected and brave; her own words are plain and steady; the last sentence is quiet and a little sad.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning at harvest time; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

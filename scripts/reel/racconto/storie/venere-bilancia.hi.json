@@ -1,0 +1,242 @@
+{
+ "id": "venere-bilancia",
+ "lang": "hi",
+ "planet": "venere",
+ "sign": "bilancia",
+ "accent": [
+  150,
+  160,
+  250
+ ],
+ "title": [
+  "शुक्र",
+  "तुला में"
+ ],
+ "labels": {
+  "place": "तुला",
+  "placeKeys": "संतुलन · निष्पक्षता · मिलन",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आनंद · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "स्वराशि, सृष्टि के जन्म से",
+  "t2": "ज्योतिष",
+  "t2Text": "अपनी राशि, मूलत्रिकोण",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "सबको ख़ुश रखना?",
+  "eso": "गूढ़",
+  "esoText": "तौलने वाला सच्चा हो",
+  "cta1": "क्या आपका शुक्र तुला में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 3.1
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 0.8
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 7,
+   "g": 0.4,
+   "delay": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र तुला में है?",
+    "आपसे शायद कहा गया होगा | कि सामंजस्य आपका गुण है।",
+    "पर आपकी शांति | किस चीज़ से बनी है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक बार एक चक्की वाली थी। | मैदान में उसकी पवनचक्की थी, | और दरवाज़े पर एक बड़ा तराज़ू।",
+    "दो पड़ोसी उसके पास | अपना अनाज तुलवाने आते थे। | और वे दोनों हमेशा झगड़ते थे।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "तो शांति बनाए रखने के लिए | वह हर बार कहती: | बराबर।",
+    "तब भी, जब बराबर नहीं होता था। | और जो उसे ख़ुद दिखता था, | वह कभी नहीं कहती थी।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "पर वह शांति बस चुप्पी थी। | हर कोई यह मानकर घर लौटता | कि उसके साथ अन्याय हुआ है।",
+    "और दोनों के बीच की चुप्पी | बोरी जैसी भारी होती गई।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "एक तेज़ हवा वाले दिन | उसने तराज़ू से हाथ हटा लिया, | और उसे झुकने दिया।",
+    "यह पलड़ा भारी है, उसने कहा। | मुझे यही दिखता है।",
+    "दोनों में से एक | बिना कुछ कहे चला गया।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में तुला | सातवीं राशि है: | वायु तत्व, शुक्र की स्वराशि।",
+    "संतुलन, निष्पक्षता, | दूसरे से मिलन।",
+    "और शुक्र है लालित्य, आनंद, | और सुंदर चीज़ों की रुचि।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | तुला शुक्र की दिवा स्वराशि है। | संसार की जन्म-कुंडली में | शुक्र ठीक यहीं बैठा है। | जो उसकी सीमा में जन्म लेते हैं, | वे सौंदर्य और शिल्प से प्रेम करते हैं।",
+    "भारत में यह तुला का शुक्र है: | उसकी अपनी राशि, | जहाँ वह सबसे अच्छा काम करता है। | शास्त्र कहते हैं: | अपने बल पर पाई समृद्धि, | और निर्भयता।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान लालित्य और निष्पक्षता देखता है, | लोगों को सहज कर देने का गुण;",
+    "और एक छाया: | सबको ख़ुश रखना, | अपनी चाह कभी न कहना।",
+    "गूढ़ परंपरा | दो डंकों की जगह दो पलड़े देखती है।",
+    "और जो तौलता है, | उसे सच्चा होना चाहिए।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "तुला का शुक्र | आपसे सबको ख़ुश रखने को | नहीं कहता।",
+    "वह कहता है: चुनिए, | चाहे कोई निराश हो।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "अगले मौसम वह लौट आया, | कंधे पर बोरियाँ लिए।",
+    "वही अकेला तराज़ू था | जिस पर दोनों को भरोसा था।",
+    "सामंजस्य मौन नहीं है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | तुला में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and affectionate, on a breezy day; the last sentence comes with a fond little sigh.",
+  "p2": "Here she is soft and a little too sweet, smoothing things over; the last sentence is quieter, almost a confession.",
+  "p3": "Here she is hushed and heavy-hearted, slower, like the evening when the wind drops.",
+  "p4": "Here she tells the most intense moment of the tale: slow, collected and brave; her own words are plain and steady; the last sentence is quiet and a little sad.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a clear morning at harvest time; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
