@@ -442,10 +442,18 @@
    }
   },
   {
-   "id": "luna-casa2"
+   "id": "luna-casa2",
+   "stato": {
+    "in_lavorazione": "2027-01-01 11:32 UTC",
+    "prova": "modello Opus 5.6"
+   }
   },
   {
-   "id": "luna-casa3"
+   "id": "luna-casa3",
+   "stato": {
+    "in_lavorazione": "2027-01-01 11:32 UTC",
+    "prova": "modello Opus 5.6"
+   }
   },
   {
    "id": "luna-casa4"
