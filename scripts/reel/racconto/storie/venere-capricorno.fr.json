@@ -1,0 +1,262 @@
+{
+ "id": "venere-capricorno",
+ "lang": "fr",
+ "planet": "venere",
+ "sign": "capricorno",
+ "accent": [
+  126,
+  170,
+  214
+ ],
+ "title": [
+  "Vénus",
+  "en Capricorne"
+ ],
+ "labels": {
+  "place": "Capricorne",
+  "placeKeys": "engagement · patience · temps",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "une maison sévère, et une tâche",
+  "t2": "Jyotish",
+  "t2Text": "dans le signe d'un ami",
+  "psy": "Psychologique",
+  "psyText": "l'affection prouvée par les faits",
+  "eso": "Ésotérique",
+  "esoText": "ici, l'amour pose ses fondations",
+  "cta1": "As-tu Vénus en Capricorne ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 3.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 1.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.1
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en Capricorne ?",
+    "On t'a sans doute dit | qu'en amour tu es froid.",
+    "Mais t'es-tu déjà demandé | qui sait combien tu y tiens ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui gardait l'horloge de la tour.",
+    "Chaque soir, quand l'heure sonnait, | l'allumeur de réverbères | éclairait la place. | Elle l'aimait beaucoup."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mais elle ne le lui dit jamais.",
+    "La nuit, elle réparait son échelle | et remplissait d'huile sa lanterne. | Les actes suffisent, pensait-elle."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un soir d'hiver, l'heure sonna, | et la place resta noire.",
+    "De la tour, elle le vit | à la porte du village, | son baluchon sur l'épaule. | Ici, je ne manquerai à personne, | pensait-il."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Elle dévala les escaliers. | Pour la première fois, | l'horloge s'arrêta.",
+    "Elle le rattrapa à la porte. | Reste, dit-elle. | Je tiens à toi.",
+    "Je ne l'ai jamais su, dit-il. | Depuis quand ? | Depuis des années.",
+    "Et les réverbères s'allumèrent, | un à un."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Capricorne | est un signe de terre, cardinal : | domicile de Saturne.",
+    "L'engagement, la patience, le temps.",
+    "Et Vénus est grâce, | plaisir, beauté."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les anciens, | c'est la maison de Saturne | et l'exaltation de Mars : | un lieu sévère, | où la beauté se construit. | Pourtant, le jour, Vénus gouverne | la triplicité de terre : | elle a ici une tâche, et de l'autorité.",
+    "En Inde, c'est Shukra en Makara : | son maître, Shani, est un ami. | Les classiques disent : | aimé de tous."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit | une affection prouvée par les faits ;",
+    "et une ombre : | la tendresse que l'on cache.",
+    "La tradition ésotérique dit : | le marbre avant la statue. | Ici, l'amour pose ses fondations."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en Capricorne | ne te demande pas | d'en faire plus.",
+    "Elle te demande de dire « je tiens à toi » avant qu'il le faille."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Depuis, chaque soir, | avant de remonter l'horloge, | elle le lui dit.",
+    "Et la place | n'est plus jamais restée noire.",
+    "Ce qui pousse lentement tient bon."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en Capricorne ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, like a village square at dusk; the last brief sentence is tender, almost a secret.",
+  "p2": "Here she is quiet and a little wistful, telling of things done in silence at night; the last sentence is plain and stubborn.",
+  "p3": "Here she lowers her voice, hushed and worried, like a cold evening with snow; the last sentence is his thought, sad and resigned.",
+  "p4": "Here she tells the most moving moment of the tale: first urgent, then slow and hushed, with a pause after each sentence; the spoken words are simple and bare, and the last sentence opens like light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a golden evening with every lamp lit; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

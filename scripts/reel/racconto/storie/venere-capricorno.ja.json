@@ -1,0 +1,262 @@
+{
+ "id": "venere-capricorno",
+ "lang": "ja",
+ "planet": "venere",
+ "sign": "capricorno",
+ "accent": [
+  126,
+  170,
+  214
+ ],
+ "title": [
+  "金星",
+  "山羊座"
+ ],
+ "labels": {
+  "place": "山羊座",
+  "placeKeys": "約束 · 忍耐 · 時間",
+  "planet": "金星",
+  "planetKeys": "優美 · 喜び · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "厳しい家、けれど務めがある",
+  "t2": "ジョーティシュ",
+  "t2Text": "友のサインにいる",
+  "psy": "心理",
+  "psyText": "行いで示される愛情",
+  "eso": "秘教",
+  "esoText": "ここで愛は土台を据える",
+  "cta1": "あなたの金星は山羊座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 3.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 1.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.1
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は山羊座にありますか。",
+    "きっと言われたことがあるでしょう。| 愛情に冷たい人だと。",
+    "でも、考えたことはありますか。| その想いを、| 誰が知っているのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかし、塔の時計を守る | 女の人がいました。",
+    "毎晩、時の鐘が鳴ると、| 点灯夫が広場に | 灯をともしました。| 彼女は、その人が好きでした。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "けれど、一度も | 言いませんでした。",
+    "夜のうちに彼のはしごを直し、| ランタンに油を満たしました。| 行いで十分、と思っていました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある冬の夕暮れ、鐘が鳴っても、| 広場は暗いままでした。",
+    "塔の上から見えたのは、| 町の門に立つ彼。| 肩には荷物の包み。| ここでは誰も、| 僕がいなくても気づかない。| 彼はそう思いました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "彼女は階段を駆けおりました。| 時計は、はじめて | 止まりました。",
+    "門で彼に追いつきました。| 行かないで、と彼女。| あなたが大切なの。",
+    "知らなかった、と彼。| いつから？ | 何年も前から。",
+    "すると街灯が、| ひとつ、またひとつと | ともりました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で山羊座は、| 地のサイン、活動のサイン。| 土星のドミサイルです。",
+    "約束、忍耐、そして時間。",
+    "そして金星は、優美さ、| 喜び、美しさです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| ここは土星のドミサイル、| 火星の高揚の座。| 美を築き上げる、| 厳しい家です。| それでも昼は、| 金星が地の三区分を司ります。| ここには務めと権威があります。",
+    "インドでは、マカラのシュクラ。| 主のシャニは、友です。| 古典は語ります。| 誰からも好かれる、と。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 行いで示される愛情。",
+    "そして影。| 隠してしまう優しさ。",
+    "秘教の伝統は言います。| 彫像の前に、まず大理石。| ここで愛は土台を据える。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "山羊座の金星は、| もっと尽くせとは言いません。",
+    "必要になる前に | 「大切だよ」と言ってほしい。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "それからは毎晩、| 時計のねじを巻く前に、| 彼女はそれを伝えます。",
+    "広場はもう、| 暗くなりませんでした。",
+    "ゆっくり育つものは、| 揺るがない。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 山羊座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, like a village square at dusk; the last brief sentence is tender, almost a secret.",
+  "p2": "Here she is quiet and a little wistful, telling of things done in silence at night; the last sentence is plain and stubborn.",
+  "p3": "Here she lowers her voice, hushed and worried, like a cold evening with snow; the last sentence is his thought, sad and resigned.",
+  "p4": "Here she tells the most moving moment of the tale: first urgent, then slow and hushed, with a pause after each sentence; the spoken words are simple and bare, and the last sentence opens like light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a golden evening with every lamp lit; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

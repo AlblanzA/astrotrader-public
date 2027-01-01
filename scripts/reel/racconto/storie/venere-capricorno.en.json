@@ -1,0 +1,262 @@
+{
+ "id": "venere-capricorno",
+ "lang": "en",
+ "planet": "venere",
+ "sign": "capricorno",
+ "accent": [
+  126,
+  170,
+  214
+ ],
+ "title": [
+  "Venus",
+  "in Capricorn"
+ ],
+ "labels": {
+  "place": "Capricorn",
+  "placeKeys": "commitment · patience · time",
+  "planet": "Venus",
+  "planetKeys": "grace · pleasure · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "a severe house, and a task",
+  "t2": "Jyotish",
+  "t2Text": "in the sign of a friend",
+  "psy": "Psychological",
+  "psyText": "affection proved by facts",
+  "eso": "Esoteric",
+  "esoText": "here love lays its foundations",
+  "cta1": "Is your Venus in Capricorn?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 3.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 1.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.1
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Venus in Capricorn?",
+    "You were surely told | you are cold in love.",
+    "But have you ever asked | who knows how much you care?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who kept the tower clock.",
+    "Each evening, on the hour, | the lamplighter lit the square. | She was fond of him."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "But she never told him.",
+    "At night she mended his ladder | and filled his lantern with oil. | Deeds are enough, she thought."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One winter evening the hour struck. | The square stayed dark.",
+    "From the tower she saw him | at the town gate, | bundle on his back. | No one here will miss me, | he thought."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "She ran downstairs. | For the first time, | the clock stood still.",
+    "At the gate she reached him. | Stay, she said. | I care about you.",
+    "I never knew, he said. | Since when? | For years.",
+    "And the lamps came on, | one by one."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Capricorn is a cardinal earth sign, | domicile of Saturn.",
+    "Commitment, patience, time.",
+    "And Venus is grace, | pleasure, beauty."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancients, | Saturn's house, Mars exalted: | a severe place, | where beauty is built. | Yet by day Venus rules | the earth triplicity: | here she has work, and authority.",
+    "In India, Shukra in Makara: | its lord, Shani, is a friend. | The classics say: | liked by everyone."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees | affection proved by facts;",
+    "and a shadow: | hidden tenderness.",
+    "The esoteric tradition says: | marble before the statue. | Here love lays its foundations."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in Capricorn | does not ask you | to do more.",
+    "It asks you to say “I care” before it is needed."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Now, each evening, | before winding the clock, | she tells him.",
+    "And the square | was never dark again.",
+    "What grows slowly holds."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in Capricorn?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, like a village square at dusk; the last brief sentence is tender, almost a secret.",
+  "p2": "Here she is quiet and a little wistful, telling of things done in silence at night; the last sentence is plain and stubborn.",
+  "p3": "Here she lowers her voice, hushed and worried, like a cold evening with snow; the last sentence is his thought, sad and resigned.",
+  "p4": "Here she tells the most moving moment of the tale: first urgent, then slow and hushed, with a pause after each sentence; the spoken words are simple and bare, and the last sentence opens like light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a golden evening with every lamp lit; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "id": "venere-capricorno",
+ "lang": "hi",
+ "planet": "venere",
+ "sign": "capricorno",
+ "accent": [
+  126,
+  170,
+  214
+ ],
+ "title": [
+  "शुक्र",
+  "मकर में"
+ ],
+ "labels": {
+  "place": "मकर",
+  "placeKeys": "प्रतिबद्धता · धैर्य · समय",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आनंद · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "कठोर घर, पर अपना काम",
+  "t2": "ज्योतिष",
+  "t2Text": "मित्र की राशि में",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "कामों से सिद्ध स्नेह",
+  "eso": "गूढ़",
+  "esoText": "यहाँ प्रेम नींव रखता है",
+  "cta1": "क्या आपका शुक्र मकर में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 3.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 1.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.1
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र मकर में है?",
+    "आपसे शायद कहा गया होगा | कि प्रेम में आप ठंडे हैं।",
+    "पर क्या आपने कभी सोचा है | कि आपकी परवाह किसे पता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक थी स्त्री, | जो मीनार की घड़ी सँभालती थी।",
+    "हर शाम, घंटा बजते ही, | बत्तीवाला चौक की बत्तियाँ जलाता था। | वह उसे चाहती थी।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "पर उसने कभी कहा नहीं।",
+    "रात में वह उसकी सीढ़ी ठीक कर देती | और उसकी लालटेन में तेल भर देती। | काम ही काफ़ी हैं, वह सोचती।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "सर्दियों की एक शाम घंटा बजा, | और चौक अँधेरा रहा।",
+    "मीनार से उसने उसे देखा, | गाँव के फाटक पर, | कंधे पर गठरी लिए। | यहाँ किसी को पता नहीं चलेगा | कि मैं नहीं हूँ, | वह सोच रहा था।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "वह दौड़कर सीढ़ियाँ उतर गई। | पहली बार | घड़ी रुक गई।",
+    "फाटक पर वह उस तक पहुँची। | रुक जाओ, उसने कहा। | मुझे तुम्हारी परवाह है।",
+    "मुझे कभी पता ही नहीं था, वह बोला। | कब से? | बरसों से।",
+    "और बत्तियाँ जल उठीं, | एक-एक करके।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में मकर | पृथ्वी तत्व की चर राशि है, | शनि की स्वराशि।",
+    "प्रतिबद्धता, धैर्य, समय।",
+    "और शुक्र है लालित्य, | आनंद और सौंदर्य।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | यह शनि की स्वराशि | और मंगल की उच्च राशि है: | एक कठोर घर, | जहाँ सौंदर्य गढ़ा जाता है। | फिर भी दिन में शुक्र | पृथ्वी त्रिकोण का स्वामी है: | यहाँ उसके पास काम भी है, अधिकार भी।",
+    "भारत में यह मकर का शुक्र है: | स्वामी शनि उसका मित्र है। | शास्त्र कहते हैं: | सबको प्रिय।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान देखता है | कामों से सिद्ध स्नेह;",
+    "और एक छाया: | छिपाई हुई कोमलता।",
+    "गूढ़ परंपरा कहती है: | मूर्ति से पहले संगमरमर, | समय भी एक उपहार। | यहाँ प्रेम नींव रखता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "मकर का शुक्र | और अधिक करने को नहीं कहता।",
+    "वह कहता है: ज़रूरत से पहले कहिए, | «मुझे परवाह है»।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "तब से हर शाम, | घड़ी में चाबी भरने से पहले, | वह उससे कह देती है।",
+    "और चौक | फिर कभी अँधेरे में नहीं रहा।",
+    "जो धीरे बढ़ता है, | वही टिकता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | मकर में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, like a village square at dusk; the last brief sentence is tender, almost a secret.",
+  "p2": "Here she is quiet and a little wistful, telling of things done in silence at night; the last sentence is plain and stubborn.",
+  "p3": "Here she lowers her voice, hushed and worried, like a cold evening with snow; the last sentence is his thought, sad and resigned.",
+  "p4": "Here she tells the most moving moment of the tale: first urgent, then slow and hushed, with a pause after each sentence; the spoken words are simple and bare, and the last sentence opens like light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a golden evening with every lamp lit; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

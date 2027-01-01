@@ -1,0 +1,262 @@
+{
+ "id": "venere-capricorno",
+ "lang": "zh",
+ "planet": "venere",
+ "sign": "capricorno",
+ "accent": [
+  126,
+  170,
+  214
+ ],
+ "title": [
+  "金星",
+  "在摩羯座"
+ ],
+ "labels": {
+  "place": "摩羯座",
+  "placeKeys": "承諾 · 耐心 · 時間",
+  "planet": "金星",
+  "planetKeys": "優雅 · 愉悅 · 美",
+  "t1": "希臘化",
+  "t1Text": "嚴肅的家，也有任務",
+  "t2": "吠陀占星",
+  "t2Text": "在朋友的星座裡",
+  "psy": "心理",
+  "psyText": "用行動證明的情意",
+  "eso": "秘傳",
+  "esoText": "在這裡，愛打下地基",
+  "cta1": "你的金星在摩羯座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 3.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 1.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.1
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在摩羯座嗎？",
+    "也許有人告訴過你，| 你在愛裡很冷淡。",
+    "可是你有沒有想過，| 誰知道你有多在乎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有個女人，| 看管塔上的大鐘。",
+    "每天傍晚，鐘聲一響，| 點燈人就點亮廣場。| 她很喜歡他。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "可她從沒說過。",
+    "夜裡，她替他修好梯子，| 給他的提燈添滿燈油。| 做了就夠了，她想。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一個冬天的傍晚，鐘聲響了，| 廣場卻一片漆黑。",
+    "她從塔上望見他 | 站在鎮門口，| 肩上背著包袱。| 沒有人會發現我不在，| 他想。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "她跑下樓梯。| 大鐘第一次 | 停了下來。",
+    "她在門口追上了他。| 留下來，她說。| 我在乎你。",
+    "我從不知道，他說。| 從什麼時候？| 很多年了。",
+    "街燈一盞一盞 | 亮了起來。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，摩羯座 | 是土象的開創星座，| 是土星的廟。",
+    "承諾、耐心、時間。",
+    "而金星是優雅、| 愉悅與美。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古人看來，| 這裡是土星的廟、| 火星的旺：| 一個嚴肅的家，| 美要靠建造。| 但在白天，| 金星主管土象三方：| 它在這裡有任務，也有權威。",
+    "在印度，摩羯的宮主是土星，| 金星的朋友。| 經典說：| 人人喜愛。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到 | 用行動證明的情意；",
+    "也看到陰影：| 藏起來的溫柔。",
+    "秘傳的傳統說：| 雕像之前，先有大理石。| 在這裡，愛打下地基。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "摩羯座的金星 | 並不要求你做得更多。",
+    "它請你在需要之前，| 先說「我在乎」。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "從那以後，每天傍晚，| 上發條之前，| 她都會告訴他。",
+    "廣場再也沒有 | 陷入黑暗。",
+    "慢慢長成的，才站得穩。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在摩羯座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, like a village square at dusk; the last brief sentence is tender, almost a secret.",
+  "p2": "Here she is quiet and a little wistful, telling of things done in silence at night; the last sentence is plain and stubborn.",
+  "p3": "Here she lowers her voice, hushed and worried, like a cold evening with snow; the last sentence is his thought, sad and resigned.",
+  "p4": "Here she tells the most moving moment of the tale: first urgent, then slow and hushed, with a pause after each sentence; the spoken words are simple and bare, and the last sentence opens like light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a golden evening with every lamp lit; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

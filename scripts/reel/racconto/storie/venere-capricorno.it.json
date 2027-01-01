@@ -1,0 +1,262 @@
+{
+ "id": "venere-capricorno",
+ "lang": "it",
+ "planet": "venere",
+ "sign": "capricorno",
+ "accent": [
+  126,
+  170,
+  214
+ ],
+ "title": [
+  "Venere",
+  "in Capricorno"
+ ],
+ "labels": {
+  "place": "Capricorno",
+  "placeKeys": "impegno · pazienza · tempo",
+  "planet": "Venere",
+  "planetKeys": "grazia · piacere · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "una casa severa, e un compito",
+  "t2": "Jyotish",
+  "t2Text": "nel segno di un amico",
+  "psy": "Psicologica",
+  "psyText": "l'affetto provato dai fatti",
+  "eso": "Esoterica",
+  "esoText": "qui l'amore getta le fondamenta",
+  "cta1": "Hai Venere in Capricorno?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 3.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 1.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.1
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in Capricorno?",
+    "Ti avranno detto | che in amore sei freddo.",
+    "Ma ti sei mai chiesto | chi sa davvero quanto ci tieni?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che teneva l'orologio della torre.",
+    "Ogni sera, allo scoccare dell'ora, | il lampionaio accendeva la piazza. | Lei gli voleva bene."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ma non glielo disse mai.",
+    "Di notte gli aggiustava la scala | e gli riempiva d'olio la lanterna. | I fatti bastano, pensava."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una sera d'inverno l'ora batté, | e la piazza restò buia.",
+    "Dalla torre lo vide | alla porta del paese, | con il fagotto in spalla. | Qui nessuno si accorgerà che manco, | pensava lui."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Scese di corsa le scale. | Per la prima volta, | l'orologio si fermò.",
+    "Lo raggiunse alla porta. | Resta, disse. | Io ci tengo a te.",
+    "Non l'ho mai saputo, disse lui. | Da quando? | Da anni.",
+    "E i lampioni si accesero, | uno a uno."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia il Capricorno | è un segno di terra, cardinale: | domicilio di Saturno.",
+    "L'impegno, la pazienza, il tempo.",
+    "E Venere è grazia, | piacere, bellezza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli antichi | è la casa di Saturno | e l'esaltazione di Marte: | un luogo severo, | dove la bellezza si costruisce. | Eppure di giorno Venere governa | la triplicità di terra: | qui ha un compito, e un'autorità.",
+    "In India è Shukra in Makara: | il suo signore, Shani, è un amico. | I classici dicono: | gradito a tutti."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede l'impegno, | e un affetto provato dai fatti;",
+    "e un'ombra: | la tenerezza tenuta nascosta.",
+    "La tradizione esoterica dice: | il marmo prima della statua, | il tempo come dono. | Qui l'amore getta le fondamenta."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in Capricorno | non ti chiede | di fare di più.",
+    "Ti chiede di dire «ci tengo» prima che serva."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Da allora, ogni sera, | prima di caricare l'orologio, | lei glielo dice.",
+    "E la piazza | non è più rimasta al buio.",
+    "Ciò che cresce piano regge."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in Capricorno?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, like a village square at dusk; the last brief sentence is tender, almost a secret.",
+  "p2": "Here she is quiet and a little wistful, telling of things done in silence at night; the last sentence is plain and stubborn.",
+  "p3": "Here she lowers her voice, hushed and worried, like a cold evening with snow; the last sentence is his thought, sad and resigned.",
+  "p4": "Here she tells the most moving moment of the tale: first urgent, then slow and hushed, with a pause after each sentence; the spoken words are simple and bare, and the last sentence opens like light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a golden evening with every lamp lit; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

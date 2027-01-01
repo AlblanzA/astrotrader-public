@@ -1,0 +1,262 @@
+{
+ "id": "venere-capricorno",
+ "lang": "ru",
+ "planet": "venere",
+ "sign": "capricorno",
+ "accent": [
+  126,
+  170,
+  214
+ ],
+ "title": [
+  "Венера",
+  "в Козероге"
+ ],
+ "labels": {
+  "place": "Козерог",
+  "placeKeys": "обязательство · терпение · время",
+  "planet": "Венера",
+  "planetKeys": "изящество · удовольствие · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "суровый дом и своё дело",
+  "t2": "Джйотиш",
+  "t2Text": "в знаке друга",
+  "psy": "Психологическая",
+  "psyText": "чувство, доказанное делом",
+  "eso": "Эзотерическая",
+  "esoText": "любовь кладёт фундамент",
+  "cta1": "Ваша Венера в Козероге?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 4,
+   "g": 0.35,
+   "delay": 3.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 4,
+   "g": 0.4,
+   "delay": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.45,
+   "delay": 1.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    3
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 3,
+   "gap": 0.9,
+   "g": 0.35,
+   "delay": 0.1
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в Козероге?",
+    "Вам наверняка говорили, | что в любви вы холодны.",
+    "Но задумывались ли вы: | кто знает, как вам дорог человек?",
+    "Я расскажу вам историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | хранившая часы на башне.",
+    "Каждый вечер, с боем часов, | фонарщик зажигал фонари. | Он был ей дорог."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Но ни разу ему этого не сказала.",
+    "Ночью она чинила его лестницу | и наливала масло в его фонарь. | Дела говорят сами, думала она."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Зимним вечером часы пробили, | а площадь осталась тёмной.",
+    "С башни она увидела его | у городских ворот, | с узелком на плече. | Здесь никто не заметит, что меня нет, | думал он."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Она сбежала по ступеням. | Впервые | часы остановились.",
+    "У ворот она догнала его. | Останься, сказала она. | Ты мне дорог.",
+    "Я никогда не знал, сказал он. | С каких пор? | Много лет.",
+    "И фонари зажглись, | один за другим."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Козерог — | знак земли, кардинальный: | обитель Сатурна.",
+    "Обязательство, терпение, время.",
+    "А Венера — это изящество, | удовольствие, красота."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних это | обитель Сатурна | и экзальтация Марса: | суровое место, | где красоту строят. | Но днём Венера управляет | триплицитетом земли: | здесь у неё дело и власть.",
+    "В Индии это Шукра в Макаре: | хозяин знака, Шани, — друг. | Классики говорят: | приятен всем."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит | привязанность, доказанную делом;",
+    "и тень: | спрятанную нежность.",
+    "Эзотерическая традиция говорит: | мрамор прежде статуи. | Здесь любовь закладывает фундамент."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в Козероге | не просит вас | делать больше.",
+    "Она просит заранее сказать: «ты мне дорог»."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "С тех пор каждый вечер, | прежде чем завести часы, | она говорит ему это.",
+    "И площадь | больше не оставалась во тьме.",
+    "Что растёт медленно, то держится."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в Козероге?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, like a village square at dusk; the last brief sentence is tender, almost a secret.",
+  "p2": "Here she is quiet and a little wistful, telling of things done in silence at night; the last sentence is plain and stubborn.",
+  "p3": "Here she lowers her voice, hushed and worried, like a cold evening with snow; the last sentence is his thought, sad and resigned.",
+  "p4": "Here she tells the most moving moment of the tale: first urgent, then slow and hushed, with a pause after each sentence; the spoken words are simple and bare, and the last sentence opens like light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a golden evening with every lamp lit; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
