@@ -1,0 +1,253 @@
+{
+ "id": "venere-toro",
+ "lang": "hi",
+ "planet": "venere",
+ "sign": "toro",
+ "accent": [
+  92,
+  198,
+  122
+ ],
+ "title": [
+  "शुक्र",
+  "वृषभ में"
+ ],
+ "labels": {
+  "place": "वृषभ",
+  "placeKeys": "इंद्रियाँ · स्थिरता · सुरुचि",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आनंद · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "उपजाऊ भूमि पर स्वराशि",
+  "t2": "ज्योतिष",
+  "t2Text": "मज़बूत कंधों वाला सौंदर्य",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "आनंद लेने की कला",
+  "eso": "गूढ़",
+  "esoText": "यहाँ प्रेम की देह है",
+  "cta1": "क्या आपका शुक्र वृषभ में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.8
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "g": 0.4,
+   "delay": 3.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 7,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र वृषभ में है?",
+    "आपसे शायद कहा गया होगा | कि आपको सुंदर चीज़ें प्रिय हैं।",
+    "पर क्या आपने कभी सोचा है | कि आप उन्हें कितना कसकर पकड़ते हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक थी कुम्हारिन। | उसे मिट्टी का स्पर्श प्यारा था, | और वह हर घड़ा मन लगाकर बनाती थी।",
+    "दिन-ब-दिन, | उसी चाक पर।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "पर वह एक भी घड़ा | किसी को दे नहीं पाती थी।",
+    "सब अपने पास रखती, | बंद फाटक के पीछे।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक रात उसने बनाया | अपने जीवन का सबसे सुंदर घड़ा।",
+    "उसे खोने के डर से | उसने दोनों हाथों से कसकर पकड़ा। | और घड़ा बैठ गया।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "वह कुछ देर बैठी रही, | ख़ाली हाथ।",
+    "फिर उसने दोबारा शुरू किया। | इस बार | वह मिट्टी को बस छू भर रही थी।",
+    "उसके खुले हाथों के नीचे | घड़ा अपने आप उठता गया।",
+    "भोर में घड़ा आग से निकला, | और उसने फाटक खोल दिया।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में वृषभ | पृथ्वी तत्व की स्थिर राशि है, | शुक्र की स्वराशि।",
+    "इंद्रियाँ, स्थिरता, | सुरुचि।",
+    "और शुक्र है लालित्य, | आनंद और सौंदर्य।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | वृषभ शुक्र की रात्रि स्वराशि है। | यहाँ शुक्र मेज़बान है, | अतिथि नहीं। | उसकी सीमा, पहले आठ अंश, | नम और उर्वर है, | वर्षा के बाद की मिट्टी जैसी।",
+    "भारत में यह वृषभ का शुक्र है: | उसकी अपनी राशि। | शास्त्र कहते हैं: | अपने बल पर पाई समृद्धि, | और निर्भयता।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान देखता है | आनंद लेने की कला;",
+    "और एक छाया: | आराम, जो पिंजरा बन जाए।",
+    "गूढ़ परंपरा कहती है: | यहाँ प्रेम की देह है।",
+    "और उसकी पहली संपदा | लोग हैं।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "वृषभ का शुक्र | सुख छोड़ने को नहीं कहता।",
+    "वह कहता है: आनंद लीजिए, | कसकर पकड़े बिना।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "उस दिन से उसके घड़े | घर-घर पहुँचने लगे।",
+    "और जो थोड़े उसने रखे, | उन्हें वह रोज़ बरतती रही।",
+    "जिसे सहलाया जाए, | वह देर तक ठहरता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | वृषभ में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, savouring each word, like a golden afternoon in a workshop.",
+  "p2": "Here she is fond at first, then quieter and a little wistful, as someone who locks a door.",
+  "p3": "Here she lowers her voice, hushed and intent; the second sentence tightens with worry and ends soft and sad.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence opening like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning with an open gate; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

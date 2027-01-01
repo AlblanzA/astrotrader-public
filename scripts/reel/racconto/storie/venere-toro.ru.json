@@ -1,0 +1,253 @@
+{
+ "id": "venere-toro",
+ "lang": "ru",
+ "planet": "venere",
+ "sign": "toro",
+ "accent": [
+  92,
+  198,
+  122
+ ],
+ "title": [
+  "Венера",
+  "в Тельце"
+ ],
+ "labels": {
+  "place": "Телец",
+  "placeKeys": "чувства · постоянство · вкус",
+  "planet": "Венера",
+  "planetKeys": "изящество · удовольствие · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "ночная обитель Венеры",
+  "t2": "Джйотиш",
+  "t2Text": "свой знак, своя сила",
+  "psy": "Психологическая",
+  "psyText": "искусство наслаждаться",
+  "eso": "Эзотерическая",
+  "esoText": "здесь у любви есть тело",
+  "cta1": "Ваша Венера в Тельце?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.8
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "g": 0.4,
+   "delay": 3.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 7,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в Тельце?",
+    "Вам наверняка говорили, | что вы любите красивые вещи.",
+    "Но задумывались ли вы, | как крепко вы их сжимаете?",
+    "Я расскажу вам историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была горшечница. | Она любила чувствовать глину | и каждый кувшин делала на совесть.",
+    "День за днём, | за тем же кругом."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Но расстаться | не могла ни с одним.",
+    "Она хранила их все | за закрытой калиткой."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды ночью она вылепила | лучший кувшин в своей жизни.",
+    "Боясь его потерять, | она сжала его обеими руками. | И кувшин смялся."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Она посидела немного | с пустыми руками.",
+    "Потом начала заново. | На этот раз | она едва касалась глины.",
+    "Под её раскрытыми ладонями | кувшин поднялся сам.",
+    "На рассвете он вышел из огня, | и она открыла калитку."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Телец — | знак земли, фиксированный: | обитель Венеры.",
+    "Чувства, постоянство, | хороший вкус.",
+    "А Венера — это изящество, | удовольствие, красота."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних Телец — | ночная обитель Венеры: | здесь она принимает гостей, | а не гостит. | Её термы, первые восемь градусов, | влажны и плодовиты, | как земля после дождя.",
+    "В Индии это Шукра во Вришабхе: | свой знак. | Классики говорят о достатке, | добытом своей силой, | и о бесстрашии."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит | искусство наслаждаться;",
+    "и тень: | удобство, ставшее клеткой.",
+    "Эзотерическая традиция говорит: | здесь у любви есть тело.",
+    "И первое её богатство — | люди."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в Тельце | не просит отказаться | от удовольствия.",
+    "Она просит наслаждаться, не сжимая рук."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "С того дня её кувшины | разошлись по всем домам.",
+    "А немногие, что остались, | служили ей каждый день.",
+    "Что гладят, то остаётся дольше."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в Тельце?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, savouring each word, like a golden afternoon in a workshop.",
+  "p2": "Here she is fond at first, then quieter and a little wistful, as someone who locks a door.",
+  "p3": "Here she lowers her voice, hushed and intent; the second sentence tightens with worry and ends soft and sad.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence opening like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning with an open gate; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

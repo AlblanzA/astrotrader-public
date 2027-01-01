@@ -1,0 +1,253 @@
+{
+ "id": "venere-toro",
+ "lang": "zh",
+ "planet": "venere",
+ "sign": "toro",
+ "accent": [
+  92,
+  198,
+  122
+ ],
+ "title": [
+  "金星",
+  "在金牛座"
+ ],
+ "labels": {
+  "place": "金牛座",
+  "placeKeys": "感官 · 恆久 · 品味",
+  "planet": "金星",
+  "planetKeys": "優雅 · 愉悅 · 美",
+  "t1": "希臘化",
+  "t1Text": "入廟，在肥沃的土地上",
+  "t2": "吠陀占星",
+  "t2Text": "肩膀結實的美",
+  "psy": "心理",
+  "psyText": "享受的藝術",
+  "eso": "秘傳",
+  "esoText": "在這裡，愛有了身體",
+  "cta1": "你的金星在金牛座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.8
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "g": 0.4,
+   "delay": 3.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 7,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在金牛座嗎？",
+    "也許有人告訴過你，| 你喜愛美好的東西。",
+    "可是你有沒有想過，| 你把它們握得多緊？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一位女陶匠，| 她喜愛陶土的觸感，| 每一隻陶罐都做得用心。",
+    "日復一日，| 守著同一個轉盤。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "可是她一隻也捨不得送走。",
+    "她全都留著，| 關在緊閉的院門後面。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天夜裡，她做出了 | 一生中最美的陶罐。",
+    "她怕失去它，| 雙手緊緊握住。| 陶罐就塌了。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "她空著雙手，| 靜靜坐了一會兒。",
+    "然後她重新開始。| 這一次，| 她只是輕輕碰著陶土。",
+    "在她張開的雙手下，| 陶罐自己升了起來。",
+    "黎明時，陶罐出了窯，| 她打開了院門。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，金牛座 | 是土象的固定星座，| 是金星的廟。",
+    "感官、恆久、| 好品味。",
+    "而金星是優雅、| 愉悅與美。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古人看來，| 金牛座是金星的夜廟：| 在這裡，金星是主人，| 不是訪客。| 它的界是最初的八度，| 溼潤而多產，| 如雨後的泥土。",
+    "在印度，這是金星自己的星座。| 經典說：| 憑自己的力量贏得安康，| 無所畏懼。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到 | 享受的藝術；",
+    "也看到陰影：| 舒適變成了籠子。",
+    "秘傳的傳統說：| 在這裡，愛有了身體。",
+    "而它最大的財富，| 是人。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "金牛座的金星 | 並不要求你放棄享受。",
+    "它請你享受，別握得太緊。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "從那天起，她的陶罐 | 走進了家家戶戶。",
+    "留下的那幾隻，| 她天天都在用。",
+    "輕輕撫摸的，會留得更久。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在金牛座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, savouring each word, like a golden afternoon in a workshop.",
+  "p2": "Here she is fond at first, then quieter and a little wistful, as someone who locks a door.",
+  "p3": "Here she lowers her voice, hushed and intent; the second sentence tightens with worry and ends soft and sad.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence opening like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning with an open gate; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

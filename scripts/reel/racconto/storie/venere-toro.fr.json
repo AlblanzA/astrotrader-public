@@ -1,0 +1,253 @@
+{
+ "id": "venere-toro",
+ "lang": "fr",
+ "planet": "venere",
+ "sign": "toro",
+ "accent": [
+  92,
+  198,
+  122
+ ],
+ "title": [
+  "Vénus",
+  "en Taureau"
+ ],
+ "labels": {
+  "place": "Taureau",
+  "placeKeys": "sens · constance · goût",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "domicile, en terre fertile",
+  "t2": "Jyotish",
+  "t2Text": "beauté aux épaules solides",
+  "psy": "Psychologique",
+  "psyText": "l'art de savourer",
+  "eso": "Ésotérique",
+  "esoText": "ici, l'amour a un corps",
+  "cta1": "As-tu Vénus en Taureau ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.8
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "g": 0.4,
+   "delay": 3.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 7,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en Taureau ?",
+    "On t'a sans doute dit | que tu aimes les belles choses.",
+    "Mais t'es-tu déjà demandé | avec quelle force tu les serres ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une potière | qui aimait sentir l'argile, | et faisait bien chaque vase.",
+    "Jour après jour, | au même tour."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mais elle ne pouvait | se séparer d'aucun.",
+    "Elle les gardait tous, | derrière un portail fermé."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Une nuit, elle façonna | le plus beau vase de sa vie.",
+    "De peur de le perdre, | elle le serra à deux mains. | Et le vase céda."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Elle resta assise un moment, | les mains vides.",
+    "Puis elle recommença. | Cette fois, | elle effleurait à peine l'argile.",
+    "Sous ses mains ouvertes, | le vase monta tout seul.",
+    "À l'aube il sortit du feu, | et elle ouvrit le portail."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Taureau | est un signe de terre, fixe : | domicile de Vénus.",
+    "Les sens, la constance, | le bon goût.",
+    "Et Vénus est grâce, | plaisir, beauté."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les anciens, le Taureau | est le domicile nocturne de Vénus : | ici elle reçoit, | elle n'est pas en visite. | Ses termes, | les huit premiers degrés, | sont humides et féconds, | comme la terre après la pluie.",
+    "En Inde, c'est Shukra en Vrishabha : | son propre signe. | Les classiques parlent d'un bien-être | gagné par sa propre force, | et d'aucune peur."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit | l'art de savourer ;",
+    "et une ombre : | le confort qui devient cage.",
+    "La tradition ésotérique dit : | ici, l'amour a un corps.",
+    "Et sa première richesse, | ce sont les gens."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en Taureau | ne te demande pas | de renoncer au plaisir.",
+    "Elle te demande de savourer sans trop serrer."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Depuis ce jour, ses vases | partirent vers toutes les maisons.",
+    "Et les rares qu'elle garda, | elle s'en servit chaque jour.",
+    "Ce que l'on caresse reste plus longtemps."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en Taureau ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, savouring each word, like a golden afternoon in a workshop.",
+  "p2": "Here she is fond at first, then quieter and a little wistful, as someone who locks a door.",
+  "p3": "Here she lowers her voice, hushed and intent; the second sentence tightens with worry and ends soft and sad.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence opening like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning with an open gate; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

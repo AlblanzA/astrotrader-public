@@ -1,0 +1,253 @@
+{
+ "id": "venere-toro",
+ "lang": "it",
+ "planet": "venere",
+ "sign": "toro",
+ "accent": [
+  92,
+  198,
+  122
+ ],
+ "title": [
+  "Venere",
+  "in Toro"
+ ],
+ "labels": {
+  "place": "Toro",
+  "placeKeys": "sensi · costanza · gusto",
+  "planet": "Venere",
+  "planetKeys": "grazia · piacere · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "domicilio, su terra fertile",
+  "t2": "Jyotish",
+  "t2Text": "bellezza dalle spalle forti",
+  "psy": "Psicologica",
+  "psyText": "l'arte di godere",
+  "eso": "Esoterica",
+  "esoText": "qui l'amore ha un corpo",
+  "cta1": "Hai Venere in Toro?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.8
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "g": 0.4,
+   "delay": 3.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 7,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in Toro?",
+    "Ti avranno detto | che ami le cose belle.",
+    "Ma ti sei mai chiesto | quanto forte le stringi?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una vasaia | che amava sentire l'argilla, | e faceva bene ogni vaso.",
+    "Giorno dopo giorno, | allo stesso tornio."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ma non riusciva | a separarsi da nessuno.",
+    "Li teneva tutti, | dietro un cancello chiuso."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una notte modellò | il vaso più bello della sua vita.",
+    "Per paura di perderlo, | lo strinse con tutte e due le mani. | E il vaso cedette."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Restò seduta un po', | a mani vuote.",
+    "Poi ricominciò. | Questa volta | sfiorava appena l'argilla.",
+    "Sotto le sue mani aperte | il vaso salì da solo.",
+    "All'alba uscì dal fuoco, | e lei aprì il cancello."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia il Toro | è un segno di terra, fisso: | domicilio di Venere.",
+    "I sensi, la costanza, | il buon gusto.",
+    "E Venere è grazia, | piacere, bellezza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli antichi il Toro | è il domicilio notturno di Venere: | qui lei riceve, | non è in visita. | I suoi termini, i primi otto gradi, | sono umidi e fecondi, | come la terra dopo la pioggia.",
+    "In India è Shukra in Vrishabha: | il suo segno. | I classici parlano di un benessere | conquistato con la propria forza, | e di nessuna paura."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede | l'arte di godere;",
+    "e un'ombra: | la comodità che diventa gabbia.",
+    "La tradizione esoterica dice: | qui l'amore ha un corpo.",
+    "E la sua prima ricchezza | sono le persone."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in Toro | non ti chiede | di rinunciare al piacere.",
+    "Ti chiede di godere senza stringere troppo."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Da quel giorno i suoi vasi | uscirono verso ogni casa.",
+    "E i pochi che tenne, | li usò ogni giorno.",
+    "Ciò che accarezzi resta più a lungo."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in Toro?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, savouring each word, like a golden afternoon in a workshop.",
+  "p2": "Here she is fond at first, then quieter and a little wistful, as someone who locks a door.",
+  "p3": "Here she lowers her voice, hushed and intent; the second sentence tightens with worry and ends soft and sad.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence opening like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning with an open gate; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "id": "venere-toro",
+ "lang": "en",
+ "planet": "venere",
+ "sign": "toro",
+ "accent": [
+  92,
+  198,
+  122
+ ],
+ "title": [
+  "Venus",
+  "in Taurus"
+ ],
+ "labels": {
+  "place": "Taurus",
+  "placeKeys": "senses · constancy · taste",
+  "planet": "Venus",
+  "planetKeys": "grace · pleasure · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "domicile, on fertile ground",
+  "t2": "Jyotish",
+  "t2Text": "beauty with strong shoulders",
+  "psy": "Psychological",
+  "psyText": "the art of enjoying",
+  "eso": "Esoteric",
+  "esoText": "here love has a body",
+  "cta1": "Is your Venus in Taurus?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.8
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "g": 0.4,
+   "delay": 3.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 7,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Venus in Taurus?",
+    "You were surely told | you love beautiful things.",
+    "But have you ever asked | how tightly you hold them?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a potter | who loved the feel of clay, | and made every jar well.",
+    "Day after day, | at the same wheel."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "But she could not | part with a single one.",
+    "She kept them all, | behind a closed gate."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One night she shaped | the finest jar of her life.",
+    "Afraid to lose it, | she gripped it with both hands. | And the jar gave way."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "She sat a while, | with empty hands.",
+    "Then she began again. | This time | she barely touched the clay.",
+    "Under her open hands | the jar rose by itself.",
+    "At dawn it came out of the fire, | and she opened the gate."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Taurus | is a fixed earth sign, | domicile of Venus.",
+    "The senses, constancy, | good taste.",
+    "And Venus is grace, | pleasure, beauty."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancients, Taurus | is the nocturnal domicile of Venus: | here she receives, | she is no guest. | Her bounds, the first eight degrees, | are moist and fertile, | like soil after rain.",
+    "In India, Shukra in Vrishabha: | its own sign. | The classics tell of well-being | won by one's own strength, | and no fear."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees | the art of enjoying;",
+    "and a shadow: | comfort that becomes a cage.",
+    "The esoteric tradition says: | here love has a body.",
+    "And its first wealth | is people."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in Taurus | does not ask you | to give up pleasure.",
+    "It asks you to enjoy without holding tight."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "From that day her jars | went out to every house.",
+    "And the few she kept, | she used every day.",
+    "What you caress stays with you."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in Taurus?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, savouring each word, like a golden afternoon in a workshop.",
+  "p2": "Here she is fond at first, then quieter and a little wistful, as someone who locks a door.",
+  "p3": "Here she lowers her voice, hushed and intent; the second sentence tightens with worry and ends soft and sad.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence opening like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning with an open gate; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "id": "venere-toro",
+ "lang": "pt",
+ "planet": "venere",
+ "sign": "toro",
+ "accent": [
+  92,
+  198,
+  122
+ ],
+ "title": [
+  "Vênus",
+  "em Touro"
+ ],
+ "labels": {
+  "place": "Touro",
+  "placeKeys": "sentidos · constância · gosto",
+  "planet": "Vênus",
+  "planetKeys": "graça · prazer · beleza",
+  "t1": "Helenística",
+  "t1Text": "domicílio, em terra fértil",
+  "t2": "Jyotish",
+  "t2Text": "beleza de ombros fortes",
+  "psy": "Psicológica",
+  "psyText": "a arte de desfrutar",
+  "eso": "Esotérica",
+  "esoText": "aqui o amor tem corpo",
+  "cta1": "Você tem Vênus em Touro?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.8
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "g": 0.4,
+   "delay": 3.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 7,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Vênus em Touro?",
+    "Devem ter lhe dito | que você ama as coisas belas.",
+    "Mas você já se perguntou | com quanta força as aperta?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma oleira | que amava sentir o barro, | e fazia bem cada vaso.",
+    "Dia após dia, | no mesmo torno."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mas não conseguia | se separar de nenhum.",
+    "Guardava todos, | atrás de um portão fechado."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma noite ela modelou | o vaso mais belo da sua vida.",
+    "Com medo de perdê-lo, | apertou-o com as duas mãos. | E o vaso cedeu."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ficou sentada um tempo, | de mãos vazias.",
+    "Depois recomeçou. | Desta vez | mal tocava o barro.",
+    "Sob as suas mãos abertas | o vaso subiu sozinho.",
+    "Ao amanhecer ele saiu do fogo, | e ela abriu o portão."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Touro | é um signo de terra, fixo: | domicílio de Vênus.",
+    "Os sentidos, a constância, | o bom gosto.",
+    "E Vênus é graça, | prazer, beleza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os antigos, Touro | é o domicílio noturno de Vênus: | aqui ela recebe, | não está de visita. | Os seus termos, | os primeiros oito graus, | são úmidos e fecundos, | como a terra depois da chuva.",
+    "Na Índia é Shukra em Vrishabha: | o seu próprio signo. | Os clássicos falam de um bem-estar | conquistado com a própria força, | e de nenhum medo."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê | a arte de desfrutar;",
+    "e uma sombra: | o conforto que vira gaiola.",
+    "A tradição esotérica diz: | aqui o amor tem corpo.",
+    "E a sua primeira riqueza | são as pessoas."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vênus em Touro | não pede que você | renuncie ao prazer.",
+    "Pede que desfrute sem apertar demais."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Desde aquele dia os seus vasos | saíram para todas as casas.",
+    "E os poucos que guardou, | ela usou todos os dias.",
+    "O que você acaricia fica por mais tempo."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem Vênus | em Touro?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, savouring each word, like a golden afternoon in a workshop.",
+  "p2": "Here she is fond at first, then quieter and a little wistful, as someone who locks a door.",
+  "p3": "Here she lowers her voice, hushed and intent; the second sentence tightens with worry and ends soft and sad.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence opening like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning with an open gate; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

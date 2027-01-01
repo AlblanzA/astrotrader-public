@@ -1,0 +1,253 @@
+{
+ "id": "venere-toro",
+ "lang": "ja",
+ "planet": "venere",
+ "sign": "toro",
+ "accent": [
+  92,
+  198,
+  122
+ ],
+ "title": [
+  "金星",
+  "牡牛座"
+ ],
+ "labels": {
+  "place": "牡牛座",
+  "placeKeys": "感覚 · 変わらぬ心 · 美意識",
+  "planet": "金星",
+  "planetKeys": "優美 · 喜び · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "肥えた土の上のドミサイル",
+  "t2": "ジョーティシュ",
+  "t2Text": "肩のしっかりした美しさ",
+  "psy": "心理",
+  "psyText": "味わう技",
+  "eso": "秘教",
+  "esoText": "ここで愛は身体をもつ",
+  "cta1": "あなたの金星は牡牛座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.8
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "g": 0.4,
+   "delay": 3.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 6,
+   "g": 0.4,
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 7,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は牡牛座にありますか。",
+    "きっと言われたことがあるでしょう。| 美しいものが好きなのだと。",
+    "でも、考えたことはありますか。| どれほど強く握っているのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかし、壺を作る女の人がいました。| 土の手ざわりを愛し、| どの壺も丁寧に作りました。",
+    "来る日も来る日も、| 同じろくろの前で。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "けれど、ひとつも | 手放すことができません。",
+    "壺はみんな、| 閉じた門の内側にしまいました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夜、彼女は | 生涯でいちばん美しい壺を | 作りました。",
+    "失うのが怖くて、| 両手で強く握りしめました。| すると、壺はつぶれました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "彼女はしばらく、| 空っぽの手で座っていました。",
+    "それから、もう一度始めました。| 今度は、| 土にそっと触れるだけ。",
+    "ひらいた両手の下で、| 壺はひとりでに伸びていきました。",
+    "夜明けに壺は火から出て、| 彼女は門をあけました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で牡牛座は、| 地のサイン、不動のサイン。| 金星のドミサイルです。",
+    "感覚、変わらぬ心、| よい趣味。",
+    "そして金星は、優美さ、| 喜び、美しさです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 牡牛座は金星の夜のドミサイル。| ここで金星は客ではなく、| 迎える側です。| 最初の八度が金星のターム。| 雨のあとの土のように、| 湿って、実り豊かです。",
+    "インドでは、ヴリシャバのシュクラ。| 自らのサインです。| 古典は語ります。| 自分の力で得た豊かさ、| そして恐れのなさを。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 味わう技。",
+    "そして影。| 鳥かごに変わる心地よさ。",
+    "秘教の伝統は言います。| ここで愛は身体をもつ。",
+    "そして何よりの富は、| 人です。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "牡牛座の金星は、| 楽しむなとは言いません。",
+    "握りしめずに、味わってほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "その日から、彼女の壺は | 家々へと出ていきました。",
+    "手もとに残した少しの壺は、| 毎日使いました。",
+    "そっと撫でるものは、| 長くとどまる。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 牡牛座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: warm and unhurried, savouring each word, like a golden afternoon in a workshop.",
+  "p2": "Here she is fond at first, then quieter and a little wistful, as someone who locks a door.",
+  "p3": "Here she lowers her voice, hushed and intent; the second sentence tightens with worry and ends soft and sad.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence and the last sentence opening like morning light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh morning with an open gate; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
