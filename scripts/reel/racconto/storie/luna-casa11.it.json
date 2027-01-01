@@ -1,0 +1,232 @@
+{
+ "id": "luna-casa11",
+ "lang": "it",
+ "planet": "luna",
+ "house": 11,
+ "accent": [
+  255,
+  108,
+  92
+ ],
+ "title": [
+  "Luna",
+  "in casa 11"
+ ],
+ "labels": {
+  "place": "Casa 11",
+  "placeKeys": "amici · gruppi · speranze",
+  "planet": "Luna",
+  "planetKeys": "emozioni · memoria · appartenenza",
+  "t1": "Ellenistica",
+  "t1Text": "amici e buone notizie",
+  "t2": "Jyotish",
+  "t2Text": "animo nobile, aiuti fedeli",
+  "psy": "Psicologica",
+  "psyText": "una famiglia scelta",
+  "eso": "Esoterica",
+  "esoText": "la gioia si riflette",
+  "cta1": "Hai la Luna in casa 11?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in casa undici?",
+    "Ti avranno detto | che gli amici sono la tua famiglia.",
+    "Ma i tuoi amici sanno | che cosa speri tu?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una tessitrice | che viveva su un altopiano. | Ogni amico che passava | le portava un filo, | e con il filo una speranza.",
+    "Rosso, per un amore. | Verde, per la pioggia. | Oro, per un figlio lontano. | E lei li tesseva tutti | in una sola grande coperta."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Sapeva a memoria le speranze di tutti. | E quando una speranza cambiava, | disfaceva la fila | e ricominciava.",
+    "E la tua? le chiedevano. | La mia è che si avverino le vostre, | rispondeva."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una sera | la coperta era quasi finita. | Ma nel mezzo | c'era uno spazio tondo, vuoto.",
+    "Cercò il filo giusto | fra tutti i colori. | Erano tutti | di qualcun altro."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Gli amici si sedettero attorno a lei, | e aspettarono.",
+    "Allora, pianissimo, lei disse: | vorrei | che restaste a cena.",
+    "Tirò un filo d'argento | dal suo scialle. | E lo spazio vuoto | diventò una luna."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa undici | è il cielo a est, | che sale verso il punto più alto.",
+    "Amici, gruppi, sostegni, speranze.",
+    "E la Luna è emozione, memoria, | il bisogno di appartenere."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi | la chiamavano il luogo del buono spirito, | dove Giove ha la sua gioia: | amici, sostegni, buone notizie.",
+    "In India | è la casa degli amici | e dei fratelli maggiori. | Qui la Luna parla | di un animo nobile | e di aiutanti fedeli."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede una famiglia scelta: | calore, appartenenza, | un posto a tavola.",
+    "E speranze che cambiano | con le emozioni: | conviene rivederle ogni tanto.",
+    "La tradizione esoterica | guarda la Luna, | che splende della luce che riceve:",
+    "la gioia | si riflette."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in casa undici | non ti chiede di portare tutto.",
+    "Ti chiede di dire la tua speranza."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Tesse ancora | le speranze di tutti.",
+    "Ma ora, nelle notti fredde, | la coperta li copre tutti, | e lei sta nel mezzo.",
+    "Certe amicizie | sono casa."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in casa undici?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder; the colours are told one by one, like small gifts.",
+  "p2": "Here she is affectionate and generous, then a little evasive: the woman's answer is quick and kind, and hides something.",
+  "p3": "Here she is quiet and puzzled, slowing down, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: still and close at first; the woman's words are shy, almost a whisper; the last sentence opens slowly into light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

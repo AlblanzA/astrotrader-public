@@ -1,0 +1,232 @@
+{
+ "id": "luna-casa11",
+ "lang": "ru",
+ "planet": "luna",
+ "house": 11,
+ "accent": [
+  255,
+  108,
+  92
+ ],
+ "title": [
+  "Луна",
+  "в 11-м доме"
+ ],
+ "labels": {
+  "place": "11-й дом",
+  "placeKeys": "друзья · круг · надежды",
+  "planet": "Луна",
+  "planetKeys": "чувства · память · близость",
+  "t1": "Эллинистическая",
+  "t1Text": "друзья и добрые вести",
+  "t2": "Джйотиш",
+  "t2Text": "благородный дух, верность",
+  "psy": "Психологическая",
+  "psyText": "семья по выбору",
+  "eso": "Эзотерическая",
+  "esoText": "радость отражается",
+  "cta1": "Ваша Луна в 11-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в одиннадцатом доме?",
+    "Вам наверняка говорили, | что друзья — ваша семья.",
+    "Но знают ли друзья, | на что надеетесь вы?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была ткачиха | на высоком плоскогорье. | Каждый друг, проходя мимо, | приносил ей нить, | а с нитью — надежду.",
+    "Красную — о любви. | Зелёную — о дожде. | Золотую — о сыне вдали. | И все их она вплетала | в одно большое одеяло."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Она знала наизусть | надежды каждого. | И когда надежда менялась, | она распускала ряд | и начинала снова.",
+    "А твоя? спрашивали её. | Моя — чтобы сбылись ваши, | отвечала она."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды вечером | одеяло было почти готово. | Но посередине | осталось круглое пустое место.",
+    "Она искала нужную нить | среди всех цветов. | Но все они были | чужими."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Друзья сели вокруг неё | и стали ждать.",
+    "И тогда она тихо сказала: | мне бы хотелось, | чтобы вы остались на ужин.",
+    "Она вытянула серебряную нить | из своей шали. | И пустое место | стало луной."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии одиннадцатый дом — | это восточное небо, | идущее к высшей точке.",
+    "Друзья, сообщества, поддержка, надежды.",
+    "А Луна — это чувства, память, | потребность быть своим."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | называли его местом доброго духа, | где радуется Юпитер: | друзья, поддержка, добрые вести.",
+    "В Индии | это дом друзей, | старших братьев и сестёр. | Здесь Луна говорит | о благородном духе | и верных помощниках."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит семью по выбору: | тепло, причастность, | место за столом.",
+    "И надежды, которые меняются | вместе с чувствами: | их полезно иногда пересматривать.",
+    "Эзотерическая традиция | смотрит на Луну, | которая светит принятым светом:",
+    "радость | отражается."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в одиннадцатом доме | не просит нести всё на себе.",
+    "Она просит назвать и свою надежду."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Она и теперь ткёт | надежды каждого.",
+    "Но в холодные ночи | одеяло укрывает всех, | и она — посередине.",
+    "Иная дружба — | это дом."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в одиннадцатом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder; the colours are told one by one, like small gifts.",
+  "p2": "Here she is affectionate and generous, then a little evasive: the woman's answer is quick and kind, and hides something.",
+  "p3": "Here she is quiet and puzzled, slowing down, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: still and close at first; the woman's words are shy, almost a whisper; the last sentence opens slowly into light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

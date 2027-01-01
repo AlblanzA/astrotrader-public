@@ -1,0 +1,232 @@
+{
+ "id": "luna-casa11",
+ "lang": "fr",
+ "planet": "luna",
+ "house": 11,
+ "accent": [
+  255,
+  108,
+  92
+ ],
+ "title": [
+  "Lune",
+  "en maison 11"
+ ],
+ "labels": {
+  "place": "Maison 11",
+  "placeKeys": "amis · groupes · espoirs",
+  "planet": "Lune",
+  "planetKeys": "émotions · mémoire · appartenance",
+  "t1": "Hellénistique",
+  "t1Text": "amis et bonnes nouvelles",
+  "t2": "Jyotish",
+  "t2Text": "âme noble, aides fidèles",
+  "psy": "Psychologique",
+  "psyText": "une famille choisie",
+  "eso": "Ésotérique",
+  "esoText": "la joie se reflète",
+  "cta1": "As-tu la Lune en maison 11 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en maison onze ?",
+    "On t'a sans doute dit | que tes amis sont ta famille.",
+    "Mais tes amis savent-ils | ce que tu espères, toi ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une tisserande | qui vivait sur un haut plateau. | Chaque ami qui passait | lui apportait un fil, | et avec le fil, un espoir.",
+    "Rouge, pour un amour. | Vert, pour la pluie. | Or, pour un fils au loin. | Et elle les tissait tous | en une seule grande couverture."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Elle savait par cœur | les espoirs de chacun. | Et quand un espoir changeait, | elle défaisait le rang | et recommençait.",
+    "Et le tien ? lui demandait-on. | C'est que les vôtres se réalisent, | répondait-elle."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un soir, | la couverture était presque finie. | Mais au milieu, | il y avait un espace rond, vide.",
+    "Elle chercha le bon fil | parmi toutes les couleurs. | Toutes étaient | à quelqu'un d'autre."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ses amis s'assirent autour d'elle | et attendirent.",
+    "Alors, tout bas, elle dit : | j'aimerais | que vous restiez dîner.",
+    "Elle tira un fil d'argent | de son propre châle. | Et l'espace vide | devint une lune."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison onze | est le ciel de l'est, | qui monte vers le point le plus haut.",
+    "Amis, groupes, soutiens, espoirs.",
+    "Et la Lune, c'est l'émotion, la mémoire, | le besoin d'appartenir."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | l'appelaient le lieu du bon esprit, | où Jupiter a sa joie : | amis, soutiens, bonnes nouvelles.",
+    "En Inde, | c'est la maison des amis, | des frères et sœurs aînés. | Ici la Lune parle | d'une âme noble | et d'aides fidèles."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit une famille choisie : | chaleur, appartenance, | une place à table.",
+    "Et des espoirs qui changent | avec les émotions : | il est bon de les revoir parfois.",
+    "La tradition ésotérique | regarde la Lune, | qui brille de la lumière reçue :",
+    "la joie | se reflète."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en maison onze | ne te demande pas de tout porter.",
+    "Elle te demande de dire ton espoir."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Elle tisse encore | les espoirs de tous.",
+    "Mais maintenant, les nuits froides, | la couverture les couvre tous, | et elle est au milieu.",
+    "Certaines amitiés | sont un foyer."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en maison onze ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder; the colours are told one by one, like small gifts.",
+  "p2": "Here she is affectionate and generous, then a little evasive: the woman's answer is quick and kind, and hides something.",
+  "p3": "Here she is quiet and puzzled, slowing down, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: still and close at first; the woman's words are shy, almost a whisper; the last sentence opens slowly into light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

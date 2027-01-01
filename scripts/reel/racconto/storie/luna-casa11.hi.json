@@ -1,0 +1,232 @@
+{
+ "id": "luna-casa11",
+ "lang": "hi",
+ "planet": "luna",
+ "house": 11,
+ "accent": [
+  255,
+  108,
+  92
+ ],
+ "title": [
+  "चंद्रमा",
+  "ग्यारहवें भाव में"
+ ],
+ "labels": {
+  "place": "ग्यारहवाँ भाव",
+  "placeKeys": "मित्र · समूह · आशाएँ",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · स्मृति · अपनापन",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "मित्र और शुभ समाचार",
+  "t2": "ज्योतिष",
+  "t2Text": "उदार मन, निष्ठावान साथी",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "चुना हुआ परिवार",
+  "eso": "गूढ़",
+  "esoText": "आनंद प्रतिबिंबित होता है",
+  "cta1": "क्या आपका चंद्रमा ग्यारहवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा ग्यारहवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि मित्र ही आपका परिवार हैं।",
+    "पर क्या आपके मित्र जानते हैं | कि आपकी आशा क्या है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, | ऊँचे पठार पर एक बुनकर औरत रहती थी। | जो भी मित्र आता, | उसके लिए एक धागा लाता, | और धागे के साथ एक आशा।",
+    "लाल, प्रेम के लिए। | हरा, बारिश के लिए। | सुनहरा, दूर गए बेटे के लिए। | और वह सबको बुनती | एक ही बड़े कंबल में।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "उसे सबकी आशाएँ याद थीं। | और जब कोई आशा बदलती, | वह पंक्ति उधेड़ती | और फिर से शुरू करती।",
+    "और तुम्हारी? वे पूछते। | मेरी आशा है कि तुम्हारी पूरी हों, | वह कहती।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक शाम | कंबल लगभग पूरा हो गया था। | पर बीच में | एक गोल, ख़ाली जगह थी।",
+    "उसने सारे रंगों में | सही धागा खोजा। | वे सब | किसी और के थे।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "उसके मित्र उसके आसपास बैठ गए, | और इंतज़ार करने लगे।",
+    "तब, बहुत धीरे से, वह बोली: | मैं चाहती हूँ | कि तुम खाने पर रुक जाओ।",
+    "उसने अपनी ही शॉल से | चाँदी का एक धागा खींचा। | और वह ख़ाली जगह | चाँद बन गई।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में ग्यारहवाँ भाव | पूर्व का आकाश है, | जो सबसे ऊँचे बिंदु की ओर चढ़ता है।",
+    "मित्र, समूह, सहयोग, आशाएँ।",
+    "और चंद्रमा है भावना, स्मृति, | और अपनेपन की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | इसे शुभ आत्मा का स्थान कहते थे, | जहाँ बृहस्पति को हर्ष मिलता है: | मित्र, सहयोग, शुभ समाचार।",
+    "भारत में | यह मित्रों का भाव है, | और बड़े भाई-बहनों का। | यहाँ चंद्रमा उदार मन की, | और निष्ठावान सहायकों की | बात करता है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान एक चुना हुआ परिवार देखता है: | गरमाहट, अपनापन, | मेज़ पर एक जगह।",
+    "और आशाएँ जो भावनाओं के साथ | बदलती हैं: | उन्हें कभी-कभी फिर देखना अच्छा है।",
+    "गूढ़ परंपरा | चंद्रमा को देखती है, | जो मिली हुई रोशनी से चमकता है:",
+    "आनंद | प्रतिबिंबित होता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "ग्यारहवें भाव का चंद्रमा | सब कुछ उठाने को नहीं कहता।",
+    "वह कहता है, अपनी आशा भी बताइए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह अब भी | सबकी आशाएँ बुनती है।",
+    "पर अब, ठंडी रातों में, | कंबल सबको ढँक लेता है, | और वह बीच में होती है।",
+    "कुछ मित्रताएँ | घर होती हैं।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | ग्यारहवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder; the colours are told one by one, like small gifts.",
+  "p2": "Here she is affectionate and generous, then a little evasive: the woman's answer is quick and kind, and hides something.",
+  "p3": "Here she is quiet and puzzled, slowing down, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: still and close at first; the woman's words are shy, almost a whisper; the last sentence opens slowly into light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

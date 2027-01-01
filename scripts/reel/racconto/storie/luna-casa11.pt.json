@@ -1,0 +1,232 @@
+{
+ "id": "luna-casa11",
+ "lang": "pt",
+ "planet": "luna",
+ "house": 11,
+ "accent": [
+  255,
+  108,
+  92
+ ],
+ "title": [
+  "Lua",
+  "na casa 11"
+ ],
+ "labels": {
+  "place": "Casa 11",
+  "placeKeys": "amigos · grupos · esperanças",
+  "planet": "Lua",
+  "planetKeys": "emoções · memória · pertencer",
+  "t1": "Helenística",
+  "t1Text": "amigos e boas notícias",
+  "t2": "Jyotish",
+  "t2Text": "ânimo nobre, ajuda leal",
+  "psy": "Psicológica",
+  "psyText": "uma família escolhida",
+  "eso": "Esotérica",
+  "esoText": "a alegria se reflete",
+  "cta1": "Você tem a Lua na casa 11?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua na casa onze?",
+    "Devem ter lhe dito | que os amigos são a sua família.",
+    "Mas os seus amigos sabem | o que você espera?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma tecelã | que vivia num planalto. | Cada amigo que passava | lhe trazia um fio, | e com o fio, uma esperança.",
+    "Vermelho, por um amor. | Verde, pela chuva. | Ouro, por um filho distante. | E ela tecia todos | numa só grande manta."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Sabia de cor | as esperanças de todos. | E quando uma esperança mudava, | desfazia a fileira | e recomeçava.",
+    "E a sua?, perguntavam. | A minha é que as de vocês se realizem, | respondia."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma noite | a manta estava quase pronta. | Mas no meio | havia um espaço redondo, vazio.",
+    "Ela procurou o fio certo | entre todas as cores. | Eram todas | de outra pessoa."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Os amigos se sentaram à volta dela | e esperaram.",
+    "Então, bem baixinho, ela disse: | eu gostaria | que vocês ficassem para jantar.",
+    "Puxou um fio de prata | do próprio xale. | E o espaço vazio | virou uma lua."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa onze | é o céu do leste, | que sobe para o ponto mais alto.",
+    "Amigos, grupos, apoios, esperanças.",
+    "E a Lua é emoção, memória, | a necessidade de pertencer."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos | a chamavam de lugar do bom espírito, | onde Júpiter tem o seu júbilo: | amigos, apoios, boas notícias.",
+    "Na Índia | é a casa dos amigos | e dos irmãos mais velhos. | Aqui a Lua fala | de um ânimo nobre | e de ajudantes leais."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê uma família escolhida: | calor, pertencimento, | um lugar à mesa.",
+    "E esperanças que mudam | com as emoções: | convém revê-las de vez em quando.",
+    "A tradição esotérica | olha para a Lua, | que brilha com a luz que recebe:",
+    "a alegria | se reflete."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua na casa onze | não pede que carregue tudo.",
+    "Pede que diga também a sua esperança."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ela ainda tece | as esperanças de todos.",
+    "Mas agora, nas noites frias, | a manta cobre todos eles, | e ela está no meio.",
+    "Certas amizades | são lar."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | na casa onze?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder; the colours are told one by one, like small gifts.",
+  "p2": "Here she is affectionate and generous, then a little evasive: the woman's answer is quick and kind, and hides something.",
+  "p3": "Here she is quiet and puzzled, slowing down, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: still and close at first; the woman's words are shy, almost a whisper; the last sentence opens slowly into light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

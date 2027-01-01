@@ -1,0 +1,232 @@
+{
+ "id": "luna-casa11",
+ "lang": "en",
+ "planet": "luna",
+ "house": 11,
+ "accent": [
+  255,
+  108,
+  92
+ ],
+ "title": [
+  "The Moon",
+  "in the 11th house"
+ ],
+ "labels": {
+  "place": "11th house",
+  "placeKeys": "friends · groups · hopes",
+  "planet": "Moon",
+  "planetKeys": "feelings · memory · belonging",
+  "t1": "Hellenistic",
+  "t1Text": "friends and good news",
+  "t2": "Jyotish",
+  "t2Text": "a noble mind, loyal helpers",
+  "psy": "Psychological",
+  "psyText": "a family you choose",
+  "eso": "Esoteric",
+  "esoText": "joy is reflected",
+  "cta1": "Is your Moon in the 11th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in the eleventh house?",
+    "You were probably told | that your friends are your family.",
+    "But do your friends know | what you are hoping for?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a weaver | on a high plateau. | Every friend who came by | brought her a thread, | and with it, a hope.",
+    "Red, for a love. | Green, for the rain. | Gold, for a son far away. | And she wove them all | into one blanket."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "She knew everyone's hope by heart. | And when a hope changed, | she undid the row.",
+    "And yours? they asked her. | Mine is that yours come true, | she answered."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One evening | the blanket was almost finished. | But in the middle | there was a round, empty space.",
+    "She looked among all the colours. | They all belonged | to someone else."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Her friends sat down around her, | and waited.",
+    "Then, very softly, she said: | I would like you | to stay for supper.",
+    "She drew a silver thread | from her own shawl. | And the empty space | became a moon."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the eleventh house | is the eastern sky, | climbing towards its highest point.",
+    "Friends, groups, support, hopes.",
+    "And the Moon is feeling, memory, | the need to belong."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | called it the place of the good spirit, | where Jupiter has his joy: | friends, support, good news.",
+    "In India | it is the house of friends, | of older brothers and sisters: | here the Moon gives a noble mind, | and loyal helpers."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees a family you choose: | warmth, belonging, | a place at the table.",
+    "And hopes that change | with your feelings: | look at them again, now and then.",
+    "The esoteric tradition | watches the Moon, | who shines with borrowed light:",
+    "joy | is reflected."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in the eleventh house | does not ask you to carry it all.",
+    "It asks you to say your own hope."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She still weaves | everyone's hopes.",
+    "But now, on cold nights, | the blanket covers them all, | and she is in the middle.",
+    "Some friendships | are home."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in the eleventh house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder; the colours are told one by one, like small gifts.",
+  "p2": "Here she is affectionate and generous, then a little evasive: the woman's answer is quick and kind, and hides something.",
+  "p3": "Here she is quiet and puzzled, slowing down, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: still and close at first; the woman's words are shy, almost a whisper; the last sentence opens slowly into light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

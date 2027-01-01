@@ -1,0 +1,232 @@
+{
+ "id": "luna-casa11",
+ "lang": "zh",
+ "planet": "luna",
+ "house": 11,
+ "accent": [
+  255,
+  108,
+  92
+ ],
+ "title": [
+  "月亮",
+  "在第11宮"
+ ],
+ "labels": {
+  "place": "第11宮",
+  "placeKeys": "朋友 · 群體 · 希望",
+  "planet": "月亮",
+  "planetKeys": "情感 · 記憶 · 歸屬",
+  "t1": "希臘化",
+  "t1Text": "朋友與佳音",
+  "t2": "吠陀占星",
+  "t2Text": "心志高尚，有忠誠相助",
+  "psy": "心理",
+  "psyText": "自選的家人",
+  "eso": "秘傳",
+  "esoText": "喜悅彼此映照",
+  "cta1": "你的月亮在第11宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在第十一宮嗎？",
+    "人們常說，| 朋友就是你的家人。",
+    "可是你的朋友知道 | 你在盼望什麼嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前，高原上 | 住著一個織布的女人。| 每個路過的朋友 | 都帶給她一根線，| 和一個希望。",
+    "紅色，為了愛情。| 綠色，為了雨水。| 金色，為了遠方的兒子。| 她把它們都織進 | 一條大毯子裡。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "每個人的希望，她都記得。| 誰的希望變了，| 她就拆掉那一行重織。",
+    "那你的呢？他們問。| 我希望你們的都能實現，| 她回答。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天傍晚，| 毯子快要織完了。| 可是正中間，| 有一塊圓圓的空白。",
+    "她找遍所有的顏色。| 可它們都是 | 別人的。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "朋友們坐下來，| 靜靜地等著。",
+    "她很輕很輕地說：| 我想請你們 | 留下來吃晚飯。",
+    "她從自己的披肩上 | 抽出一根銀線。| 那塊空白，| 變成了月亮。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第十一宮 | 是東方的天空，| 正升向最高點。",
+    "朋友、群體、支援、希望。",
+    "而月亮是情感，是記憶，| 是歸屬的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師 | 把這裡叫作善靈之位：| 朋友、支援、佳音。",
+    "在印度，| 這是朋友與兄姐之宮。| 月亮在這裡講述 | 高尚的心志，| 和忠誠的幫手。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到自己選擇的家人：| 溫暖、歸屬、| 餐桌旁的一席。",
+    "還有隨情緒而變的希望：| 不妨時時回顧。",
+    "秘傳的傳統 | 望著月亮，| 它用接收到的光來發亮：",
+    "喜悅，| 彼此映照。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十一宮的月亮 | 並不要求你背負一切。",
+    "它請你也說出你的希望。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她仍然編織著 | 每個人的希望。",
+    "但如今在寒冷的夜裡，| 毯子蓋住了所有人，| 她就在正中間。",
+    "有些友誼，| 就是家。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在第十一宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder; the colours are told one by one, like small gifts.",
+  "p2": "Here she is affectionate and generous, then a little evasive: the woman's answer is quick and kind, and hides something.",
+  "p3": "Here she is quiet and puzzled, slowing down, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: still and close at first; the woman's words are shy, almost a whisper; the last sentence opens slowly into light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

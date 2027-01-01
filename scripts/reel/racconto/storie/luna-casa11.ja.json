@@ -1,0 +1,232 @@
+{
+ "id": "luna-casa11",
+ "lang": "ja",
+ "planet": "luna",
+ "house": 11,
+ "accent": [
+  255,
+  108,
+  92
+ ],
+ "title": [
+  "月",
+  "第11ハウス"
+ ],
+ "labels": {
+  "place": "第11ハウス",
+  "placeKeys": "友人 · 仲間 · 希望",
+  "planet": "月",
+  "planetKeys": "感情 · 記憶 · 居場所",
+  "t1": "ヘレニズム",
+  "t1Text": "友と、よい知らせ",
+  "t2": "ジョーティシュ",
+  "t2Text": "気高い心、忠実な助け手",
+  "psy": "心理",
+  "psyText": "自分で選んだ家族",
+  "eso": "秘教",
+  "esoText": "喜びは映り合う",
+  "cta1": "あなたの月は第11ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.0,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は第十一ハウスにありますか。",
+    "きっと言われたでしょう。| 友だちが家族なのだと。",
+    "でも、友だちは知っていますか。| あなたの願いを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかし、高原に、| ひとりの織り手がいました。| 通りかかる友はみな、| 糸を一本くれました。| 願いをひとつ、そえて。",
+    "赤は、恋のため。| 緑は、雨のため。| 金は、遠くの息子のため。| 女はそれをみな、| 一枚の大きな毛布に織りました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "女は、みんなの願いを | 覚えていました。| 願いが変われば、| その段をほどいて、| また織りなおしました。",
+    "あなたの願いは、と聞かれると、| みんなの願いがかなうこと、| と答えました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夕暮れ、| 毛布はもうすぐ完成でした。| けれど真ん中に、| まるい空白がありました。",
+    "女は、たくさんの色の中に | ふさわしい糸を探しました。| どれも、| ほかの誰かの色でした。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "友人たちは、まわりに座って、| 待ちました。",
+    "すると女は、小さな声で言いました。| 晩ごはんを、| 食べていってほしいの。",
+    "女は自分の肩かけから、| 銀の糸を引き出しました。| まるい空白は、| 月になりました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第十一ハウスは、| 頂へ昇っていく | 東の空です。",
+    "友人、仲間、支え、希望。",
+    "そして月は、感情と記憶、| 居場所を求める心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| 善き霊の場所と呼びました。| 木星が喜びを得るところ。| 友、支え、よい知らせ。",
+    "インドでは、友人と、| 年上のきょうだいのハウス。| ここで月が語るのは、| 気高い心と、| 忠実な助け手です。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 自分で選んだ家族です。| 温もり、居場所、| 食卓の席。",
+    "希望は、感情とともに変わります。| ときどき見直すとよいのです。",
+    "秘教の伝統は、| 受けた光で輝く月を | 見つめます。",
+    "喜びは、| 映り合うのです。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十一ハウスの月は、| 背負うことを求めません。",
+    "あなたの願いも、聞かせて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "女は今も、| みんなの願いを織っています。",
+    "けれど今、寒い夜には、| 毛布がみんなを包みます。| 女は、その真ん中にいます。",
+    "家のような友情が、| あるのです。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 第十一ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder; the colours are told one by one, like small gifts.",
+  "p2": "Here she is affectionate and generous, then a little evasive: the woman's answer is quick and kind, and hides something.",
+  "p3": "Here she is quiet and puzzled, slowing down, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: still and close at first; the woman's words are shy, almost a whisper; the last sentence opens slowly into light.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
