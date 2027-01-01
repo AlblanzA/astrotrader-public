@@ -126,8 +126,8 @@
    "id": "hook",
    "lines": [
     "你的月亮在第六宮嗎？",
-    "也許有人告訴過你，| 你總是照顧所有的人。",
-    "可是上一次 | 你讓別人照顧你，是什麼時候？",
+    "人們常說，| 你總是照顧別人。",
+    "可是，誰來照顧你呢？",
     "讓我給你講一個故事。"
    ]
   },
@@ -208,7 +208,13 @@
   }
  ],
  "engine": "recita",
- "pause_max": 1.0,
+ "semi": {
+  "hook": 31,
+  "inner": 32,
+  "p5": 33,
+  "cta": 34
+ },
+ "pause_max": 0.8,
  "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
  "regia": {
   "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
