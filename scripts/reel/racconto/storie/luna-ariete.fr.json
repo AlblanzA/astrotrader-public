@@ -187,7 +187,7 @@
    "lines": [
     "Alors il entra en courant, | hors d'haleine, | le sac sur les épaules. | Le pont s'est effondré. | J'ai fait le grand tour.",
     "Sa colère à elle était déjà passée. | Ensemble, | ils rallumèrent le feu.",
-    "Cette fois, elle souffla doucement, | et compta. | Un. Deux. Trois. | Et à dix, le feu était encore là, | dans le verre."
+    "Cette fois, elle souffla doucement, | et elle compta. | Un, puis deux, puis trois. | Et quand elle arriva à dix, | le feu était encore là, | dans le verre."
    ]
   },
   {
@@ -233,7 +233,7 @@
    "id": "cta",
    "lines": [
     "As-tu la Lune | en Bélier ?",
-    "Écris sa maison en commentaire."
+    "Écris en commentaire dans quelle maison elle est."
    ]
   }
  ],
@@ -252,5 +252,9 @@
   "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
   "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
   "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "semi": {
+  "p4": 31,
+  "cta": 31
  }
 }

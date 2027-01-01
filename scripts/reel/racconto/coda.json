@@ -686,13 +686,37 @@
   {
    "id": "luna-toro",
    "stato": {
-    "in_lavorazione": "2027-01-01T22:47Z"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-01"
    }
   },
   {
    "id": "luna-gemelli",
    "stato": {
-    "in_lavorazione": "2027-01-01T22:47Z"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-01"
    }
   },
   {

@@ -233,7 +233,7 @@
    "id": "cta",
    "lines": [
     "¿Tienes la Luna | en Aries?",
-    "Escribe su casa en los comentarios."
+    "Escribe en los comentarios en qué casa está."
    ]
   }
  ],
@@ -252,5 +252,9 @@
   "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
   "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
   "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "semi": {
+  "p3": 108,
+  "cta": 31
  }
 }
