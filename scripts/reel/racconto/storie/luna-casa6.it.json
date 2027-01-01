@@ -1,0 +1,226 @@
+{
+ "id": "luna-casa6",
+ "lang": "it",
+ "planet": "luna",
+ "house": 6,
+ "accent": [
+  150,
+  240,
+  196
+ ],
+ "title": [
+  "Luna",
+  "in casa 6"
+ ],
+ "labels": {
+  "place": "Casa 6",
+  "placeKeys": "lavoro · servizio · salute",
+  "planet": "Luna",
+  "planetKeys": "sentire · ritmo · cura",
+  "t1": "Ellenistica",
+  "t1Text": "fatica, animali, un corpo sano",
+  "t2": "Jyotish",
+  "t2Text": "la preoccupazione va al corpo",
+  "psy": "Psicologica",
+  "psyText": "ricevere va imparato",
+  "eso": "Esoterica",
+  "esoText": "la Luna insegna il ritmo",
+  "cta1": "Hai la Luna in casa 6?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 12,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in casa sei?",
+    "Ti avranno detto | che ti prendi cura di tutti.",
+    "Ma quando è stata l'ultima volta | che qualcuno si è preso cura di te?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | con una stalla fuori dal paese. | Accoglieva gli animali | che nessuno voleva.",
+    "Un vecchio cavallo, un cane zoppo, | una pecora, un'oca. | Ognuno aveva un nome | e una coperta."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ogni sera | andava dall'uno all'altro: | acqua, fieno, una coperta, | una mano sul collo.",
+    "Poi mangiava in piedi, | e si metteva a dormire per ultima."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una notte d'inverno | non smetteva più di tremare. | Non è niente, disse. | Sono solo stanca.",
+    "Per lei non c'era più una coperta. | Si sedette nella paglia."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Il vecchio cane si alzò per primo, | e si sdraiò sui suoi piedi.",
+    "Poi vennero la pecora, l'oca, | e per ultimo il cavallo.",
+    "Lei voleva dire: | non preoccupatevi per me. | Ma faceva caldo. | E per una volta li lasciò fare."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa sei | sta appena sotto l'orizzonte a ovest, | dove la luce è scomparsa.",
+    "Lavoro, servizio, salute, | le abitudini di ogni giorno.",
+    "E la Luna è il sentire, | il ritmo, la cura."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi | vedevano qui fatica e malattia. | Ma con la Luna crescente e ben vista | parlavano di animali, | e di un corpo sano.",
+    "In India la Luna è la mente: | in questa casa | la preoccupazione va dritta al corpo."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede emozioni | che abitano le abitudini: | i pasti, il sonno, i piccoli compiti.",
+    "Curare gli altri viene spontaneo. | Farsi curare va imparato.",
+    "La tradizione esoterica | guarda la Luna, | che se ne va e ritorna sempre:",
+    "ci insegna il ritmo."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in casa sei | non ti chiede di fare di più.",
+    "Ti chiede di lasciarti curare."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Fa ancora il suo giro | ogni sera.",
+    "Ma adesso sul muro | c'è un piolo in più, | e una coperta per lei.",
+    "L'abitudine | può essere una carezza."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in casa sei?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, smiling a little as she names the animals one by one.",
+  "p2": "Here she is calm and rhythmic, like someone doing the same gentle gestures every evening; the last sentence is plain and a little tired.",
+  "p3": "Here she is hushed and cold, a little worried; the woman's words make light of it.",
+  "p4": "Here she tells the most moving moment of the tale: slow, tender, full of wonder; the last words open like a warm breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

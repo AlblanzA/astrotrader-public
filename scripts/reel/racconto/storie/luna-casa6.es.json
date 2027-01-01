@@ -1,0 +1,226 @@
+{
+ "id": "luna-casa6",
+ "lang": "es",
+ "planet": "luna",
+ "house": 6,
+ "accent": [
+  150,
+  240,
+  196
+ ],
+ "title": [
+  "Luna",
+  "en casa 6"
+ ],
+ "labels": {
+  "place": "Casa 6",
+  "placeKeys": "trabajo · servicio · salud",
+  "planet": "Luna",
+  "planetKeys": "sentir · ritmo · cuidado",
+  "t1": "Helenística",
+  "t1Text": "fatiga, animales, cuerpo sano",
+  "t2": "Jyotish",
+  "t2Text": "la preocupación va al cuerpo",
+  "psy": "Psicológica",
+  "psyText": "recibir se aprende",
+  "eso": "Esotérica",
+  "esoText": "la Luna enseña el ritmo",
+  "cta1": "¿Tienes la Luna en casa 6?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 12,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en la casa seis?",
+    "Te habrán dicho | que cuidas de todo el mundo.",
+    "Pero ¿cuándo fue la última vez | que dejaste que te cuidaran?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | con un establo fuera del pueblo. | Acogía a los animales | que nadie quería.",
+    "Un caballo viejo, un perro cojo, | una oveja, una oca. | Cada uno tenía un nombre | y una manta."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Cada noche | iba de uno a otro: | agua, heno, una manta, | una mano en el cuello.",
+    "Después cenaba de pie, | y se acostaba la última."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una noche de invierno | no podía dejar de temblar. | No es nada, dijo. | Solo estoy cansada.",
+    "Para ella no quedaba manta. | Se sentó en la paja."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "El perro viejo se levantó primero, | y se echó sobre sus pies.",
+    "Luego vinieron la oveja, la oca, | y por último el caballo.",
+    "Ella quería decir: | no se preocupen por mí. | Pero sentía el calor. | Y por una vez, se dejó cuidar."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa seis | está justo bajo el horizonte oeste, | donde la luz se ha ido.",
+    "Trabajo, servicio, salud, | los hábitos de cada día.",
+    "Y la Luna es el sentir, | el ritmo, el cuidado."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos | veían aquí fatiga y enfermedad. | Pero con la Luna creciente y bien vista | hablaban de animales, | y de un cuerpo sano.",
+    "En la India la Luna es la mente: | en esta casa | la preocupación va directa al cuerpo."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve emociones | que viven en los hábitos: | las comidas, el sueño, las pequeñas tareas.",
+    "Cuidar sale solo. | Dejarse cuidar se aprende.",
+    "La tradición esotérica | mira la Luna, | que siempre se va y siempre vuelve:",
+    "nos enseña el ritmo."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en la casa seis | no te pide hacer más.",
+    "Te pide dejarte cuidar."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Sigue haciendo su ronda | cada noche.",
+    "Pero ahora en la pared | hay una percha más, | y una manta para ella.",
+    "La rutina | puede ser una caricia."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en la casa seis?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, smiling a little as she names the animals one by one.",
+  "p2": "Here she is calm and rhythmic, like someone doing the same gentle gestures every evening; the last sentence is plain and a little tired.",
+  "p3": "Here she is hushed and cold, a little worried; the woman's words make light of it.",
+  "p4": "Here she tells the most moving moment of the tale: slow, tender, full of wonder; the last words open like a warm breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

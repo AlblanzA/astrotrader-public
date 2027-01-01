@@ -1,0 +1,226 @@
+{
+ "id": "luna-casa6",
+ "lang": "pt",
+ "planet": "luna",
+ "house": 6,
+ "accent": [
+  150,
+  240,
+  196
+ ],
+ "title": [
+  "Lua",
+  "na casa 6"
+ ],
+ "labels": {
+  "place": "Casa 6",
+  "placeKeys": "trabalho · serviço · saúde",
+  "planet": "Lua",
+  "planetKeys": "sentir · ritmo · cuidado",
+  "t1": "Helenística",
+  "t1Text": "fadiga, animais, corpo são",
+  "t2": "Jyotish",
+  "t2Text": "a preocupação vai ao corpo",
+  "psy": "Psicológica",
+  "psyText": "receber se aprende",
+  "eso": "Esotérica",
+  "esoText": "a Lua ensina o ritmo",
+  "cta1": "Você tem a Lua na casa 6?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 12,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua na casa seis?",
+    "Devem ter lhe dito | que você cuida de todo mundo.",
+    "Mas quando foi a última vez | que você deixou alguém cuidar de você?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | com um estábulo fora da aldeia. | Ela acolhia os animais | que ninguém queria.",
+    "Um cavalo velho, um cão manco, | uma ovelha, um ganso. | Cada um tinha um nome | e uma manta."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Toda noite | ela ia de um a outro: | água, feno, uma manta, | a mão no pescoço.",
+    "Depois comia em pé, | e era a última a dormir."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Numa noite de inverno | ela não parava de tremer. | Não é nada, disse. | Só estou cansada.",
+    "Para ela não havia mais manta. | Sentou-se na palha."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "O cão velho se levantou primeiro, | e se deitou sobre os pés dela.",
+    "Depois vieram a ovelha, o ganso, | e por último o cavalo.",
+    "Ela queria dizer: | não se preocupem comigo. | Mas estava quentinho. | E, por uma vez, ela deixou."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa seis | fica logo abaixo do horizonte oeste, | onde a luz se foi.",
+    "Trabalho, serviço, saúde, | os hábitos de cada dia.",
+    "E a Lua é o sentir, | o ritmo, o cuidado."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos | viam aqui fadiga e doença. | Mas com a Lua crescente e bem vista | falavam de animais, | e de um corpo saudável.",
+    "Na Índia a Lua é a mente: | nesta casa | a preocupação vai direto ao corpo."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê emoções | que moram nos hábitos: | as refeições, o sono, as pequenas tarefas.",
+    "Cuidar dos outros é natural. | Ser cuidado se aprende.",
+    "A tradição esotérica | olha para a Lua, | que sempre parte e sempre volta:",
+    "ela nos ensina o ritmo."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua na casa seis | não pede que você faça mais.",
+    "Ela pede que você aceite cuidado."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ela ainda faz a sua ronda | toda noite.",
+    "Mas agora na parede | há um gancho a mais, | e uma manta para ela.",
+    "A rotina | pode ser um carinho."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | na casa seis?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, smiling a little as she names the animals one by one.",
+  "p2": "Here she is calm and rhythmic, like someone doing the same gentle gestures every evening; the last sentence is plain and a little tired.",
+  "p3": "Here she is hushed and cold, a little worried; the woman's words make light of it.",
+  "p4": "Here she tells the most moving moment of the tale: slow, tender, full of wonder; the last words open like a warm breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

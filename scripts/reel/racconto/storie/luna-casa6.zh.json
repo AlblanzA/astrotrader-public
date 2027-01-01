@@ -1,0 +1,226 @@
+{
+ "id": "luna-casa6",
+ "lang": "zh",
+ "planet": "luna",
+ "house": 6,
+ "accent": [
+  150,
+  240,
+  196
+ ],
+ "title": [
+  "月亮",
+  "在第6宮"
+ ],
+ "labels": {
+  "place": "第6宮",
+  "placeKeys": "工作 · 服務 · 健康",
+  "planet": "月亮",
+  "planetKeys": "感受 · 節律 · 照料",
+  "t1": "希臘化",
+  "t1Text": "勞苦、牲畜、健康的身體",
+  "t2": "吠陀占星",
+  "t2Text": "憂慮直抵身體",
+  "psy": "心理",
+  "psyText": "接受照料，需要學習",
+  "eso": "秘傳",
+  "esoText": "月亮教人節律",
+  "cta1": "你的月亮在第6宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 12,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在第六宮嗎？",
+    "也許有人告訴過你，| 你總是照顧所有的人。",
+    "可是上一次 | 你讓別人照顧你，是什麼時候？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前，有一個女人，| 她在村外有一間馬棚。| 沒有人要的動物，| 她都收留下來。",
+    "一匹老馬，一隻跛腳的狗，| 一隻羊，一隻鵝。| 牠們各有一個名字，| 各有一條毯子。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "每天晚上，| 她一個一個地照看：| 水、乾草、一條毯子，| 再摸摸牠們的脖子。",
+    "然後她站著吃飯，| 最後一個才睡。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一個冬天的夜裡，| 她不停地發抖。| 沒什麼，她說。| 我只是累了。",
+    "已經沒有毯子留給她了。| 她在乾草上坐了下來。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "老狗第一個站起來，| 走過去，趴在她的腳上。",
+    "接著來了羊，來了鵝，| 最後是那匹老馬。",
+    "她想說，| 不用為我擔心。| 可是好暖和。| 這一次，她沒有推開牠們。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第六宮 | 就在西方地平線之下，| 光剛剛隱去的地方。",
+    "工作、服務、健康，| 還有日常的習慣。",
+    "而月亮是感受、| 節律與照料。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師 | 在這裡看到勞苦與疾病。| 但若月亮漸圓，又得吉星注視，| 他們會說到牲畜，| 說到健康的身體。",
+    "在印度，月亮就是心：| 在這一宮，| 憂慮直抵身體。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是 | 住在習慣裡的情感：| 吃飯、睡覺、每天的小事。",
+    "照顧別人，自然而然。| 接受照顧，卻需要學習。",
+    "秘傳的傳統 | 望著月亮，| 它總是離去，又總是回來：",
+    "它教給我們節律。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第六宮的月亮 | 並不要求你做得更多。",
+    "它請你接受照顧。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她仍然每天晚上 | 一個一個地照看。",
+    "但如今牆上 | 多了一個掛鉤，| 掛著一條給她的毯子。",
+    "日常的習慣，| 也可以是一種愛撫。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在第六宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, smiling a little as she names the animals one by one.",
+  "p2": "Here she is calm and rhythmic, like someone doing the same gentle gestures every evening; the last sentence is plain and a little tired.",
+  "p3": "Here she is hushed and cold, a little worried; the woman's words make light of it.",
+  "p4": "Here she tells the most moving moment of the tale: slow, tender, full of wonder; the last words open like a warm breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

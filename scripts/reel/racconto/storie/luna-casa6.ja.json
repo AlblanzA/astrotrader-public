@@ -1,0 +1,226 @@
+{
+ "id": "luna-casa6",
+ "lang": "ja",
+ "planet": "luna",
+ "house": 6,
+ "accent": [
+  150,
+  240,
+  196
+ ],
+ "title": [
+  "月",
+  "第6ハウス"
+ ],
+ "labels": {
+  "place": "第6ハウス",
+  "placeKeys": "仕事 · 奉仕 · 健康",
+  "planet": "月",
+  "planetKeys": "感情 · リズム · いたわり",
+  "t1": "ヘレニズム",
+  "t1Text": "労苦、動物、健やかな体",
+  "t2": "ジョーティシュ",
+  "t2Text": "心配は体に届く",
+  "psy": "心理",
+  "psyText": "受け取ることは、学ぶもの",
+  "eso": "秘教",
+  "esoText": "月はリズムを教える",
+  "cta1": "あなたの月は第6ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 12,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は第六ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| みんなの世話をする人だと。",
+    "でも、最後に誰かに | 世話をしてもらったのは、いつですか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、村のはずれに、| 小屋を持つ女がいました。| 誰もほしがらない動物を、| 引き取っていたのです。",
+    "年とった馬、足の悪い犬、| 羊が一匹、がちょうが一羽。| みんなに名前があり、| 毛布がありました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "毎晩、女は | みんなを順に見てまわりました。| 水と、干し草と、毛布と、| 首をなでる手。",
+    "それから立ったまま食べて、| いちばん最後に眠りました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある冬の夜、| ふるえが止まりませんでした。| なんでもない、と女は言いました。| 疲れているだけ。",
+    "女の毛布は、もうありません。| わらの上に、すわりました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "最初に、年とった犬が立ち上がり、| 女の足の上に寝そべりました。",
+    "それから羊が、がちょうが、| 最後に馬が来ました。",
+    "私のことは心配しないで。| そう言おうとしました。| でも、あたたかかったのです。| はじめて、女は身をまかせました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第六ハウスは、| 西の地平線のすぐ下、| 光が消えたところです。",
+    "仕事、奉仕、健康、| 毎日の習慣。",
+    "そして月は、感情とリズム、| いたわりです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| ここに労苦と病を見ました。| けれど月が満ちつつあり、| 吉星に見られていれば、| 動物と、健やかな体を語りました。",
+    "インドでは、月は心です。| このハウスでは、| 心配がまっすぐ体に届きます。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 習慣の中に住む感情です。| 食事、眠り、小さな用事。",
+    "世話をするのは、自然にできます。| 受け取ることは、学ぶものです。",
+    "秘教の伝統は、| いつも去り、いつも戻ってくる | 月を見つめます。",
+    "月は、リズムを教えてくれます。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第六ハウスの月は、| 頑張りを求めません。",
+    "いたわりを、受け取って。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "女は今も、毎晩、| みんなを見てまわります。",
+    "けれど今、壁には、| 掛けくぎがひとつ増えました。| 女の毛布が掛かっています。",
+    "毎日の習慣は、| やさしい手にもなるのです。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 第六ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, smiling a little as she names the animals one by one.",
+  "p2": "Here she is calm and rhythmic, like someone doing the same gentle gestures every evening; the last sentence is plain and a little tired.",
+  "p3": "Here she is hushed and cold, a little worried; the woman's words make light of it.",
+  "p4": "Here she tells the most moving moment of the tale: slow, tender, full of wonder; the last words open like a warm breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "id": "luna-casa6",
+ "lang": "fr",
+ "planet": "luna",
+ "house": 6,
+ "accent": [
+  150,
+  240,
+  196
+ ],
+ "title": [
+  "Lune",
+  "en maison 6"
+ ],
+ "labels": {
+  "place": "Maison 6",
+  "placeKeys": "travail · service · santé",
+  "planet": "Lune",
+  "planetKeys": "ressenti · rythme · soin",
+  "t1": "Hellénistique",
+  "t1Text": "peine, animaux, corps sain",
+  "t2": "Jyotish",
+  "t2Text": "le souci va droit au corps",
+  "psy": "Psychologique",
+  "psyText": "recevoir s'apprend",
+  "eso": "Ésotérique",
+  "esoText": "la Lune enseigne le rythme",
+  "cta1": "As-tu la Lune en maison 6 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 12,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en maison six ?",
+    "On t'a sans doute dit | que tu prends soin de tout le monde.",
+    "Mais à quand remonte la dernière fois | où l'on a pris soin de toi ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui avait une étable hors du village. | Elle recueillait les animaux | dont personne ne voulait.",
+    "Un vieux cheval, un chien boiteux, | une brebis, une oie. | Chacun avait un nom | et une couverture."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Chaque soir, | elle allait de l'un à l'autre : | de l'eau, du foin, une couverture, | une main sur le cou.",
+    "Puis elle mangeait debout, | et se couchait la dernière."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Une nuit d'hiver, | elle ne cessait de trembler. | Ce n'est rien, dit-elle. | Je suis seulement fatiguée.",
+    "Il ne restait pas de couverture pour elle. | Elle s'assit dans la paille."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Le vieux chien se leva le premier, | et se coucha sur ses pieds.",
+    "Puis vinrent la brebis, l'oie, | et en dernier le cheval.",
+    "Elle voulait dire : | ne vous inquiétez pas pour moi. | Mais il faisait chaud. | Et pour une fois, elle se laissa faire."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison six | se trouve juste sous l'horizon ouest, | là où la lumière a disparu.",
+    "Le travail, le service, la santé, | les habitudes de chaque jour.",
+    "Et la Lune, c'est le ressenti, | le rythme, le soin."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | voyaient ici peine et maladie. | Mais avec une Lune croissante, bien vue, | ils parlaient d'animaux, | et d'un corps sain.",
+    "En Inde, la Lune est le mental : | dans cette maison, | le souci va droit au corps."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit des émotions | qui habitent les habitudes : | les repas, le sommeil, les petites tâches.",
+    "Prendre soin vient tout seul. | Se laisser soigner s'apprend.",
+    "La tradition ésotérique | regarde la Lune, | qui toujours s'en va et toujours revient :",
+    "elle nous enseigne le rythme."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en maison six | ne t'en demande pas plus.",
+    "Elle t'invite à te laisser aider."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Elle fait encore sa ronde | chaque soir.",
+    "Mais maintenant, au mur, | il y a une patère de plus, | et une couverture pour elle.",
+    "L'habitude | peut être une caresse."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en maison six ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, smiling a little as she names the animals one by one.",
+  "p2": "Here she is calm and rhythmic, like someone doing the same gentle gestures every evening; the last sentence is plain and a little tired.",
+  "p3": "Here she is hushed and cold, a little worried; the woman's words make light of it.",
+  "p4": "Here she tells the most moving moment of the tale: slow, tender, full of wonder; the last words open like a warm breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

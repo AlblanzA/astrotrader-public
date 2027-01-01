@@ -1,0 +1,226 @@
+{
+ "id": "luna-casa6",
+ "lang": "hi",
+ "planet": "luna",
+ "house": 6,
+ "accent": [
+  150,
+  240,
+  196
+ ],
+ "title": [
+  "चंद्रमा",
+  "छठे भाव में"
+ ],
+ "labels": {
+  "place": "छठा भाव",
+  "placeKeys": "काम · सेवा · स्वास्थ्य",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावना · लय · देखभाल",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "श्रम, पशु, स्वस्थ शरीर",
+  "t2": "ज्योतिष",
+  "t2Text": "चिंता शरीर तक जाती है",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "देखभाल लेना सीखना होता है",
+  "eso": "गूढ़",
+  "esoText": "चंद्रमा लय सिखाता है",
+  "cta1": "क्या आपका चंद्रमा छठे भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 12,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा छठे भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप सबका ख़याल रखते हैं।",
+    "पर पिछली बार कब | आपने किसी को अपना ख़याल रखने दिया?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक औरत थी | जिसका गाँव के बाहर एक अस्तबल था। | वह उन जानवरों को रख लेती | जिन्हें कोई नहीं चाहता था।",
+    "एक बूढ़ा घोड़ा, एक लँगड़ा कुत्ता, | एक भेड़, एक हंस। | हर एक का एक नाम था | और एक कंबल।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "हर शाम | वह एक-एक के पास जाती: | पानी, घास, एक कंबल, | गर्दन पर एक हाथ।",
+    "फिर वह खड़े-खड़े खाती, | और सबसे आख़िर में सोती।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "सर्दियों की एक रात | उसकी कँपकँपी रुकती ही नहीं थी। | कुछ नहीं है, उसने कहा। | बस थक गई हूँ।",
+    "उसके लिए कोई कंबल नहीं बचा था। | वह पुआल पर बैठ गई।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "सबसे पहले बूढ़ा कुत्ता उठा, | और उसके पैरों पर आकर लेट गया।",
+    "फिर भेड़ आई, हंस आया, | और सबसे आख़िर में घोड़ा।",
+    "वह कहना चाहती थी, | मेरी चिंता मत करो। | पर कितनी गरमाहट थी। | और इस बार उसने उन्हें रहने दिया।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में छठा भाव | पश्चिमी क्षितिज के ठीक नीचे है, | जहाँ प्रकाश डूब चुका है।",
+    "काम, सेवा, स्वास्थ्य, | और रोज़ की आदतें।",
+    "और चंद्रमा है भावना, | लय, देखभाल।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | यहाँ श्रम और रोग देखते थे। | पर चंद्रमा बढ़ता हुआ हो | और शुभ ग्रहों से दृष्ट हो, | तो वे पशुओं की बात करते थे, | और स्वस्थ शरीर की।",
+    "भारत में चंद्रमा मन है: | इस भाव में | चिंता सीधे शरीर तक जाती है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान ऐसी भावनाएँ देखता है | जो आदतों में बसती हैं: | भोजन, नींद, छोटे-छोटे काम।",
+    "देखभाल करना सहज है। | देखभाल पाना सीखना होता है।",
+    "गूढ़ परंपरा | चंद्रमा को देखती है, | जो हमेशा जाता है और लौट आता है:",
+    "वह हमें लय सिखाता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "छठे भाव का चंद्रमा | और काम करने को नहीं कहता।",
+    "वह कहता है, देखभाल स्वीकार कीजिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह अब भी हर शाम | सबके पास जाती है।",
+    "पर अब दीवार पर | एक खूँटी और है, | और उस पर उसका अपना कंबल।",
+    "रोज़ की आदत भी | एक दुलार हो सकती है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | छठे भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, smiling a little as she names the animals one by one.",
+  "p2": "Here she is calm and rhythmic, like someone doing the same gentle gestures every evening; the last sentence is plain and a little tired.",
+  "p3": "Here she is hushed and cold, a little worried; the woman's words make light of it.",
+  "p4": "Here she tells the most moving moment of the tale: slow, tender, full of wonder; the last words open like a warm breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

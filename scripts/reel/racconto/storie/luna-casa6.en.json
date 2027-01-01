@@ -1,0 +1,226 @@
+{
+ "id": "luna-casa6",
+ "lang": "en",
+ "planet": "luna",
+ "house": 6,
+ "accent": [
+  150,
+  240,
+  196
+ ],
+ "title": [
+  "The Moon",
+  "in the 6th house"
+ ],
+ "labels": {
+  "place": "6th house",
+  "placeKeys": "work · service · health",
+  "planet": "Moon",
+  "planetKeys": "feeling · rhythm · care",
+  "t1": "Hellenistic",
+  "t1Text": "toil, animals, a sound body",
+  "t2": "Jyotish",
+  "t2Text": "worry goes to the body",
+  "psy": "Psychological",
+  "psyText": "receiving has to be learned",
+  "eso": "Esoteric",
+  "esoText": "the Moon teaches rhythm",
+  "cta1": "Is your Moon in the 6th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 12,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in the sixth house?",
+    "You were probably told | you take care of everyone.",
+    "But when did you last | let someone take care of you?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | with a barn outside the village. | She took in the animals | no one wanted.",
+    "An old horse, a lame dog, | a sheep, a goose. | Each one had a name | and a blanket."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Every evening | she went from one to the next: | water, hay, a blanket, | a hand on the neck.",
+    "Then she ate standing up, | and went to sleep last."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One winter night | she could not stop shivering. | It is nothing, she said. | I am only tired.",
+    "There was no blanket left for her. | She sat down in the straw."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "The old dog got up first, | and lay down across her feet.",
+    "Then came the sheep, the goose, | and last of all the horse.",
+    "She wanted to say, | do not worry about me. | But it was warm. | And for once, she let them."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the sixth house | lies just under the western horizon, | where the light has gone out.",
+    "Work, service, health, | our daily habits.",
+    "And the Moon is feeling, | rhythm, care."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | saw toil and illness here. | But with a waxing Moon, well placed, | they spoke of animals, | and of a healthy body.",
+    "In India the Moon is the mind: | in this house, | worry goes straight to the body."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees feelings | that live in habits: | meals, sleep, small tasks.",
+    "Giving care comes naturally. | Receiving it has to be learned.",
+    "The esoteric tradition | looks at the Moon, | always leaving, always returning:",
+    "it teaches us rhythm."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in the sixth house | does not ask you to do more.",
+    "It asks you to accept care."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She still makes her rounds | every evening.",
+    "But now there is one more peg | on the wall, | and on it, a blanket for her.",
+    "Routine | can be a caress."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in the sixth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, smiling a little as she names the animals one by one.",
+  "p2": "Here she is calm and rhythmic, like someone doing the same gentle gestures every evening; the last sentence is plain and a little tired.",
+  "p3": "Here she is hushed and cold, a little worried; the woman's words make light of it.",
+  "p4": "Here she tells the most moving moment of the tale: slow, tender, full of wonder; the last words open like a warm breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

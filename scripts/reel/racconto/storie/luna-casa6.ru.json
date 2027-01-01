@@ -1,0 +1,226 @@
+{
+ "id": "luna-casa6",
+ "lang": "ru",
+ "planet": "luna",
+ "house": 6,
+ "accent": [
+  150,
+  240,
+  196
+ ],
+ "title": [
+  "Луна",
+  "в 6-м доме"
+ ],
+ "labels": {
+  "place": "6-й дом",
+  "placeKeys": "работа · служение · здоровье",
+  "planet": "Луна",
+  "planetKeys": "чувства · ритм · забота",
+  "t1": "Эллинистическая",
+  "t1Text": "труд, звери, крепкое тело",
+  "t2": "Джйотиш",
+  "t2Text": "тревога отзывается в теле",
+  "psy": "Психологическая",
+  "psyText": "принимать надо учиться",
+  "eso": "Эзотерическая",
+  "esoText": "Луна учит ритму",
+  "cta1": "Ваша Луна в 6-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 12,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.0
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в шестом доме?",
+    "Вам наверняка говорили, | что вы заботитесь обо всех.",
+    "Но когда в последний раз | вы позволили позаботиться о вас?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | у неё был хлев за деревней. | Она брала к себе животных, | которые никому не были нужны.",
+    "Старый конь, хромой пёс, | овца, гусыня. | У каждого было имя | и своё одеяло."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Каждый вечер | она обходила всех по очереди: | вода, сено, одеяло, | ладонь на шее.",
+    "Потом ела стоя | и ложилась спать последней."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды зимней ночью | она никак не могла согреться. | Ничего страшного, сказала она. | Я просто устала.",
+    "Для неё одеяла не осталось. | Она села на солому."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Старый пёс поднялся первым | и лёг ей на ноги.",
+    "Потом пришли овца и гусыня, | а последним — конь.",
+    "Она хотела сказать: | не беспокойтесь обо мне. | Но было так тепло. | И впервые она позволила."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии шестой дом | лежит сразу под западным горизонтом, | там, где погас свет.",
+    "Работа, служение, здоровье, | повседневные привычки.",
+    "А Луна — это чувства, | ритм, забота."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | видели здесь труд и болезни. | Но если Луна растёт | и на неё смотрят добрые планеты, | они говорили о животных | и о здоровом теле.",
+    "В Индии Луна — это ум: | в этом доме | тревога сразу отзывается в теле."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит чувства, | которые живут в привычках: | еда, сон, маленькие дела.",
+    "Заботиться о других легко. | Принимать заботу надо учиться.",
+    "Эзотерическая традиция | смотрит на Луну, | которая всегда уходит и возвращается:",
+    "она учит нас ритму."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в шестом доме | не просит делать больше.",
+    "Она просит принять заботу."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Она по-прежнему обходит всех | каждый вечер.",
+    "Но теперь на стене | есть ещё один крючок, | а на нём — одеяло для неё.",
+    "Привычка | может быть лаской."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в шестом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, smiling a little as she names the animals one by one.",
+  "p2": "Here she is calm and rhythmic, like someone doing the same gentle gestures every evening; the last sentence is plain and a little tired.",
+  "p3": "Here she is hushed and cold, a little worried; the woman's words make light of it.",
+  "p4": "Here she tells the most moving moment of the tale: slow, tender, full of wonder; the last words open like a warm breath.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
