@@ -1,0 +1,223 @@
+{
+ "id": "luna-casa8",
+ "lang": "zh",
+ "planet": "luna",
+ "house": 8,
+ "accent": [
+  255,
+  156,
+  190
+ ],
+ "title": [
+  "月亮",
+  "在第8宮"
+ ],
+ "labels": {
+  "place": "第8宮",
+  "placeKeys": "遺產 · 共享 · 轉變",
+  "planet": "月亮",
+  "planetKeys": "情感 · 記憶 · 需要",
+  "t1": "希臘化",
+  "t1Text": "夜間漸盈，獨喜此位",
+  "t2": "吠陀占星",
+  "t2Text": "潛入深處的心",
+  "psy": "心理",
+  "psyText": "真正的課題是信任",
+  "eso": "秘傳",
+  "esoText": "說得出名字，就不那麼可怕",
+  "cta1": "你的月亮在第8宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在第八宮嗎？",
+    "也許有人告訴過你，| 那是一個黑暗的地方。",
+    "可是你有沒有想過，| 你讓誰走進來？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前，有一個女人，| 她帶著旅人穿過大山，| 走一條沒有光的山洞。",
+    "黑暗中，每一步她都認得。| 牽著我的手，她說。| 從來沒有人走失過。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "在黑暗裡，人們對她說出 | 從未告訴過別人的事。| 她全都藏在心裡。",
+    "可是到了一個轉彎處，| 她總是加快腳步。| 那裡什麼也沒有，她說。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "那裡放著母親的燈，| 是母親留給她的 | 最後一樣東西。",
+    "從那天起，| 她再也沒有進去過，| 也從來沒有對人說起。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "一天夜裡，一個小女孩 | 在那個轉彎處停了下來。| 你的手在發抖，她說。",
+    "現在，換你牽著我的手。",
+    "她們一起走了進去。| 她點亮了燈，| 整個山洞 | 原來滿是水晶。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第八宮 | 是西邊的天空，| 正在往下沉。",
+    "失去、遺產、| 與他人共有的東西、| 深刻的轉變。",
+    "而月亮是情感、是記憶，| 是對安全感的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師說，| 沒有星辰喜歡這裡，| 只有月亮例外：| 在夜裡，漸漸變圓的時候。",
+    "在印度，| 這是隱秘之宮：| 心在這裡潛入深處，| 也需要休息。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是 | 深沉而不輕易說出的情感：",
+    "真正的課題，| 是信任。",
+    "秘傳的傳統 | 在月亮裡看到的是 | 能在黑暗中看見的那一位：",
+    "說得出名字的，| 就不那麼可怕。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第八宮的月亮 | 並不要求你無所畏懼。",
+    "它請你敞開心門。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她仍然帶著旅人 | 穿過大山。",
+    "但如今她提著一盞燈。| 到了那個轉彎處，她停下來，| 講起自己的母親。",
+    "在黑暗中，| 月亮就是一盞燈。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在第八宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like someone taking you by the hand; the woman's words are calm and sure.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is quick and a little evasive.",
+  "p3": "Here she is hushed and sad, very tender, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the little girl's words are simple and kind; the last sentence opens slowly into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "id": "luna-casa8",
+ "lang": "pt",
+ "planet": "luna",
+ "house": 8,
+ "accent": [
+  255,
+  156,
+  190
+ ],
+ "title": [
+  "Lua",
+  "na casa 8"
+ ],
+ "labels": {
+  "place": "Casa 8",
+  "placeKeys": "herança · partilha · mudança",
+  "planet": "Lua",
+  "planetKeys": "emoções · memória · necessidades",
+  "t1": "Helenística",
+  "t1Text": "alegre, à noite, crescente",
+  "t2": "Jyotish",
+  "t2Text": "uma mente que vai fundo",
+  "psy": "Psicológica",
+  "psyText": "a verdadeira questão é confiar",
+  "eso": "Esotérica",
+  "esoText": "o que tem nome assusta menos",
+  "cta1": "Você tem a Lua na casa 8?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua na casa oito?",
+    "Devem ter lhe dito | que é um lugar escuro.",
+    "Mas você já se perguntou | quem você deixa entrar?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que guiava os viajantes | por dentro da montanha, | por uma gruta sem luz.",
+    "No escuro ela conhecia cada passo. | Me dê a mão, dizia, | e ninguém jamais se perdia."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "No escuro, as pessoas lhe contavam | o que nunca tinham dito a ninguém. | Ela guardava tudo.",
+    "Mas em certa curva | sempre apressava o passo. | Ali não há nada, dizia."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Ali estava a lamparina de sua mãe, | a última coisa | que ela lhe deixara.",
+    "Desde aquele dia | nunca mais tinha entrado. | E nunca contara isso a ninguém."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Uma noite, uma menina | parou naquela curva. | Sua mão está tremendo, disse.",
+    "Agora é você que segura a minha.",
+    "Entraram juntas. | Ela acendeu a lamparina, | e a gruta inteira | estava cheia de cristais."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa oito | é o céu do oeste, | que vai descendo.",
+    "Perdas, heranças, | o que se tem em comum, | mudanças profundas.",
+    "E a Lua é emoção, memória, | a necessidade de se sentir seguro."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos diziam | que nenhum astro se alegra aqui, | exceto a Lua: | de noite, quando cresce.",
+    "Na Índia | é a casa do que está oculto: | aqui a mente vai fundo, | e precisa de descanso."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê emoções | profundas e reservadas:",
+    "a verdadeira questão | é a confiança.",
+    "A tradição esotérica | vê na Lua | aquela que enxerga no escuro:",
+    "o que tem nome | assusta menos."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua na casa oito | não lhe pede coragem.",
+    "Pede que deixe alguém entrar."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ela ainda guia os viajantes | por dentro da montanha.",
+    "Mas agora leva uma lamparina. | E naquela curva ela para, | e fala de sua mãe.",
+    "No escuro, | a Lua é uma lamparina."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | na casa oito?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like someone taking you by the hand; the woman's words are calm and sure.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is quick and a little evasive.",
+  "p3": "Here she is hushed and sad, very tender, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the little girl's words are simple and kind; the last sentence opens slowly into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

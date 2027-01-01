@@ -1,0 +1,223 @@
+{
+ "id": "luna-casa8",
+ "lang": "en",
+ "planet": "luna",
+ "house": 8,
+ "accent": [
+  255,
+  156,
+  190
+ ],
+ "title": [
+  "The Moon",
+  "in the 8th house"
+ ],
+ "labels": {
+  "place": "8th house",
+  "placeKeys": "inheritance · sharing · change",
+  "planet": "Moon",
+  "planetKeys": "feelings · memory · needs",
+  "t1": "Hellenistic",
+  "t1Text": "glad here, by night, waxing",
+  "t2": "Jyotish",
+  "t2Text": "a mind that goes deep",
+  "psy": "Psychological",
+  "psyText": "the real question is trust",
+  "eso": "Esoteric",
+  "esoText": "what is named frightens less",
+  "cta1": "Is your Moon in the 8th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in the eighth house?",
+    "You were probably told | it is a dark place.",
+    "But have you ever asked | who you let in?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who led travelers through a mountain, | by a cave without light.",
+    "She knew every step in the dark. | Hold my hand, she said, | and no one was ever lost."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "In the dark, people told her | what they had never told anyone. | She kept it all.",
+    "But at one turn | she always walked faster. | There is nothing there, she said."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Her mother's lamp was there, | the last thing | she had left her.",
+    "Since that day, | she had never gone in. | And she had never told a soul."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "One night a little girl | stopped at that turn. | Your hand is shaking, she said.",
+    "Now you hold mine.",
+    "They went in together. | She lit the lamp, | and the whole cave | was full of crystals."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the eighth house | is the western sky, | on its way down.",
+    "Loss, inheritance, | what we share with others, | deep change.",
+    "And the Moon is feeling, memory, | the need to feel safe."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | said no star is glad here, | except the Moon: | by night, when it is waxing.",
+    "In India | it is the house of what is hidden: | here the mind goes deep, | and it needs rest."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees feelings | that run deep and private:",
+    "the real question | is trust.",
+    "The esoteric tradition | sees in the Moon | the one who sees in the dark:",
+    "what is named | frightens less."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in the eighth house | does not ask you to be fearless.",
+    "It asks you to let someone in."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She still leads travelers | through the mountain.",
+    "But now she carries a lamp. | And at that turn she stops, | and tells them about her mother.",
+    "In the dark, | the Moon is a lamp."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in the eighth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like someone taking you by the hand; the woman's words are calm and sure.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is quick and a little evasive.",
+  "p3": "Here she is hushed and sad, very tender, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the little girl's words are simple and kind; the last sentence opens slowly into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

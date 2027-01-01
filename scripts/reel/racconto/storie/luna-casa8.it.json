@@ -1,0 +1,223 @@
+{
+ "id": "luna-casa8",
+ "lang": "it",
+ "planet": "luna",
+ "house": 8,
+ "accent": [
+  255,
+  156,
+  190
+ ],
+ "title": [
+  "Luna",
+  "in casa 8"
+ ],
+ "labels": {
+  "place": "Casa 8",
+  "placeKeys": "eredità · condivisione · cambiamento",
+  "planet": "Luna",
+  "planetKeys": "emozioni · memoria · bisogni",
+  "t1": "Ellenistica",
+  "t1Text": "lieta qui, di notte, crescente",
+  "t2": "Jyotish",
+  "t2Text": "una mente che va a fondo",
+  "psy": "Psicologica",
+  "psyText": "il vero tema è la fiducia",
+  "eso": "Esoterica",
+  "esoText": "ciò che ha un nome spaventa meno",
+  "cta1": "Hai la Luna in casa 8?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in casa otto?",
+    "Ti avranno detto | che è un luogo buio.",
+    "Ma ti sei mai chiesto | chi ci fai entrare?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che guidava i viandanti | dentro la montagna, | per una grotta senza luce.",
+    "Al buio conosceva ogni passo. | Dammi la mano, diceva, | e nessuno si perdeva mai."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Nel buio la gente le raccontava | ciò che non aveva mai detto a nessuno. | Lei custodiva tutto.",
+    "Ma a una certa svolta | affrettava sempre il passo. | Lì non c'è niente, diceva."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Lì c'era la lampada di sua madre, | l'ultima cosa | che le aveva lasciato.",
+    "Da quel giorno | non era più entrata. | E non l'aveva mai detto a nessuno."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Una notte una bambina | si fermò a quella svolta. | Ti trema la mano, disse.",
+    "Adesso sei tu che tieni la mia.",
+    "Entrarono insieme. | Lei accese la lampada, | e tutta la grotta | era piena di cristalli."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa otto | è il cielo a ovest, | che sta scendendo.",
+    "Perdite, eredità, | ciò che si ha in comune, | cambiamenti profondi.",
+    "E la Luna è emozione, memoria, | il bisogno di sentirsi al sicuro."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi dicevano | che nessun astro è lieto qui, | tranne la Luna: | di notte, quando è crescente.",
+    "In India | è la casa di ciò che è nascosto: | qui la mente va a fondo, | e ha bisogno di riposo."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede emozioni | profonde e riservate:",
+    "il vero tema | è la fiducia.",
+    "La tradizione esoterica | vede nella Luna | colei che vede al buio:",
+    "ciò che ha un nome | spaventa meno."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in casa otto | non ti chiede di non avere paura.",
+    "Ti chiede di far entrare qualcuno."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Guida ancora i viandanti | dentro la montagna.",
+    "Ma ora porta una lampada. | E a quella svolta si ferma, | e racconta di sua madre.",
+    "Nel buio, | la Luna è una lampada."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in casa otto?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like someone taking you by the hand; the woman's words are calm and sure.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is quick and a little evasive.",
+  "p3": "Here she is hushed and sad, very tender, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the little girl's words are simple and kind; the last sentence opens slowly into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

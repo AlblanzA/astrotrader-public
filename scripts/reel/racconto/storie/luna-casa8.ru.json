@@ -1,0 +1,223 @@
+{
+ "id": "luna-casa8",
+ "lang": "ru",
+ "planet": "luna",
+ "house": 8,
+ "accent": [
+  255,
+  156,
+  190
+ ],
+ "title": [
+  "Луна",
+  "в 8-м доме"
+ ],
+ "labels": {
+  "place": "8-й дом",
+  "placeKeys": "наследство · общее · перемены",
+  "planet": "Луна",
+  "planetKeys": "чувства · память · потребности",
+  "t1": "Эллинистическая",
+  "t1Text": "рада ночью, растущая",
+  "t2": "Джйотиш",
+  "t2Text": "ум, идущий вглубь",
+  "psy": "Психологическая",
+  "psyText": "всё дело в доверии",
+  "eso": "Эзотерическая",
+  "esoText": "названное пугает меньше",
+  "cta1": "Ваша Луна в 8-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в восьмом доме?",
+    "Вам наверняка говорили, | что это тёмное место.",
+    "Но задумывались ли вы, | кого вы туда впускаете?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | которая водила путников сквозь гору, | через пещеру без света.",
+    "В темноте она знала каждый шаг. | Дай мне руку, говорила она, | и никто ни разу не заблудился."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "В темноте люди рассказывали ей то, | чего никогда никому не говорили. | Она всё хранила.",
+    "Но у одного поворота | она всегда ускоряла шаг. | Там ничего нет, говорила она."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Там стояла лампа её матери, | последнее, | что та ей оставила.",
+    "С того дня | она туда не входила. | И никому об этом не говорила."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Однажды ночью маленькая девочка | остановилась у того поворота. | У тебя дрожит рука, сказала она.",
+    "Теперь ты держись за мою.",
+    "Они вошли вместе. | Женщина зажгла лампу, | и вся пещера | оказалась полна кристаллов."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии восьмой дом — | это западное небо, | идущее вниз.",
+    "Утраты, наследство, | то, что у нас общее с другими, | глубокие перемены.",
+    "А Луна — это чувства, память, | потребность в безопасности."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи говорили: | ни одно светило здесь не радуется, | кроме Луны — | ночью, когда она растёт.",
+    "В Индии | это дом скрытого: | здесь ум уходит вглубь, | и ему нужен отдых."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит чувства, | глубокие и потаённые:",
+    "всё дело | в доверии.",
+    "Эзотерическая традиция | видит в Луне ту, | что видит в темноте:",
+    "у чего есть имя, | то пугает меньше."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в восьмом доме | не требует бесстрашия.",
+    "Она просит открыть дверь."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Она по-прежнему водит путников | сквозь гору.",
+    "Но теперь она несёт лампу. | И у того поворота останавливается | и рассказывает о своей матери.",
+    "В темноте | Луна — это лампа."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в восьмом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like someone taking you by the hand; the woman's words are calm and sure.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is quick and a little evasive.",
+  "p3": "Here she is hushed and sad, very tender, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the little girl's words are simple and kind; the last sentence opens slowly into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

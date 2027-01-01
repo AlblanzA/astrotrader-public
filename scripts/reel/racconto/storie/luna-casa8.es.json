@@ -1,0 +1,223 @@
+{
+ "id": "luna-casa8",
+ "lang": "es",
+ "planet": "luna",
+ "house": 8,
+ "accent": [
+  255,
+  156,
+  190
+ ],
+ "title": [
+  "Luna",
+  "en casa 8"
+ ],
+ "labels": {
+  "place": "Casa 8",
+  "placeKeys": "herencia · compartir · cambio",
+  "planet": "Luna",
+  "planetKeys": "emociones · memoria · necesidades",
+  "t1": "Helenística",
+  "t1Text": "alegre, de noche, creciente",
+  "t2": "Jyotish",
+  "t2Text": "una mente que va al fondo",
+  "psy": "Psicológica",
+  "psyText": "el verdadero tema es la confianza",
+  "eso": "Esotérica",
+  "esoText": "lo que tiene nombre asusta menos",
+  "cta1": "¿Tienes la Luna en casa 8?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en la casa ocho?",
+    "Te habrán dicho | que es un lugar oscuro.",
+    "Pero ¿te has preguntado alguna vez | a quién dejas entrar?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | que guiaba a los viajeros | por dentro de la montaña, | por una cueva sin luz.",
+    "A oscuras conocía cada paso. | Dame la mano, decía, | y nadie se perdía nunca."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "En la oscuridad le contaban | lo que nunca habían dicho a nadie. | Ella lo guardaba todo.",
+    "Pero en cierto recodo | siempre apretaba el paso. | Ahí no hay nada, decía."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Ahí estaba la lámpara de su madre, | lo último | que le había dejado.",
+    "Desde aquel día | no había vuelto a entrar. | Y nunca se lo había dicho a nadie."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Una noche, una niña | se detuvo en aquel recodo. | Te tiembla la mano, dijo.",
+    "Ahora toma tú la mía.",
+    "Entraron juntas. | Ella encendió la lámpara, | y toda la cueva | estaba llena de cristales."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa ocho | es el cielo del oeste, | que va descendiendo.",
+    "Pérdidas, herencias, | lo que se tiene en común, | cambios profundos.",
+    "Y la Luna es emoción, memoria, | la necesidad de sentirse a salvo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos decían | que ningún astro se alegra aquí, | salvo la Luna: | de noche, cuando crece.",
+    "En la India | es la casa de lo oculto: | aquí la mente va al fondo, | y necesita descanso."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve emociones | profundas y reservadas:",
+    "el verdadero tema | es la confianza.",
+    "La tradición esotérica | ve en la Luna | a la que ve en la oscuridad:",
+    "lo que tiene nombre | asusta menos."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en la casa ocho | no te pide no tener miedo.",
+    "Te pide dejar entrar a alguien."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Sigue guiando a los viajeros | por dentro de la montaña.",
+    "Pero ahora lleva una lámpara. | Y en aquel recodo se detiene, | y les habla de su madre.",
+    "En la oscuridad, | la Luna es una lámpara."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en la casa ocho?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like someone taking you by the hand; the woman's words are calm and sure.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is quick and a little evasive.",
+  "p3": "Here she is hushed and sad, very tender, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the little girl's words are simple and kind; the last sentence opens slowly into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

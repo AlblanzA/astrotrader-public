@@ -1,0 +1,223 @@
+{
+ "id": "luna-casa8",
+ "lang": "fr",
+ "planet": "luna",
+ "house": 8,
+ "accent": [
+  255,
+  156,
+  190
+ ],
+ "title": [
+  "Lune",
+  "en maison 8"
+ ],
+ "labels": {
+  "place": "Maison 8",
+  "placeKeys": "héritage · partage · changement",
+  "planet": "Lune",
+  "planetKeys": "émotions · mémoire · besoins",
+  "t1": "Hellénistique",
+  "t1Text": "en joie la nuit, croissante",
+  "t2": "Jyotish",
+  "t2Text": "un esprit qui va au fond",
+  "psy": "Psychologique",
+  "psyText": "la vraie question : la confiance",
+  "eso": "Ésotérique",
+  "esoText": "ce qui a un nom effraie moins",
+  "cta1": "As-tu la Lune en maison 8 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en maison huit ?",
+    "On t'a sans doute dit | que c'est un lieu obscur.",
+    "Mais t'es-tu déjà demandé | qui tu y laisses entrer ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui guidait les voyageurs | à travers la montagne, | par une grotte sans lumière.",
+    "Dans le noir, elle connaissait | chaque pas. Donne-moi la main, disait-elle, | et personne ne se perdait jamais."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Dans le noir, on lui racontait | ce qu'on n'avait jamais dit à personne. | Elle gardait tout.",
+    "Mais à un certain détour, | elle pressait toujours le pas. | Il n'y a rien ici, disait-elle."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Là se trouvait la lampe de sa mère, | la dernière chose | qu'elle lui avait laissée.",
+    "Depuis ce jour, | elle n'y était plus entrée. | Et elle ne l'avait jamais dit à personne."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Une nuit, une petite fille | s'arrêta à ce détour. | Ta main tremble, dit-elle.",
+    "Maintenant, c'est toi qui tiens la mienne.",
+    "Elles entrèrent ensemble. | La femme alluma la lampe, | et toute la grotte | était pleine de cristaux."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison huit | est le ciel de l'ouest, | en train de descendre.",
+    "Pertes, héritages, | ce que l'on met en commun, | changements profonds.",
+    "Et la Lune, c'est l'émotion, la mémoire, | le besoin de se sentir en sécurité."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens disaient | qu'aucun astre n'est en joie ici, | sauf la Lune : | la nuit, quand elle croît.",
+    "En Inde, | c'est la maison de ce qui est caché : | ici l'esprit va au fond, | et il a besoin de repos."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit des émotions | profondes et secrètes :",
+    "la vraie question, | c'est la confiance.",
+    "La tradition ésotérique | voit dans la Lune | celle qui voit dans le noir :",
+    "ce qui a un nom | effraie moins."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en maison huit | ne t'oblige pas à être brave.",
+    "Elle te demande d'ouvrir ta porte."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Elle guide encore les voyageurs | à travers la montagne.",
+    "Mais maintenant, elle porte une lampe. | Et à ce détour, elle s'arrête, | et leur parle de sa mère.",
+    "Dans le noir, | la Lune est une lampe."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en maison huit ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like someone taking you by the hand; the woman's words are calm and sure.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is quick and a little evasive.",
+  "p3": "Here she is hushed and sad, very tender, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the little girl's words are simple and kind; the last sentence opens slowly into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

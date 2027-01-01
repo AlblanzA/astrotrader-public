@@ -1,0 +1,223 @@
+{
+ "id": "luna-casa8",
+ "lang": "hi",
+ "planet": "luna",
+ "house": 8,
+ "accent": [
+  255,
+  156,
+  190
+ ],
+ "title": [
+  "चंद्रमा",
+  "आठवें भाव में"
+ ],
+ "labels": {
+  "place": "आठवाँ भाव",
+  "placeKeys": "विरासत · साझेदारी · बदलाव",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · स्मृति · ज़रूरतें",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "रात में बढ़ता, प्रसन्न",
+  "t2": "ज्योतिष",
+  "t2Text": "गहरे उतरता मन",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "असली सवाल भरोसे का है",
+  "eso": "गूढ़",
+  "esoText": "नाम मिले तो डर घटता है",
+  "cta1": "क्या आपका चंद्रमा आठवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा आठवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि यह एक अँधेरी जगह है।",
+    "पर क्या आपने कभी सोचा है | कि आप वहाँ किसे आने देते हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक औरत | यात्रियों को पहाड़ के पार ले जाती थी, | एक ऐसी गुफा से जिसमें रोशनी नहीं थी।",
+    "अँधेरे में वह हर क़दम पहचानती थी। | मेरा हाथ पकड़ो, वह कहती, | और कोई कभी नहीं भटका।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "अँधेरे में लोग उसे वह बताते | जो उन्होंने कभी किसी से नहीं कहा था। | वह सब सँभालकर रखती।",
+    "पर एक मोड़ पर | वह हमेशा तेज़ चलने लगती। | वहाँ कुछ नहीं है, वह कहती।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "वहाँ उसकी माँ का दीया था, | आख़िरी चीज़ | जो माँ उसके लिए छोड़ गई थी।",
+    "उस दिन के बाद | वह कभी भीतर नहीं गई। | और यह बात उसने किसी को नहीं बताई।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "एक रात एक छोटी बच्ची | उस मोड़ पर रुक गई। | तुम्हारा हाथ काँप रहा है, उसने कहा।",
+    "अब तुम मेरा हाथ पकड़ो।",
+    "दोनों साथ भीतर गईं। | औरत ने दीया जलाया, | और पूरी गुफा | स्फटिकों से भरी हुई थी।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में आठवाँ भाव | पश्चिम का आकाश है, | जो नीचे उतर रहा है।",
+    "हानि, विरासत, | जो हम दूसरों के साथ बाँटते हैं, | गहरे बदलाव।",
+    "और चंद्रमा है भावना, स्मृति, | और सुरक्षित महसूस करने की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी कहते थे | कि यहाँ कोई ग्रह प्रसन्न नहीं, | सिवाय चंद्रमा के: | रात में, जब वह बढ़ रहा हो।",
+    "भारत में | यह छिपी हुई बातों का भाव है: | यहाँ मन गहरे उतरता है, | और उसे विश्राम चाहिए।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान ऐसी भावनाएँ देखता है | जो गहरी और निजी हैं:",
+    "असली सवाल | भरोसे का है।",
+    "गूढ़ परंपरा | चंद्रमा में उसे देखती है | जो अँधेरे में देख सकता है:",
+    "जिसे नाम मिल जाए, | उससे डर कम लगता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "आठवें भाव का चंद्रमा | निडर होने को नहीं कहता।",
+    "वह कहता है, किसी को भीतर आने दीजिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह अब भी यात्रियों को | पहाड़ के पार ले जाती है।",
+    "पर अब उसके हाथ में दीया है। | और उस मोड़ पर वह रुकती है, | और अपनी माँ की बात सुनाती है।",
+    "अँधेरे में | चंद्रमा एक दीया है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | आठवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like someone taking you by the hand; the woman's words are calm and sure.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is quick and a little evasive.",
+  "p3": "Here she is hushed and sad, very tender, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the little girl's words are simple and kind; the last sentence opens slowly into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

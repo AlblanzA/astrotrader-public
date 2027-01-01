@@ -1,0 +1,223 @@
+{
+ "id": "luna-casa8",
+ "lang": "ja",
+ "planet": "luna",
+ "house": 8,
+ "accent": [
+  255,
+  156,
+  190
+ ],
+ "title": [
+  "月",
+  "第8ハウス"
+ ],
+ "labels": {
+  "place": "第8ハウス",
+  "placeKeys": "遺産 · 分かち合い · 変化",
+  "planet": "月",
+  "planetKeys": "感情 · 記憶 · 欲求",
+  "t1": "ヘレニズム",
+  "t1Text": "夜に満ちゆく月の喜び",
+  "t2": "ジョーティシュ",
+  "t2Text": "深く潜っていく心",
+  "psy": "心理",
+  "psyText": "本当のテーマは信頼",
+  "eso": "秘教",
+  "esoText": "名づければ、こわくなくなる",
+  "cta1": "あなたの月は第8ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 8,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は第八ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| そこは暗い場所だと。",
+    "でも、考えたことはありますか。| そこに誰を招き入れるのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、ひとりの女が、| あかりのない洞窟を通って、| 旅人に山を越えさせていました。",
+    "暗闇でも、一歩一歩を知っていました。| 手をつないで、と女は言い、| 迷う人はいませんでした。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "暗闇の中で、人々は女に、| 誰にも言えなかったことを話しました。| 女はぜんぶ胸にしまいました。",
+    "けれど、ある曲がり角に来ると、| 女はいつも足を速めました。| あそこには何もない、と。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "そこには、母のランプがありました。| 母がのこした、| 最後のものでした。",
+    "その日から、| 一度も入っていません。| 誰にも話していませんでした。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "ある夜、小さな女の子が、| その曲がり角で立ち止まりました。| 手がふるえているよ、と言いました。",
+    "こんどは、わたしの手につかまって。",
+    "ふたりは一緒に入りました。| 女がランプをともすと、| 洞窟いっぱいに、| 水晶がきらめいていました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第八ハウスは、| 西の空、| 沈んでいくところです。",
+    "喪失、遺産、| 人と分かち合うもの、| 深い変化。",
+    "そして月は、感情と記憶、| 安心したいという願いです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は言いました。| ここを喜ぶ星はない。| ただ、月だけは別だと。| 夜、満ちていくときの月です。",
+    "インドでは、| 隠されたもののハウスです。| 心は深く潜り、| 休息を必要とします。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 深く、胸に秘めた感情です。",
+    "本当のテーマは、| 信頼です。",
+    "秘教の伝統は、| 月に、暗闇で見る者の姿を | 見ます。",
+    "名前をつければ、| こわくなくなります。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第八ハウスの月は、| 強さを求めません。",
+    "誰かを、迎え入れて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "女は今も、旅人を連れて、| 山を越えます。",
+    "けれど今は、ランプを持っています。| あの曲がり角で立ち止まり、| 母の話をするのです。",
+    "暗闇の中で、| 月は、ひとつのランプです。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 第八ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like someone taking you by the hand; the woman's words are calm and sure.",
+  "p2": "Here she speaks softly, as if sharing other people's secrets; the last sentence is quick and a little evasive.",
+  "p3": "Here she is hushed and sad, very tender, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the little girl's words are simple and kind; the last sentence opens slowly into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
