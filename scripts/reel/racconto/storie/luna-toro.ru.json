@@ -1,0 +1,269 @@
+{
+ "id": "luna-toro",
+ "lang": "ru",
+ "planet": "luna",
+ "sign": "toro",
+ "accent": [
+  186,
+  222,
+  96
+ ],
+ "title": [
+  "Луна",
+  "в Тельце"
+ ],
+ "labels": {
+  "place": "Телец",
+  "placeKeys": "тело · покой · верность",
+  "planet": "Луна",
+  "planetKeys": "чувства · инстинкт · покой",
+  "t1": "Эллинистическая",
+  "t1Text": "экзальтация: здесь растёт",
+  "t2": "Джйотиш",
+  "t2Text": "щедрая, терпеливая",
+  "psy": "Психологическая",
+  "psyText": "дар спокойствия",
+  "eso": "Эзотерическая",
+  "esoText": "сердце с корнями",
+  "cta1": "Ваша Луна в Тельце?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в Тельце?",
+    "Вам наверняка говорили, | что в вас много покоя и терпения.",
+    "Но спрашивал ли вас кто-нибудь, | что вы боитесь потерять?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | которая хранила семена всей деревни. | В её доме пахло хлебом, | и каждый, кто приходил усталым, | оставался на ужин.",
+    "На полках стояла сотня банок. | Одну она не открывала никогда: | синий цветок, | который любила её бабушка."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Это последние, говорила она. | Здесь им ничто не грозит. | И каждый вечер | она пересчитывала их по одному.",
+    "Но однажды девочка спросила: | а какой он, когда цветёт? | Женщина открыла рот. | И не смогла вспомнить."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "В ту ночь она поднесла семя | к лампе. | Оно было лёгким, как пыль: | оно засыхало | в своей надёжной банке.",
+    "Над голым полем | висел первый тонкий месяц. | Она взяла банку | и вышла."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Она опустилась на колени, | крепко сжав ладонь. | Труднее всего | было её разжать.",
+    "Потом пришло ожидание. | А ждать | она умела.",
+    "Однажды утром — зелёная нить. | Потом десять. | Потом всё поле | стало синим."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Телец — | знак земли, | обитель Венеры.",
+    "Тело, покой, | всё, что остаётся надолго.",
+    "А Луна — это чувства, инстинкт, | потребность в безопасности."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Луна здесь в экзальтации: | после встречи с Солнцем | она показывает первый свет | и начинает расти.",
+    "И в Индии она здесь возвышена, | рядом с самой любимой женой. | Классики говорят: щедрая, | терпеливая, верная друзьям."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит покой, нежность, | дар дарить другим | ощущение дома.",
+    "И тень: | удерживать, | бояться любой перемены.",
+    "Эзотерическая традиция видит | первый серп Луны | над плодородной землёй:",
+    "сердце | с корнями."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в Тельце | не просит любить меньше.",
+    "Она просит раскрыть ладонь."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "У неё по-прежнему сотня банок. | Но каждую весну | она открывает одну.",
+    "Девочка срывает синий цветок | для стола. | И банка | снова полна.",
+    "Здесь | Луна растёт."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в Тельце?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and homely, almost tasting the bread; the last sentence is softer, like a small secret.",
+  "p2": "Here she is protective and sure of herself; then the child's question is light and curious, and the last sentence is quiet, surprised, a little lost.",
+  "p3": "Here she is hushed and close, looking at something tiny; then calm and decided.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow when the hand opens, patient in the middle, then wonder growing until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

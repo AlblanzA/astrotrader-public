@@ -1,0 +1,269 @@
+{
+ "id": "luna-toro",
+ "lang": "en",
+ "planet": "luna",
+ "sign": "toro",
+ "accent": [
+  186,
+  222,
+  96
+ ],
+ "title": [
+  "The Moon",
+  "in Taurus"
+ ],
+ "labels": {
+  "place": "Taurus",
+  "placeKeys": "body · peace · constancy",
+  "planet": "Moon",
+  "planetKeys": "feelings · instinct · safety",
+  "t1": "Hellenistic",
+  "t1Text": "exalted: here it grows",
+  "t2": "Jyotish",
+  "t2Text": "generous, patient, faithful",
+  "psy": "Psychological",
+  "psyText": "the gift of calm",
+  "eso": "Esoteric",
+  "esoText": "a heart with roots",
+  "cta1": "Is your Moon in Taurus?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in Taurus?",
+    "You were probably told | that you are calm and patient.",
+    "But has anyone asked you | what you are afraid to lose?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who kept the village seeds. | Her house smelled of bread, | and whoever came in tired | stayed for supper.",
+    "On her shelves stood a hundred jars. | One she never opened: | the blue flower | her grandmother had loved."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "They are the last ones, she said. | Here they are safe. | And every evening | she counted them, one by one.",
+    "Then a child asked: | what is it like in bloom? | She opened her mouth. | She could not remember."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "That night she held a seed | up to the lamp. | It was light as dust: | drying out, | safe in its jar.",
+    "Over the bare field | hung the first thin moon. | She took the jar, | and went out."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "She knelt on the earth, | her hand closed tight. | The hardest thing | was to open it.",
+    "Then came the waiting. | And waiting | she knew how to do.",
+    "One morning, a green thread. | Then ten. | Then the whole field | was blue."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Taurus | is an earth sign, | the domicile of Venus.",
+    "The body, peace, | things that last.",
+    "And the Moon is feeling, instinct, | the need to be safe."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | the Moon is exalted here: | after meeting the Sun, | it shows its first light | and begins to grow.",
+    "In India too it is exalted, | near the wife it loves best. | The classics say: generous, | patient, faithful to friends."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees calm, tenderness, | the gift of making others | feel at home.",
+    "And a shadow: | holding on, | the fear of any change.",
+    "The esoteric tradition sees | the first slice of moon | over fertile ground:",
+    "a heart | with roots."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in Taurus | does not ask you to love less.",
+    "It asks you to open your hand."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She still keeps a hundred jars. | But every spring | she opens one.",
+    "The child picks a blue flower | for the table. | And the jar | is full again.",
+    "Here | the Moon grows."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in Taurus?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and homely, almost tasting the bread; the last sentence is softer, like a small secret.",
+  "p2": "Here she is protective and sure of herself; then the child's question is light and curious, and the last sentence is quiet, surprised, a little lost.",
+  "p3": "Here she is hushed and close, looking at something tiny; then calm and decided.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow when the hand opens, patient in the middle, then wonder growing until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

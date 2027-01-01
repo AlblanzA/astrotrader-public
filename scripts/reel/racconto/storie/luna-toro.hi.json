@@ -1,0 +1,269 @@
+{
+ "id": "luna-toro",
+ "lang": "hi",
+ "planet": "luna",
+ "sign": "toro",
+ "accent": [
+  186,
+  222,
+  96
+ ],
+ "title": [
+  "चंद्रमा",
+  "वृषभ में"
+ ],
+ "labels": {
+  "place": "वृषभ",
+  "placeKeys": "शरीर · शांति · स्थिरता",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · सहज-बोध · सुरक्षा",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "उच्च: यहाँ वह बढ़ता है",
+  "t2": "ज्योतिष",
+  "t2Text": "उदार, धैर्यवान, निष्ठावान",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "शांति का गुण",
+  "eso": "गूढ़",
+  "esoText": "जड़ों वाला हृदय",
+  "cta1": "क्या आपका चंद्रमा वृषभ में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा वृषभ में है?",
+    "आपसे शायद कहा गया होगा | कि आप शांत और धैर्यवान हैं।",
+    "पर क्या किसी ने पूछा | कि आपको क्या खोने का डर है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक स्त्री थी, | जो गाँव के बीज सँभालती थी। | उसके घर में रोटी की महक थी, | और जो थका हुआ आता, | खाना खाकर जाता।",
+    "उसकी अलमारी में सौ मर्तबान थे। | एक वह कभी नहीं खोलती थी: | नीला फूल, | जो उसकी नानी को प्यारा था।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "ये आख़िरी बीज हैं, वह कहती। | यहाँ ये सुरक्षित हैं। | और हर शाम | वह उन्हें एक-एक करके गिनती।",
+    "फिर एक बच्ची ने पूछा: | खिलने पर वह कैसा दिखता है? | उसने मुँह खोला। | उसे याद नहीं आया।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "उस रात उसने एक बीज | दीये के सामने उठाया। | वह धूल जैसा हल्का था: | वह सूख रहा था, | अपने सुरक्षित मर्तबान में।",
+    "खाली खेत के ऊपर | पहला पतला चाँद था। | उसने मर्तबान उठाया | और बाहर निकल गई।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "वह मिट्टी पर घुटनों के बल बैठी, | मुट्ठी कसकर बंद। | सबसे कठिन था | उसे खोलना।",
+    "फिर आया इंतज़ार। | और इंतज़ार करना | उसे आता था।",
+    "एक सुबह, एक हरा धागा। | फिर दस। | फिर सारा खेत | नीला हो गया।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में वृषभ | पृथ्वी तत्व की राशि है, | शुक्र की स्वराशि।",
+    "शरीर, शांति, | और जो टिकता है।",
+    "और चंद्रमा है भावना, सहज-बोध, | और सुरक्षा की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | चंद्रमा यहाँ उच्च है: | सूर्य से मिलने के बाद | वह पहला प्रकाश दिखाता है | और बढ़ने लगता है।",
+    "भारत में भी वह यहाँ उच्च है, | अपनी सबसे प्रिय पत्नी के पास। | शास्त्र कहते हैं: उदार, | धैर्यवान, मित्रों का सच्चा।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान शांति और कोमलता देखता है, | दूसरों को घर जैसा | महसूस कराने का गुण।",
+    "और एक छाया: | पकड़े रहना, | हर बदलाव का डर।",
+    "गूढ़ परंपरा देखती है | उपजाऊ धरती पर | पहला चाँद:",
+    "जड़ों वाला | हृदय।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "वृषभ का चंद्रमा | कम प्रेम करने को नहीं कहता।",
+    "वह कहता है, मुट्ठी खोलिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह अब भी सौ मर्तबान सँभालती है। | पर हर वसंत में | एक खोल देती है।",
+    "बच्ची एक नीला फूल तोड़ती है, | मेज़ के लिए। | और मर्तबान | फिर भर गया है।",
+    "यहाँ | चंद्रमा बढ़ता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | वृषभ में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and homely, almost tasting the bread; the last sentence is softer, like a small secret.",
+  "p2": "Here she is protective and sure of herself; then the child's question is light and curious, and the last sentence is quiet, surprised, a little lost.",
+  "p3": "Here she is hushed and close, looking at something tiny; then calm and decided.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow when the hand opens, patient in the middle, then wonder growing until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

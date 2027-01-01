@@ -1,0 +1,269 @@
+{
+ "id": "luna-toro",
+ "lang": "ja",
+ "planet": "luna",
+ "sign": "toro",
+ "accent": [
+  186,
+  222,
+  96
+ ],
+ "title": [
+  "月",
+  "牡牛座"
+ ],
+ "labels": {
+  "place": "牡牛座",
+  "placeKeys": "からだ · 安らぎ · 変わらぬ心",
+  "planet": "月",
+  "planetKeys": "感情 · 直感 · 安心",
+  "t1": "ヘレニズム",
+  "t1Text": "高揚、ここで満ちていく",
+  "t2": "ジョーティシュ",
+  "t2Text": "寛大で忍耐強く、誠実",
+  "psy": "心理",
+  "psyText": "穏やかさという才能",
+  "eso": "秘教",
+  "esoText": "根のある心",
+  "cta1": "あなたの月は牡牛座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は牡牛座にありますか。",
+    "きっと言われたでしょう。| 穏やかで、忍耐強いと。",
+    "でも、何を失うのが怖いのか、| 聞かれたことはありますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、村の種を守る女がいました。| 家にはパンの香りがして、| 疲れて来た人は、| 夕食をともにしました。",
+    "棚には百の瓶が並んでいます。| ひとつだけ、開けない瓶がありました。| 青い花の種。| 祖母が愛した花です。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "これが最後の種なの。| ここなら安全よ。| そして毎晩、| ひと粒ずつ数えました。",
+    "ある日、女の子が聞きました。| どんな花が咲くの？| 女は口を開きました。| でも、思い出せないのです。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "その夜、女は種をひと粒、| 明かりにかざしました。| ほこりのように軽い。| 乾いていくのです。| 安全な瓶の中で。",
+    "何もない畑の上に、| 最初の細い月。| 女は瓶を手に取り、| 外へ出ました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "土にひざをつき、| 手を固く握っていました。| いちばん難しいのは、| その手を開くこと。",
+    "それから、待つ日々。| 待つことなら、| 女は得意でした。",
+    "ある朝、緑の糸が一本。| やがて十本。| そして畑じゅうが、| 青くなりました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で牡牛座は、| 地のサイン。| 金星のドミサイルです。",
+    "からだ、安らぎ、| 長く続くもの。",
+    "そして月は、感情と直感、| 安心を求める心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 月はここで高揚します。| 太陽と会ったあと、| 最初の光を見せ、| 満ちはじめるのです。",
+    "インドでも、月はここで高揚し、| 最愛の妻のそばにいます。| 古典は言います。寛大で、| 忍耐強く、友に誠実だと。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、穏やかさと優しさ、| 人をくつろがせる才能です。",
+    "そして影。| 手放せないこと、| 変化への恐れ。",
+    "秘教の伝統が見るのは、| 肥えた土の上の、| 最初の三日月。",
+    "根のある、| 心です。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "牡牛座の月は、愛を | 減らせとは言いません。",
+    "その手を開いてみて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "女は今も、百の瓶を守っています。| でも春が来るたびに、| ひとつ開けるのです。",
+    "女の子が青い花を摘んで、| 食卓に飾ります。| すると瓶は、| またいっぱいになりました。",
+    "ここで、| 月は満ちていくのです。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 牡牛座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and homely, almost tasting the bread; the last sentence is softer, like a small secret.",
+  "p2": "Here she is protective and sure of herself; then the child's question is light and curious, and the last sentence is quiet, surprised, a little lost.",
+  "p3": "Here she is hushed and close, looking at something tiny; then calm and decided.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow when the hand opens, patient in the middle, then wonder growing until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

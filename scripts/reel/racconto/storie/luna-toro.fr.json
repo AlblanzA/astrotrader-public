@@ -1,0 +1,269 @@
+{
+ "id": "luna-toro",
+ "lang": "fr",
+ "planet": "luna",
+ "sign": "toro",
+ "accent": [
+  186,
+  222,
+  96
+ ],
+ "title": [
+  "Lune",
+  "en Taureau"
+ ],
+ "labels": {
+  "place": "Taureau",
+  "placeKeys": "corps · paix · constance",
+  "planet": "Lune",
+  "planetKeys": "émotions · instinct · sécurité",
+  "t1": "Hellénistique",
+  "t1Text": "exaltée : ici, elle croît",
+  "t2": "Jyotish",
+  "t2Text": "généreuse, patiente, fidèle",
+  "psy": "Psychologique",
+  "psyText": "le don du calme",
+  "eso": "Ésotérique",
+  "esoText": "un cœur avec des racines",
+  "cta1": "As-tu la Lune en Taureau ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en Taureau ?",
+    "On t'a sans doute dit | que tu es calme et patiente.",
+    "Mais t'a-t-on déjà demandé | ce que tu as peur de perdre ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui gardait les graines du village. | Sa maison sentait le pain, | et qui arrivait fatigué | restait dîner.",
+    "Sur ses étagères, cent bocaux. | Il y en avait un | qu'elle n'ouvrait jamais : | la fleur bleue | que sa grand-mère aimait."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ce sont les dernières, disait-elle. | Ici, elles sont à l'abri. | Et chaque soir, | elle les comptait, une par une.",
+    "Puis une enfant lui demanda : | elle est comment, en fleur ? | La femme ouvrit la bouche. | Elle ne savait plus."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Cette nuit-là, elle leva une graine | devant la lampe. | Elle était légère comme la poussière : | elle se desséchait, | à l'abri dans son bocal.",
+    "Sur le champ nu | brillait le premier croissant de lune. | Elle prit le bocal, | et sortit."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Elle s'agenouilla sur la terre, | la main bien fermée. | Le plus difficile | fut de l'ouvrir.",
+    "Puis vint l'attente. | Et attendre, | elle savait le faire.",
+    "Un matin, un fil vert. | Puis dix. | Puis tout le champ | devint bleu."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Taureau | est un signe de terre, | domicile de Vénus.",
+    "Le corps, la paix, | ce qui dure.",
+    "Et la Lune, c'est l'émotion, l'instinct, | le besoin d'être en sécurité."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | la Lune est ici exaltée : | après avoir rejoint le Soleil, | elle montre sa première lueur | et commence à croître.",
+    "En Inde aussi, elle est exaltée, | près de l'épouse qu'elle préfère. | Les classiques disent : généreuse, | patiente, fidèle en amitié."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit le calme, | la tendresse, le don | de mettre chacun à l'aise.",
+    "Et une ombre : | retenir, | la peur de tout changement.",
+    "La tradition ésotérique voit | le premier croissant de lune | sur une terre fertile :",
+    "un cœur | avec des racines."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en Taureau ne te | demande pas d'aimer moins.",
+    "Elle te demande d'ouvrir la main."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Elle garde toujours cent bocaux. | Mais chaque printemps, | elle en ouvre un.",
+    "L'enfant cueille une fleur bleue | pour la table. | Et le bocal | est de nouveau plein.",
+    "Ici, | la Lune grandit."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en Taureau ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and homely, almost tasting the bread; the last sentence is softer, like a small secret.",
+  "p2": "Here she is protective and sure of herself; then the child's question is light and curious, and the last sentence is quiet, surprised, a little lost.",
+  "p3": "Here she is hushed and close, looking at something tiny; then calm and decided.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow when the hand opens, patient in the middle, then wonder growing until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

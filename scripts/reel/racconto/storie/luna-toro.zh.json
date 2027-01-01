@@ -1,0 +1,269 @@
+{
+ "id": "luna-toro",
+ "lang": "zh",
+ "planet": "luna",
+ "sign": "toro",
+ "accent": [
+  186,
+  222,
+  96
+ ],
+ "title": [
+  "月亮",
+  "在金牛座"
+ ],
+ "labels": {
+  "place": "金牛座",
+  "placeKeys": "身體 · 安寧 · 恆久",
+  "planet": "月亮",
+  "planetKeys": "情感 · 直覺 · 安全感",
+  "t1": "希臘化",
+  "t1Text": "入旺：在此漸漸圓滿",
+  "t2": "吠陀占星",
+  "t2Text": "慷慨、耐心、忠誠",
+  "psy": "心理",
+  "psyText": "平靜的天賦",
+  "eso": "秘傳",
+  "esoText": "有根的心",
+  "cta1": "你的月亮在金牛座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在金牛座嗎？",
+    "人們常說，| 你安靜又有耐心。",
+    "可是有人問過你，| 你害怕失去什麼嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人，| 替全村保管種子。| 她的屋裡有麵包香，| 累了的人，| 都會留下吃晚飯。",
+    "架子上有一百個罐子。| 有一個她從不打開：| 藍色的花，| 外婆最愛的花。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "這是最後的了，她說。| 放在這裡才安全。| 每天晚上，| 她都一顆一顆地數。",
+    "有個小女孩問：| 它開花是什麼樣子？| 她張開嘴，| 卻想不起來了。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "那天夜裡，她拿起種子，| 對著燈光看。| 它輕得像灰塵：| 正在乾枯，| 在安全的罐子裡。",
+    "空空的田野上，| 掛著第一彎細細的月亮。| 她拿起罐子，| 走了出去。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "她跪在泥土上，| 手握得緊緊的。| 最難的，| 是把手張開。",
+    "然後是等待。| 而等待，| 她本來就會。",
+    "一天早晨，一絲綠芽。| 然後十絲。| 然後整片田野，| 都藍了。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，金牛座 | 是土象星座，| 是金星的廟。",
+    "身體、安寧、| 長久的事物。",
+    "而月亮是情感，是直覺，| 是對安全感的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中，| 月亮在這裡入旺：| 它與太陽相會之後，| 露出第一道光，| 開始漸漸圓滿。",
+    "在印度也是入旺，| 身旁是它最愛的妻子。| 經典說：慷慨、耐心，| 對朋友忠誠。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到平靜、溫柔，| 還有讓人感到自在的天賦。",
+    "也有陰影：| 抓著不放，| 害怕任何改變。",
+    "秘傳的傳統看見 | 第一彎新月，| 照在沃土上：",
+    "一顆 | 有根的心。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "金牛座的月亮 | 並不要求你少愛一點。",
+    "它請你張開手。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她還是保管著一百個罐子。| 但每到春天，| 她會打開一個。",
+    "小女孩摘下一朵藍花，| 放在桌上。| 而那個罐子，| 又滿了。",
+    "在這裡，| 月亮漸漸圓滿。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在金牛座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and homely, almost tasting the bread; the last sentence is softer, like a small secret.",
+  "p2": "Here she is protective and sure of herself; then the child's question is light and curious, and the last sentence is quiet, surprised, a little lost.",
+  "p3": "Here she is hushed and close, looking at something tiny; then calm and decided.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow when the hand opens, patient in the middle, then wonder growing until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

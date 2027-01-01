@@ -1,0 +1,269 @@
+{
+ "id": "luna-toro",
+ "lang": "es",
+ "planet": "luna",
+ "sign": "toro",
+ "accent": [
+  186,
+  222,
+  96
+ ],
+ "title": [
+  "Luna",
+  "en Tauro"
+ ],
+ "labels": {
+  "place": "Tauro",
+  "placeKeys": "cuerpo · paz · constancia",
+  "planet": "Luna",
+  "planetKeys": "emociones · instinto · seguridad",
+  "t1": "Helenística",
+  "t1Text": "exaltada: aquí crece",
+  "t2": "Jyotish",
+  "t2Text": "generosa, paciente, fiel",
+  "psy": "Psicológica",
+  "psyText": "el don de la calma",
+  "eso": "Esotérica",
+  "esoText": "un corazón con raíces",
+  "cta1": "¿Tienes la Luna en Tauro?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en Tauro?",
+    "Te habrán dicho | que transmites calma y paciencia.",
+    "Pero ¿alguien te ha preguntado | qué tienes miedo de perder?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | que guardaba las semillas del pueblo. | Su casa olía a pan, | y quien llegaba cansado | se quedaba a cenar.",
+    "En los estantes había cien frascos. | Uno no lo abría nunca: | la flor azul | que amaba su abuela."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Son las últimas, decía. | Aquí están a salvo. | Y cada noche | las contaba, una por una.",
+    "Entonces una niña le preguntó: | ¿cómo es, cuando florece? | Ella abrió la boca. | No lo recordaba."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Aquella noche miró una semilla | contra la lámpara. | Era ligera como el polvo: | se estaba secando, | a salvo en su frasco.",
+    "Sobre el campo desnudo | brillaba la primera luna fina. | Ella tomó el frasco, | y salió."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Se arrodilló en la tierra, | con la mano bien cerrada. | Lo más difícil | fue abrirla.",
+    "Luego vino la espera. | Y esperar | era algo que sabía hacer.",
+    "Una mañana, un hilo verde. | Luego diez. | Luego todo el campo | fue azul."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Tauro | es un signo de tierra, | domicilio de Venus.",
+    "El cuerpo, la paz, | las cosas que duran.",
+    "Y la Luna es emoción, instinto, | la necesidad de sentirse a salvo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | la Luna está aquí exaltada: | tras encontrarse con el Sol | muestra su primera luz | y empieza a crecer.",
+    "También en la India se exalta, | junto a la esposa que más ama. | Los clásicos dicen: generosa, | paciente, fiel a los amigos."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve calma, ternura, | el don de hacer que otros | se sientan en casa.",
+    "Y una sombra: | retener, | el miedo a cualquier cambio.",
+    "La tradición esotérica ve | el primer creciente de luna | sobre tierra fértil:",
+    "un corazón | con raíces."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en Tauro | no te pide que ames menos.",
+    "Te pide que abras la mano."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Todavía guarda cien frascos. | Pero cada primavera | abre uno.",
+    "La niña corta una flor azul | para la mesa. | Y el frasco | vuelve a estar lleno.",
+    "Aquí | la Luna crece."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en Tauro?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and homely, almost tasting the bread; the last sentence is softer, like a small secret.",
+  "p2": "Here she is protective and sure of herself; then the child's question is light and curious, and the last sentence is quiet, surprised, a little lost.",
+  "p3": "Here she is hushed and close, looking at something tiny; then calm and decided.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow when the hand opens, patient in the middle, then wonder growing until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

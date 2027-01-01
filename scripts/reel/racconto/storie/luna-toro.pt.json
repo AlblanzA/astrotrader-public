@@ -1,0 +1,269 @@
+{
+ "id": "luna-toro",
+ "lang": "pt",
+ "planet": "luna",
+ "sign": "toro",
+ "accent": [
+  186,
+  222,
+  96
+ ],
+ "title": [
+  "Lua",
+  "em Touro"
+ ],
+ "labels": {
+  "place": "Touro",
+  "placeKeys": "corpo · paz · constância",
+  "planet": "Lua",
+  "planetKeys": "emoções · instinto · segurança",
+  "t1": "Helenística",
+  "t1Text": "exaltada: aqui ela cresce",
+  "t2": "Jyotish",
+  "t2Text": "generosa, paciente, fiel",
+  "psy": "Psicológica",
+  "psyText": "o dom da calma",
+  "eso": "Esotérica",
+  "esoText": "um coração com raízes",
+  "cta1": "Você tem a Lua em Touro?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua em Touro?",
+    "Devem ter lhe dito | que você transmite calma e paciência.",
+    "Mas alguém já lhe perguntou | o que você tem medo de perder?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que guardava as sementes da aldeia. | A casa dela cheirava a pão, | e quem chegava cansado | ficava para jantar.",
+    "Nas prateleiras havia cem potes. | Um ela nunca abria: | a flor azul | que a avó amava."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "São as últimas, dizia. | Aqui estão seguras. | E toda noite | ela as contava, uma por uma.",
+    "Então uma menina perguntou: | como ela é, quando floresce? | A mulher abriu a boca. | Não se lembrava."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Naquela noite olhou uma semente | contra a lamparina. | Era leve como poeira: | estava secando, | segura no seu pote.",
+    "Sobre o campo nu | brilhava a primeira lua fina. | Ela pegou o pote, | e saiu."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ajoelhou-se na terra, | com a mão bem fechada. | O mais difícil | foi abri-la.",
+    "Depois veio a espera. | E esperar | ela sabia.",
+    "Certa manhã, um fio verde. | Depois dez. | Depois o campo inteiro | ficou azul."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Touro | é um signo de terra, | domicílio de Vênus.",
+    "O corpo, a paz, | as coisas que duram.",
+    "E a Lua é emoção, instinto, | a necessidade de se sentir em segurança."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos, | aqui a Lua é exaltada: | depois de encontrar o Sol, | mostra a primeira luz | e começa a crescer.",
+    "Também na Índia ela é exaltada, | perto da esposa que mais ama. | Os clássicos dizem: generosa, | paciente, fiel aos amigos."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê calma, ternura, | o dom de fazer os outros | se sentirem em casa.",
+    "E uma sombra: | reter, | o medo de qualquer mudança.",
+    "A tradição esotérica vê | o primeiro crescente da Lua | sobre terra fértil:",
+    "um coração | com raízes."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua em Touro | não pede que você ame menos.",
+    "Pede que você abra a mão."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ela ainda guarda cem potes. | Mas a cada primavera | abre um.",
+    "A menina colhe uma flor azul | para a mesa. | E o pote | está cheio de novo.",
+    "Aqui | a Lua cresce."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | em Touro?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and homely, almost tasting the bread; the last sentence is softer, like a small secret.",
+  "p2": "Here she is protective and sure of herself; then the child's question is light and curious, and the last sentence is quiet, surprised, a little lost.",
+  "p3": "Here she is hushed and close, looking at something tiny; then calm and decided.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow when the hand opens, patient in the middle, then wonder growing until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
