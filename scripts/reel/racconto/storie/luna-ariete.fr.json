@@ -1,0 +1,256 @@
+{
+ "id": "luna-ariete",
+ "lang": "fr",
+ "planet": "luna",
+ "sign": "ariete",
+ "accent": [
+  255,
+  122,
+  44
+ ],
+ "title": [
+  "Lune",
+  "en Bélier"
+ ],
+ "labels": {
+  "place": "Bélier",
+  "placeKeys": "début · élan · courage",
+  "planet": "Lune",
+  "planetKeys": "émotions · instinct · sécurité",
+  "t1": "Hellénistique",
+  "t1Text": "l'invitée de Mars, la nuit",
+  "t2": "Jyotish",
+  "t2Text": "colère brève, paix rapide",
+  "psy": "Psychologique",
+  "psyText": "le courage de sentir",
+  "eso": "Ésotérique",
+  "esoText": "tout cycle demande un élan",
+  "cta1": "As-tu la Lune en Bélier ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.0,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en Bélier ?",
+    "On t'a sans doute dit | que tu t'enflammes trop vite.",
+    "Mais t'a-t-on déjà dit | à quoi sert ce feu ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une jeune femme | qui soufflait le verre. | Son four brûlait jour et nuit, | et ses mains allaient plus vite | que ses pensées.",
+    "Elle sortait le verre du feu | et soufflait fort, d'un seul coup. | Et le verre éclatait."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Elle criait, elle tapait du pied. | Et l'instant d'après, | elle riait déjà.",
+    "Une seule chose | lui était insupportable : attendre. | Pour elle, chaque attente | était un non."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un soir, un ami | devait lui apporter du sable du rivage. | Le soleil se coucha. | Personne ne vint.",
+    "Il m'a oubliée, dit-elle. | Et elle jeta un seau d'eau | sur le feu."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Alors il entra en courant, | hors d'haleine, | le sac sur les épaules. | Le pont s'est effondré. | J'ai fait le grand tour.",
+    "Sa colère à elle était déjà passée. | Ensemble, | ils rallumèrent le feu.",
+    "Cette fois, elle souffla doucement, | et compta. | Un. Deux. Trois. | Et à dix, le feu était encore là, | dans le verre."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Bélier | est le premier signe : | feu, domicile de Mars.",
+    "Début, élan, | courage.",
+    "Et la Lune, c'est l'émotion, l'instinct, | le besoin d'être en sécurité."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | la Lune est ici l'invitée de Mars. | Tous deux appartiennent à la nuit, | et la nuit, | ils se comprennent mieux.",
+    "En Inde, le signe de la Lune | est le signe de naissance, | celui sous lequel on se présente. | Ici, disent les classiques, | on s'enflamme vite, | et l'on pardonne vite."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit l'instinct, | la sincérité, | le courage dans les émotions.",
+    "Et une ombre : | l'impatience, | chaque attente vécue comme un refus.",
+    "La tradition ésotérique | regarde la nouvelle Lune en Bélier, | qui ouvre l'année lunaire :",
+    "chaque cycle | demande un élan."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en Bélier | ne te demande pas de te refroidir.",
+    "Elle te demande de compter jusqu'à dix."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Elle s'enflamme encore, | chaque jour. | Mais avant de souffler, | elle compte.",
+    "Et quand il tarde, | elle suspend une lampe de verre | près de la porte.",
+    "Le cœur | arrive le premier."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en Bélier ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and bright, enjoying this quick girl; the last sentence lands with a small, amused surprise.",
+  "p2": "Here she is playful and affectionate, then suddenly more serious: waiting is what hurts.",
+  "p3": "Here she is tense, waiting; then hurt and sharp for an instant, and the last words fall heavily.",
+  "p4": "Here she tells the most moving moment of the tale: breathless at first, then warm; the counting is slow and hushed, one breath for each number, and the last sentence glows.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

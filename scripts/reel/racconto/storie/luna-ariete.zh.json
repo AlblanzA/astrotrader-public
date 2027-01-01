@@ -1,0 +1,256 @@
+{
+ "id": "luna-ariete",
+ "lang": "zh",
+ "planet": "luna",
+ "sign": "ariete",
+ "accent": [
+  255,
+  122,
+  44
+ ],
+ "title": [
+  "月亮",
+  "在白羊座"
+ ],
+ "labels": {
+  "place": "白羊座",
+  "placeKeys": "開端 · 衝勁 · 勇氣",
+  "planet": "月亮",
+  "planetKeys": "情感 · 直覺 · 安全感",
+  "t1": "希臘化",
+  "t1Text": "火星的客人，屬於夜晚",
+  "t2": "吠陀占星",
+  "t2Text": "怒得快，和得快",
+  "psy": "心理",
+  "psyText": "感受的勇氣",
+  "eso": "秘傳",
+  "esoText": "每個週期都需要推力",
+  "cta1": "你的月亮在白羊座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.0,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在白羊座嗎？",
+    "人們常說，| 你太容易發火。",
+    "可是有人告訴過你，| 那團火是做什麼用的嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個吹玻璃的姑娘。| 她的爐火日夜燃燒，| 她的手，比念頭還快。",
+    "她從火裡取出玻璃，| 用力一口氣吹下去。| 玻璃就炸開了。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "她大喊，她跺腳。| 可是過了一會兒，| 她已經笑了。",
+    "只有一件事她受不了：| 等待。| 對她來說，每一次等待 | 都是拒絕。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天傍晚，有個朋友 | 要從海邊給她帶沙子來。| 太陽落下去了。| 沒有人來。",
+    "他把我忘了，她說。| 她提起一桶水，| 潑在火上。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "這時他跑了進來，氣喘吁吁，| 肩上扛著袋子。| 橋斷了，他說。| 我繞了遠路。",
+    "她的怒氣早已消了。| 兩個人一起，| 重新點起了火。",
+    "這一次，她慢慢地吹，| 一邊吹一邊數。| 一。二。三。| 數到十，火還在那裡，| 在玻璃裡面。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，白羊座 | 是第一個星座：| 屬火，是火星的廟。",
+    "開端、衝勁、| 勇氣。",
+    "而月亮是情感，是直覺，| 是對安全感的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中，| 月亮在這裡是火星的客人。| 它們都屬於夜晚，| 在夜裡更合得來。",
+    "在印度，月亮的星座 | 就是本命星座，| 人們用它介紹自己。| 經典說，在這裡，| 怒氣來得快，| 原諒也來得快。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到直覺、真誠，| 還有情感上的勇氣。",
+    "也有陰影：| 急躁，| 把每次等待都當成拒絕。",
+    "秘傳的傳統 | 望著白羊座的新月，| 它開啟月亮之年：",
+    "每一個週期，| 都需要一股推力。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "白羊座的月亮 | 並不要求你冷下來。",
+    "它請你數到十。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她還是每天都會發火。| 但在吹氣之前，| 她先數一數。",
+    "他來晚的時候，| 她就在門邊 | 掛起一盞玻璃燈。",
+    "心，| 總是先到。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在白羊座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and bright, enjoying this quick girl; the last sentence lands with a small, amused surprise.",
+  "p2": "Here she is playful and affectionate, then suddenly more serious: waiting is what hurts.",
+  "p3": "Here she is tense, waiting; then hurt and sharp for an instant, and the last words fall heavily.",
+  "p4": "Here she tells the most moving moment of the tale: breathless at first, then warm; the counting is slow and hushed, one breath for each number, and the last sentence glows.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

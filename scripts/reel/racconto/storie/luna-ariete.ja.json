@@ -1,0 +1,256 @@
+{
+ "id": "luna-ariete",
+ "lang": "ja",
+ "planet": "luna",
+ "sign": "ariete",
+ "accent": [
+  255,
+  122,
+  44
+ ],
+ "title": [
+  "月",
+  "牡羊座"
+ ],
+ "labels": {
+  "place": "牡羊座",
+  "placeKeys": "始まり · 勢い · 勇気",
+  "planet": "月",
+  "planetKeys": "感情 · 直感 · 安心",
+  "t1": "ヘレニズム",
+  "t1Text": "火星の客、夜の仲間",
+  "t2": "ジョーティシュ",
+  "t2Text": "早い怒り、早い和解",
+  "psy": "心理",
+  "psyText": "感じる勇気",
+  "eso": "秘教",
+  "esoText": "周期にはひと押しがいる",
+  "cta1": "あなたの月は牡羊座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.0,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は牡羊座にありますか。",
+    "きっと言われたでしょう。| すぐ熱くなると。",
+    "でも、その火が何のためか、| 聞いたことはありますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、ガラスを吹く娘がいました。| 炉は昼も夜も燃え、| 娘の手は、| 考えるより速く動きました。",
+    "火からガラスを取り出し、| 一気に、強く吹きます。| するとガラスは、はじけました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "娘は叫び、足を踏み鳴らしました。| でも次の瞬間には、| もう笑っているのです。",
+    "ひとつだけ、| 耐えられないことがありました。| 待つことです。| 待たされるのは、断られること。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夕方、友だちが | 浜の砂を届けるはずでした。| 日が沈みました。| 誰も来ません。",
+    "忘れられたんだわ。| そう言って娘は、| 桶の水を火にかけました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "そこへ彼が、息を切らして | 駆け込んできました。| 肩に袋をかついで。| 橋が落ちて、遠回りしたんだ。",
+    "娘の怒りは、もう消えていました。| ふたりで、| もう一度火をおこしました。",
+    "今度は、ゆっくり吹きながら、| 数えました。| ひとつ。ふたつ。みっつ。| 十まで数えても、火はそこに、| ガラスの中にありました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で牡羊座は、| 最初のサイン。| 火のサインで、火星のドミサイルです。",
+    "始まり、勢い、| 勇気。",
+    "そして月は、感情と直感、| 安心を求める心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| ここでの月は火星の客。| どちらも夜に属し、| 夜にはよく通じ合います。",
+    "インドでは、月のサインが | 生まれの星座。| 人はそれを名乗ります。| 古典によれば、ここでは、| すぐ怒り、すぐ許すのです。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、直感と率直さ、| 感情における勇気です。",
+    "そして影。| せっかちで、| 待つことを拒絶と受けとります。",
+    "秘教の伝統は、| 月の一年を開く | 牡羊座の新月を見つめます。",
+    "どの周期にも、| ひと押しがいるのです。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "牡羊座の月は、| 冷めることを求めません。",
+    "十まで数えてみて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "娘は今でも、毎日熱くなります。| でも吹く前に、| 数えるのです。",
+    "彼が遅い夜には、| 戸のそばに | ガラスの明かりをつるします。",
+    "心が、| いちばん先に着くのです。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 牡羊座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and bright, enjoying this quick girl; the last sentence lands with a small, amused surprise.",
+  "p2": "Here she is playful and affectionate, then suddenly more serious: waiting is what hurts.",
+  "p3": "Here she is tense, waiting; then hurt and sharp for an instant, and the last words fall heavily.",
+  "p4": "Here she tells the most moving moment of the tale: breathless at first, then warm; the counting is slow and hushed, one breath for each number, and the last sentence glows.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

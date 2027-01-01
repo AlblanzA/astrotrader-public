@@ -1,0 +1,256 @@
+{
+ "id": "luna-ariete",
+ "lang": "pt",
+ "planet": "luna",
+ "sign": "ariete",
+ "accent": [
+  255,
+  122,
+  44
+ ],
+ "title": [
+  "Lua",
+  "em Áries"
+ ],
+ "labels": {
+  "place": "Áries",
+  "placeKeys": "início · impulso · coragem",
+  "planet": "Lua",
+  "planetKeys": "emoções · instinto · segurança",
+  "t1": "Helenística",
+  "t1Text": "hóspede de Marte, à noite",
+  "t2": "Jyotish",
+  "t2Text": "ira rápida, paz rápida",
+  "psy": "Psicológica",
+  "psyText": "a coragem de sentir",
+  "eso": "Esotérica",
+  "esoText": "todo ciclo pede um impulso",
+  "cta1": "Você tem a Lua em Áries?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.0,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua em Áries?",
+    "Devem ter lhe dito | que você se acende rápido demais.",
+    "Mas alguém já lhe disse | para que serve esse fogo?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma jovem | que soprava vidro. | O seu forno ardia dia e noite, | e as suas mãos eram mais rápidas | que os pensamentos.",
+    "Ela tirava o vidro do fogo | e soprava forte, de uma vez só. | E o vidro estourava."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Gritava, batia o pé. | E um instante depois | já estava rindo.",
+    "Só uma coisa | ela não suportava: esperar. | Para ela, cada espera | era um não."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma tarde, um amigo | ia lhe trazer areia da praia. | O sol se pôs. | Ninguém veio.",
+    "Ele me esqueceu, disse ela. | E jogou um balde de água | no fogo."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Então ele entrou correndo, sem fôlego, | com o saco nos ombros. | A ponte caiu. | Dei a volta mais longa.",
+    "A raiva dela já tinha passado. | Juntos, | acenderam o fogo de novo.",
+    "Desta vez ela soprou devagar, | e contou. | Um. Dois. Três. | E no dez o fogo ainda estava lá, | dentro do vidro."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Áries | é o primeiro signo: | fogo, domicílio de Marte.",
+    "Início, impulso, | coragem.",
+    "E a Lua é emoção, instinto, | a necessidade de se sentir em segurança."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos, | aqui a Lua é hóspede de Marte. | Os dois pertencem à noite, | e à noite | se entendem melhor.",
+    "Na Índia, o signo da Lua | é o signo de nascimento, | com que a pessoa se apresenta. | Aqui, dizem os clássicos, | ela se acende depressa, | e depressa perdoa."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê instinto, sinceridade, | coragem nas emoções.",
+    "E uma sombra: | a impaciência, | cada espera vivida como recusa.",
+    "A tradição esotérica | olha para a Lua nova em Áries, | que abre o ano lunar:",
+    "todo ciclo | pede um impulso."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua em Áries | não pede que você esfrie.",
+    "Pede que conte até dez."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ela ainda se acende, | todos os dias. | Mas, antes de soprar, | conta.",
+    "E quando ele demora, | pendura uma lâmpada de vidro | ao lado da porta.",
+    "O coração | chega primeiro."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | em Áries?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and bright, enjoying this quick girl; the last sentence lands with a small, amused surprise.",
+  "p2": "Here she is playful and affectionate, then suddenly more serious: waiting is what hurts.",
+  "p3": "Here she is tense, waiting; then hurt and sharp for an instant, and the last words fall heavily.",
+  "p4": "Here she tells the most moving moment of the tale: breathless at first, then warm; the counting is slow and hushed, one breath for each number, and the last sentence glows.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

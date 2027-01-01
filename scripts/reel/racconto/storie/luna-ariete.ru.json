@@ -1,0 +1,256 @@
+{
+ "id": "luna-ariete",
+ "lang": "ru",
+ "planet": "luna",
+ "sign": "ariete",
+ "accent": [
+  255,
+  122,
+  44
+ ],
+ "title": [
+  "Луна",
+  "в Овне"
+ ],
+ "labels": {
+  "place": "Овен",
+  "placeKeys": "начало · порыв · смелость",
+  "planet": "Луна",
+  "planetKeys": "чувства · инстинкт · покой",
+  "t1": "Эллинистическая",
+  "t1Text": "гостья Марса, ночью",
+  "t2": "Джйотиш",
+  "t2Text": "быстрый гнев, быстрый мир",
+  "psy": "Психологическая",
+  "psyText": "смелость чувствовать",
+  "eso": "Эзотерическая",
+  "esoText": "циклу нужен толчок",
+  "cta1": "Ваша Луна в Овне?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.0,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в Овне?",
+    "Вам наверняка говорили, | что вы слишком быстро вспыхиваете.",
+    "Но говорил ли вам кто-нибудь, | зачем нужен этот огонь?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была девушка, | которая выдувала стекло. | Её печь горела день и ночь, | а руки были быстрее мыслей.",
+    "Она брала стекло из огня | и дула сильно, одним махом. | И стекло лопалось."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Она кричала, топала ногой. | А через миг | уже смеялась.",
+    "Одного она не могла вынести: | ждать. | Каждое ожидание | было для неё отказом."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды вечером друг | должен был принести ей песок с берега. | Солнце село. | Никто не пришёл.",
+    "Он забыл обо мне, сказала она. | И выплеснула ведро воды | в огонь."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "И тут он вбежал, запыхавшись, | с мешком на плечах. | Мост обрушился. | Я шёл в обход.",
+    "Её гнев уже прошёл. | Вместе | они снова разожгли огонь.",
+    "На этот раз она дула медленно | и считала. | Один. Два. Три. | И на счёт десять огонь всё ещё был там, | внутри стекла."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Овен — | первый знак: | огонь, обитель Марса.",
+    "Начало, порыв, | смелость.",
+    "А Луна — это чувства, инстинкт, | потребность в безопасности."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Луна здесь — гостья Марса. | Оба принадлежат ночи, | и ночью | они понимают друг друга лучше.",
+    "В Индии знак Луны — | это знак рождения, | которым человек себя называет. | Здесь, говорят классики, | она быстро вспыхивает | и быстро прощает."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит инстинкт, искренность, | смелость в чувствах.",
+    "И тень: | нетерпение, | когда всякое ожидание кажется отказом.",
+    "Эзотерическая традиция | смотрит на новолуние в Овне, | которое открывает лунный год:",
+    "каждому циклу | нужен толчок."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в Овне | не просит остыть.",
+    "Она просит досчитать до десяти."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Она и теперь вспыхивает | каждый день. | Но прежде чем дунуть, | считает.",
+    "А когда он задерживается, | она вешает у двери | лампу из стекла.",
+    "Сердце | приходит первым."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в Овне?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and bright, enjoying this quick girl; the last sentence lands with a small, amused surprise.",
+  "p2": "Here she is playful and affectionate, then suddenly more serious: waiting is what hurts.",
+  "p3": "Here she is tense, waiting; then hurt and sharp for an instant, and the last words fall heavily.",
+  "p4": "Here she tells the most moving moment of the tale: breathless at first, then warm; the counting is slow and hushed, one breath for each number, and the last sentence glows.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

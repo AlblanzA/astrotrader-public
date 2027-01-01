@@ -1,0 +1,256 @@
+{
+ "id": "luna-ariete",
+ "lang": "it",
+ "planet": "luna",
+ "sign": "ariete",
+ "accent": [
+  255,
+  122,
+  44
+ ],
+ "title": [
+  "Luna",
+  "in Ariete"
+ ],
+ "labels": {
+  "place": "Ariete",
+  "placeKeys": "inizio · slancio · coraggio",
+  "planet": "Luna",
+  "planetKeys": "emozioni · istinto · sicurezza",
+  "t1": "Ellenistica",
+  "t1Text": "ospite di Marte, di notte",
+  "t2": "Jyotish",
+  "t2Text": "ira rapida, pace rapida",
+  "psy": "Psicologica",
+  "psyText": "il coraggio di sentire",
+  "eso": "Esoterica",
+  "esoText": "ogni ciclo chiede una spinta",
+  "cta1": "Hai la Luna in Ariete?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.0,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in Ariete?",
+    "Ti avranno detto | che ti accendi troppo in fretta.",
+    "Ma qualcuno ti ha mai detto | a che cosa serve quel fuoco?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una giovane | che soffiava il vetro. | La sua fornace ardeva giorno e notte, | e le sue mani erano più veloci | dei suoi pensieri.",
+    "Prendeva il vetro dal fuoco | e soffiava forte, tutto in un fiato. | E il vetro scoppiava."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Gridava, batteva il piede. | E un attimo dopo | stava già ridendo.",
+    "Una cosa sola | non sopportava: aspettare. | Per lei ogni attesa | era un no."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una sera un amico | doveva portarle la sabbia dalla riva. | Il sole tramontò. | Non venne nessuno.",
+    "Mi ha dimenticata, disse. | E gettò un secchio d'acqua | sul fuoco."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Poi lui entrò di corsa, senza fiato, | con il sacco sulle spalle. | Il ponte era crollato. | Ho fatto il giro lungo.",
+    "La rabbia di lei era già passata. | Insieme | riaccesero il fuoco.",
+    "Questa volta soffiò piano, | e contò. | Uno. Due. Tre. | E al dieci il fuoco era ancora lì, | dentro il vetro."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia l'Ariete | è il primo segno: | fuoco, domicilio di Marte.",
+    "Inizio, slancio, | coraggio.",
+    "E la Luna è emozione, istinto, | il bisogno di sentirsi al sicuro."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | qui la Luna è ospite di Marte. | Tutti e due appartengono alla notte, | e di notte | si capiscono meglio.",
+    "In India il segno della Luna | è il segno di nascita, | quello con cui ci si presenta. | Qui, dicono i classici, | si accende presto, | e presto perdona."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede istinto, sincerità, | coraggio nelle emozioni.",
+    "E un'ombra: | l'impazienza, | ogni attesa vissuta come un rifiuto.",
+    "La tradizione esoterica | guarda la Luna nuova in Ariete, | che apre l'anno lunare:",
+    "ogni ciclo | chiede una spinta."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in Ariete | non ti chiede di raffreddarti.",
+    "Ti chiede di contare fino a dieci."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Si accende ancora, | ogni giorno. | Ma prima di soffiare, | conta.",
+    "E quando lui tarda, | appende una lampada di vetro | accanto alla porta.",
+    "Il cuore | arriva per primo."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in Ariete?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and bright, enjoying this quick girl; the last sentence lands with a small, amused surprise.",
+  "p2": "Here she is playful and affectionate, then suddenly more serious: waiting is what hurts.",
+  "p3": "Here she is tense, waiting; then hurt and sharp for an instant, and the last words fall heavily.",
+  "p4": "Here she tells the most moving moment of the tale: breathless at first, then warm; the counting is slow and hushed, one breath for each number, and the last sentence glows.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

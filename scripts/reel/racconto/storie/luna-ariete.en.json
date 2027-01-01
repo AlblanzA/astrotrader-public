@@ -1,0 +1,256 @@
+{
+ "id": "luna-ariete",
+ "lang": "en",
+ "planet": "luna",
+ "sign": "ariete",
+ "accent": [
+  255,
+  122,
+  44
+ ],
+ "title": [
+  "The Moon",
+  "in Aries"
+ ],
+ "labels": {
+  "place": "Aries",
+  "placeKeys": "beginning · impulse · courage",
+  "planet": "Moon",
+  "planetKeys": "feelings · instinct · safety",
+  "t1": "Hellenistic",
+  "t1Text": "a guest of Mars, by night",
+  "t2": "Jyotish",
+  "t2Text": "quick anger, quick peace",
+  "psy": "Psychological",
+  "psyText": "the courage to feel",
+  "eso": "Esoteric",
+  "esoText": "every cycle needs a push",
+  "cta1": "Is your Moon in Aries?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.0,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in Aries?",
+    "You were probably told | that you flare up too fast.",
+    "But has anyone told you | what that fire is for?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a young glassblower. | Her furnace burned day and night, | and her hands were quicker | than her thoughts.",
+    "She took the glass from the fire | and blew, hard, all at once. | And the glass burst."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "She shouted, she stamped her foot. | And a moment later | she was already laughing.",
+    "There was one thing | she could not bear: waiting. | To her, every wait | was a no."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One evening a friend | was to bring her sand from the shore. | The sun went down. | No one came.",
+    "He has forgotten me, she said. | And she threw a bucket of water | on the fire."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Then he ran in, out of breath, | with the sack on his shoulders. | The bridge was down. | I had to go all the way round.",
+    "Her anger was already gone. | Together | they lit the fire again.",
+    "This time she blew slowly, | and counted. | One. Two. Three. | And at ten, the fire was still there, | inside the glass."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Aries | is the first sign: | fire, the domicile of Mars.",
+    "Beginnings, impulse, | courage.",
+    "And the Moon is feeling, instinct, | the need to be safe."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | the Moon is a guest of Mars here. | Both belong to the night, | and by night | they understand each other better.",
+    "In India the sign of the Moon | is the birth sign. | Here, the classics say, | it is quick to flare up, | and quick to forgive."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees instinct, sincerity, | courage in emotions.",
+    "And a shadow: | impatience, | every wait taken as a refusal.",
+    "The esoteric tradition | watches the new Moon in Aries, | which opens the lunar year:",
+    "every cycle | needs a push."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in Aries | does not ask you to cool down.",
+    "It asks you to count to ten."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She still flares up, | every day. | But before she blows, | she counts.",
+    "And when he is late, | she hangs a lamp of glass | by the door.",
+    "The heart | gets there first."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in Aries?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and bright, enjoying this quick girl; the last sentence lands with a small, amused surprise.",
+  "p2": "Here she is playful and affectionate, then suddenly more serious: waiting is what hurts.",
+  "p3": "Here she is tense, waiting; then hurt and sharp for an instant, and the last words fall heavily.",
+  "p4": "Here she tells the most moving moment of the tale: breathless at first, then warm; the counting is slow and hushed, one breath for each number, and the last sentence glows.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

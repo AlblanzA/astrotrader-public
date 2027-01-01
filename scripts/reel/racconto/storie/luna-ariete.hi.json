@@ -1,0 +1,256 @@
+{
+ "id": "luna-ariete",
+ "lang": "hi",
+ "planet": "luna",
+ "sign": "ariete",
+ "accent": [
+  255,
+  122,
+  44
+ ],
+ "title": [
+  "चंद्रमा",
+  "मेष में"
+ ],
+ "labels": {
+  "place": "मेष",
+  "placeKeys": "आरंभ · आवेग · साहस",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · सहज-बोध · सुरक्षा",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "मंगल का अतिथि, रात में",
+  "t2": "ज्योतिष",
+  "t2Text": "जल्दी क्रोध, जल्दी शांति",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "महसूस करने का साहस",
+  "eso": "गूढ़",
+  "esoText": "हर चक्र को धक्का चाहिए",
+  "cta1": "क्या आपका चंद्रमा मेष में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.0,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.2
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा मेष में है?",
+    "आपसे शायद कहा गया होगा | कि आप बहुत जल्दी भड़कते हैं।",
+    "पर क्या किसी ने बताया | कि वह आग किस काम की है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक लड़की थी, | जो काँच फूँकती थी। | उसकी भट्ठी दिन-रात जलती थी, | और उसके हाथ | सोच से भी तेज़ थे।",
+    "वह आग से काँच निकालती | और एक ही साँस में ज़ोर से फूँकती। | और काँच फूट जाता।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "वह चिल्लाती, पैर पटकती। | और पल भर बाद | हँसने लगती।",
+    "बस एक बात | उससे सही नहीं जाती थी: इंतज़ार। | उसके लिए हर इंतज़ार | एक इनकार था।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक शाम एक मित्र | किनारे से रेत लाने वाला था। | सूरज डूब गया। | कोई नहीं आया।",
+    "वह मुझे भूल गया, उसने कहा। | और आग पर | एक बालटी पानी फेंक दिया।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "तभी वह दौड़ता हुआ आया, हाँफता हुआ, | कंधों पर बोरा लिए। | पुल टूट गया था। | मैं लंबे रास्ते से आया।",
+    "लड़की का क्रोध जा चुका था। | दोनों ने मिलकर | आग फिर जलाई।",
+    "इस बार उसने धीरे-धीरे फूँका, | और गिना। | एक। दो। तीन। | और दस पर भी आग वहीं थी, | काँच के भीतर।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में मेष | पहली राशि है: | अग्नि तत्व, मंगल की स्वराशि।",
+    "आरंभ, आवेग, | साहस।",
+    "और चंद्रमा है भावना, सहज-बोध, | और सुरक्षा की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | यहाँ चंद्रमा मंगल का अतिथि है। | दोनों रात के हैं, | और रात में | उनकी बेहतर बनती है।",
+    "भारत में चंद्रमा की राशि ही | जन्म राशि है, | जिससे व्यक्ति अपना परिचय देता है। | शास्त्र कहते हैं, यहाँ मन | जल्दी भड़कता है, | और जल्दी मान जाता है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान सहज-बोध और सच्चाई देखता है, | और भावनाओं में साहस।",
+    "और एक छाया: | अधीरता, | हर प्रतीक्षा को अस्वीकार समझना।",
+    "गूढ़ परंपरा | मेष की अमावस्या को देखती है, | जो चांद्र वर्ष खोलती है:",
+    "हर चक्र को | एक धक्का चाहिए।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "मेष का चंद्रमा | ठंडा पड़ने को नहीं कहता।",
+    "वह कहता है, दस तक गिनिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह अब भी | हर दिन भड़कती है। | पर फूँकने से पहले | गिनती है।",
+    "और जब मित्र को देर होती है, | वह दरवाज़े के पास | काँच का दीया टाँग देती है।",
+    "दिल | सबसे पहले पहुँचता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | मेष में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and bright, enjoying this quick girl; the last sentence lands with a small, amused surprise.",
+  "p2": "Here she is playful and affectionate, then suddenly more serious: waiting is what hurts.",
+  "p3": "Here she is tense, waiting; then hurt and sharp for an instant, and the last words fall heavily.",
+  "p4": "Here she tells the most moving moment of the tale: breathless at first, then warm; the counting is slow and hushed, one breath for each number, and the last sentence glows.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
