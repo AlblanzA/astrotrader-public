@@ -1,0 +1,237 @@
+{
+ "id": "luna-casa9",
+ "lang": "en",
+ "planet": "luna",
+ "house": 9,
+ "accent": [
+  72,
+  214,
+  164
+ ],
+ "title": [
+  "The Moon",
+  "in the 9th house"
+ ],
+ "labels": {
+  "place": "9th house",
+  "placeKeys": "far travel · faith · meaning",
+  "planet": "Moon",
+  "planetKeys": "feelings · memory · home",
+  "t1": "Hellenistic",
+  "t1Text": "temples, dreams and journeys",
+  "t2": "Jyotish",
+  "t2Text": "the mind finds its direction",
+  "psy": "Psychological",
+  "psyText": "the heart needs a horizon",
+  "eso": "Esoteric",
+  "esoText": "dreams are journeys too",
+  "cta1": "Is your Moon in the 9th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 10,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.7
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.3,
+   "n": 3,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in the ninth house?",
+    "You were probably told | you were born to travel.",
+    "But have you ever asked | what you are looking for, | so far away?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who walked the world | with a door on her back.",
+    "It came from the house | where she was born. | Behind this door, | they had told her, | is your home."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "In every new land | she stood it up in the grass | and opened it. | On the other side | there was only more grass.",
+    "Not here, she said. | And she walked on."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "She saw temples, and seas, | and cities full of languages. | The years went by.",
+    "Then one night, tired and cold, | she put the door against the wind | and lit a fire. | She did not even open it."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Someone knocked.",
+    "It was a boy, lost in the dark. | May I come in? he asked.",
+    "She opened the door. | He walked through it, | sat down by the fire, and said: | it is warm in your house."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the ninth house | is the sky just past | its highest point.",
+    "Distant travel, faith, study, | the search for meaning.",
+    "And the Moon is feeling, memory, | the need for a home."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | called it the place of the divine. | Here the Moon speaks of temples, | of dreams, | and of many journeys.",
+    "In India | it is the house of the right path, | one of the happiest for the Moon: | here the mind | finds its direction."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees a heart | that grows calm | when the horizon widens.",
+    "And beliefs we feel | before we think them: | they deserve a second look.",
+    "The esoteric tradition | watches the Moon, | who never stops moving:",
+    "dreams | are journeys too."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in the ninth house | does not ask you to settle down.",
+    "It asks you to be at home on the way."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She still walks the world | with a door on her back.",
+    "But now, in every new land, | she stands it up, | lights a fire, | and leaves it open.",
+    "You can feel at home | even far away."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in the ninth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder, like someone setting out on a road; the last words are simple, like an old family saying.",
+  "p2": "Here she is hopeful, then quietly disappointed; the woman's two words are brief and calm.",
+  "p3": "Here she is wide and dreamy, then tired and cold, slowing down, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the first two words are a surprise; the boy is polite and small; the last sentence opens slowly into warmth.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

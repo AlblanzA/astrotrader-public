@@ -1,0 +1,237 @@
+{
+ "id": "luna-casa9",
+ "lang": "ja",
+ "planet": "luna",
+ "house": 9,
+ "accent": [
+  72,
+  214,
+  164
+ ],
+ "title": [
+  "月",
+  "第9ハウス"
+ ],
+ "labels": {
+  "place": "第9ハウス",
+  "placeKeys": "遠い旅 · 信仰 · 意味",
+  "planet": "月",
+  "planetKeys": "感情 · 記憶 · わが家",
+  "t1": "ヘレニズム",
+  "t1Text": "神殿と夢、そして旅",
+  "t2": "ジョーティシュ",
+  "t2Text": "心が向かう先を見つける",
+  "psy": "心理",
+  "psyText": "心には、地平線が要る",
+  "eso": "秘教",
+  "esoText": "夢もまた、旅",
+  "cta1": "あなたの月は第9ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 10,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.7
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.3,
+   "n": 3,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は第九ハウスにありますか。",
+    "きっと言われたことがあるでしょう。| 旅をするために生まれた人だと。",
+    "でも、考えたことはありますか。| そんなに遠くで、| 何を探しているのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、ひとりの女が、| ドアを背負って、| 世界を歩いていました。",
+    "それは、生まれた家の | ドアでした。| このドアの向こうが、| あなたの家だと、| 教えられていたのです。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "新しい土地に着くたび、| 草の上にドアを立てて、| 開けてみました。| 向こう側には、| やはり草があるだけでした。",
+    "ここではない、と女は言い、| また歩き出しました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "神殿を見ました。海を見ました。| たくさんの言葉が響く町も。| 年月が過ぎました。",
+    "ある夜、疲れて、こごえて、| 女はドアを風よけに立て、| 火をおこしました。| 開けてみることもしませんでした。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "誰かが、ドアをたたきました。",
+    "暗闇で迷った男の子でした。| 入ってもいいですか、と聞きました。",
+    "女はドアを開けました。| 男の子は中へ入り、| 火のそばに座って、言いました。| あなたの家は、あたたかいね。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第九ハウスは、| いちばん高い点を | 過ぎたばかりの空です。",
+    "遠い旅、信仰、学び、| 意味を探すこと。",
+    "そして月は、感情と記憶、| 家を求める心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| ここを神聖な場所と呼びました。| ここで月は、神殿と、| 夢と、| 多くの旅を語ります。",
+    "インドでは、| 正しい道のハウス。| 月にとって、最も幸せな | 場所のひとつです。| 心は、向かう先を見つけます。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 地平線が広がると | 落ち着く心です。",
+    "そして、考えるより先に | 感じている信念。| ときどき、見直す価値があります。",
+    "秘教の伝統は、| 旅をやめない月を | 見つめます。",
+    "夢もまた、| 旅なのです。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第九ハウスの月は、| 定住を求めません。",
+    "旅の途中を、わが家に。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "女は今も、ドアを背負って、| 世界を歩いています。",
+    "けれど今は、新しい土地に着くと、| ドアを立てて、| 火をおこし、| 開けたままにしておきます。",
+    "遠くにいても、| わが家を感じられるのです。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 第九ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder, like someone setting out on a road; the last words are simple, like an old family saying.",
+  "p2": "Here she is hopeful, then quietly disappointed; the woman's two words are brief and calm.",
+  "p3": "Here she is wide and dreamy, then tired and cold, slowing down, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the first two words are a surprise; the boy is polite and small; the last sentence opens slowly into warmth.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

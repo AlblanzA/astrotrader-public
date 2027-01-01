@@ -1,0 +1,237 @@
+{
+ "id": "luna-casa9",
+ "lang": "es",
+ "planet": "luna",
+ "house": 9,
+ "accent": [
+  72,
+  214,
+  164
+ ],
+ "title": [
+  "Luna",
+  "en casa 9"
+ ],
+ "labels": {
+  "place": "Casa 9",
+  "placeKeys": "viajes lejanos · fe · sentido",
+  "planet": "Luna",
+  "planetKeys": "emociones · memoria · hogar",
+  "t1": "Helenística",
+  "t1Text": "templos, sueños y viajes",
+  "t2": "Jyotish",
+  "t2Text": "la mente halla su rumbo",
+  "psy": "Psicológica",
+  "psyText": "el corazón pide horizonte",
+  "eso": "Esotérica",
+  "esoText": "los sueños también son viajes",
+  "cta1": "¿Tienes la Luna en casa 9?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 10,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.7
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.3,
+   "n": 3,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en la casa nueve?",
+    "Te habrán dicho | que naciste para viajar.",
+    "Pero ¿te has preguntado alguna vez | qué buscas, | tan lejos?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | que recorría el mundo | con una puerta a la espalda.",
+    "Venía de la casa | donde había nacido. | Detrás de esta puerta, | le habían dicho, | está tu hogar."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "En cada tierra nueva | la ponía de pie en la hierba | y la abría. | Al otro lado | solo había más hierba.",
+    "No es aquí, decía. | Y seguía su camino."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Vio templos, y mares, | y ciudades llenas de lenguas. | Pasaron los años.",
+    "Y una noche, cansada y con frío, | puso la puerta contra el viento | y encendió un fuego. | Ni siquiera la abrió."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Alguien llamó.",
+    "Era un niño, perdido en la oscuridad. | ¿Puedo entrar?, preguntó.",
+    "Ella abrió la puerta. | Él la cruzó, | se sentó junto al fuego, y dijo: | qué calor hace en tu casa."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa nueve | es el cielo justo después | de su punto más alto.",
+    "Viajes lejanos, fe, estudios, | la búsqueda de sentido.",
+    "Y la Luna es emoción, memoria, | la necesidad de un hogar."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos | la llamaban el lugar de lo divino. | Aquí la Luna habla de templos, | de sueños, | y de muchos viajes.",
+    "En la India | es la casa del recto camino, | una de las más felices para la Luna: | aquí la mente | halla su rumbo."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve un corazón | que se calma | cuando el horizonte se abre.",
+    "Y creencias que sentimos | antes de pensarlas: | vale la pena revisarlas.",
+    "La tradición esotérica | mira a la Luna, | que nunca deja de viajar:",
+    "los sueños | también son viajes."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en la casa nueve | no te pide echar raíces.",
+    "Te pide sentirte en casa en el camino."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Sigue recorriendo el mundo | con una puerta a la espalda.",
+    "Pero ahora, en cada tierra nueva, | la pone de pie, | enciende un fuego, | y la deja abierta.",
+    "Uno puede sentirse en casa | incluso lejos."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en la casa nueve?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder, like someone setting out on a road; the last words are simple, like an old family saying.",
+  "p2": "Here she is hopeful, then quietly disappointed; the woman's two words are brief and calm.",
+  "p3": "Here she is wide and dreamy, then tired and cold, slowing down, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the first two words are a surprise; the boy is polite and small; the last sentence opens slowly into warmth.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

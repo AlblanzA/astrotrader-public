@@ -1,0 +1,237 @@
+{
+ "id": "luna-casa9",
+ "lang": "ru",
+ "planet": "luna",
+ "house": 9,
+ "accent": [
+  72,
+  214,
+  164
+ ],
+ "title": [
+  "Луна",
+  "в 9-м доме"
+ ],
+ "labels": {
+  "place": "9-й дом",
+  "placeKeys": "дальний путь · вера · смысл",
+  "planet": "Луна",
+  "planetKeys": "чувства · память · дом",
+  "t1": "Эллинистическая",
+  "t1Text": "храмы, сны и странствия",
+  "t2": "Джйотиш",
+  "t2Text": "ум обретает направление",
+  "psy": "Психологическая",
+  "psyText": "сердцу нужен горизонт",
+  "eso": "Эзотерическая",
+  "esoText": "сны — тоже путешествия",
+  "cta1": "Ваша Луна в 9-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 10,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.7
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.3,
+   "n": 3,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в девятом доме?",
+    "Вам наверняка говорили, | что вы рождены для странствий.",
+    "Но задумывались ли вы, | что вы ищете | так далеко?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | которая ходила по свету | с дверью за спиной.",
+    "Дверь была из дома, | где она родилась. | За этой дверью, | говорили ей, | твой дом."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "В каждом новом краю | она ставила её в траву | и открывала. | По ту сторону | была только трава.",
+    "Не здесь, говорила она. | И шла дальше."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Она видела храмы, и моря, | и города, полные языков. | Шли годы.",
+    "И вот однажды ночью, усталая, | она поставила дверь против ветра | и развела костёр. | Она даже не открыла её."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Кто-то постучал.",
+    "Это был мальчик, он заблудился. | Можно войти? спросил он.",
+    "Она открыла дверь. | Он вошёл, | сел у костра и сказал: | как тепло у тебя дома."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии девятый дом — | это небо сразу | за самой высокой точкой.",
+    "Дальние путешествия, вера, учёба, | поиск смысла.",
+    "А Луна — это чувства, память, | потребность в доме."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | называли его местом божества. | Здесь Луна говорит о храмах, | о снах | и о многих странствиях.",
+    "В Индии | это дом праведного пути, | один из самых счастливых для Луны: | здесь ум | обретает направление."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит сердце, | которое успокаивается, | когда горизонт становится шире.",
+    "И убеждения, которые мы чувствуем | раньше, чем обдумываем: | их стоит пересмотреть.",
+    "Эзотерическая традиция | смотрит на Луну, | которая всегда в пути:",
+    "сны — | тоже путешествия."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в девятом доме | не просит осесть.",
+    "Она просит быть дома и в пути."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Она и теперь ходит по свету | с дверью за спиной.",
+    "Но в каждом новом краю | она ставит дверь, | разводит костёр | и оставляет её открытой.",
+    "Дома можно быть | и вдали."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в девятом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder, like someone setting out on a road; the last words are simple, like an old family saying.",
+  "p2": "Here she is hopeful, then quietly disappointed; the woman's two words are brief and calm.",
+  "p3": "Here she is wide and dreamy, then tired and cold, slowing down, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the first two words are a surprise; the boy is polite and small; the last sentence opens slowly into warmth.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

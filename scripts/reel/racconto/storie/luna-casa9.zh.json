@@ -1,0 +1,237 @@
+{
+ "id": "luna-casa9",
+ "lang": "zh",
+ "planet": "luna",
+ "house": 9,
+ "accent": [
+  72,
+  214,
+  164
+ ],
+ "title": [
+  "月亮",
+  "在第9宮"
+ ],
+ "labels": {
+  "place": "第9宮",
+  "placeKeys": "遠行 · 信仰 · 意義",
+  "planet": "月亮",
+  "planetKeys": "情感 · 記憶 · 家",
+  "t1": "希臘化",
+  "t1Text": "神廟、夢與遠行",
+  "t2": "吠陀占星",
+  "t2Text": "心在此找到方向",
+  "psy": "心理",
+  "psyText": "心需要遠方",
+  "eso": "秘傳",
+  "esoText": "夢也是遠行",
+  "cta1": "你的月亮在第9宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 10,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.7
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.3,
+   "n": 3,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在第九宮嗎？",
+    "也許有人告訴過你，| 你生來就要遠行。",
+    "可是你有沒有想過，| 走得那麼遠，| 你在找什麼？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前，有一個女人，| 她背著一扇門，| 走遍世界。",
+    "這扇門來自 | 她出生的那座房子。| 有人對她說過，| 門的後面，| 就是你的家。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "每到一個新的地方，| 她就把門立在草地上，| 把它打開。| 門的另一邊，| 只有更多的草。",
+    "不是這裡，她說。| 然後繼續往前走。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "她見過神廟，見過大海，| 見過說著各種語言的城市。| 一年又一年過去了。",
+    "有一天夜裡，她又累又冷，| 用門擋住了風，| 生起一堆火。| 她連門都沒有打開。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "有人敲門。",
+    "是一個在黑夜裡迷路的男孩。| 我可以進來嗎？他問。",
+    "她打開了門。| 男孩走了進來，| 在火邊坐下，說：| 你的家真暖和。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第九宮 | 是剛剛越過 | 最高點的天空。",
+    "遠行、信仰、學問、| 對意義的追尋。",
+    "而月亮是情感，是記憶，| 是對家的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師 | 把這裡叫作神聖之位。| 月亮在這裡講述神廟、| 夢境，| 和許多次遠行。",
+    "在印度，| 這是正道之宮，| 是月亮最幸福的宮位之一：| 心在這裡 | 找到方向。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到一顆心，| 視野開闊了，| 它就安定下來。",
+    "還有一些信念，| 我們先感受到，後來才去想：| 它們值得重新看一看。",
+    "秘傳的傳統 | 望著月亮，| 它從不停止遠行：",
+    "夢，| 也是遠行。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第九宮的月亮 | 並不要求你停下來。",
+    "它請你學會，四海為家。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她仍然背著一扇門，| 走遍世界。",
+    "但如今，每到一個新的地方，| 她把門立起來，| 生起一堆火，| 然後讓門開著。",
+    "身在遠方，| 也能有家的感覺。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在第九宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder, like someone setting out on a road; the last words are simple, like an old family saying.",
+  "p2": "Here she is hopeful, then quietly disappointed; the woman's two words are brief and calm.",
+  "p3": "Here she is wide and dreamy, then tired and cold, slowing down, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the first two words are a surprise; the boy is polite and small; the last sentence opens slowly into warmth.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

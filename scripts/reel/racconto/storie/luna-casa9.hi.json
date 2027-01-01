@@ -1,0 +1,237 @@
+{
+ "id": "luna-casa9",
+ "lang": "hi",
+ "planet": "luna",
+ "house": 9,
+ "accent": [
+  72,
+  214,
+  164
+ ],
+ "title": [
+  "चंद्रमा",
+  "नौवें भाव में"
+ ],
+ "labels": {
+  "place": "नौवाँ भाव",
+  "placeKeys": "दूर की यात्रा · आस्था · अर्थ",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · स्मृति · घर",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "मंदिर, स्वप्न, यात्राएँ",
+  "t2": "ज्योतिष",
+  "t2Text": "मन को दिशा मिलती है",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "मन को क्षितिज चाहिए",
+  "eso": "गूढ़",
+  "esoText": "स्वप्न भी यात्राएँ हैं",
+  "cta1": "क्या आपका चंद्रमा नौवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 10,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.7
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.3,
+   "n": 3,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा नौवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप यात्रा के लिए बने हैं।",
+    "पर क्या आपने कभी सोचा है | कि इतनी दूर | आप क्या खोज रहे हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक औरत | पीठ पर एक दरवाज़ा उठाए | दुनिया भर में घूमती थी।",
+    "वह दरवाज़ा उस घर का था | जहाँ वह पैदा हुई थी। | इस दरवाज़े के पीछे, | उससे कहा गया था, | तुम्हारा घर है।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "हर नई जगह | वह उसे घास पर खड़ा करती | और खोलती। | दूसरी तरफ़ | बस और घास होती।",
+    "यहाँ नहीं, वह कहती। | और आगे चल पड़ती।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "उसने मंदिर देखे, समुद्र देखे, | और कई भाषाओं वाले शहर। | साल बीतते गए।",
+    "फिर एक रात, थकी और ठिठुरती हुई, | उसने दरवाज़ा हवा के सामने रखा | और आग जलाई। | उसने उसे खोला तक नहीं।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "किसी ने दस्तक दी।",
+    "एक लड़का था, अँधेरे में भटका हुआ। | क्या मैं अंदर आ सकता हूँ? उसने पूछा।",
+    "औरत ने दरवाज़ा खोला। | वह अंदर आया, | आग के पास बैठा, और बोला: | तुम्हारे घर में कितनी गरमाहट है।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में नौवाँ भाव | वह आकाश है जो अपने | सबसे ऊँचे बिंदु के ठीक बाद है।",
+    "दूर की यात्रा, आस्था, अध्ययन, | अर्थ की खोज।",
+    "और चंद्रमा है भावना, स्मृति, | और घर की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी | इसे दिव्य का स्थान कहते थे। | यहाँ चंद्रमा मंदिरों की, | स्वप्नों की, | और अनेक यात्राओं की बात करता है।",
+    "भारत में | यह धर्म का, सही मार्ग का भाव है, | चंद्रमा के सबसे सुखद भावों में एक: | यहाँ मन को | दिशा मिलती है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान एक ऐसा मन देखता है | जो क्षितिज फैलने पर | शांत हो जाता है।",
+    "और ऐसे विश्वास जो हम | सोचने से पहले महसूस करते हैं: | उन्हें फिर से देखना अच्छा है।",
+    "गूढ़ परंपरा | चंद्रमा को देखती है, | जो कभी चलना नहीं छोड़ता:",
+    "स्वप्न भी | यात्राएँ हैं।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "नौवें भाव का चंद्रमा | रुक जाने को नहीं कहता।",
+    "वह कहता है, राह में भी घर पाइए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह अब भी पीठ पर दरवाज़ा उठाए | दुनिया भर में घूमती है।",
+    "पर अब, हर नई जगह, | वह उसे खड़ा करती है, | आग जलाती है, | और उसे खुला छोड़ देती है।",
+    "दूर रहकर भी | घर जैसा लग सकता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | नौवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder, like someone setting out on a road; the last words are simple, like an old family saying.",
+  "p2": "Here she is hopeful, then quietly disappointed; the woman's two words are brief and calm.",
+  "p3": "Here she is wide and dreamy, then tired and cold, slowing down, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the first two words are a surprise; the boy is polite and small; the last sentence opens slowly into warmth.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
