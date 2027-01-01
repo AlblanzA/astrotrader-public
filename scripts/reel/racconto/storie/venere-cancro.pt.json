@@ -1,0 +1,244 @@
+{
+ "id": "venere-cancro",
+ "lang": "pt",
+ "planet": "venere",
+ "sign": "cancro",
+ "accent": [
+  244,
+  204,
+  196
+ ],
+ "title": [
+  "Vênus",
+  "em Câncer"
+ ],
+ "labels": {
+  "place": "Câncer",
+  "placeKeys": "água · abrigo · cuidado",
+  "planet": "Vênus",
+  "planetKeys": "graça · prazer · beleza",
+  "t1": "Helenística",
+  "t1Text": "hóspede da Lua",
+  "t2": "Jyotish",
+  "t2Text": "tímida e orgulhosa",
+  "psy": "Psicológica",
+  "psyText": "o amor como abrigo",
+  "eso": "Esotérica",
+  "esoText": "a ternura tem as suas marés",
+  "cta1": "Você tem Vênus em Câncer?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 0.6
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Vênus em Câncer?",
+    "Devem ter lhe dito | que você cuida de todos.",
+    "Mas você já se perguntou | quem sabe quando algo lhe dói?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | numa casa sobre um rochedo, | no meio da maré.",
+    "Quando o mar recuava, | os amigos atravessavam a areia | e ela punha a mesa para todos."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Certa noite uma amiga riu: | Você? Você nunca precisa de nada.",
+    "Doeu. | Ela não disse nada."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Fechou as venezianas | e deixou a maré subir.",
+    "Dia após dia a maré baixava, | os amigos esperavam, | e a porta continuava fechada.",
+    "A sopa esfriava | numa mesa posta para ninguém."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Uma noite ela abriu a porta | e atravessou a areia | com um lampião.",
+    "Aquilo me doeu, disse ela.",
+    "Eu não sabia, disse a amiga. | Por que você não me contou?"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Câncer | é um signo de água, | domicílio da Lua.",
+    "Abrigo, cuidado, | lealdade.",
+    "E Vênus é a graça, o prazer, | o gosto pelo belo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos | aqui Vênus é hóspede da Lua. | Ambas são da noite. | Aqui os seus termos são fecundos, | hábeis, queridos pelo povo.",
+    "Na Índia é Shukra em Karka. | O senhor é Chandra, a Lua, | que Shukra conta entre os inimigos. | Os clássicos falam de um gênio | tímido e orgulhoso ao mesmo tempo, | e de dores do coração."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê ternura, | cuidado, lealdade;",
+    "e uma sombra: | amuo, apego, saudade.",
+    "A tradição esotérica diz: | o amor lembra a sua margem, | a ternura tem as suas marés."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vênus em Câncer | não pede que você | se feche na concha.",
+    "Ela pede que você diga o que dói."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "A maré sobe e desce, como sempre.",
+    "Mas quando a maré baixa, | a porta dela fica aberta.",
+    "Uma casa tem portas, | não só paredes."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem Vênus | em Câncer?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and welcoming, unhurried, like an evening by the sea with a table being laid.",
+  "p2": "Here she starts lightly, almost laughing with the friend; then the last sentence drops, quiet and wounded.",
+  "p3": "Here she is subdued and withdrawn, slow, with the patience of days going by; the last sentence is sad and very quiet.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, a little trembling at first, with a pause after each sentence and the last sentence almost whispered, tender and surprised.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: serene for the ancient view, then more grave and compassionate for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like the tide going out; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

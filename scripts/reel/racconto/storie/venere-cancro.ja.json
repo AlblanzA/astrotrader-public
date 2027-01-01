@@ -1,0 +1,244 @@
+{
+ "id": "venere-cancro",
+ "lang": "ja",
+ "planet": "venere",
+ "sign": "cancro",
+ "accent": [
+  244,
+  204,
+  196
+ ],
+ "title": [
+  "金星",
+  "蟹座"
+ ],
+ "labels": {
+  "place": "蟹座",
+  "placeKeys": "水 · 守り · いたわり",
+  "planet": "金星",
+  "planetKeys": "優美 · 喜び · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "月の客",
+  "t2": "ジョーティシュ",
+  "t2Text": "内気で、誇り高い",
+  "psy": "心理",
+  "psyText": "隠れ家としての愛",
+  "eso": "秘教",
+  "esoText": "優しさにも潮の満ち引き",
+  "cta1": "あなたの金星は蟹座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 0.6
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は蟹座にありますか。",
+    "きっと言われたことがあるでしょう。| みんなの世話をする人だと。",
+    "でも、考えたことはありますか。| あなたの痛みに誰が気づくのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかし、ひとりの女が、| 潮の満ち引きする海の、| 岩の上の家に住んでいました。",
+    "潮が引くと、| 友だちが砂の道を渡ってきて、| 女はみんなの食卓を整えました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "ある晩、友だちが笑って言いました。| あなた？何もいらない人でしょう。",
+    "胸が痛みました。| でも、何も言いませんでした。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "女は鎧戸を閉め、| 潮が満ちるにまかせました。",
+    "来る日も来る日も潮は引き、| 友だちは岸で待ち、| 扉は閉じたままでした。",
+    "整えた食卓には誰もおらず、| スープは冷めていきました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "ある夜、女は扉を開け、| 灯りを手に、| 砂の道を渡りました。",
+    "あの言葉、痛かったの。| 女はそう言いました。",
+    "知らなかった、と友だちは言いました。| どうして言ってくれなかったの。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で蟹座は、| 水のサイン。| 月のドミサイルです。",
+    "守ること、いたわり、| 忠実さ。",
+    "そして金星は、優美さと喜び、| 美しいものを好む心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| ここでの金星は月の客。| どちらも夜に属します。| ここでの金星のタームは、| 実り多く、巧みで、| 人に好かれます。",
+    "インドでは、カルカのシュクラ。| 主はチャンドラ、つまり月で、| シュクラは彼を敵に数えます。| 古典が語るのは、| 内気で誇り高い気質と、| 心の痛みです。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、優しさ、| 世話、忠実さ。",
+    "そして影。| すねること、| しがみつくこと、郷愁。",
+    "秘教の伝統は言います。| 愛は自分の岸を覚えている。| 優しさにも、潮の満ち引きがある。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "蟹座の金星は、| 殻にこもることを求めません。",
+    "何が痛むのか、言葉にしてほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "潮は今も、満ちては引きます。",
+    "でも潮が引くとき、| 女の扉は開いています。",
+    "家には壁だけでなく、| 扉もある。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 蟹座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and welcoming, unhurried, like an evening by the sea with a table being laid.",
+  "p2": "Here she starts lightly, almost laughing with the friend; then the last sentence drops, quiet and wounded.",
+  "p3": "Here she is subdued and withdrawn, slow, with the patience of days going by; the last sentence is sad and very quiet.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, a little trembling at first, with a pause after each sentence and the last sentence almost whispered, tender and surprised.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: serene for the ancient view, then more grave and compassionate for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like the tide going out; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

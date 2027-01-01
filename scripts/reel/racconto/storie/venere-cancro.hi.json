@@ -1,0 +1,244 @@
+{
+ "id": "venere-cancro",
+ "lang": "hi",
+ "planet": "venere",
+ "sign": "cancro",
+ "accent": [
+  244,
+  204,
+  196
+ ],
+ "title": [
+  "शुक्र",
+  "कर्क में"
+ ],
+ "labels": {
+  "place": "कर्क",
+  "placeKeys": "जल · आश्रय · देखभाल",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आनंद · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "चंद्रमा का अतिथि",
+  "t2": "ज्योतिष",
+  "t2Text": "संकोची भी, स्वाभिमानी भी",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "आश्रय जैसा प्रेम",
+  "eso": "गूढ़",
+  "esoText": "कोमलता के भी ज्वार होते हैं",
+  "cta1": "क्या आपका शुक्र कर्क में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 0.6
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र कर्क में है?",
+    "आपसे शायद कहा गया होगा | कि आप सबका ख़याल रखते हैं।",
+    "पर क्या आपने कभी सोचा है | कि आपका दर्द कौन जानता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक थी स्त्री, | जिसका घर समुद्र के बीच | एक चट्टान पर था।",
+    "जब पानी उतरता, | मित्र रेत पार करके आते, | और वह सबके लिए मेज़ सजाती।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "एक शाम एक सखी हँसकर बोली, | तुम? तुम्हें तो कभी कुछ नहीं चाहिए।",
+    "बात चुभ गई। | उसने कुछ नहीं कहा।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "उसने खिड़कियों के पल्ले बंद किए | और ज्वार को चढ़ने दिया।",
+    "दिन पर दिन पानी उतरता रहा, | मित्र किनारे पर राह देखते रहे, | और उसका द्वार बंद रहा।",
+    "शोरबा ठंडा होता रहा, | उस मेज़ पर जो किसी के लिए नहीं सजी थी।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "एक रात उसने द्वार खोला | और हाथ में दीया लिए | रेत पार की।",
+    "उसने कहा, मुझे वह बात चुभी थी।",
+    "सखी बोली, मुझे पता नहीं था। | तुमने बताया क्यों नहीं?"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में कर्क | जल राशि है, | चंद्रमा की स्वराशि।",
+    "आश्रय, देखभाल, | निष्ठा।",
+    "और शुक्र है लालित्य, आनंद, | और सुंदर चीज़ों की रुचि।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | यहाँ शुक्र चंद्रमा का अतिथि है। | दोनों रात्रि के हैं। | यहाँ उसकी सीमा उर्वर, | कुशल और लोकप्रिय है।",
+    "भारत में यह कर्क का शुक्र है। | राशि का स्वामी चंद्र है, | जिसे शुक्र शत्रु मानता है। | शास्त्र ऐसे स्वभाव की बात करते हैं | जो संकोची भी है और स्वाभिमानी भी। | वे हृदय के दुखों की भी बात करते हैं।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान कोमलता देखता है, | देखभाल, अपनों के प्रति निष्ठा;",
+    "और एक छाया: | रूठना, चिपके रहना, बीते दिनों की याद।",
+    "गूढ़ परंपरा कहती है। | प्रेम अपना किनारा याद रखता है, | और कोमलता के भी ज्वार होते हैं।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "कर्क का शुक्र | आपसे खोल में छिपने को | नहीं कहता।",
+    "वह कहता है: बताइए कि क्या दुखता है।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "ज्वार आज भी चढ़ता और उतरता है।",
+    "पर जब पानी उतरता है, | उसका द्वार खुला रहता है।",
+    "घर में दीवारें ही नहीं, | दरवाज़े भी होते हैं।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | कर्क में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and welcoming, unhurried, like an evening by the sea with a table being laid.",
+  "p2": "Here she starts lightly, almost laughing with the friend; then the last sentence drops, quiet and wounded.",
+  "p3": "Here she is subdued and withdrawn, slow, with the patience of days going by; the last sentence is sad and very quiet.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, a little trembling at first, with a pause after each sentence and the last sentence almost whispered, tender and surprised.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: serene for the ancient view, then more grave and compassionate for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like the tide going out; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

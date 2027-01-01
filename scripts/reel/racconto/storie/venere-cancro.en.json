@@ -1,0 +1,244 @@
+{
+ "id": "venere-cancro",
+ "lang": "en",
+ "planet": "venere",
+ "sign": "cancro",
+ "accent": [
+  244,
+  204,
+  196
+ ],
+ "title": [
+  "Venus",
+  "in Cancer"
+ ],
+ "labels": {
+  "place": "Cancer",
+  "placeKeys": "water · shelter · care",
+  "planet": "Venus",
+  "planetKeys": "grace · pleasure · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "a guest of the Moon",
+  "t2": "Jyotish",
+  "t2Text": "timid and proud at once",
+  "psy": "Psychological",
+  "psyText": "love as shelter",
+  "eso": "Esoteric",
+  "esoText": "tenderness has its tides",
+  "cta1": "Is your Venus in Cancer?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 0.6
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Venus in Cancer?",
+    "You were probably told | you care for everyone.",
+    "But have you ever asked | who knows when you are hurt?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | in a house on a rock | in the tide.",
+    "When the sea drew back, | her friends crossed the sand, | and she laid the table."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "One evening a friend laughed: | You? You never need anything.",
+    "It hurt. | She said nothing."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "She closed the shutters | and let the tide come in.",
+    "Day after day the sand lay bare, | her friends waited, | her door stayed shut.",
+    "The soup went cold | on a table laid for no one."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "One night she opened the door | and crossed the sand | with a lamp.",
+    "It hurt me, she said.",
+    "I did not know, said her friend. | Why did you not tell me?"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Cancer | is a water sign, | the Moon's domicile.",
+    "Shelter, care, | loyalty.",
+    "And Venus is grace, pleasure, | the taste for beauty."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "To the ancient astrologers | Venus is the Moon's guest here. | Both belong to the night. | Her bounds here are fruitful, | skilled, well loved.",
+    "In India it is Shukra in Karka. | The lord is Chandra, the Moon, | whom Shukra counts as an enemy. | The classics speak of a nature | timid and proud, | and of sorrows of the heart."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees tenderness, | care, loyalty;",
+    "and a shadow: | sulking, clinging, nostalgia.",
+    "The esoteric tradition says: | love remembers its shore, | tenderness has its tides."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in Cancer | does not ask you | to hide in your shell.",
+    "It asks you to say what hurts."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "The tide still comes and goes.",
+    "But when the sand is bare, | her door stands open.",
+    "A house has doors | as well as walls."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in Cancer?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and welcoming, unhurried, like an evening by the sea with a table being laid.",
+  "p2": "Here she starts lightly, almost laughing with the friend; then the last sentence drops, quiet and wounded.",
+  "p3": "Here she is subdued and withdrawn, slow, with the patience of days going by; the last sentence is sad and very quiet.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, a little trembling at first, with a pause after each sentence and the last sentence almost whispered, tender and surprised.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: serene for the ancient view, then more grave and compassionate for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like the tide going out; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

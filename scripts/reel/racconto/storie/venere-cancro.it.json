@@ -1,0 +1,244 @@
+{
+ "id": "venere-cancro",
+ "lang": "it",
+ "planet": "venere",
+ "sign": "cancro",
+ "accent": [
+  244,
+  204,
+  196
+ ],
+ "title": [
+  "Venere",
+  "in Cancro"
+ ],
+ "labels": {
+  "place": "Cancro",
+  "placeKeys": "acqua · riparo · cura",
+  "planet": "Venere",
+  "planetKeys": "grazia · piacere · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "ospite della Luna",
+  "t2": "Jyotish",
+  "t2Text": "timida e fiera insieme",
+  "psy": "Psicologica",
+  "psyText": "l'amore come riparo",
+  "eso": "Esoterica",
+  "esoText": "la tenerezza ha le sue maree",
+  "cta1": "Hai Venere in Cancro?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 0.6
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in Cancro?",
+    "Ti avranno detto | che ti prendi cura di tutti.",
+    "Ma ti sei mai chiesto | chi sa quando qualcosa ti fa male?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | in una casa su uno scoglio, | in mezzo alla marea.",
+    "Quando il mare si ritirava, | gli amici attraversavano la sabbia | e lei apparecchiava per tutti."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Una sera un'amica rise: | Tu? A te non serve mai niente.",
+    "Le fece male. | Non disse nulla."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Chiuse le imposte | e lasciò salire la marea.",
+    "Per giorni la sabbia si scoprì, | gli amici aspettarono, | la porta restò chiusa.",
+    "La minestra si raffreddava | su una tavola | apparecchiata per nessuno."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Una notte aprì la porta | e attraversò la sabbia | con un lume.",
+    "Mi ha fatto male, disse.",
+    "Non lo sapevo, disse l'amica. | Perché non me l'hai detto?"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia il Cancro | è un segno d'acqua, | domicilio della Luna.",
+    "Riparo, cura, | lealtà.",
+    "E Venere è la grazia, il piacere, | il gusto per ciò che è bello."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | qui Venere è ospite della Luna. | Entrambe sono della notte. | Qui i suoi termini sono fecondi, | abili, amati dal popolo.",
+    "In India è Shukra in Karka. | Il signore è Chandra, la Luna, | che Shukra conta fra i nemici. | I classici parlano di un'indole | timida e fiera insieme, | e di pene di cuore."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede tenerezza, | cura, lealtà;",
+    "e un'ombra: | broncio, attaccamento, nostalgia.",
+    "La tradizione esoterica dice: | l'amore ricorda la sua riva, | la tenerezza ha le sue maree."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in Cancro | non ti chiede | di chiuderti nel guscio.",
+    "Ti chiede di dire che cosa fa male."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "La marea sale e scende, come sempre.",
+    "Ma quando la sabbia è scoperta, | la sua porta è aperta.",
+    "Una casa ha porte, | non solo muri."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in Cancro?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and welcoming, unhurried, like an evening by the sea with a table being laid.",
+  "p2": "Here she starts lightly, almost laughing with the friend; then the last sentence drops, quiet and wounded.",
+  "p3": "Here she is subdued and withdrawn, slow, with the patience of days going by; the last sentence is sad and very quiet.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, a little trembling at first, with a pause after each sentence and the last sentence almost whispered, tender and surprised.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: serene for the ancient view, then more grave and compassionate for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like the tide going out; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

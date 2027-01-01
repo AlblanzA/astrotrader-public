@@ -1,0 +1,244 @@
+{
+ "id": "venere-cancro",
+ "lang": "ru",
+ "planet": "venere",
+ "sign": "cancro",
+ "accent": [
+  244,
+  204,
+  196
+ ],
+ "title": [
+  "Венера",
+  "в Раке"
+ ],
+ "labels": {
+  "place": "Рак",
+  "placeKeys": "вода · убежище · забота",
+  "planet": "Венера",
+  "planetKeys": "изящество · удовольствие · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "гостья Луны",
+  "t2": "Джйотиш",
+  "t2Text": "и робкая, и гордая",
+  "psy": "Психологическая",
+  "psyText": "любовь как убежище",
+  "eso": "Эзотерическая",
+  "esoText": "у нежности свои приливы",
+  "cta1": "Ваша Венера в Раке?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 0.6
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в Раке?",
+    "Вам наверняка говорили, | что вы заботитесь обо всех.",
+    "Но задумывались ли вы, | кто знает, когда больно вам?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина | в доме на скале, | среди приливов и отливов.",
+    "Когда море отступало, | друзья шли к ней по песку, | и она накрывала стол на всех."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Как-то вечером подруга засмеялась: | Ты? Тебе ведь ничего не нужно.",
+    "Ей стало больно. | Она промолчала."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Она закрыла ставни | и впустила прилив.",
+    "День за днём море отступало, | друзья ждали, | а дверь оставалась закрытой.",
+    "Суп остывал | на столе, накрытом ни для кого."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Однажды ночью она открыла дверь | и перешла по песку | с фонарём.",
+    "Мне было больно, — сказала она.",
+    "Я не знала, — ответила подруга. | Почему ты мне не сказала?"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Рак — | знак воды, | обитель Луны.",
+    "Убежище, забота, | верность.",
+    "А Венера — это изящество, удовольствие, | вкус к прекрасному."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Венера здесь — гостья Луны. | Обе принадлежат ночи. | Её термы здесь плодовиты, | искусны, любимы народом.",
+    "В Индии это Шукра в Карке. | Хозяин знака — Чандра, Луна, | которого Шукра считает врагом. | Классики говорят о нраве | и робком, и гордом, | и о сердечных печалях."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит нежность, | заботу, верность;",
+    "и тень: | обиды, цепкость, тоску по прошлому.",
+    "Эзотерическая традиция говорит: | любовь помнит свой берег, | у нежности свои приливы."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в Раке | не просит | прятаться в панцирь.",
+    "Она просит сказать, что болит."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Прилив приходит и уходит, как всегда.",
+    "Но когда море отступает, | её дверь открыта.",
+    "В доме есть двери, | а не только стены."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в Раке?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and welcoming, unhurried, like an evening by the sea with a table being laid.",
+  "p2": "Here she starts lightly, almost laughing with the friend; then the last sentence drops, quiet and wounded.",
+  "p3": "Here she is subdued and withdrawn, slow, with the patience of days going by; the last sentence is sad and very quiet.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, a little trembling at first, with a pause after each sentence and the last sentence almost whispered, tender and surprised.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: serene for the ancient view, then more grave and compassionate for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like the tide going out; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

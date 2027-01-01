@@ -1,0 +1,244 @@
+{
+ "id": "venere-cancro",
+ "lang": "fr",
+ "planet": "venere",
+ "sign": "cancro",
+ "accent": [
+  244,
+  204,
+  196
+ ],
+ "title": [
+  "Vénus",
+  "en Cancer"
+ ],
+ "labels": {
+  "place": "Cancer",
+  "placeKeys": "eau · abri · soin",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "l'invitée de la Lune",
+  "t2": "Jyotish",
+  "t2Text": "timide et fière à la fois",
+  "psy": "Psychologique",
+  "psyText": "l'amour comme abri",
+  "eso": "Ésotérique",
+  "esoText": "la tendresse a ses marées",
+  "cta1": "As-tu Vénus en Cancer ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 0.6
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en Cancer ?",
+    "On t'a sans doute dit | que tu prends soin de tous.",
+    "Mais t'es-tu déjà demandé | qui sait quand tu as mal ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | dans une maison sur un rocher, | au milieu de la marée.",
+    "Quand la mer se retirait, | ses amis traversaient le sable | et elle mettait la table."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Un soir, une amie dit en riant : | Toi ? Tu n'as jamais besoin de rien.",
+    "Cela lui fit mal. | Elle ne dit rien."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Elle ferma les volets | et laissa monter la marée.",
+    "Jour après jour, la mer se retirait, | ses amis attendaient, | et sa porte restait close.",
+    "La soupe refroidissait | sur une table mise pour personne."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Une nuit, elle ouvrit la porte | et traversa le sable | avec une lampe.",
+    "Ça m'a fait mal, dit-elle.",
+    "Je ne savais pas, dit son amie. | Pourquoi ne me l'as-tu pas dit ?"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Cancer | est un signe d'eau, | le domicile de la Lune.",
+    "Abri, soin, | loyauté.",
+    "Et Vénus, c'est la grâce, le plaisir, | le goût du beau."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | Vénus est ici l'invitée de la Lune. | Toutes deux sont de la nuit. | Ici, ses termes sont féconds, | habiles, aimés du peuple.",
+    "En Inde, c'est Shukra en Karka. | Le maître est Chandra, la Lune, | que Shukra compte parmi ses ennemis. | Les classiques parlent d'une nature | timide et fière, | et de peines de cœur."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit la tendresse, | le soin, la loyauté ;",
+    "et une ombre : | bouder, s'accrocher, la nostalgie.",
+    "La tradition ésotérique dit : | l'amour se souvient de son rivage, | la tendresse a ses marées."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en Cancer | ne te demande pas | de rentrer dans ta coquille.",
+    "Elle te demande de dire ce qui fait mal."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "La marée monte et descend, comme toujours.",
+    "Mais quand la mer se retire, | sa porte est ouverte.",
+    "Une maison a des portes, | pas seulement des murs."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en Cancer ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and welcoming, unhurried, like an evening by the sea with a table being laid.",
+  "p2": "Here she starts lightly, almost laughing with the friend; then the last sentence drops, quiet and wounded.",
+  "p3": "Here she is subdued and withdrawn, slow, with the patience of days going by; the last sentence is sad and very quiet.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, a little trembling at first, with a pause after each sentence and the last sentence almost whispered, tender and surprised.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: serene for the ancient view, then more grave and compassionate for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like the tide going out; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

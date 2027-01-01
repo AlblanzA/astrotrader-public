@@ -1,0 +1,244 @@
+{
+ "id": "venere-cancro",
+ "lang": "zh",
+ "planet": "venere",
+ "sign": "cancro",
+ "accent": [
+  244,
+  204,
+  196
+ ],
+ "title": [
+  "金星",
+  "在巨蟹座"
+ ],
+ "labels": {
+  "place": "巨蟹座",
+  "placeKeys": "水 · 庇護 · 照顧",
+  "planet": "金星",
+  "planetKeys": "優雅 · 愉悅 · 美",
+  "t1": "希臘化",
+  "t1Text": "月亮的客人",
+  "t2": "吠陀占星",
+  "t2Text": "既羞怯又驕傲",
+  "psy": "心理",
+  "psyText": "愛是庇護",
+  "eso": "秘傳",
+  "esoText": "溫柔也有潮汐",
+  "cta1": "你的金星在巨蟹座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 0.6
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 1.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 8,
+   "g": 0.4,
+   "delay": 1.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    1
+   ],
+   "n": 6,
+   "g": 0.35,
+   "delay": 1.0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在巨蟹座嗎？",
+    "也許有人告訴過你，| 你總在照顧所有人。",
+    "可是你有沒有想過，| 誰知道你什麼時候受了傷？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有個女人，| 住在礁石上的小屋裡，| 四周是潮水。",
+    "海水一退，| 朋友們就踏過沙灘而來，| 她為每個人擺好飯桌。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "一天傍晚，一位朋友笑著說：| 你？你從來什麼都不需要。",
+    "這話刺痛了她。| 她什麼也沒說。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "她關上了窗板，| 任潮水漲上來。",
+    "一天又一天，潮水退去，| 朋友們在岸邊等，| 她的門始終關著。",
+    "湯涼了，| 擺好的飯桌無人入座。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "一天夜裡，她打開門，| 提著燈，| 走過了沙灘。",
+    "她說：那句話讓我很痛。",
+    "朋友說：我不知道。| 你怎麼不告訴我呢？"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，巨蟹座 | 是水象星座，| 是月亮的廟。",
+    "庇護、照顧、| 忠誠。",
+    "而金星是優雅、是愉悅，| 是對美的品味。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師看來，| 金星在這裡是月亮的客人。| 兩者同屬夜晚。| 金星在這裡的界 | 多產、靈巧、受人喜愛。",
+    "在印度，巨蟹的宮主是月亮，| 金星把它列為敵星。| 經典說，這樣的性情 | 既羞怯又驕傲，| 也有心事與憂傷。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到溫柔、| 照顧與忠誠；",
+    "也看到陰影：| 生悶氣、黏人、懷舊。",
+    "秘傳的傳統說：| 愛記得自己的岸，| 溫柔也有潮汐。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "巨蟹座的金星 | 並不要求你縮回殼裡。",
+    "它請你說出哪裡疼。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "潮水依舊漲落，一如往常。",
+    "但每當潮水退去，| 她的門就開著。",
+    "家有牆，| 也有門。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在巨蟹座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and welcoming, unhurried, like an evening by the sea with a table being laid.",
+  "p2": "Here she starts lightly, almost laughing with the friend; then the last sentence drops, quiet and wounded.",
+  "p3": "Here she is subdued and withdrawn, slow, with the patience of days going by; the last sentence is sad and very quiet.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, a little trembling at first, with a pause after each sentence and the last sentence almost whispered, tender and surprised.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: serene for the ancient view, then more grave and compassionate for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
+  "p5": "Here she is tender and bright, relief rising gently like the tide going out; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
