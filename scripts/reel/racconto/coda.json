@@ -360,13 +360,13 @@
   {
    "id": "venere-scorpione",
    "stato": {
-    "in_lavorazione": "2027-01-01 02:46 UTC"
+    "in_lavorazione": "2027-01-01 08:52 UTC"
    }
   },
   {
    "id": "venere-sagittario",
    "stato": {
-    "in_lavorazione": "2027-01-01 02:46 UTC"
+    "in_lavorazione": "2027-01-01 08:52 UTC"
    }
   },
   {
@@ -406,16 +406,10 @@
    }
   },
   {
-   "id": "venere-pesci",
-   "stato": {
-    "in_lavorazione": "2027-01-01 08:48 UTC"
-   }
+   "id": "venere-pesci"
   },
   {
-   "id": "luna-casa1",
-   "stato": {
-    "in_lavorazione": "2027-01-01 08:48 UTC"
-   }
+   "id": "luna-casa1"
   },
   {
    "id": "luna-casa2"
