@@ -1,0 +1,220 @@
+{
+ "id": "venere-scorpione",
+ "lang": "zh",
+ "planet": "venere",
+ "sign": "scorpione",
+ "accent": [
+  206,
+  56,
+  128
+ ],
+ "title": [
+  "金星",
+  "在天蠍座"
+ ],
+ "labels": {
+  "place": "天蠍座",
+  "placeKeys": "熱情 · 忠誠 · 深度",
+  "planet": "金星",
+  "planetKeys": "優雅 · 愉悅 · 美",
+  "t1": "希臘化",
+  "t1Text": "岩石間的一朵花",
+  "t2": "吠陀占星",
+  "t2Text": "渴望越強，越要誠實",
+  "psy": "心理",
+  "psyText": "不怕黑暗的愛",
+  "eso": "秘傳",
+  "esoText": "在這裡，愛立下誓言",
+  "cta1": "你的金星在天蠍座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 1.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 1,
+   "g": 0.3,
+   "delay": 0.1
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的金星在天蠍座嗎？",
+    "也許有人告訴過你，| 你在愛裡容易嫉妒。",
+    "可是你有沒有想過，| 你需要什麼才能信任？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人，| 她潛到海裡採珍珠，| 潛得比誰都深。",
+    "上面的小船裡，| 一個男人替她握著繩子。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "可是她不放心。",
+    "每往下潛一小段，| 她就拉一拉繩子：| 你在嗎？",
+    "他就回拉一下。| 每一次都是。| 可她總覺得不夠。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "問得太多，| 她的氣在半路 | 就用完了。",
+    "她從來到不了海底，| 那裡躺著一隻大貝殼。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "有一天，她不再去碰繩子。| 她靜靜地往下潛，| 潛進黑暗，| 一直到海底。",
+    "貝殼自己打開了。",
+    "她拿起珍珠，| 只拉了一下繩子。",
+    "他立刻 | 把她拉了上去。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，天蠍座 | 是水象的固定星座，| 是火星的廟。",
+    "熱情、忠誠、| 深度。",
+    "而金星是優雅、| 愉悅與美。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古人看來，| 天蠍座是火星的廟，| 與金牛座相對：| 後世的占星家 | 說金星在這裡落陷。| 然而在日間盤裡，| 金星主管水象三方；| 在它自己的界裡，| 婚姻有福、虔敬、| 為眾人所愛。",
+    "在印度，宮主是火星，| 金星對它持中立。| 經典裡有一句嚴厲的詩，| 它提醒我們：| 強烈的渴望，| 需要同樣強的誠實。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到熱情、忠誠，| 和不怕黑暗的愛；",
+    "也看到陰影：| 嫉妒、試探、| 要麼全有，要麼全無。",
+    "秘傳的傳統說：| 在這裡，愛立下誓言；| 隱藏的東西 | 也可以很溫柔。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "天蠍座的金星 | 並不要求你少愛一點。",
+    "它請你信任，不索要證據。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她依然潛進 | 黑暗裡。",
+    "但她不再去數 | 繩子拉了幾下。",
+    "親密是一扇 | 從裡面開啟的門。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的金星 | 在天蠍座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, clear and unhurried, like sunlight on still water.",
+  "p2": "Here she is a little restless and anxious, slightly quicker, with small repeated beats; the last sentence falls, unsatisfied.",
+  "p3": "Here she lowers her voice, tired and wistful, almost out of breath; the last sentence is hushed and dark.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the descent is almost whispered, the shell opening is a quiet marvel, and the last sentence is swift and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is serene and sure, like calm deep water; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

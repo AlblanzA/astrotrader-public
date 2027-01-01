@@ -1,0 +1,220 @@
+{
+ "id": "venere-scorpione",
+ "lang": "ru",
+ "planet": "venere",
+ "sign": "scorpione",
+ "accent": [
+  206,
+  56,
+  128
+ ],
+ "title": [
+  "Венера",
+  "в Скорпионе"
+ ],
+ "labels": {
+  "place": "Скорпион",
+  "placeKeys": "страсть · верность · глубина",
+  "planet": "Венера",
+  "planetKeys": "изящество · удовольствие · красота",
+  "t1": "Эллинистическая",
+  "t1Text": "цветок среди скал",
+  "t2": "Джйотиш",
+  "t2Text": "желание требует честности",
+  "psy": "Психологическая",
+  "psyText": "любовь не боится темноты",
+  "eso": "Эзотерическая",
+  "esoText": "здесь любовь даёт клятву",
+  "cta1": "Ваша Венера в Скорпионе?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 1.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 1,
+   "g": 0.3,
+   "delay": 0.1
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Венера в Скорпионе?",
+    "Вам наверняка говорили, | что в любви вы ревнивы.",
+    "Но задумывались ли вы, | что вам нужно, чтобы довериться?",
+    "Я расскажу вам историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина. | Она ныряла за жемчугом | глубже всех.",
+    "Наверху, в лодке, | мужчина держал её верёвку."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Но она ему не доверяла.",
+    "Через каждую сажень | она дёргала верёвку: | ты здесь?",
+    "И он отвечал рывком. | Каждый раз. | Ей всегда было мало."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Она столько спрашивала, | что дыхание кончалось | на полпути.",
+    "Она ни разу не достигла дна, | где лежала большая раковина."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Однажды она оставила верёвку в покое. | Она спускалась молча, | в темноту, | до самого дна.",
+    "Раковина раскрылась сама.",
+    "Она взяла жемчужину | и дёрнула всего один раз.",
+    "И он тут же | поднял её наверх."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Скорпион — | знак воды, фиксированный: | обитель Марса.",
+    "Страсть, верность, | глубина.",
+    "А Венера — это изящество, | удовольствие, красота."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних Скорпион — | обитель Марса, | напротив Тельца: | для Венеры это место, | которое поздние астрологи | называют изгнанием. | Но днём Венера управляет | триплицитетом воды, | а в своих термах она | удачлива в браке, благочестива, | любима всеми.",
+    "В Индии это Шукра во Вришчике: | хозяин знака — Мангала, | к которому Шукра нейтрален. | У классиков есть строгая строфа, | и она предупреждает: | сильное желание | требует сильной честности."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит страсть, верность, | любовь, которая не боится темноты;",
+    "и тень: | ревность, проверки, | всё или ничего.",
+    "Эзотерическая традиция говорит: | здесь любовь даёт клятву, | а скрытое | тоже бывает нежным."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Венера в Скорпионе | не просит | любить меньше.",
+    "Она просит доверять без доказательств."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Она по-прежнему ныряет | в темноту.",
+    "Но больше не считает | рывки.",
+    "Близость — дверь, | что открывается изнутри."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Венера | в Скорпионе?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, clear and unhurried, like sunlight on still water.",
+  "p2": "Here she is a little restless and anxious, slightly quicker, with small repeated beats; the last sentence falls, unsatisfied.",
+  "p3": "Here she lowers her voice, tired and wistful, almost out of breath; the last sentence is hushed and dark.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the descent is almost whispered, the shell opening is a quiet marvel, and the last sentence is swift and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is serene and sure, like calm deep water; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "id": "venere-scorpione",
+ "lang": "fr",
+ "planet": "venere",
+ "sign": "scorpione",
+ "accent": [
+  206,
+  56,
+  128
+ ],
+ "title": [
+  "Vénus",
+  "en Scorpion"
+ ],
+ "labels": {
+  "place": "Scorpion",
+  "placeKeys": "passion · loyauté · profondeur",
+  "planet": "Vénus",
+  "planetKeys": "grâce · plaisir · beauté",
+  "t1": "Hellénistique",
+  "t1Text": "une fleur entre les rochers",
+  "t2": "Jyotish",
+  "t2Text": "désir fort, forte honnêteté",
+  "psy": "Psychologique",
+  "psyText": "aimer sans craindre le noir",
+  "eso": "Ésotérique",
+  "esoText": "ici, l'amour prête serment",
+  "cta1": "As-tu Vénus en Scorpion ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 1.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 1,
+   "g": 0.3,
+   "delay": 0.1
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Vénus en Scorpion ?",
+    "On t'a sans doute dit | que ton amour est jaloux.",
+    "Mais t'es-tu déjà demandé | ce qu'il te faut pour faire confiance ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui plongeait pour les perles, | plus profond que quiconque.",
+    "Là-haut, dans la barque, | un homme tenait sa corde."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mais elle n'avait pas confiance.",
+    "À chaque brasse de descente, | elle tirait sur la corde : | tu es là ?",
+    "Et il répondait d'une secousse. | À chaque fois. | Ce n'était jamais assez."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "À force de demander, | le souffle lui manquait | à mi-chemin.",
+    "Elle n'atteignait jamais le fond, | où reposait le grand coquillage."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Un jour, elle laissa la corde tranquille. | Elle descendit en silence, | dans le noir, | jusqu'au fond.",
+    "Le coquillage s'ouvrit tout seul.",
+    "Elle prit la perle, | et tira une seule fois.",
+    "Et il la remonta | aussitôt."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Scorpion | est un signe d'eau, fixe : | le domicile de Mars.",
+    "Passion, loyauté, | profondeur.",
+    "Et Vénus est grâce, | plaisir, beauté."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les anciens, le Scorpion | est le domicile de Mars, | face au Taureau : | pour Vénus, un lieu | que les astrologues ultérieurs | nomment l'exil. | Pourtant, le jour, Vénus gouverne | la triplicité d'eau, | et dans ses termes elle est | heureuse en mariage, pieuse, | aimée de tous.",
+    "En Inde, c'est Shukra en Vrishchika : | le maître est Mangala, | envers qui Shukra est neutre. | Les classiques ont un verset sévère, | qui avertit : | un désir fort | demande une forte honnêteté."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit passion, loyauté, | un amour qui ne craint pas le noir ;",
+    "et une ombre : | jalousie, mises à l'épreuve, | tout ou rien.",
+    "La tradition ésotérique dit : | ici, l'amour prête serment, | et ce qui est caché | peut aussi être tendre."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vénus en Scorpion | ne te demande pas | d'aimer moins.",
+    "Elle te demande de faire confiance sans preuves."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Elle plonge encore | dans le noir.",
+    "Mais elle ne compte plus | les secousses.",
+    "L'intimité est une porte | qui s'ouvre de l'intérieur."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu Vénus | en Scorpion ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, clear and unhurried, like sunlight on still water.",
+  "p2": "Here she is a little restless and anxious, slightly quicker, with small repeated beats; the last sentence falls, unsatisfied.",
+  "p3": "Here she lowers her voice, tired and wistful, almost out of breath; the last sentence is hushed and dark.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the descent is almost whispered, the shell opening is a quiet marvel, and the last sentence is swift and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is serene and sure, like calm deep water; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

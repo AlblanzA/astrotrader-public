@@ -1,0 +1,220 @@
+{
+ "id": "venere-scorpione",
+ "lang": "it",
+ "planet": "venere",
+ "sign": "scorpione",
+ "accent": [
+  206,
+  56,
+  128
+ ],
+ "title": [
+  "Venere",
+  "in Scorpione"
+ ],
+ "labels": {
+  "place": "Scorpione",
+  "placeKeys": "passione · lealtà · profondità",
+  "planet": "Venere",
+  "planetKeys": "grazia · piacere · bellezza",
+  "t1": "Ellenistica",
+  "t1Text": "un fiore fra le rocce",
+  "t2": "Jyotish",
+  "t2Text": "desiderio forte, forte onestà",
+  "psy": "Psicologica",
+  "psyText": "un amore che non teme il buio",
+  "eso": "Esoterica",
+  "esoText": "qui l'amore presta giuramento",
+  "cta1": "Hai Venere in Scorpione?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 1.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 1,
+   "g": 0.3,
+   "delay": 0.1
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai Venere in Scorpione?",
+    "Ti avranno detto | che il tuo è un amore geloso.",
+    "Ma ti sei mai chiesto | di che cosa hai bisogno per fidarti?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che si tuffava per le perle, | più in fondo di chiunque.",
+    "Su, nella barca, | un uomo le teneva la fune."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ma lei non si fidava.",
+    "A ogni braccio di discesa | tirava la fune: | ci sei?",
+    "E lui rispondeva con uno strappo. | Ogni volta. | Non bastava mai."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "A forza di chiedere, | il fiato finiva | a metà strada.",
+    "Non arrivava mai al fondo, | dove stava la grande conchiglia."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Un giorno lasciò stare la fune. | Scese in silenzio, | nel buio, | fino al fondo.",
+    "La conchiglia si aprì da sola.",
+    "Prese la perla, | e tirò una volta sola.",
+    "E lui la tirò su | subito."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia lo Scorpione | è un segno d'acqua, fisso: | domicilio di Marte.",
+    "Passione, lealtà, | profondità.",
+    "E Venere è grazia, | piacere, bellezza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli antichi lo Scorpione | è domicilio di Marte, | opposto al Toro: | per Venere un luogo | che gli astrologi successivi | chiamano esilio. | Eppure di giorno Venere governa | la triplicità d'acqua, | e nei suoi termini è | fortunata nelle nozze, devota, | amata da tutti.",
+    "In India è Shukra in Vrishchika: | il signore è Mangala, | verso cui Shukra è neutrale. | I classici hanno un verso severo, | che avverte: | un desiderio forte | chiede una forte onestà."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede passione, lealtà, | un amore che non teme il buio;",
+    "e un'ombra: | gelosia, prove, | tutto o niente.",
+    "La tradizione esoterica dice: | qui l'amore presta giuramento, | e ciò che è nascosto | può essere anche tenero."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venere in Scorpione | non ti chiede | di amare di meno.",
+    "Ti chiede di fidarti senza chiedere prove."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Si tuffa ancora | nel buio.",
+    "Ma non conta più | gli strappi.",
+    "L'intimità è una porta | che si apre da dentro."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai Venere | in Scorpione?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, clear and unhurried, like sunlight on still water.",
+  "p2": "Here she is a little restless and anxious, slightly quicker, with small repeated beats; the last sentence falls, unsatisfied.",
+  "p3": "Here she lowers her voice, tired and wistful, almost out of breath; the last sentence is hushed and dark.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the descent is almost whispered, the shell opening is a quiet marvel, and the last sentence is swift and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is serene and sure, like calm deep water; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

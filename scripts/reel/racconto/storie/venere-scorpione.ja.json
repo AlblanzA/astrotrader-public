@@ -1,0 +1,220 @@
+{
+ "id": "venere-scorpione",
+ "lang": "ja",
+ "planet": "venere",
+ "sign": "scorpione",
+ "accent": [
+  206,
+  56,
+  128
+ ],
+ "title": [
+  "金星",
+  "蠍座"
+ ],
+ "labels": {
+  "place": "蠍座",
+  "placeKeys": "情熱 · 忠実さ · 深さ",
+  "planet": "金星",
+  "planetKeys": "優美 · 喜び · 美",
+  "t1": "ヘレニズム",
+  "t1Text": "岩の間に咲く花",
+  "t2": "ジョーティシュ",
+  "t2Text": "強い望みには強い正直さ",
+  "psy": "心理",
+  "psyText": "闇を恐れない愛",
+  "eso": "秘教",
+  "esoText": "ここで愛は誓いを立てる",
+  "cta1": "あなたの金星は蠍座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 1.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 1,
+   "g": 0.3,
+   "delay": 0.1
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの金星は蠍座にありますか。",
+    "きっと言われたことがあるでしょう。| 恋では嫉妬深い人だと。",
+    "でも、考えたことはありますか。| 信じるために、何が必要なのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかし、真珠をとりに | 誰よりも深くもぐる | 女の人がいました。",
+    "上の小舟では、ひとりの男が | 彼女の綱を握っていました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "けれど彼女は、| 信じきれませんでした。",
+    "ひとかきごとに | 綱を引きます。| そこにいるの、と。",
+    "男はひと引きで答えました。| 毎回、かならず。| それでも足りませんでした。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "たずねてばかりいるので、| 息は途中で | 尽きてしまいます。",
+    "大きな貝のある海の底には、| 一度も届きませんでした。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "ある日、彼女は | 綱にふれませんでした。| 黙って、闇のなかを、| 底までおりていきました。",
+    "貝はひとりでに開きました。",
+    "彼女は真珠を手にとり、| 一度だけ綱を引きました。",
+    "男はすぐに、| 彼女を引き上げました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で蠍座は、| 水のサイン、不動のサイン。| 火星のドミサイルです。",
+    "情熱、忠実さ、| 深さ。",
+    "そして金星は、優美さ、| 喜び、美しさです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 蠍座は火星のドミサイル。| 牡牛座の向かいにあり、| 後の占星術師は、| 金星のこの位置を | デトリメントと呼びます。| それでも昼は、金星が | 水の三区分を司ります。| 自分のタームでは、| 結婚に恵まれ、敬虔で、| 誰からも愛されます。",
+    "インドでは、ヴリシュチカのシュクラ。| 主はマンガラ、つまり火星で、| 金星は彼に対して中立です。| 古典には厳しい詩句があり、| こう戒めます。| 強い望みは、| 強い正直さを求める、と。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、情熱、忠実さ、| 闇を恐れない愛。",
+    "そして影。| 嫉妬、試すこと、| すべてか無か。",
+    "秘教の伝統は言います。| ここで愛は誓いを立てる。| 隠れているものも、| 優しいことがある、と。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "蠍座の金星は、| 愛を減らせとは言いません。",
+    "証拠を求めずに、信じること。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "彼女はいまも、| 闇へもぐっていきます。",
+    "けれどもう、| 引きの数はかぞえません。",
+    "親密さは、| 内側から開く扉。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの金星は | 蠍座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, clear and unhurried, like sunlight on still water.",
+  "p2": "Here she is a little restless and anxious, slightly quicker, with small repeated beats; the last sentence falls, unsatisfied.",
+  "p3": "Here she lowers her voice, tired and wistful, almost out of breath; the last sentence is hushed and dark.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the descent is almost whispered, the shell opening is a quiet marvel, and the last sentence is swift and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is serene and sure, like calm deep water; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "id": "venere-scorpione",
+ "lang": "en",
+ "planet": "venere",
+ "sign": "scorpione",
+ "accent": [
+  206,
+  56,
+  128
+ ],
+ "title": [
+  "Venus",
+  "in Scorpio"
+ ],
+ "labels": {
+  "place": "Scorpio",
+  "placeKeys": "passion · loyalty · depth",
+  "planet": "Venus",
+  "planetKeys": "grace · pleasure · beauty",
+  "t1": "Hellenistic",
+  "t1Text": "a flower among the rocks",
+  "t2": "Jyotish",
+  "t2Text": "strong desire, strong honesty",
+  "psy": "Psychological",
+  "psyText": "a love unafraid of the dark",
+  "eso": "Esoteric",
+  "esoText": "here love swears an oath",
+  "cta1": "Is your Venus in Scorpio?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 1.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 1,
+   "g": 0.3,
+   "delay": 0.1
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Venus in Scorpio?",
+    "You were surely told | you are jealous in love.",
+    "But have you ever asked | what you need to trust?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who dived for pearls, | deeper than anyone.",
+    "Up in the boat, | a man held her rope."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "But she did not trust him.",
+    "At every arm's length of rope | she tugged: | are you there?",
+    "And he answered with a tug. | Every time. | It was never enough."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "With all that asking, | her breath ran out | halfway down.",
+    "She never reached the bottom, | where the great shell lay."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "One day she let the rope be. | She went down in silence, | into the dark, | all the way down.",
+    "The shell opened by itself.",
+    "She took the pearl, | and tugged just once.",
+    "And he pulled her up | at once."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Scorpio | is a fixed water sign, | the domicile of Mars.",
+    "Passion, loyalty, | depth.",
+    "And Venus is grace, | pleasure, beauty."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancients, Scorpio | is the domicile of Mars, | opposite Taurus: | later astrologers | call it exile for Venus. | Yet by day Venus rules | the water triplicity, | and in her own bounds she is | lucky in marriage, pious, | loved by everyone.",
+    "In India, Shukra in Vrishchika: | its lord is Mangala, | towards whom Shukra is neutral. | The classics have a stern verse, | and a warning: | strong desire asks | for strong honesty."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees passion, loyalty, | a love unafraid of the dark;",
+    "and a shadow: | jealousy, tests, | all or nothing.",
+    "The esoteric tradition says: | here love swears an oath, | and what is hidden | can also be tender."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus in Scorpio | does not ask you | to love less.",
+    "It asks you to trust without demanding proof."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She still dives | into the dark.",
+    "But she has stopped | counting the tugs.",
+    "Intimacy is a door | that opens from inside."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Venus | in Scorpio?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, clear and unhurried, like sunlight on still water.",
+  "p2": "Here she is a little restless and anxious, slightly quicker, with small repeated beats; the last sentence falls, unsatisfied.",
+  "p3": "Here she lowers her voice, tired and wistful, almost out of breath; the last sentence is hushed and dark.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the descent is almost whispered, the shell opening is a quiet marvel, and the last sentence is swift and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is serene and sure, like calm deep water; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

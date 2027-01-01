@@ -1,0 +1,220 @@
+{
+ "id": "venere-scorpione",
+ "lang": "es",
+ "planet": "venere",
+ "sign": "scorpione",
+ "accent": [
+  206,
+  56,
+  128
+ ],
+ "title": [
+  "Venus",
+  "en Escorpio"
+ ],
+ "labels": {
+  "place": "Escorpio",
+  "placeKeys": "pasión · lealtad · profundidad",
+  "planet": "Venus",
+  "planetKeys": "gracia · placer · belleza",
+  "t1": "Helenística",
+  "t1Text": "una flor entre las rocas",
+  "t2": "Jyotish",
+  "t2Text": "deseo fuerte, honestidad fuerte",
+  "psy": "Psicológica",
+  "psyText": "un amor sin miedo a lo oscuro",
+  "eso": "Esotérica",
+  "esoText": "aquí el amor presta juramento",
+  "cta1": "¿Tienes Venus en Escorpio?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 1.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 1,
+   "g": 0.3,
+   "delay": 0.1
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes Venus en Escorpio?",
+    "Te habrán dicho | que tu amor es celoso.",
+    "Pero ¿te has preguntado | qué necesitas para confiar?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | que buceaba en busca de perlas, | más hondo que nadie.",
+    "Arriba, en la barca, | un hombre le sostenía la cuerda."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Pero ella no se fiaba.",
+    "A cada brazada de descenso | tiraba de la cuerda: | ¿estás ahí?",
+    "Y él respondía con un tirón. | Cada vez. | Nunca bastaba."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "De tanto preguntar, | se le acababa el aire | a mitad de camino.",
+    "Nunca llegaba al fondo, | donde estaba la gran concha."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Un día dejó en paz la cuerda. | Bajó en silencio, | en la oscuridad, | hasta el fondo.",
+    "La concha se abrió sola.",
+    "Tomó la perla, | y tiró una sola vez.",
+    "Y él la subió | enseguida."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Escorpio | es un signo de agua, fijo: | domicilio de Marte.",
+    "Pasión, lealtad, | profundidad.",
+    "Y Venus es gracia, | placer, belleza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los antiguos, Escorpio | es domicilio de Marte, | opuesto a Tauro: | para Venus, un lugar | que los astrólogos posteriores | llaman exilio. | Pero de día Venus rige | la triplicidad de agua, | y en sus términos es | afortunada en el matrimonio, | devota, querida por todos.",
+    "En la India es Shukra en Vrishchika: | su señor es Mangala, | con quien Shukra es neutral. | Los clásicos tienen un verso severo, | que advierte: | un deseo fuerte | pide una honestidad fuerte."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve pasión, lealtad, | un amor que no teme la oscuridad;",
+    "y una sombra: | celos, pruebas, | todo o nada.",
+    "La tradición esotérica dice: | aquí el amor presta juramento, | y lo escondido | también puede ser tierno."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Venus en Escorpio | no te pide | amar menos.",
+    "Te pide confiar sin exigir pruebas."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Sigue buceando | en la oscuridad.",
+    "Pero ya no cuenta | los tirones.",
+    "La intimidad es una puerta | que se abre desde dentro."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes Venus | en Escorpio?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, clear and unhurried, like sunlight on still water.",
+  "p2": "Here she is a little restless and anxious, slightly quicker, with small repeated beats; the last sentence falls, unsatisfied.",
+  "p3": "Here she lowers her voice, tired and wistful, almost out of breath; the last sentence is hushed and dark.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the descent is almost whispered, the shell opening is a quiet marvel, and the last sentence is swift and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is serene and sure, like calm deep water; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "id": "venere-scorpione",
+ "lang": "pt",
+ "planet": "venere",
+ "sign": "scorpione",
+ "accent": [
+  206,
+  56,
+  128
+ ],
+ "title": [
+  "Vênus",
+  "em Escorpião"
+ ],
+ "labels": {
+  "place": "Escorpião",
+  "placeKeys": "paixão · lealdade · profundidade",
+  "planet": "Vênus",
+  "planetKeys": "graça · prazer · beleza",
+  "t1": "Helenística",
+  "t1Text": "uma flor entre as rochas",
+  "t2": "Jyotish",
+  "t2Text": "desejo forte, honestidade forte",
+  "psy": "Psicológica",
+  "psyText": "um amor que não teme o escuro",
+  "eso": "Esotérica",
+  "esoText": "aqui o amor faz um juramento",
+  "cta1": "Tem Vênus em Escorpião?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 1.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 1,
+   "g": 0.3,
+   "delay": 0.1
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Vênus em Escorpião?",
+    "Devem ter lhe dito | que o seu amor é ciumento.",
+    "Mas você já se perguntou | do que precisa para confiar?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que mergulhava atrás de pérolas, | mais fundo que ninguém.",
+    "Lá em cima, no barco, | um homem segurava a corda dela."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mas ela não confiava.",
+    "A cada braça de descida | puxava a corda: | você está aí?",
+    "E ele respondia com um puxão. | Toda vez. | Nunca bastava."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "De tanto perguntar, | o fôlego acabava | no meio do caminho.",
+    "Ela nunca chegava ao fundo, | onde ficava a grande concha."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Um dia ela deixou a corda em paz. | Desceu em silêncio, | no escuro, | até o fundo.",
+    "A concha se abriu sozinha.",
+    "Ela pegou a pérola | e puxou uma vez só.",
+    "E ele a puxou para cima | na mesma hora."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Escorpião | é um signo de água, fixo: | domicílio de Marte.",
+    "Paixão, lealdade, | profundidade.",
+    "E Vênus é graça, | prazer, beleza."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os antigos, Escorpião | é domicílio de Marte, | oposto a Touro: | para Vênus, um lugar | que os astrólogos posteriores | chamam de exílio. | Mas de dia Vênus rege | a triplicidade de água, | e nos seus termos é | afortunada no casamento, | devota, amada por todos.",
+    "Na Índia é Shukra em Vrishchika: | o senhor é Mangala, | com quem Shukra é neutro. | Os clássicos têm um verso severo, | que avisa: | um desejo forte | pede uma honestidade forte."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê paixão, lealdade, | um amor que não teme o escuro;",
+    "e uma sombra: | ciúme, testes, | tudo ou nada.",
+    "A tradição esotérica diz: | aqui o amor faz um juramento, | e o que está escondido | também pode ser terno."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Vênus em Escorpião | não pede que você | ame menos.",
+    "Pede que confie sem exigir provas."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ela ainda mergulha | no escuro.",
+    "Mas já não conta | os puxões.",
+    "A intimidade é uma porta | que se abre por dentro."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem Vênus | em Escorpião?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, clear and unhurried, like sunlight on still water.",
+  "p2": "Here she is a little restless and anxious, slightly quicker, with small repeated beats; the last sentence falls, unsatisfied.",
+  "p3": "Here she lowers her voice, tired and wistful, almost out of breath; the last sentence is hushed and dark.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the descent is almost whispered, the shell opening is a quiet marvel, and the last sentence is swift and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is serene and sure, like calm deep water; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

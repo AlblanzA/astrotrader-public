@@ -1,0 +1,220 @@
+{
+ "id": "venere-scorpione",
+ "lang": "hi",
+ "planet": "venere",
+ "sign": "scorpione",
+ "accent": [
+  206,
+  56,
+  128
+ ],
+ "title": [
+  "शुक्र",
+  "वृश्चिक में"
+ ],
+ "labels": {
+  "place": "वृश्चिक",
+  "placeKeys": "आवेग · निष्ठा · गहराई",
+  "planet": "शुक्र",
+  "planetKeys": "लालित्य · आनंद · सौंदर्य",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "चट्टानों के बीच एक फूल",
+  "t2": "ज्योतिष",
+  "t2Text": "प्रबल चाह, प्रबल ईमानदारी",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "अँधेरे से न डरने वाला प्रेम",
+  "eso": "गूढ़",
+  "esoText": "यहाँ प्रेम शपथ लेता है",
+  "cta1": "क्या आपका शुक्र वृश्चिक में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 1.2
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    2
+   ],
+   "n": 2,
+   "g": 0.3,
+   "delay": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    3
+   ],
+   "n": 1,
+   "g": 0.3,
+   "delay": 0.1
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    2
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका शुक्र वृश्चिक में है?",
+    "आपसे शायद कहा गया होगा | कि प्रेम में आप ईर्ष्यालु हैं।",
+    "पर क्या आपने कभी सोचा है | कि भरोसा करने के लिए | आपको क्या चाहिए?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक थी स्त्री, | जो मोतियों के लिए गोता लगाती थी, | सबसे गहरा।",
+    "ऊपर नाव में एक आदमी | उसकी रस्सी थामे रहता था।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "पर उसे भरोसा नहीं था।",
+    "हर हाथ भर उतरकर | वह रस्सी खींचती: | तुम हो न?",
+    "और वह एक झटके से जवाब देता। | हर बार। | फिर भी उसे कम ही लगता।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "इतना पूछते-पूछते | उसकी साँस आधे रास्ते में ही | चुक जाती।",
+    "वह कभी तल तक नहीं पहुँची, | जहाँ बड़ी सीप पड़ी थी।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "एक दिन उसने रस्सी को छुआ ही नहीं। | वह चुपचाप उतरी, | अँधेरे में, | तल तक।",
+    "सीप अपने आप खुल गई।",
+    "उसने मोती उठाया | और बस एक बार रस्सी खींची।",
+    "और उसने तुरंत | उसे ऊपर खींच लिया।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में वृश्चिक | जल तत्व की स्थिर राशि है, | मंगल की स्वराशि।",
+    "आवेग, निष्ठा, | गहराई।",
+    "और शुक्र है लालित्य, | आनंद और सौंदर्य।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | वृश्चिक मंगल की स्वराशि है, | वृषभ के सामने: | शुक्र के लिए वह स्थान | जिसे बाद के ज्योतिषी | निर्वासन कहते हैं। | फिर भी दिन में शुक्र | जल त्रिकोण का स्वामी है, | और अपनी सीमा में वह | विवाह में भाग्यशाली, श्रद्धालु | और सबका प्रिय है।",
+    "भारत में यह वृश्चिक का शुक्र है: | स्वामी मंगल है, | जिसके प्रति शुक्र सम है। | शास्त्रों में एक कठोर श्लोक है, | जो चेताता है: | प्रबल चाह | प्रबल ईमानदारी माँगती है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान देखता है आवेग, निष्ठा, | अँधेरे से न डरने वाला प्रेम;",
+    "और एक छाया: | ईर्ष्या, परीक्षाएँ, | सब कुछ या कुछ नहीं।",
+    "गूढ़ परंपरा कहती है: | यहाँ प्रेम शपथ लेता है, | और जो छिपा है, | वह कोमल भी हो सकता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "वृश्चिक का शुक्र | कम प्रेम करने को नहीं कहता।",
+    "वह कहता है: प्रमाण माँगे बिना | भरोसा कीजिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह आज भी | अँधेरे में गोता लगाती है।",
+    "पर अब वह | झटके नहीं गिनती।",
+    "निकटता वह दरवाज़ा है | जो भीतर से खुलता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका शुक्र | वृश्चिक में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm, clear and unhurried, like sunlight on still water.",
+  "p2": "Here she is a little restless and anxious, slightly quicker, with small repeated beats; the last sentence falls, unsatisfied.",
+  "p3": "Here she lowers her voice, tired and wistful, almost out of breath; the last sentence is hushed and dark.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with a pause after each sentence; the descent is almost whispered, the shell opening is a quiet marvel, and the last sentence is swift and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a wide pause between the two sentences.",
+  "p5": "Here she is serene and sure, like calm deep water; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
