@@ -490,10 +490,16 @@
    }
   },
   {
-   "id": "luna-casa4"
+   "id": "luna-casa4",
+   "stato": {
+    "in_lavorazione": "2027-01-01 12:50 UTC"
+   }
   },
   {
-   "id": "luna-casa5"
+   "id": "luna-casa5",
+   "stato": {
+    "in_lavorazione": "2027-01-01 12:50 UTC"
+   }
   },
   {
    "id": "luna-casa6"
