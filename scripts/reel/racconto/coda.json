@@ -612,10 +612,16 @@
    }
   },
   {
-   "id": "luna-casa10"
+   "id": "luna-casa10",
+   "stato": {
+    "in_lavorazione": "2027-01-01 18:47 UTC"
+   }
   },
   {
-   "id": "luna-casa11"
+   "id": "luna-casa11",
+   "stato": {
+    "in_lavorazione": "2027-01-01 18:47 UTC"
+   }
   },
   {
    "id": "luna-casa12"
