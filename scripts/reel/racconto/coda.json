@@ -360,13 +360,37 @@
   {
    "id": "venere-scorpione",
    "stato": {
-    "in_lavorazione": "2027-01-01 08:52 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-01"
    }
   },
   {
    "id": "venere-sagittario",
    "stato": {
-    "in_lavorazione": "2027-01-01 08:52 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-01"
    }
   },
   {
