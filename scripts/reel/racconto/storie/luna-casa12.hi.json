@@ -1,0 +1,256 @@
+{
+ "id": "luna-casa12",
+ "lang": "hi",
+ "planet": "luna",
+ "house": 12,
+ "accent": [
+  150,
+  128,
+  255
+ ],
+ "title": [
+  "चंद्रमा",
+  "बारहवें भाव में"
+ ],
+ "labels": {
+  "place": "बारहवाँ भाव",
+  "placeKeys": "एकांत · रहस्य · अंतर्मन",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · स्मृति · आश्रय",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "कठिन राह, परखा विश्वास",
+  "t2": "ज्योतिष",
+  "t2Text": "एकांत, छोड़ना",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "सब महसूस करना, कम कहना",
+  "eso": "गूढ़",
+  "esoText": "अमावस्या भी काम करती है",
+  "cta1": "क्या आपका चंद्रमा बारहवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा बारहवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप बहुत छिपते हैं।",
+    "पर जब कोई नहीं देखता, | तब क्या होता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक स्त्री थी, | जो शहतूत के बाग़ के किनारे | रेशम के कीड़े पालती थी।",
+    "रात को पूरा घर फुसफुसाता था: | पत्तों के बीच | हज़ार नन्हे मुँह।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "वह सब कुछ महसूस करती थी। | जो उदास आता, | हल्का होकर जाता। | और उदासी उसके पास रह जाती।",
+    "उसका दरवाज़ा हमेशा खुला था। | उसे बंद करना | कठोर लगता था।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक शाम घर चुप हो गया। | हर कीड़ा | अपने कोए में बंद हो गया था।",
+    "क्या वे चले गए? | एक छोटे लड़के ने पूछा। | नहीं, उसने कहा। | वे काम कर रहे हैं।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "और उसने अपने ही शब्द सुने। | उस रात, पहली बार, | उसने दरवाज़ा बंद किया।",
+    "एक दीया। कोई आवाज़ नहीं। | वह दूसरों के आँसू रोई, | फिर अपने। | फिर सो गई।",
+    "और अँधेरे में | एक कोया चमकने लगा।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में बारहवाँ भाव | अभी-अभी उदित आकाश है, | जो पूर्व में नीचे ठहरा है।",
+    "एकांत, रहस्य, | आंतरिक जीवन।",
+    "और चंद्रमा है भावना, स्मृति, | और आश्रय की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | यह कठिन स्थान था: | थकाने वाली यात्राएँ, | कभी छला गया विश्वास।",
+    "भारत के शास्त्र कठोर हैं: | उदासी, अकेलापन। | पर यह निद्रा और मोक्ष का | भाव भी है: | मन छोड़ना सीखता है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान वे भावनाएँ देखता है | जो परदे के पीछे घटती हैं: | स्वप्न, सहानुभूति, | एकांत की ज़रूरत।",
+    "एकांत में जाना दोष नहीं: | कुआँ इसी तरह | फिर भरता है।",
+    "गूढ़ परंपरा | अमावस्या को देखती है, | उस चंद्रमा को जो दिखता नहीं:",
+    "छिपा चंद्रमा भी | चंद्रमा ही है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "बारहवें भाव का चंद्रमा | ग़ायब होने को नहीं कहता।",
+    "वह कहता है, मौन को जगह दीजिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "जब उसने दरवाज़ा फिर खोला, | कोयों से एक-एक करके | सफ़ेद पंख निकले।",
+    "अब कभी-कभी | उसका दरवाज़ा बंद रहता है। | और सब जानते हैं | कि वह लौट आएगी।",
+    "मौन भी | अपना काम करता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | बारहवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, hushed and full of wonder, leaning in to listen to a very small sound.",
+  "p2": "Here she is tender and a little weary, as if carrying something for someone; the last sentence is almost an excuse.",
+  "p3": "Here she is surprised by the silence, almost whispering; the boy's question is small and worried, the woman's answer calm and sure.",
+  "p4": "Here she tells the most moving moment of the tale: slow, very close, a voice in a dark room; a full pause before the last sentence, which opens into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like opening a door in the morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

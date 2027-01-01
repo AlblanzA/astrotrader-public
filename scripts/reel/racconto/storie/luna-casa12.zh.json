@@ -1,0 +1,256 @@
+{
+ "id": "luna-casa12",
+ "lang": "zh",
+ "planet": "luna",
+ "house": 12,
+ "accent": [
+  150,
+  128,
+  255
+ ],
+ "title": [
+  "月亮",
+  "在第12宮"
+ ],
+ "labels": {
+  "place": "第12宮",
+  "placeKeys": "獨處 · 秘密 · 內心",
+  "planet": "月亮",
+  "planetKeys": "情感 · 記憶 · 庇護",
+  "t1": "希臘化",
+  "t1Text": "旅途勞頓，信任受考驗",
+  "t2": "吠陀占星",
+  "t2Text": "退隱與放下",
+  "psy": "心理",
+  "psyText": "感受一切，言之甚少",
+  "eso": "秘傳",
+  "esoText": "新月也在工作",
+  "cta1": "你的月亮在第12宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在第十二宮嗎？",
+    "人們常說，| 你總是躲起來。",
+    "可是沒有人看見的時候，| 發生了什麼呢？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人，| 在桑樹林邊養蠶。",
+    "每到夜裡，| 整座屋子都在低語：| 葉子中間，| 有一千張小小的嘴。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "她什麼都感受得到。| 誰傷心地走進來，| 就輕鬆地走出去。| 傷心，卻留在她這裡。",
+    "她的門總是開著。| 關上門，| 她覺得太無情。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天晚上，屋子安靜了。| 每一條蠶 | 都把自己關進了繭裡。",
+    "牠們走了嗎？| 一個小男孩問。| 沒有，她說。| 牠們在工作。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "她聽見了自己的話。| 那天夜裡，第一次，| 她關上了門。",
+    "一盞燈。沒有聲音。| 她流完了別人的眼淚，| 又流自己的。| 然後她睡著了。",
+    "黑暗中，| 一個繭開始發光。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第十二宮 | 是剛剛升起的天空，| 還低低地掛在東方。",
+    "獨處、秘密、| 內心生活。",
+    "而月亮是情感，是記憶，| 是對庇護的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中，| 這是勞苦之位：| 旅途疲憊，| 信任有時落空。",
+    "在印度，經典說得嚴厲：| 憂傷、孤立。| 但這裡也是 | 睡眠與解脫之宮：| 心，學會放下。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到 | 在幕後發生的情感：| 夢、共情、| 對獨處的需要。",
+    "退隱不是缺點：| 井，就是這樣 | 重新蓄滿的。",
+    "秘傳的傳統 | 望著新月，| 那個沒有人看見的月亮：",
+    "隱去的月亮，| 依然是月亮。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十二宮的月亮 | 並不要求你消失。",
+    "它請你為寂靜留出位置。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "當她再次打開門，| 繭裡飛出了 | 白色的翅膀，一對又一對。",
+    "如今，她的門 | 有時會關上。| 大家都知道，| 她會回來的。",
+    "沉默，| 也在做它的工作。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在第十二宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, hushed and full of wonder, leaning in to listen to a very small sound.",
+  "p2": "Here she is tender and a little weary, as if carrying something for someone; the last sentence is almost an excuse.",
+  "p3": "Here she is surprised by the silence, almost whispering; the boy's question is small and worried, the woman's answer calm and sure.",
+  "p4": "Here she tells the most moving moment of the tale: slow, very close, a voice in a dark room; a full pause before the last sentence, which opens into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like opening a door in the morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

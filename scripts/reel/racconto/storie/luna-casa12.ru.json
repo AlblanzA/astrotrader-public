@@ -1,0 +1,256 @@
+{
+ "id": "luna-casa12",
+ "lang": "ru",
+ "planet": "luna",
+ "house": 12,
+ "accent": [
+  150,
+  128,
+  255
+ ],
+ "title": [
+  "Луна",
+  "в 12-м доме"
+ ],
+ "labels": {
+  "place": "12-й дом",
+  "placeKeys": "уединение · тайны · глубина",
+  "planet": "Луна",
+  "planetKeys": "чувства · память · укрытие",
+  "t1": "Эллинистическая",
+  "t1Text": "усталость и риск доверия",
+  "t2": "Джйотиш",
+  "t2Text": "уединение, отпускание",
+  "psy": "Психологическая",
+  "psyText": "чувствовать всё, молчать",
+  "eso": "Эзотерическая",
+  "esoText": "и новолуние трудится",
+  "cta1": "Ваша Луна в 12-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в двенадцатом доме?",
+    "Вам наверняка говорили, | что вы слишком прячетесь.",
+    "Но что происходит, | когда никто не смотрит?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | которая растила шелкопрядов | на краю тутовой рощи.",
+    "По ночам весь дом шептал: | тысяча крошечных ртов | среди листьев."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Она чувствовала всё. | Кто входил печальным, | уходил с лёгким сердцем. | А печаль оставалась у неё.",
+    "Её дверь была всегда открыта. | Закрыть её | казалось недобрым."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды вечером дом затих. | Каждый шелкопряд | закрылся в своём коконе.",
+    "Они ушли? | спросил маленький мальчик. | Нет, сказала она. | Они трудятся."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "И она услышала свои слова. | В ту ночь, впервые, | она закрыла дверь.",
+    "Одна лампа. Ни одного голоса. | Она выплакала чужие слёзы, | потом свои. | Потом уснула.",
+    "И в темноте | один кокон начал светиться."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии двенадцатый дом — | это небо, которое только что взошло | и ещё низко на востоке.",
+    "Уединение, тайны, | внутренняя жизнь.",
+    "А Луна — это чувства, память, | потребность в укрытии."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | это было трудное место: | утомительные поездки, | порой обманутое доверие.",
+    "В Индии классики суровы: | печаль, одиночество. | Но это и дом | сна и освобождения: | ум учится отпускать."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит чувства, | которые живут за кулисами: | сны, сопереживание, | потребность в уединении.",
+    "Уходить в себя — не изъян: | так колодец | снова наполняется.",
+    "Эзотерическая традиция | смотрит на новолуние, | на Луну, которую никто не видит:",
+    "скрытая Луна — | всё равно Луна."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в двенадцатом доме | не просит исчезнуть.",
+    "Она просит дать место тишине."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Когда она снова открыла дверь, | из коконов, один за другим, | вышли белые крылья.",
+    "Теперь иногда | её дверь закрыта. | И все знают, | что она вернётся.",
+    "Тишина | тоже работает."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в двенадцатом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, hushed and full of wonder, leaning in to listen to a very small sound.",
+  "p2": "Here she is tender and a little weary, as if carrying something for someone; the last sentence is almost an excuse.",
+  "p3": "Here she is surprised by the silence, almost whispering; the boy's question is small and worried, the woman's answer calm and sure.",
+  "p4": "Here she tells the most moving moment of the tale: slow, very close, a voice in a dark room; a full pause before the last sentence, which opens into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like opening a door in the morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

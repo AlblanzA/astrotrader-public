@@ -1,0 +1,256 @@
+{
+ "id": "luna-casa12",
+ "lang": "pt",
+ "planet": "luna",
+ "house": 12,
+ "accent": [
+  150,
+  128,
+  255
+ ],
+ "title": [
+  "Lua",
+  "na casa 12"
+ ],
+ "labels": {
+  "place": "Casa 12",
+  "placeKeys": "solidão · segredos · vida interior",
+  "planet": "Lua",
+  "planetKeys": "emoções · memória · abrigo",
+  "t1": "Helenística",
+  "t1Text": "cansaço, confiança à prova",
+  "t2": "Jyotish",
+  "t2Text": "recolhimento, soltar",
+  "psy": "Psicológica",
+  "psyText": "sentir tudo, dizer pouco",
+  "eso": "Esotérica",
+  "esoText": "a Lua nova também trabalha",
+  "cta1": "Você tem a Lua na casa 12?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua na casa doze?",
+    "Devem ter lhe dito | que você se esconde demais.",
+    "Mas o que acontece | quando ninguém está olhando?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que criava bichos-da-seda, | à beira de um campo de amoreiras.",
+    "À noite, a casa inteira sussurrava: | mil bocas minúsculas | entre as folhas."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ela sentia tudo. | Quem entrava triste | saía mais leve. | E a tristeza ficava com ela.",
+    "A porta dela estava sempre aberta. | Fechá-la | parecia falta de carinho."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma noite, a casa se calou. | Cada bichinho | tinha se fechado num casulo.",
+    "Eles foram embora? | perguntou um menino. | Não, disse ela. | Estão trabalhando."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "E ela ouviu as próprias palavras. | Naquela noite, pela primeira vez, | fechou a porta.",
+    "Uma lâmpada. Nenhuma voz. | Chorou as lágrimas dos outros, | depois as suas. | Depois dormiu.",
+    "E, no escuro, | um casulo começou a brilhar."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa doze | é o céu que acabou de nascer, | ainda baixo no leste.",
+    "Solidão, segredos, | vida interior.",
+    "E a Lua é emoção, memória, | a necessidade de abrigo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos | era um lugar trabalhoso: | viagens que cansam, | confiança às vezes traída.",
+    "Na Índia os clássicos são severos: | tristeza, isolamento. | Mas é também a casa | do sono e da libertação: | a mente aprende a soltar."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê emoções | que acontecem nos bastidores: | sonhos, empatia, | necessidade de solidão.",
+    "Recolher-se não é um defeito: | é assim que o poço | volta a encher.",
+    "A tradição esotérica | olha para a Lua nova, | aquela que ninguém vê:",
+    "uma Lua escondida | ainda é Lua."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua na casa doze | não pede que você desapareça.",
+    "Pede que abra espaço ao silêncio."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Quando ela reabriu a porta, | dos casulos saíram | asas brancas, uma a uma.",
+    "Agora, de vez em quando, | a porta dela fica fechada. | E todos sabem | que ela vai voltar.",
+    "O silêncio | também trabalha."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | na casa doze?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, hushed and full of wonder, leaning in to listen to a very small sound.",
+  "p2": "Here she is tender and a little weary, as if carrying something for someone; the last sentence is almost an excuse.",
+  "p3": "Here she is surprised by the silence, almost whispering; the boy's question is small and worried, the woman's answer calm and sure.",
+  "p4": "Here she tells the most moving moment of the tale: slow, very close, a voice in a dark room; a full pause before the last sentence, which opens into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like opening a door in the morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

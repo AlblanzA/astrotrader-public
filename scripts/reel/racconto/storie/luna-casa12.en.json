@@ -1,0 +1,256 @@
+{
+ "id": "luna-casa12",
+ "lang": "en",
+ "planet": "luna",
+ "house": 12,
+ "accent": [
+  150,
+  128,
+  255
+ ],
+ "title": [
+  "The Moon",
+  "in the 12th house"
+ ],
+ "labels": {
+  "place": "12th house",
+  "placeKeys": "solitude · secrets · inner life",
+  "planet": "Moon",
+  "planetKeys": "feelings · memory · shelter",
+  "t1": "Hellenistic",
+  "t1Text": "tiring roads, trust tested",
+  "t2": "Jyotish",
+  "t2Text": "withdrawal, letting go",
+  "psy": "Psychological",
+  "psyText": "feeling all, saying little",
+  "eso": "Esoteric",
+  "esoText": "even the new Moon is at work",
+  "cta1": "Is your Moon in the 12th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in the twelfth house?",
+    "You were probably told | that you hide too much.",
+    "But what happens | while no one is looking?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who raised silkworms, | at the edge of a mulberry grove.",
+    "At night the whole house whispered: | a thousand tiny mouths | among the leaves."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "She felt everything. | Whoever came in sad | went away lighter. | And the sadness stayed with her.",
+    "Her door was always open. | To close it | seemed unkind."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One evening the house fell silent. | Every silkworm | had closed itself in a cocoon.",
+    "Have they gone away? | asked a little boy. | No, she said. | They are at work."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "And she heard her own words. | That night, for the first time, | she closed the door.",
+    "One lamp. No voices. | She wept the tears of others, | then her own. | Then she slept.",
+    "And in the dark, | a cocoon began to glow."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the twelfth house | is the sky that has just risen, | still low in the east.",
+    "Solitude, secrets, | inner life.",
+    "And the Moon is feeling, memory, | the need for shelter."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | found it a laborious place: | journeys that tire, | trust that is sometimes deceived.",
+    "In India the classics are stern: | sadness, isolation. | Yet it is also the house | of sleep and liberation: | the mind learns to let go."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees emotions | that happen behind the scenes: | dreams, empathy, | a need for solitude.",
+    "Withdrawing is not a flaw: | it is how the well | fills up again.",
+    "The esoteric tradition | watches the new Moon, | the one that no one sees:",
+    "a hidden Moon | is still a Moon."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in the twelfth house | does not ask you to disappear.",
+    "It asks you to make room for silence."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "When she opened the door again, | white wings came out | of the cocoons, one by one.",
+    "Now, from time to time, | her door stays closed. | And everyone knows | that she will be back.",
+    "Silence, too, | does its work."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in the twelfth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, hushed and full of wonder, leaning in to listen to a very small sound.",
+  "p2": "Here she is tender and a little weary, as if carrying something for someone; the last sentence is almost an excuse.",
+  "p3": "Here she is surprised by the silence, almost whispering; the boy's question is small and worried, the woman's answer calm and sure.",
+  "p4": "Here she tells the most moving moment of the tale: slow, very close, a voice in a dark room; a full pause before the last sentence, which opens into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like opening a door in the morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "id": "luna-casa12",
+ "lang": "ja",
+ "planet": "luna",
+ "house": 12,
+ "accent": [
+  150,
+  128,
+  255
+ ],
+ "title": [
+  "月",
+  "第12ハウス"
+ ],
+ "labels": {
+  "place": "第12ハウス",
+  "placeKeys": "孤独 · 秘密 · 内面",
+  "planet": "月",
+  "planetKeys": "感情 · 記憶 · 安らぎ",
+  "t1": "ヘレニズム",
+  "t1Text": "疲れる旅、試される信頼",
+  "t2": "ジョーティシュ",
+  "t2Text": "引きこもり、手放す",
+  "psy": "心理",
+  "psyText": "すべて感じ、少し語る",
+  "eso": "秘教",
+  "esoText": "新月もまた働いている",
+  "cta1": "あなたの月は第12ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は第十二ハウスにありますか。",
+    "きっと言われたでしょう。| 隠れてばかりいると。",
+    "でも、誰も見ていないとき、| 何が起きているのでしょう。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、桑畑のほとりで、| 蚕を育てる女がいました。",
+    "夜になると、| 家じゅうがささやきました。| 葉のあいだの、| 千の小さな口。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "女は、何もかも感じました。| 悲しい人が来ると、| 軽くなって帰ります。| 悲しみは、女のもとに残りました。",
+    "戸はいつも開いていました。| 閉めるのは、| 冷たいことに思えたのです。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある晩、家が静まりました。| 蚕はみな、| 繭にこもったのです。",
+    "いなくなったの。| と、男の子が聞きました。| いいえ、と女は言いました。| 働いているのよ。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "その言葉が、自分に届きました。| その夜、初めて、| 女は戸を閉めました。",
+    "明かりがひとつ。声はない。| 人の涙を泣き、| それから自分の涙を泣き、| そして眠りました。",
+    "すると暗闇で、| ひとつの繭が光りはじめました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第十二ハウスは、| 昇ったばかりの、| まだ東に低い空です。",
+    "孤独、秘密、| 内面の暮らし。",
+    "そして月は、感情と記憶、| 安らぎを求める心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師には、| 骨の折れる場所でした。| 疲れる旅と、| ときに裏切られる信頼。",
+    "インドの古典は厳しく、| 悲しみと孤立を語ります。| でもここは、| 眠りと解脱のハウス。| 心は手放すことを学びます。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 舞台裏で起きる感情です。| 夢、共感、| ひとりになる時間。",
+    "引きこもるのは、| 欠点ではありません。| そうして井戸は、また満ちるのです。",
+    "秘教の伝統は、| 誰にも見えない | 新月を見つめます。",
+    "隠れた月も、| やはり月なのです。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十二ハウスの月は、| 消えることを求めません。",
+    "静けさに、場所をあげて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "ふたたび戸を開けると、| 繭から白い羽が、| ひとつ、またひとつ。",
+    "今では、ときどき、| 戸は閉まっています。| みんな知っています。| 女がまた戻ってくることを。",
+    "沈黙もまた、| 働いているのです。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 第十二ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, hushed and full of wonder, leaning in to listen to a very small sound.",
+  "p2": "Here she is tender and a little weary, as if carrying something for someone; the last sentence is almost an excuse.",
+  "p3": "Here she is surprised by the silence, almost whispering; the boy's question is small and worried, the woman's answer calm and sure.",
+  "p4": "Here she tells the most moving moment of the tale: slow, very close, a voice in a dark room; a full pause before the last sentence, which opens into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like opening a door in the morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

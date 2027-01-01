@@ -1,0 +1,256 @@
+{
+ "id": "luna-casa12",
+ "lang": "it",
+ "planet": "luna",
+ "house": 12,
+ "accent": [
+  150,
+  128,
+  255
+ ],
+ "title": [
+  "Luna",
+  "in casa 12"
+ ],
+ "labels": {
+  "place": "Casa 12",
+  "placeKeys": "solitudine · segreti · vita interiore",
+  "planet": "Luna",
+  "planetKeys": "emozioni · memoria · rifugio",
+  "t1": "Ellenistica",
+  "t1Text": "fatica, fiducia alla prova",
+  "t2": "Jyotish",
+  "t2Text": "ritiro, lasciare andare",
+  "psy": "Psicologica",
+  "psyText": "sentire tutto, dire poco",
+  "eso": "Esoterica",
+  "esoText": "anche la Luna nuova lavora",
+  "cta1": "Hai la Luna in casa 12?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in casa dodici?",
+    "Ti avranno detto | che ti nascondi troppo.",
+    "Ma che cosa succede | quando nessuno guarda?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che allevava bachi da seta, | ai margini di un gelseto.",
+    "Di notte tutta la casa bisbigliava: | mille bocche minuscole | fra le foglie."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Lei sentiva tutto. | Chi entrava triste | se ne andava più leggero. | E la tristezza restava a lei.",
+    "La sua porta era sempre aperta. | Chiuderla | le sembrava scortese."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una sera la casa tacque. | Ogni baco | si era chiuso in un bozzolo.",
+    "Se ne sono andati? | chiese un bambino. | No, disse lei. | Stanno lavorando."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "E sentì le proprie parole. | Quella notte, per la prima volta, | chiuse la porta.",
+    "Una lampada. Nessuna voce. | Pianse le lacrime degli altri, | poi le sue. | Poi dormì.",
+    "E nel buio | un bozzolo cominciò a brillare."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa dodici | è il cielo appena sorto, | ancora basso a est.",
+    "Solitudine, segreti, | vita interiore.",
+    "E la Luna è emozione, memoria, | il bisogno di un rifugio."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | era un luogo faticoso: | viaggi che stancano, | fiducia a volte tradita.",
+    "In India i classici sono severi: | tristezza, isolamento. | Eppure è anche la casa | del sonno e della liberazione: | la mente impara a lasciare andare."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede emozioni | che avvengono dietro le quinte: | sogni, empatia, | bisogno di solitudine.",
+    "Ritirarsi non è un difetto: | è il modo in cui il pozzo | torna a riempirsi.",
+    "La tradizione esoterica | guarda la Luna nuova, | quella che nessuno vede:",
+    "una Luna nascosta | è pur sempre Luna."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in casa dodici | non ti chiede di sparire.",
+    "Ti chiede di fare posto al silenzio."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Quando riaprì la porta, | dai bozzoli uscirono | ali bianche, una a una.",
+    "Adesso, ogni tanto, | la sua porta resta chiusa. | E tutti sanno | che tornerà.",
+    "Anche il silenzio | lavora."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in casa dodici?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, hushed and full of wonder, leaning in to listen to a very small sound.",
+  "p2": "Here she is tender and a little weary, as if carrying something for someone; the last sentence is almost an excuse.",
+  "p3": "Here she is surprised by the silence, almost whispering; the boy's question is small and worried, the woman's answer calm and sure.",
+  "p4": "Here she tells the most moving moment of the tale: slow, very close, a voice in a dark room; a full pause before the last sentence, which opens into wonder.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like opening a door in the morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
