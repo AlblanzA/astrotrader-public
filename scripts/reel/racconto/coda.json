@@ -648,10 +648,16 @@
    }
   },
   {
-   "id": "luna-casa12"
+   "id": "luna-casa12",
+   "stato": {
+    "in_lavorazione": "2027-01-01 20:50 UTC"
+   }
   },
   {
-   "id": "luna-ariete"
+   "id": "luna-ariete",
+   "stato": {
+    "in_lavorazione": "2027-01-01 20:50 UTC"
+   }
   },
   {
    "id": "luna-toro"
