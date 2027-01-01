@@ -98,6 +98,8 @@ def _lettura():
             import zhconv; return lambda t: zhconv.convert(t, 'zh-cn')
         if story['lang'] == 'ja':
             import pykakasi; kk = pykakasi.kakasi(); return lambda t: ''.join(x['hira'] for x in kk.convert(t))
+        if story['lang'] == 'ru':   # whisper scrive «во вне» per «в Овне» e «Авен» per «Овен»: stessa pronuncia, parole diverse
+            return lambda t: re.sub(r'\bав(ен|на|не|ном|ну)\b', r'ов\1', re.sub(r'\bво\s+вне\b', 'в овне', t.lower()))
     except Exception as e: print('ATTENZIONE: confronto senza lettura unificata:', e)
     return lambda t: t
 LETT = _lettura()
