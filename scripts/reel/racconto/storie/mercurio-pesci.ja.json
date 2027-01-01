@@ -1,0 +1,212 @@
+{
+ "id": "mercurio-pesci",
+ "lang": "ja",
+ "planet": "mercurio",
+ "sign": "pesci",
+ "accent": [
+  120,
+  206,
+  222
+ ],
+ "title": [
+  "水星",
+  "魚座"
+ ],
+ "labels": {
+  "place": "魚座",
+  "placeKeys": "水 · 夢 · 共感",
+  "planet": "水星",
+  "planetKeys": "言葉 · 思考 · 使者",
+  "t1": "ヘレニズム",
+  "t1Text": "デトリメントでフォール",
+  "t2": "ジョーティシュ",
+  "t2Text": "人の思いをすぐに悟る",
+  "psy": "心理",
+  "psyText": "イメージで考える",
+  "eso": "秘教",
+  "esoText": "説明できぬものを感じさせる",
+  "cta1": "あなたの水星は魚座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 2.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの水星は魚座にありますか。",
+    "きっと言われたことがあるでしょう。| 言葉がまとまらないと。",
+    "でも、考えたことはありますか。| すべてを言葉で言えるのかを。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかしむかし、湖の岸から岸へ | 知らせを運ぶ | 少年がいました。",
+    "けれど言葉は口の中でもつれ、| 人々は笑いました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "それで少年は、だまることを覚えました。",
+    "舟をこぎ、届けて、| 静かに帰りました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夜、霧がおりました。| とても深くて、| どの舟も出ようとしません。",
+    "向こう岸では、| 誰かが返事を待っていました。",
+    "それでも少年は、舟を出しました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "湖のまんなかで、| もう何も見えません。",
+    "言葉は役に立ちません。| そこで少年は歌いはじめました。",
+    "すると岸の暗やみから、| ひとつの声が答えました。| 同じ歌で。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で魚座は、| 最後のサイン。| すべてがまざりあう水です。",
+    "夢、共感、| 境界のないもの。",
+    "そして水星は、言葉、| 思考、使者です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の人にとって、| ここの水星は家から遠く、| 力を出しにくい場所でした。",
+    "インドも同じことを言います。| けれど、こうつけ加えます。| 人の思いをすぐに悟る、と。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| イメージで考える心です。",
+    "詩人の耳と、| とけていく言葉。",
+    "秘教の伝統は、| 思考が大きなものに | 身をゆだねる姿を見ます。",
+    "説明できないことを、| 感じさせてほしいのです。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "魚座の水星は、| 言葉を奪いません。",
+    "聞いてほしいと、願っています。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "あの夜から、霧がおりると、| 少年の声が | 舟を家に帰します。",
+    "水の上に字は書けません。| ただ、聞くのです。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "説明できないことを | 言ってくれるのは、どんなイメージですか。",
+    "コメントで教えてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm and warm, with a little sadness for the boy when people laugh.",
+  "p2": "Here she is quiet and plain, almost resigned, with short sentences.",
+  "p3": "Here she builds suspense softly: the fog, the waiting, then a small firm courage in the last sentence.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with natural short pauses and a softer last sentence.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and brighter for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks slowly, soft but sure, like a caress.",
+  "p5": "Here she is tender and hopeful, relief rising gently; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

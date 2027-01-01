@@ -1,0 +1,212 @@
+{
+ "id": "mercurio-pesci",
+ "lang": "ru",
+ "planet": "mercurio",
+ "sign": "pesci",
+ "accent": [
+  120,
+  206,
+  222
+ ],
+ "title": [
+  "Меркурий",
+  "в Рыбах"
+ ],
+ "labels": {
+  "place": "Рыбы",
+  "placeKeys": "вода · сон · сочувствие",
+  "planet": "Меркурий",
+  "planetKeys": "слово · мысль · вестник",
+  "t1": "Эллинистическая",
+  "t1Text": "в изгнании и падении",
+  "t2": "Джйотиш",
+  "t2Text": "понимает чужие мысли",
+  "psy": "Психологическая",
+  "psyText": "мыслить образами",
+  "eso": "Эзотерическая",
+  "esoText": "дать почувствовать",
+  "cta1": "Ваш Меркурий в Рыбах?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 2.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Меркурий в Рыбах?",
+    "Вам наверняка говорили, | что вы путаетесь в словах.",
+    "Но задумывались ли вы, | всё ли можно сказать словами?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жил-был мальчик, | который возил послания | с одного берега озера на другой.",
+    "Но слова путались у него во рту, | и люди смеялись."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Так он научился молчать.",
+    "Он грёб, отдавал письма | и молча возвращался."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды ночью опустился туман, | такой густой, | что ни одна лодка не смела отплыть.",
+    "На том берегу | кто-то ждал ответа.",
+    "Мальчик всё равно отправился в путь."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Посреди озера | он уже ничего не видел.",
+    "Слова не помогали. | Тогда он запел.",
+    "И с берега, из темноты, | чей-то голос ответил ему | той же песней."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Рыбы — | последний знак: | вода, где всё смешивается.",
+    "Сон, сочувствие, | всё, у чего нет границ.",
+    "А Меркурий — это слово, | мысль, вестник."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних | Меркурий здесь далеко от дома: | в изгнании и в падении.",
+    "Индия говорит то же самое, | но добавляет: | он быстро понимает, что думают другие."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит ум, | который мыслит образами:",
+    "слух поэта | и слова, которые растворяются.",
+    "Эзотерическая традиция | видит мысль, которая отдаёт себя | чему-то большему:",
+    "то, что нельзя объяснить, | дайте почувствовать."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Меркурий в Рыбах | не отнимает у вас слова.",
+    "Он просит слушать."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "С той ночи, когда опускается туман, | именно его голос | приводит лодки домой.",
+    "На воде не пишут: | на воде слушают."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Какой образ говорит то, | что вы не можете объяснить?",
+    "Расскажите в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm and warm, with a little sadness for the boy when people laugh.",
+  "p2": "Here she is quiet and plain, almost resigned, with short sentences.",
+  "p3": "Here she builds suspense softly: the fog, the waiting, then a small firm courage in the last sentence.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with natural short pauses and a softer last sentence.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and brighter for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks slowly, soft but sure, like a caress.",
+  "p5": "Here she is tender and hopeful, relief rising gently; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

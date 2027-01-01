@@ -1,0 +1,212 @@
+{
+ "id": "mercurio-pesci",
+ "lang": "zh",
+ "planet": "mercurio",
+ "sign": "pesci",
+ "accent": [
+  120,
+  206,
+  222
+ ],
+ "title": [
+  "水星",
+  "在雙魚座"
+ ],
+ "labels": {
+  "place": "雙魚座",
+  "placeKeys": "水 · 夢 · 共情",
+  "planet": "水星",
+  "planetKeys": "言語 · 思想 · 信使",
+  "t1": "希臘化",
+  "t1Text": "落陷又入弱",
+  "t2": "吠陀占星",
+  "t2Text": "善於領會他人所想",
+  "psy": "心理",
+  "psyText": "用畫面思考",
+  "eso": "秘傳",
+  "esoText": "說不清的，讓人感受",
+  "cta1": "你的水星在雙魚座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 2.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的水星在雙魚座嗎？",
+    "也許有人告訴過你，| 你常常說不清楚話。",
+    "可是你有沒有想過，| 一切都能用言語說出來嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前，有一個少年，| 他在湖的兩岸之間 | 傳送口信。",
+    "可是話一到嘴邊就亂了，| 人們都笑他。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "於是他學會了沉默。",
+    "他划船，送信，| 再默默地划回來。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天夜裡起了霧，| 霧很濃，| 沒有一條船敢出發。",
+    "在對岸，| 有人正等著回音。",
+    "少年還是出發了。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "到了湖心，| 他什麼也看不見了。",
+    "言語已經沒有用。| 於是他唱起歌來。",
+    "從岸邊的黑暗裡，| 有一個聲音回應他，| 唱的是同一首歌。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，雙魚座 | 是最後一個星座：| 萬物交融的水。",
+    "夢、共情，| 一切沒有邊界的東西。",
+    "而水星是言語、| 是思想、是信使。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古人看來，| 水星在這裡遠離家園：| 落陷，又入弱。",
+    "印度也這麼說，| 但又補充道：| 他很快就能領會別人在想什麼。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是 | 一顆用畫面思考的心：",
+    "詩人的耳朵，| 和漸漸溶化的言語。",
+    "秘傳的傳統看到的是，| 思想把自己交給 | 更大的存在：",
+    "你解釋不了的，| 就讓人感受到。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "雙魚座的水星 | 並沒有拿走你的言語。",
+    "它請你傾聽。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "從那一夜起，每當霧氣降下，| 就是他的歌聲 | 帶著船隻回家。",
+    "水上不能寫字，| 只能傾聽。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "哪一個畫面，| 說出了你解釋不了的事？",
+    "在評論裡告訴我們。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm and warm, with a little sadness for the boy when people laugh.",
+  "p2": "Here she is quiet and plain, almost resigned, with short sentences.",
+  "p3": "Here she builds suspense softly: the fog, the waiting, then a small firm courage in the last sentence.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with natural short pauses and a softer last sentence.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and brighter for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks slowly, soft but sure, like a caress.",
+  "p5": "Here she is tender and hopeful, relief rising gently; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

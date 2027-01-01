@@ -1,0 +1,212 @@
+{
+ "id": "mercurio-pesci",
+ "lang": "pt",
+ "planet": "mercurio",
+ "sign": "pesci",
+ "accent": [
+  120,
+  206,
+  222
+ ],
+ "title": [
+  "Mercúrio",
+  "em Peixes"
+ ],
+ "labels": {
+  "place": "Peixes",
+  "placeKeys": "água · sonho · empatia",
+  "planet": "Mercúrio",
+  "planetKeys": "palavra · pensamento · mensageiro",
+  "t1": "Helenística",
+  "t1Text": "em exílio e em queda",
+  "t2": "Jyotish",
+  "t2Text": "capta o que os outros pensam",
+  "psy": "Psicológica",
+  "psyText": "pensar em imagens",
+  "eso": "Esotérica",
+  "esoText": "o inexplicável, faça sentir",
+  "cta1": "Você tem Mercúrio em Peixes?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 2.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem Mercúrio em Peixes?",
+    "Devem ter lhe dito | que você se perde nas palavras.",
+    "Mas você já se perguntou | se tudo pode ser dito em palavras?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez um rapaz | que levava mensagens | de uma margem do lago à outra.",
+    "Mas as palavras se embaralhavam na boca, | e as pessoas riam."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Assim ele aprendeu a calar.",
+    "Remava, entregava, | e voltava em silêncio."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma noite desceu uma névoa | tão densa | que nenhum barco ousava partir.",
+    "Na outra margem | alguém esperava uma resposta.",
+    "O rapaz partiu mesmo assim."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "No meio do lago | ele já não via nada.",
+    "As palavras não serviam. | Então começou a cantar.",
+    "E da margem, no escuro, | uma voz lhe respondeu | com a mesma canção."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Peixes | é o último signo: | a água onde tudo se mistura.",
+    "Sonho, empatia, | o que não tem fronteiras.",
+    "E Mercúrio é a palavra, | o pensamento, o mensageiro."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os antigos, | aqui Mercúrio está longe de casa: | em exílio e em queda.",
+    "A Índia diz o mesmo, | mas acrescenta: | rápido em captar o que os outros pensam."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê uma mente | que pensa em imagens:",
+    "ouvido de poeta, | e palavras que se dissolvem.",
+    "A tradição esotérica | vê o pensamento que se rende | a algo maior:",
+    "o que você não sabe explicar, | ela pede que faça sentir."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Mercúrio em Peixes | não tira as suas palavras.",
+    "Ele pede que você escute."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Desde aquela noite, quando desce a névoa, | é a voz dele | que traz os barcos para casa.",
+    "Na água não se escreve: | se escuta."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Que imagem diz | o que você não sabe explicar?",
+    "Conte nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm and warm, with a little sadness for the boy when people laugh.",
+  "p2": "Here she is quiet and plain, almost resigned, with short sentences.",
+  "p3": "Here she builds suspense softly: the fog, the waiting, then a small firm courage in the last sentence.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with natural short pauses and a softer last sentence.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and brighter for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks slowly, soft but sure, like a caress.",
+  "p5": "Here she is tender and hopeful, relief rising gently; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

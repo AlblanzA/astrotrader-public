@@ -1,0 +1,212 @@
+{
+ "id": "mercurio-pesci",
+ "lang": "fr",
+ "planet": "mercurio",
+ "sign": "pesci",
+ "accent": [
+  120,
+  206,
+  222
+ ],
+ "title": [
+  "Mercure",
+  "en Poissons"
+ ],
+ "labels": {
+  "place": "Poissons",
+  "placeKeys": "eau · rêve · empathie",
+  "planet": "Mercure",
+  "planetKeys": "parole · pensée · messager",
+  "t1": "Hellénistique",
+  "t1Text": "en exil et en chute",
+  "t2": "Jyotish",
+  "t2Text": "saisit ce que pensent les autres",
+  "psy": "Psychologique",
+  "psyText": "penser en images",
+  "eso": "Ésotérique",
+  "esoText": "l'inexplicable, fais-le sentir",
+  "cta1": "As-tu Mercure en Poissons ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 2.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu Mercure en Poissons ?",
+    "On t'a sans doute dit | que tu te perds dans tes mots.",
+    "Mais t'es-tu déjà demandé | si tout peut se dire avec des mots ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois un garçon | qui portait des messages | d'une rive du lac à l'autre.",
+    "Mais les mots s'emmêlaient dans sa bouche, | et les gens riaient."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Alors il apprit à se taire.",
+    "Il ramait, il livrait, | et il rentrait en silence."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Une nuit tomba un brouillard | si épais | qu'aucune barque n'osait partir.",
+    "Sur l'autre rive, | quelqu'un attendait une réponse.",
+    "Le garçon partit quand même."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Au milieu du lac, | il ne voyait plus rien.",
+    "Les mots ne servaient à rien. | Alors il se mit à chanter.",
+    "Et de la rive, dans le noir, | une voix lui répondit | avec la même chanson."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, les Poissons | sont le dernier signe : | l'eau où tout se mêle.",
+    "Le rêve, l'empathie, | ce qui n'a pas de frontières.",
+    "Et Mercure est la parole, | la pensée, le messager."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les anciens, | Mercure est ici loin de chez lui : | en exil et en chute.",
+    "L'Inde dit la même chose, | mais elle ajoute : | prompt à saisir ce que pensent les autres."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit un esprit | qui pense en images :",
+    "une oreille de poète, | et des mots qui se dissolvent.",
+    "La tradition ésotérique | voit la pensée qui s'abandonne | à plus grand qu'elle :",
+    "ce que tu ne sais pas expliquer, | fais-le sentir."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Mercure en Poissons | ne t'enlève pas les mots.",
+    "Il te demande d'écouter."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Depuis cette nuit, quand le brouillard tombe, | c'est sa voix | qui ramène les barques.",
+    "Sur l'eau, on n'écrit pas : | on écoute."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Quelle image dit | ce que tu ne sais pas expliquer ?",
+    "Raconte-le en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm and warm, with a little sadness for the boy when people laugh.",
+  "p2": "Here she is quiet and plain, almost resigned, with short sentences.",
+  "p3": "Here she builds suspense softly: the fog, the waiting, then a small firm courage in the last sentence.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with natural short pauses and a softer last sentence.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and brighter for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks slowly, soft but sure, like a caress.",
+  "p5": "Here she is tender and hopeful, relief rising gently; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

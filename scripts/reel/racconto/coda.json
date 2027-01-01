@@ -880,8 +880,15 @@
    "stato": {
     "parabola": "fatta",
     "copioni": [
+     "en",
      "it",
-     "en"
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
     ],
     "video": [
      "en",
@@ -972,9 +979,7 @@
   },
   {
    "id": "saturno-casa4",
-   "stato": {
-    "parabola": "da portare sul nucleo (demo con il motore vecchio)"
-   }
+   "nota": "ne esiste una demo fatta con il motore vecchio: scrivere parabola e copioni da zero come per gli altri temi"
   },
   {
    "id": "saturno-casa5"

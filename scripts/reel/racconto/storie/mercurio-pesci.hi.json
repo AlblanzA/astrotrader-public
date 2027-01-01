@@ -1,0 +1,212 @@
+{
+ "id": "mercurio-pesci",
+ "lang": "hi",
+ "planet": "mercurio",
+ "sign": "pesci",
+ "accent": [
+  120,
+  206,
+  222
+ ],
+ "title": [
+  "बुध",
+  "मीन राशि में"
+ ],
+ "labels": {
+  "place": "मीन",
+  "placeKeys": "जल · स्वप्न · सहानुभूति",
+  "planet": "बुध",
+  "planetKeys": "वाणी · विचार · दूत",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "निर्वासन और नीच में",
+  "t2": "ज्योतिष",
+  "t2Text": "दूसरों का मन समझे",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "चित्रों में सोचना",
+  "eso": "गूढ़",
+  "esoText": "अनकहा महसूस कराना",
+  "cta1": "क्या आपका बुध मीन में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 2.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका बुध मीन राशि में है?",
+    "आपसे शायद कहा गया होगा | कि आप शब्दों में उलझ जाते हैं।",
+    "पर क्या आपने कभी सोचा है | कि क्या सब कुछ शब्दों में कहा जा सकता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक लड़का | झील के एक किनारे से दूसरे किनारे तक | संदेश ले जाता था।",
+    "पर शब्द उसके मुँह में उलझ जाते थे, | और लोग हँसते थे।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "इसलिए उसने चुप रहना सीख लिया।",
+    "वह नाव चलाता, संदेश देता, | और चुपचाप लौट आता।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक रात कोहरा उतरा, | इतना घना | कि कोई नाव निकलने का साहस न करती।",
+    "दूसरे किनारे पर | कोई जवाब की राह देख रहा था।",
+    "लड़का फिर भी चल पड़ा।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "झील के बीच में | उसे कुछ भी दिखाई नहीं देता था।",
+    "शब्द किसी काम के न थे। | तब वह गाने लगा।",
+    "और किनारे से, अँधेरे में, | एक आवाज़ ने उसे जवाब दिया, | उसी गीत से।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में मीन | अंतिम राशि है: | वह जल जहाँ सब कुछ मिल जाता है।",
+    "स्वप्न, सहानुभूति, | जिसकी कोई सीमा नहीं।",
+    "और बुध है वाणी, | विचार, और दूत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन लोगों के लिए | यहाँ बुध अपने घर से दूर है: | निर्वासन में और नीच में।",
+    "भारत भी यही कहता है, | पर जोड़ता है: | वह दूसरों का मन जल्दी समझ लेता है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान ऐसा मन देखता है | जो चित्रों में सोचता है:",
+    "कवि का कान, | और घुलते हुए शब्द।",
+    "गूढ़ परंपरा | विचार को किसी बड़ी सत्ता के आगे | समर्पित होते देखती है:",
+    "जो आप समझा नहीं सकते, | उसे महसूस कराइए।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "मीन का बुध | आपके शब्द नहीं छीनता।",
+    "वह सुनने को कहता है।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "उस रात से, जब भी कोहरा उतरता है, | उसी की आवाज़ | नावों को घर लाती है।",
+    "पानी पर लिखा नहीं जाता: | सुना जाता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "कौन सा चित्र वह कहता है | जो आप समझा नहीं सकते?",
+    "टिप्पणी में बताइए।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale: calm and warm, with a little sadness for the boy when people laugh.",
+  "p2": "Here she is quiet and plain, almost resigned, with short sentences.",
+  "p3": "Here she builds suspense softly: the fog, the waiting, then a small firm courage in the last sentence.",
+  "p4": "Here she tells the most moving moment of the tale: slow, hushed, full of wonder, with natural short pauses and a softer last sentence.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with a clear contrast: grave for the ancient view, then lighter and brighter for the Indian one.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks slowly, soft but sure, like a caress.",
+  "p5": "Here she is tender and hopeful, relief rising gently; the last sentence comes with a quiet smile.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
