@@ -198,8 +198,8 @@
   {
    "id": "trad",
    "lines": [
-    "Для древних Телец — | ночная обитель Венеры: | здесь она принимает гостей, | а не гостит. | Её термы, первые восемь градусов, | влажны и плодовиты, | как земля после дождя.",
-    "В Индии это Шукра во Вришабхе: | свой знак. | Классики говорят о достатке, | добытом своей силой, | и о бесстрашии."
+    "Для древних Телец — | ночная обитель Венеры: | здесь она принимает гостей, | а не гостит. | Её первые градусы | влажны и плодородны, | как земля после дождя.",
+    "В Индии это Шукра во Вришабхе: | свой знак. | Классики говорят о достатке, | добытом своей силой, | и о смелости."
    ]
   },
   {
@@ -249,5 +249,10 @@
   "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a long pause between the two sentences.",
   "p5": "Here she is bright and relieved, like a fresh morning with an open gate; the last sentence is tender and sure.",
   "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "semi": {
+  "p1": 23,
+  "trad": 43,
+  "place": 31
  }
 }
