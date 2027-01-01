@@ -162,7 +162,7 @@
    "id": "hook",
    "lines": [
     "你的月亮在第五宮嗎？",
-    "也許有人告訴過你，| 喜悅就是你的家。",
+    "人們常說，| 喜悅就是你的家。",
     "可是喜悅不在的時候，| 你怎麼辦？",
     "讓我給你講一個故事。"
    ]
@@ -193,9 +193,9 @@
    "id": "p4",
    "lines": [
     "她揭開那塊布，| 慢慢地搖，| 眼裡含著淚。",
-    "小燈一盞一盞亮起來，| 月亮升起來了。",
+    "小燈一盞一盞亮起來，| 月亮也升起。",
     "那是她轉過最美的一圈。",
-    "孩子們回來了。| 她搖著搖著，| 心裡的重量化開了。"
+    "孩子們回來了。| 她心裡的重量，| 慢慢化開了。"
    ]
   },
   {
@@ -245,7 +245,7 @@
   }
  ],
  "engine": "recita",
- "pause_max": 1.0,
+ "pause_max": 0.8,
  "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
  "regia": {
   "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
@@ -259,5 +259,10 @@
   "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
   "p5": "Here she is bright and relieved, with a small smile at the question about the cloth; the last sentence is tender and sure.",
   "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "semi": {
+  "hook": 31,
+  "p4": 32,
+  "cta": 33
  }
 }
