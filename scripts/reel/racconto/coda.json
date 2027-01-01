@@ -506,13 +506,37 @@
   {
    "id": "luna-casa4",
    "stato": {
-    "in_lavorazione": "2027-01-01 12:50 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-01"
    }
   },
   {
    "id": "luna-casa5",
    "stato": {
-    "in_lavorazione": "2027-01-01 12:50 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-01"
    }
   },
   {
