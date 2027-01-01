@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa4",
+ "lang": "ru",
+ "planet": "luna",
+ "house": 4,
+ "accent": [
+  168,
+  214,
+  92
+ ],
+ "title": [
+  "Луна",
+  "в 4-м доме"
+ ],
+ "labels": {
+  "place": "4-й дом",
+  "placeKeys": "дом · родители · истоки",
+  "planet": "Луна",
+  "planetKeys": "чувства · ритм · забота",
+  "t1": "Эллинистическая",
+  "t1Text": "под землёй, благородная мать",
+  "t2": "Джйотиш",
+  "t2Text": "избыток любви тоже тяжёл",
+  "psy": "Психологическая",
+  "psyText": "что я оставлю?",
+  "eso": "Эзотерическая",
+  "esoText": "у каждого корня была мать",
+  "cta1": "Ваша Луна в 4-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 0.9,
+   "gap": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.6,
+   "gap": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    3
+   ]
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в четвёртом доме?",
+    "Вам наверняка говорили, | что вы живёте прошлым.",
+    "Но задумывались ли вы, | что из него вы хотите сохранить?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Одна женщина жила в доме, | где родилась. | Во дворе рос орех, | его посадила мать её матери.",
+    "На ветвях висели качели, | колокольчик, | ленты, фонарь."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Она никогда ничего не срезала, | даже сухой ветки. | Это всё мамино, | говорила она.",
+    "С каждым годом — больше сухих ветвей, | меньше листьев, | и тень на окне.",
+    "В доме становилось всё темнее."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды зимней ночью | поднялся ветер.",
+    "Большая сухая ветвь обломилась | и упала | прямо перед её дверью."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Утром | она взяла пилу.",
+    "Она клала руку на каждую ветвь | и спрашивала: | ты жива?",
+    "Сухое она срезала, | живое оставила: | качели и колокольчик.",
+    "Этими дровами | она растопила очаг."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии четвёртый дом — | это самая низкая точка неба, | у нас под ногами.",
+    "Дом, родители, истоки, | частная жизнь.",
+    "А Луна — это чувства, | ритм, забота."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние называли этот угол | «под землёй»: | родители, наследство, основы. | Когда Луна здесь полная, ночью, | они видели благородную мать.",
+    "В Индии это Сукха-бхава, | дом счастья. | Здесь Луна обретает | силу направления. | Но некоторые предупреждают: | избыток любви тоже тяжёл."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит | естественный дом Луны: | семья, память, | потребность в гнезде.",
+    "Прошлое живо: | взрослеть — значит выбирать, | что из него сохранить.",
+    "Эзотерическая традиция говорит: | у каждого корня была мать; | дом — это ещё и память."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в четвёртом доме | не просит забывать.",
+    "Она просит выбрать, что сохранить."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Весной орех покрылся | листьями и цветами, | и свет дошёл до окна.",
+    "Ребёнок качался на качелях, | и колокольчик звенел.",
+    "Невидимое | держит всё остальное."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в четвёртом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, like an autumn evening in an old family yard.",
+  "p2": "Here she is quiet and a little heavy-hearted; the woman's words are stubborn and tender; the last sentence is almost a whisper.",
+  "p3": "Here she tells the most intense moment of the tale: hushed and tense, a winter night with the wind, with a full pause before the bough falls.",
+  "p4": "Here she is calm and clear like a cold bright morning, slow and gentle; the question to the tree is soft and sincere; the last sentence is warm and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

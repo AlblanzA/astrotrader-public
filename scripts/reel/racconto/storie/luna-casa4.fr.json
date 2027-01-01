@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa4",
+ "lang": "fr",
+ "planet": "luna",
+ "house": 4,
+ "accent": [
+  168,
+  214,
+  92
+ ],
+ "title": [
+  "Lune",
+  "en maison 4"
+ ],
+ "labels": {
+  "place": "Maison 4",
+  "placeKeys": "foyer · parents · origines",
+  "planet": "Lune",
+  "planetKeys": "ressenti · rythme · soin",
+  "t1": "Hellénistique",
+  "t1Text": "sous la terre, une mère noble",
+  "t2": "Jyotish",
+  "t2Text": "trop d'amour pèse aussi",
+  "psy": "Psychologique",
+  "psyText": "qu'est-ce que je garde ?",
+  "eso": "Ésotérique",
+  "esoText": "toute racine a eu une mère",
+  "cta1": "As-tu la Lune en maison 4 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 0.9,
+   "gap": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.6,
+   "gap": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    3
+   ]
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en maison quatre ?",
+    "On t'a sans doute dit | que tu vis dans le passé.",
+    "Mais t'es-tu déjà demandé | ce que tu veux en garder ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Une femme vivait dans la maison | où elle était née. | Dans la cour, il y avait un noyer, | planté par la mère de sa mère.",
+    "À ses branches pendaient une balançoire, | une clochette, | des rubans, une lanterne."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Elle ne coupait jamais rien, | pas même une branche sèche. | Tout est à maman, | disait-elle.",
+    "Chaque année : plus de bois mort, | moins de feuilles, | une ombre sur la fenêtre.",
+    "Dans la maison, il faisait de plus en plus sombre."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Une nuit d'hiver, | le vent se leva.",
+    "Une grande branche sèche se brisa | et tomba | devant sa porte."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Au matin, | elle prit la scie.",
+    "Elle posa la main sur chaque branche | et demanda : | es-tu vivante ?",
+    "Elle coupa le bois mort | et garda le vivant : | la balançoire, la clochette.",
+    "Avec ce bois, | elle alluma le feu."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison quatre | est le point le plus bas du ciel, | sous nos pieds.",
+    "Foyer, parents, origines, | vie privée.",
+    "Et la Lune, c'est le ressenti, | le rythme, le soin."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les anciens appelaient cet angle | « sous la terre » : | parents, héritage, fondations. | Avec la Lune pleine, de nuit, | ils voyaient une mère noble.",
+    "En Inde, c'est Sukha Bhava, | la maison du bonheur. | La Lune y trouve | sa force de direction. | Mais certains préviennent : | trop d'amour pèse aussi."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit | la maison naturelle de la Lune : | famille, mémoire, | besoin d'un nid.",
+    "Le passé est vivant : | grandir, c'est choisir | ce qu'on en garde.",
+    "La tradition ésotérique dit : | toute racine a eu une mère ; | une maison est aussi une mémoire."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en maison quatre | ne te demande pas d'oublier.",
+    "Elle te demande de choisir ce que tu gardes."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Au printemps, le noyer se couvrit | de feuilles et de fleurs, | et la lumière atteignit la fenêtre.",
+    "Un enfant se balançait, | et la clochette tintait.",
+    "Ce qui ne se voit pas | porte tout le reste."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en maison quatre ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, like an autumn evening in an old family yard.",
+  "p2": "Here she is quiet and a little heavy-hearted; the woman's words are stubborn and tender; the last sentence is almost a whisper.",
+  "p3": "Here she tells the most intense moment of the tale: hushed and tense, a winter night with the wind, with a full pause before the bough falls.",
+  "p4": "Here she is calm and clear like a cold bright morning, slow and gentle; the question to the tree is soft and sincere; the last sentence is warm and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

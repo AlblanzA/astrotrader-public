@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa4",
+ "lang": "ja",
+ "planet": "luna",
+ "house": 4,
+ "accent": [
+  168,
+  214,
+  92
+ ],
+ "title": [
+  "月",
+  "第4ハウス"
+ ],
+ "labels": {
+  "place": "第4ハウス",
+  "placeKeys": "家 · 親 · ルーツ",
+  "planet": "月",
+  "planetKeys": "感情 · リズム · いたわり",
+  "t1": "ヘレニズム",
+  "t1Text": "「地の下」、気高い母",
+  "t2": "ジョーティシュ",
+  "t2Text": "愛も多すぎれば重い",
+  "psy": "心理",
+  "psyText": "何を残す？",
+  "eso": "秘教",
+  "esoText": "どの根にも、母がいた",
+  "cta1": "あなたの月は第4ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 0.9,
+   "gap": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.6,
+   "gap": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    3
+   ]
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は第四ハウスにありますか。",
+    "きっと言われたでしょう。| 過去に生きていると。",
+    "でも、その過去から | 何を残したいですか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "ある女の人が、| 生まれた家に住んでいました。| 庭には、母の母が植えた | くるみの木。",
+    "枝には、ぶらんこ、| 小さな鈴、| リボン、ランタン。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "枯れ枝一本、| 切りませんでした。| ぜんぶ母さんのものだから、| と言って。",
+    "年ごとに枯れ枝がふえ、| 葉はへり、| 木の影が窓をおおいました。",
+    "家の中は、暗くなるばかり。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある冬の夜、| 風が立ちました。",
+    "大きな枯れ枝が折れて、| 戸口の前に | 落ちました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "朝、| 女の人はのこぎりを手にしました。",
+    "枝の一本一本に手をあて、| たずねます。| 生きているの？",
+    "枯れた枝は切り、| 生きた枝は残しました。| ぶらんこも、小さな鈴も。",
+    "切った木で、| 火をおこしました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第四ハウスは、| 空のいちばん低い点、| 私たちの足の下にあります。",
+    "家、親、ルーツ、| 私生活。",
+    "そして月は、感情とリズム、| いたわりです。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の人は、このアングルを | 「地の下」と呼びました。| 親、受け継ぐもの、土台。| 夜生まれで満月がここにあれば、| 気高い母を見たのです。",
+    "インドではスカ・バーヴァ、| 幸福のハウス。| 月はここで | 方角の力を得ます。| けれど、こう戒める師もいます。| 愛も多すぎれば重い。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 月にとって自然なハウス。| 家族、記憶、| 巣を求める心です。",
+    "過去は生きている。| 育つとは、| 何を残すか選ぶこと。",
+    "秘教の伝統は言います。| どの根にも、母がいた。| 家は記憶でもある。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第四ハウスの月は、| 忘れよとは言いません。",
+    "残すものを選んでほしいのです。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "春、くるみの木は | 葉と花でいっぱいになり、| 光が窓にとどきました。",
+    "子どもがぶらんこをこぎ、| 小さな鈴が鳴りました。",
+    "見えないものが、| すべてを支えている。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 第四ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, like an autumn evening in an old family yard.",
+  "p2": "Here she is quiet and a little heavy-hearted; the woman's words are stubborn and tender; the last sentence is almost a whisper.",
+  "p3": "Here she tells the most intense moment of the tale: hushed and tense, a winter night with the wind, with a full pause before the bough falls.",
+  "p4": "Here she is calm and clear like a cold bright morning, slow and gentle; the question to the tree is soft and sincere; the last sentence is warm and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

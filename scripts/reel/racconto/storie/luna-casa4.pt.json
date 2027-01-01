@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa4",
+ "lang": "pt",
+ "planet": "luna",
+ "house": 4,
+ "accent": [
+  168,
+  214,
+  92
+ ],
+ "title": [
+  "Lua",
+  "na casa 4"
+ ],
+ "labels": {
+  "place": "Casa 4",
+  "placeKeys": "lar · pais · origens",
+  "planet": "Lua",
+  "planetKeys": "sentir · ritmo · cuidado",
+  "t1": "Helenística",
+  "t1Text": "sob a terra, uma mãe nobre",
+  "t2": "Jyotish",
+  "t2Text": "amor demais também pesa",
+  "psy": "Psicológica",
+  "psyText": "o que eu guardo?",
+  "eso": "Esotérica",
+  "esoText": "toda raiz teve uma mãe",
+  "cta1": "Você tem a Lua na casa 4?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 0.9,
+   "gap": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.6,
+   "gap": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    3
+   ]
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua na casa quatro?",
+    "Devem ter lhe dito | que você vive no passado.",
+    "Mas você já se perguntou | o que quer guardar dele?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Uma mulher morava na casa | onde tinha nascido. | No quintal havia uma nogueira, | plantada pela mãe de sua mãe.",
+    "Nos galhos pendiam um balanço, | um sininho, | fitas, uma lanterna."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ela nunca cortava nada, | nem um galho seco. | É tudo da mamãe, | dizia.",
+    "A cada ano: mais galhos secos, | menos folhas, | uma sombra sobre a janela.",
+    "Dentro de casa, ficava cada vez mais escuro."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Numa noite de inverno | o vento se levantou.",
+    "Um grande galho seco se partiu, | e caiu | diante da sua porta."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "De manhã | ela pegou o serrote.",
+    "Pôs a mão em cada galho | e perguntou: | você está vivo?",
+    "Cortou o que estava seco | e guardou o que estava vivo: | o balanço, o sininho.",
+    "Com aquela lenha | acendeu o fogo."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa quatro | é o ponto mais baixo do céu, | sob os nossos pés.",
+    "Lar, pais, origens, | vida privada.",
+    "E a Lua é o sentir, | o ritmo, o cuidado."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os antigos chamavam este ângulo | de «sob a terra»: | pais, herança, fundações. | Com a Lua cheia, à noite, | viam uma mãe nobre.",
+    "Na Índia é Sukha Bhava, | a casa da felicidade. | Aqui a Lua encontra | sua força de direção. | Mas há quem avise: | amor demais também pesa."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê | a casa natural da Lua: | família, memória, | necessidade de um ninho.",
+    "O passado está vivo: | crescer é escolher | o que guardar dele.",
+    "A tradição esotérica diz: | toda raiz teve uma mãe; | uma casa é também uma memória."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua na casa quatro | não pede que você esqueça.",
+    "Ela pede que você escolha o que guardar."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Na primavera a nogueira se encheu | de folhas e de flores, | e a luz chegou à janela.",
+    "Uma criança brincava no balanço, | e o sininho tocava.",
+    "O que não se vê | sustenta o resto."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | na casa quatro?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, like an autumn evening in an old family yard.",
+  "p2": "Here she is quiet and a little heavy-hearted; the woman's words are stubborn and tender; the last sentence is almost a whisper.",
+  "p3": "Here she tells the most intense moment of the tale: hushed and tense, a winter night with the wind, with a full pause before the bough falls.",
+  "p4": "Here she is calm and clear like a cold bright morning, slow and gentle; the question to the tree is soft and sincere; the last sentence is warm and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

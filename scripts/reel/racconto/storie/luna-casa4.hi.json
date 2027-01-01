@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa4",
+ "lang": "hi",
+ "planet": "luna",
+ "house": 4,
+ "accent": [
+  168,
+  214,
+  92
+ ],
+ "title": [
+  "चंद्रमा",
+  "चौथे भाव में"
+ ],
+ "labels": {
+  "place": "चौथा भाव",
+  "placeKeys": "घर · माता-पिता · मूल",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावना · लय · देखभाल",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "धरती के नीचे, कुलीन माता",
+  "t2": "ज्योतिष",
+  "t2Text": "अधिक प्रेम भी भारी होता है",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "मैं क्या रखूँ?",
+  "eso": "गूढ़",
+  "esoText": "हर जड़ की एक माँ रही है",
+  "cta1": "क्या आपका चंद्रमा चौथे भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 0.9,
+   "gap": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.6,
+   "gap": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    3
+   ]
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा चौथे भाव में है?",
+    "आपसे ज़रूर कहा गया होगा | कि आप अतीत में जीते हैं।",
+    "पर क्या आपने कभी सोचा है | कि उसमें से आप क्या रखना चाहते हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक स्त्री उसी घर में रहती थी | जहाँ वह जन्मी थी। | आँगन में अखरोट का एक पेड़ था, | जिसे उसकी नानी ने लगाया था।",
+    "उसकी डालियों पर टँगे थे एक झूला, | एक छोटी घंटी, | रिबन और एक लालटेन।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "वह कभी कुछ नहीं काटती थी, | एक सूखी डाल भी नहीं। | यह सब माँ का है, | वह कहती।",
+    "हर साल: सूखी डालियाँ बढ़ती गईं, | पत्ते घटते गए, | और खिड़की पर छाया आ गई।",
+    "घर के भीतर अँधेरा बढ़ता गया।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "सर्दी की एक रात | तेज़ हवा चली।",
+    "एक बड़ी सूखी डाल टूटी | और गिर पड़ी, | ठीक उसके दरवाज़े के सामने।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "सुबह | उसने आरी उठाई।",
+    "उसने हर डाल पर हाथ रखा | और पूछा: | क्या तुम ज़िंदा हो?",
+    "सूखी डालियाँ उसने काट दीं, | और हरी रहने दीं: | झूला और छोटी घंटी भी।",
+    "उसी लकड़ी से | उसने आग जलाई।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में चौथा भाव | आकाश का सबसे निचला बिंदु है, | हमारे पैरों के नीचे।",
+    "घर, माता-पिता, मूल, | और निजी जीवन।",
+    "और चंद्रमा है भावना, | लय, देखभाल।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी इस कोण को | «धरती के नीचे» कहते थे: | माता-पिता, विरासत और नींव। | रात के जन्म में पूर्ण चंद्रमा यहाँ हो, | तो वे कुलीन माता देखते थे।",
+    "भारत में यह सुख भाव है, | सुख का घर। | यहाँ चंद्रमा को | दिग्बल मिलता है। | पर कुछ आचार्य सचेत करते हैं: | अधिक प्रेम भी भारी होता है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान इसे चंद्रमा का | स्वाभाविक भाव मानता है: | परिवार, स्मृति, | घोंसले की ज़रूरत।",
+    "अतीत जीवित है: | बढ़ना यानी चुनना | कि उसमें से क्या रखें।",
+    "गूढ़ परंपरा कहती है: | हर जड़ की एक माँ रही है; | घर एक स्मृति भी है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "चौथे भाव का चंद्रमा | भूल जाने को नहीं कहता।",
+    "वह कहता है: चुनिए, क्या रखना है।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वसंत में अखरोट का पेड़ | पत्तों और फूलों से भर गया, | और रोशनी खिड़की तक पहुँची।",
+    "एक बच्चा झूला झूल रहा था, | और छोटी घंटी बज रही थी।",
+    "जो दिखता नहीं, | वही बाकी को थामता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | चौथे भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, like an autumn evening in an old family yard.",
+  "p2": "Here she is quiet and a little heavy-hearted; the woman's words are stubborn and tender; the last sentence is almost a whisper.",
+  "p3": "Here she tells the most intense moment of the tale: hushed and tense, a winter night with the wind, with a full pause before the bough falls.",
+  "p4": "Here she is calm and clear like a cold bright morning, slow and gentle; the question to the tree is soft and sincere; the last sentence is warm and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

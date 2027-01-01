@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa4",
+ "lang": "en",
+ "planet": "luna",
+ "house": 4,
+ "accent": [
+  168,
+  214,
+  92
+ ],
+ "title": [
+  "Moon",
+  "in the 4th house"
+ ],
+ "labels": {
+  "place": "4th house",
+  "placeKeys": "home · parents · origins",
+  "planet": "Moon",
+  "planetKeys": "feeling · rhythm · care",
+  "t1": "Hellenistic",
+  "t1Text": "under the earth, a noble mother",
+  "t2": "Jyotish",
+  "t2Text": "too much love also weighs",
+  "psy": "Psychological",
+  "psyText": "what do I keep?",
+  "eso": "Esoteric",
+  "esoText": "every root has had a mother",
+  "cta1": "Is your Moon in the 4th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 0.9,
+   "gap": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.6,
+   "gap": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    3
+   ]
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in the fourth house?",
+    "You were surely told | you live in the past.",
+    "But have you ever asked | what you want to keep of it?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "A woman lived in the house | where she was born. | In the yard stood a walnut, | planted by her mother's mother.",
+    "On its branches hung a swing, | a little bell, | ribbons, a lantern."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "She never cut a thing, | not even a dry branch. | It is all Mother's, | she said.",
+    "Each year: more dead wood, | fewer leaves, | a shadow over the window.",
+    "Inside, it grew darker."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One winter night | the wind rose.",
+    "A great dry bough broke, | and fell | before her door."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "In the morning | she took the saw.",
+    "She laid a hand on every branch | and asked: | are you alive?",
+    "She cut the dead wood | and kept the living: | the swing, the little bell.",
+    "With that wood | she lit the fire."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the fourth house | is the lowest point of the sky, | beneath our feet.",
+    "Home, parents, origins, | private life.",
+    "And the Moon is feeling, | rhythm, care."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancients called this angle | «under the earth»: | parents, inheritance, foundations. | With a full Moon by night, | they saw a noble mother.",
+    "In India it is Sukha Bhava, | the house of happiness. | Here the Moon gains | strength of direction. | Yet some warn: | too much love also weighs."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees | the Moon's natural house: | family, memory, | the need for a nest.",
+    "The past is alive: | growing means choosing | what to keep.",
+    "The esoteric tradition says: | every root has had a mother; | a house is also a memory."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in the fourth house | does not ask you to forget.",
+    "It asks you to choose what to keep."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "In spring the walnut filled | with leaves and blossom, | and light reached the window.",
+    "A child rode the swing, | and the little bell rang.",
+    "What cannot be seen | holds up the rest."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in the fourth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, like an autumn evening in an old family yard.",
+  "p2": "Here she is quiet and a little heavy-hearted; the woman's words are stubborn and tender; the last sentence is almost a whisper.",
+  "p3": "Here she tells the most intense moment of the tale: hushed and tense, a winter night with the wind, with a full pause before the bough falls.",
+  "p4": "Here she is calm and clear like a cold bright morning, slow and gentle; the question to the tree is soft and sincere; the last sentence is warm and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

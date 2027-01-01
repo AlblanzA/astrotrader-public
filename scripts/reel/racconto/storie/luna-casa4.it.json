@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa4",
+ "lang": "it",
+ "planet": "luna",
+ "house": 4,
+ "accent": [
+  168,
+  214,
+  92
+ ],
+ "title": [
+  "Luna",
+  "in casa 4"
+ ],
+ "labels": {
+  "place": "Casa 4",
+  "placeKeys": "casa · genitori · origini",
+  "planet": "Luna",
+  "planetKeys": "sentire · ritmo · cura",
+  "t1": "Ellenistica",
+  "t1Text": "sotto terra, una madre nobile",
+  "t2": "Jyotish",
+  "t2Text": "anche troppo amore pesa",
+  "psy": "Psicologica",
+  "psyText": "che cosa tengo?",
+  "eso": "Esoterica",
+  "esoText": "ogni radice ha avuto una madre",
+  "cta1": "Hai la Luna in casa 4?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 0.9,
+   "gap": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.6,
+   "gap": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    3
+   ]
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in casa quattro?",
+    "Ti avranno detto | che vivi nel passato.",
+    "Ma hai mai pensato | a che cosa vuoi tenerne?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Una donna viveva nella casa | dove era nata. | In cortile c'era un noce, | piantato dalla madre di sua madre.",
+    "Ai rami erano appesi un'altalena, | una campanella, | nastri, una lanterna."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Non tagliava mai niente, | nemmeno un ramo secco. | È tutto della mamma, | diceva.",
+    "Ogni anno: più rami secchi, | meno foglie, | un'ombra sulla finestra.",
+    "In casa faceva sempre più buio."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una notte d'inverno | si alzò il vento.",
+    "Un grande ramo secco si spezzò, | e cadde | davanti alla sua porta."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Al mattino | prese la sega.",
+    "Posò la mano su ogni ramo | e chiese: | sei vivo?",
+    "Tagliò il secco | e tenne il vivo: | l'altalena, la campanella.",
+    "Con quella legna | accese il fuoco."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa quattro | è il punto più basso del cielo, | sotto i nostri piedi.",
+    "Casa, genitori, origini, | vita privata.",
+    "E la Luna è il sentire, | il ritmo, la cura."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli antichi chiamavano quest'angolo | «sotto terra»: | genitori, eredità, fondamenta. | Con la Luna piena, di notte, | vedevano una madre nobile.",
+    "In India è Sukha Bhava, | la casa della felicità. | Qui la Luna trova | la sua forza di direzione. | Ma c'è chi avverte: | anche troppo amore pesa."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede | la casa naturale della Luna: | famiglia, memoria, | bisogno di un nido.",
+    "Il passato è vivo: | crescere è scegliere | che cosa tenerne.",
+    "La tradizione esoterica dice: | ogni radice ha avuto una madre; | una casa è anche una memoria."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in casa quattro | non ti chiede di dimenticare.",
+    "Ti chiede di scegliere che cosa tenere."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "In primavera il noce si riempì | di foglie e di fiori, | e la luce arrivò alla finestra.",
+    "Un bambino andava sull'altalena, | e la campanella suonava.",
+    "Ciò che non si vede | regge il resto."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in casa quattro?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, like an autumn evening in an old family yard.",
+  "p2": "Here she is quiet and a little heavy-hearted; the woman's words are stubborn and tender; the last sentence is almost a whisper.",
+  "p3": "Here she tells the most intense moment of the tale: hushed and tense, a winter night with the wind, with a full pause before the bough falls.",
+  "p4": "Here she is calm and clear like a cold bright morning, slow and gentle; the question to the tree is soft and sincere; the last sentence is warm and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

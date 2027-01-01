@@ -1,0 +1,235 @@
+{
+ "id": "luna-casa4",
+ "lang": "zh",
+ "planet": "luna",
+ "house": 4,
+ "accent": [
+  168,
+  214,
+  92
+ ],
+ "title": [
+  "月亮",
+  "在第4宮"
+ ],
+ "labels": {
+  "place": "第4宮",
+  "placeKeys": "家 · 父母 · 出身",
+  "planet": "月亮",
+  "planetKeys": "感受 · 節律 · 照料",
+  "t1": "希臘化",
+  "t1Text": "「地下」之軸，高貴的母親",
+  "t2": "吠陀占星",
+  "t2Text": "過多的愛，也有重量",
+  "psy": "心理",
+  "psyText": "我要留下什麼？",
+  "eso": "秘傳",
+  "esoText": "每一條根，都有過母親",
+  "cta1": "你的月亮在第4宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "n": 5,
+   "g": 0.4,
+   "delay": 0.9
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "n": 2,
+   "g": 0.5,
+   "delay": 0.9,
+   "gap": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "n": 5,
+   "g": 0.35,
+   "delay": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "n": 2,
+   "g": 0.35,
+   "delay": 0.6,
+   "gap": 0.8
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    3
+   ]
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    3
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.55
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在第四宮嗎？",
+    "也許有人告訴過你，| 你活在過去。",
+    "可是你有沒有想過，| 過去的東西，你想留下什麼？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "有個女人，住在 | 她出生的老屋裡。| 院子裡有一棵核桃樹，| 是她外婆種下的。",
+    "枝頭掛著鞦韆、| 小鈴鐺、| 絲帶和一盞燈籠。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "她什麼都不剪，| 連一根枯枝也不剪。| 「這都是媽媽的，」| 她說。",
+    "一年又一年：枯枝多了，| 葉子少了，| 樹影遮住了窗戶。",
+    "屋裡越來越暗。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一個冬夜，| 起風了。",
+    "一根粗大的枯枝折斷了，| 正好落在 | 她的門前。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "天亮了，| 她拿起鋸子。",
+    "她把手放在每一根樹枝上，| 問：| 你還活著嗎？",
+    "她鋸掉枯的，| 留下活的：| 鞦韆，還有小鈴鐺。",
+    "她用那些木柴 | 生起了火。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第四宮 | 是天空的最低點，| 就在我們腳下。",
+    "家、父母、出身，| 以及私人生活。",
+    "而月亮是感受、| 節律與照料。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古人把這個軸點 | 稱為「地下」：| 父母、遺產與根基。| 夜生而月圓在此，| 古籍看到的是高貴的母親。",
+    "在印度，這是幸福之宮。| 月亮在此 | 得到方位之力。| 但也有大師提醒：| 過多的愛，也有重量。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是 | 月亮的天然宮位：| 家庭、記憶、| 對巢的需要。",
+    "過去仍然活著：| 成長，就是選擇 | 保留什麼。",
+    "秘傳的傳統說：| 每一條根，都有過母親；| 家宅，也是一份記憶。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第四宮的月亮 | 並不要求你忘記。",
+    "它請你選擇要留下什麼。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "春天，核桃樹長滿了 | 葉子和花，| 陽光照進了窗戶。",
+    "一個孩子盪著鞦韆，| 小鈴鐺響了。",
+    "看不見的，| 托起其餘一切。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在第四宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and affectionate, like an autumn evening in an old family yard.",
+  "p2": "Here she is quiet and a little heavy-hearted; the woman's words are stubborn and tender; the last sentence is almost a whisper.",
+  "p3": "Here she tells the most intense moment of the tale: hushed and tense, a winter night with the wind, with a full pause before the bough falls.",
+  "p4": "Here she is calm and clear like a cold bright morning, slow and gentle; the question to the tree is soft and sincere; the last sentence is warm and relieved.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and relieved, like a fresh spring morning; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
