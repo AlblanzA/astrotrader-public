@@ -540,10 +540,40 @@
    }
   },
   {
-   "id": "luna-casa8", "stato": {"in_lavorazione": "2027-01-01 14:47"}
+   "id": "luna-casa8",
+   "stato": {
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-01"
+   }
   },
   {
-   "id": "luna-casa6", "stato": {"in_lavorazione": "2027-01-01 14:47"}
+   "id": "luna-casa6",
+   "stato": {
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-01"
+   }
   },
   {
    "id": "luna-casa7"
