@@ -1,0 +1,229 @@
+{
+ "id": "luna-casa10",
+ "lang": "zh",
+ "planet": "luna",
+ "house": 10,
+ "accent": [
+  88,
+  132,
+  255
+ ],
+ "title": [
+  "月亮",
+  "在第10宮"
+ ],
+ "labels": {
+  "place": "第10宮",
+  "placeKeys": "事業 · 公眾角色 · 名聲",
+  "planet": "月亮",
+  "planetKeys": "情感 · 節律 · 照料",
+  "t1": "希臘化",
+  "t1Text": "行動之位",
+  "t2": "吠陀占星",
+  "t2Text": "名聲並不足夠",
+  "psy": "心理",
+  "psyText": "被看見的心",
+  "eso": "秘傳",
+  "esoText": "少有人知它的背面",
+  "cta1": "你的月亮在第10宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.5,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在第十宮嗎？",
+    "人們常說，| 你生來就要被看見。",
+    "可是你不發光的時候，| 誰看見你呢？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一座運河之城。| 每天晚上，一個女人 | 爬上高高的梯子，| 點亮一個紙月亮。",
+    "每扇窗裡，每條船上，| 人們都抬起頭，| 臉上變得安詳。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "它必須永遠是圓的，她想。| 又圓又亮，| 沒有一點陰影。",
+    "難過的日子，| 她也照樣爬上去，| 在那裡微笑，| 讓所有人看見。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "有一天晚上，她的心太沉重了，| 她只打開了 | 薄薄的一彎月亮。",
+    "現在大家都會走了，她說。| 她坐到了 | 黑暗的那一邊。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "可是下面，| 沒有一個人離開。",
+    "船夫放下了槳。| 真好，他說。| 今晚我也能歇一歇。",
+    "橋上有個小女孩向她揮手：| 你彎彎的時候，| 我也看得見你！"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第十宮 | 是天空的最高點，| 人人都看得見。",
+    "事業、公眾角色、名聲。",
+    "而月亮是情感，是節律，| 是照料的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師 | 說它是四軸中最有力的，| 是行動之位。| 夜裡，月亮漸圓，| 他們會說到權威。",
+    "在印度，| 這是行動之宮。| 古書還說到行善，| 說到幫助賢者：| 名聲並不足夠。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到一顆被看見的心：| 人們覺得你親近，| 你的工作滋養、照料、傾聽。",
+    "但你的情緒，| 外人也看得見，| 你的路隨階段起伏。",
+    "秘傳的傳統 | 抬頭望著月亮：",
+    "人人都看見它，| 少有人知道它的背面。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十宮的月亮 | 並不要求你永遠圓滿。",
+    "它請你也露出你的圓缺。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她仍然每天晚上 | 爬上梯子。",
+    "但如今她的月亮 | 有圓有缺，| 和她一樣。",
+    "名聲，| 也有潮汐。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在第十宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder, like someone looking up; the last sentence grows calm.",
+  "p2": "Here she is a little tense and proud at first, then quietly sad, as if hiding something behind a smile.",
+  "p3": "Here she is tired and low, almost a whisper, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the first words are a surprise; the boatman is simple and relieved; the little girl is bright and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

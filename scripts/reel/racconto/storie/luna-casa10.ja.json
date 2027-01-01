@@ -1,0 +1,229 @@
+{
+ "id": "luna-casa10",
+ "lang": "ja",
+ "planet": "luna",
+ "house": 10,
+ "accent": [
+  88,
+  132,
+  255
+ ],
+ "title": [
+  "月",
+  "第10ハウス"
+ ],
+ "labels": {
+  "place": "第10ハウス",
+  "placeKeys": "仕事 · 社会的役割 · 評判",
+  "planet": "月",
+  "planetKeys": "感情 · リズム · いたわり",
+  "t1": "ヘレニズム",
+  "t1Text": "行いを表す場所",
+  "t2": "ジョーティシュ",
+  "t2Text": "名声だけでは足りない",
+  "psy": "心理",
+  "psyText": "人目にふれる心",
+  "eso": "秘教",
+  "esoText": "裏側を知る人は少ない",
+  "cta1": "あなたの月は第10ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.5,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は第十ハウスにありますか。",
+    "きっと言われたでしょう。| 人目に立つ人だと。",
+    "でも、輝いていないとき、| 誰があなたを見ていますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "むかし、運河の町がありました。| 毎晩、ひとりの女が | 高いはしごをのぼり、| 紙の月に火をともしました。",
+    "どの窓からも、どの舟からも、| 人々は見上げました。| そして、顔がやすらぎました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "いつも満月でなければ、| と女は思いました。| まるく、明るく、| 影ひとつなく。",
+    "悲しい日にも、| 女はのぼりました。| そして上で、ほほえみました。| みんなに見える場所で。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある晩、心があまりに重くて、| 女は月を、ほんの細くしか | 開けられませんでした。",
+    "もう、みんな行ってしまう。| そう言って、女は | 暗い側に座りました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "けれど下では、| 誰も立ち去りませんでした。",
+    "舟人が、櫂を置きました。| よかった、と言いました。| 今夜は私も休める。",
+    "橋の上から、| 小さな女の子が手をふりました。| 細くても、| ちゃんと見えるよ。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第十ハウスは、| 空のいちばん高い点。| 誰の目にも見えます。",
+    "仕事、社会での役割、評判。",
+    "そして月は、感情とリズム、| いたわる心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| 最も強いアングル、| 行いの場所と呼びました。| 夜、満ちていく月なら、| 権威を語りました。",
+    "インドでは、行いのハウス。| 古典は、善い行いと、| 徳ある人への助けも加えます。| 名声だけでは足りません。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、| 人目にふれる心です。| 養い、いたわり、| 耳を傾ける仕事。",
+    "けれど、気分は | 外からも見えます。| 道は満ち欠けしながら進みます。",
+    "秘教の伝統は、| 月を見上げます。",
+    "月は誰もが見る。| 裏側を知る人は、少ない。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十ハウスの月は、| いつも満月を求めません。",
+    "満ち欠けを、見せてください。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "女は今も、毎晩、| はしごをのぼります。",
+    "けれど今、その月は | 満ちて、欠けます。| 女と同じように。",
+    "評判にも、| 潮の満ち引きがあるのです。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 第十ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder, like someone looking up; the last sentence grows calm.",
+  "p2": "Here she is a little tense and proud at first, then quietly sad, as if hiding something behind a smile.",
+  "p3": "Here she is tired and low, almost a whisper, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the first words are a surprise; the boatman is simple and relieved; the little girl is bright and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

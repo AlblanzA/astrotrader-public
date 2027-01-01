@@ -1,0 +1,229 @@
+{
+ "id": "luna-casa10",
+ "lang": "en",
+ "planet": "luna",
+ "house": 10,
+ "accent": [
+  88,
+  132,
+  255
+ ],
+ "title": [
+  "The Moon",
+  "in the 10th house"
+ ],
+ "labels": {
+  "place": "10th house",
+  "placeKeys": "work · public role · good name",
+  "planet": "Moon",
+  "planetKeys": "feelings · rhythm · care",
+  "t1": "Hellenistic",
+  "t1Text": "the place of action",
+  "t2": "Jyotish",
+  "t2Text": "fame is not enough",
+  "psy": "Psychological",
+  "psyText": "a heart in full view",
+  "eso": "Esoteric",
+  "esoText": "few know her other side",
+  "cta1": "Is your Moon in the 10th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.5,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in the tenth house?",
+    "You were probably told | you were born to be seen.",
+    "But have you ever asked | who sees you | when you are not shining?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a city of canals. | Every evening a woman | climbed a tall ladder | and lit a paper moon.",
+    "From every window, from every boat, | people looked up. | And their faces grew calm."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "It must always be full, she thought. | Round and bright, | without a shadow.",
+    "On her sad days | she climbed all the same, | and up there she smiled, | where everyone could see her."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One evening her heart was so heavy | that she opened only | a thin slice of the moon.",
+    "Now they will all go away, she said. | And she sat down | on the dark side."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "But down below, | no one went away.",
+    "A boatman put down his oar. | Good, he said. | Tonight I can rest too.",
+    "And from the bridge | a little girl waved at her: | I can see you | even when you are thin!"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the tenth house | is the highest point of the sky, | in full view of everyone.",
+    "Work, public role, reputation.",
+    "And the Moon is feeling, rhythm, | the need to care."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | called it the strongest of the angles, | the place of action. | By night, with a waxing Moon, | they spoke of authority.",
+    "In India | it is the house of action. | The old texts add good deeds, | and help for those who deserve it: | fame is not enough."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees a heart in full view: | people feel close to you, | in work that feeds, heals, listens.",
+    "But your moods can be seen | from outside, | and your path moves in phases.",
+    "The esoteric tradition | looks up at the Moon:",
+    "everyone sees her, | few know her other side."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in the tenth house | does not ask you to be always full.",
+    "It asks you to let your phases show."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She still climbs the ladder | every evening.",
+    "But now her moon | grows and wanes, | as she does.",
+    "Even a good name | has its tides."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in the tenth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder, like someone looking up; the last sentence grows calm.",
+  "p2": "Here she is a little tense and proud at first, then quietly sad, as if hiding something behind a smile.",
+  "p3": "Here she is tired and low, almost a whisper, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the first words are a surprise; the boatman is simple and relieved; the little girl is bright and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

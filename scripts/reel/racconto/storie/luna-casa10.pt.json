@@ -1,0 +1,229 @@
+{
+ "id": "luna-casa10",
+ "lang": "pt",
+ "planet": "luna",
+ "house": 10,
+ "accent": [
+  88,
+  132,
+  255
+ ],
+ "title": [
+  "Lua",
+  "na casa 10"
+ ],
+ "labels": {
+  "place": "Casa 10",
+  "placeKeys": "trabalho · papel público · nome",
+  "planet": "Lua",
+  "planetKeys": "emoções · ritmo · cuidado",
+  "t1": "Helenística",
+  "t1Text": "o lugar da ação",
+  "t2": "Jyotish",
+  "t2Text": "a fama não basta",
+  "psy": "Psicológica",
+  "psyText": "um coração à vista",
+  "eso": "Esotérica",
+  "esoText": "poucos conhecem o outro lado",
+  "cta1": "Você tem a Lua na casa 10?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.5,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua na casa dez?",
+    "Devem ter lhe dito | que a sua vida está à vista de todos.",
+    "Mas você já se perguntou | quem vê você | quando não está brilhando?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma cidade de canais. | Toda noite uma mulher | subia uma escada altíssima | e acendia uma lua de papel.",
+    "De cada janela, de cada barco, | as pessoas olhavam para cima. | E os rostos se acalmavam."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ela tem que estar sempre cheia, pensava. | Redonda e brilhante, | sem uma sombra.",
+    "Nos dias tristes | subia do mesmo jeito, | e lá no alto sorria, | onde todos podiam vê-la."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma noite o coração pesava tanto | que ela só abriu | uma fatia fina da lua.",
+    "Agora todos vão embora, disse. | E sentou-se | do lado escuro."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Mas lá embaixo | ninguém foi embora.",
+    "Um barqueiro pousou o remo. | Ainda bem, disse. | Hoje eu também posso descansar.",
+    "E da ponte | uma menina acenou para ela: | eu vejo você | mesmo fininha!"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa dez | é o ponto mais alto do céu, | à vista de todos.",
+    "Trabalho, papel público, reputação.",
+    "E a Lua é emoção, ritmo, | a necessidade de cuidar."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos | a chamavam de o mais forte dos ângulos, | o lugar da ação. | À noite, com a Lua crescente, | falavam de autoridade.",
+    "Na Índia | é a casa da ação. | Os textos acrescentam boas obras | e ajuda a quem merece: | a fama não basta."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê um coração visível: | as pessoas sentem você por perto, | em trabalhos que nutrem, | cuidam e escutam.",
+    "Mas os seus humores | se veem de fora, | e o seu caminho avança por fases.",
+    "A tradição esotérica | ergue os olhos para a Lua:",
+    "todos a veem, | poucos conhecem o outro lado."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua na casa dez | não pede que brilhe sempre.",
+    "Pede que mostre as suas fases."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ela ainda sobe a escada | toda noite.",
+    "Mas agora a sua lua | cresce e míngua, | como ela.",
+    "A reputação também | tem marés."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | na casa dez?",
+    "Escreva o signo dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder, like someone looking up; the last sentence grows calm.",
+  "p2": "Here she is a little tense and proud at first, then quietly sad, as if hiding something behind a smile.",
+  "p3": "Here she is tired and low, almost a whisper, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the first words are a surprise; the boatman is simple and relieved; the little girl is bright and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "id": "luna-casa10",
+ "lang": "ru",
+ "planet": "luna",
+ "house": 10,
+ "accent": [
+  88,
+  132,
+  255
+ ],
+ "title": [
+  "Луна",
+  "в 10-м доме"
+ ],
+ "labels": {
+  "place": "10-й дом",
+  "placeKeys": "дело · роль в обществе · имя",
+  "planet": "Луна",
+  "planetKeys": "чувства · ритм · забота",
+  "t1": "Эллинистическая",
+  "t1Text": "место действия",
+  "t2": "Джйотиш",
+  "t2Text": "одной славы мало",
+  "psy": "Психологическая",
+  "psyText": "сердце на виду",
+  "eso": "Эзотерическая",
+  "esoText": "видна лишь одна сторона",
+  "cta1": "Ваша Луна в 10-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.5,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в десятом доме?",
+    "Вам наверняка говорили, | что вы созданы быть на виду.",
+    "Но задумывались ли вы, | кто видит вас, | когда вы не сияете?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Был когда-то город каналов. | Каждый вечер одна женщина | поднималась по высокой лестнице | и зажигала бумажную луну.",
+    "Из каждого окна, из каждой лодки | люди смотрели вверх. | И лица становились спокойными."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Она всегда должна быть полной, | думала женщина. | Круглой и яркой, | без единой тени.",
+    "В грустные дни | она всё равно поднималась | и улыбалась наверху, | где её видели все."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды на сердце было так тяжело, | что она открыла | лишь тонкий ломтик луны.",
+    "Теперь все уйдут, сказала она. | И села | с тёмной стороны."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Но внизу | никто не ушёл.",
+    "Лодочник положил весло. | Вот и хорошо, сказал он. | Сегодня и я отдохну.",
+    "А с моста | ей помахала девочка: | я вижу тебя, | даже когда ты тоненькая!"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии десятый дом — | это высшая точка неба, | у всех на виду.",
+    "Дело, роль в обществе, репутация.",
+    "А Луна — это чувства, ритм, | потребность заботиться."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | называли его самым сильным из углов, | местом действия. | Ночью, при растущей Луне, | они говорили о власти.",
+    "В Индии | это дом действия. | Тексты добавляют добрые дела | и помощь достойным: | одной славы мало."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит сердце на виду: | людям с вами тепло, | в деле, которое питает, | лечит и слушает.",
+    "Но ваше настроение | видно снаружи, | и путь ваш идёт фазами.",
+    "Эзотерическая традиция | поднимает глаза к Луне:",
+    "её видят все, | а другую сторону — немногие."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в десятом доме | не просит всегда сиять.",
+    "Она просит показать свои фазы."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Она и теперь поднимается | по лестнице каждый вечер.",
+    "Но теперь её луна | растёт и убывает, | как и она сама.",
+    "И у репутации | есть приливы и отливы."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в десятом доме?",
+    "Напишите её знак в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder, like someone looking up; the last sentence grows calm.",
+  "p2": "Here she is a little tense and proud at first, then quietly sad, as if hiding something behind a smile.",
+  "p3": "Here she is tired and low, almost a whisper, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the first words are a surprise; the boatman is simple and relieved; the little girl is bright and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "id": "luna-casa10",
+ "lang": "hi",
+ "planet": "luna",
+ "house": 10,
+ "accent": [
+  88,
+  132,
+  255
+ ],
+ "title": [
+  "चंद्रमा",
+  "दसवें भाव में"
+ ],
+ "labels": {
+  "place": "दसवाँ भाव",
+  "placeKeys": "काम · सार्वजनिक भूमिका · नाम",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · लय · देखभाल",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "कर्म का स्थान",
+  "t2": "ज्योतिष",
+  "t2Text": "केवल यश पर्याप्त नहीं",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "सबको दिखता हुआ हृदय",
+  "eso": "गूढ़",
+  "esoText": "दूसरा पक्ष कम जानते हैं",
+  "cta1": "क्या आपका चंद्रमा दसवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.5,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा दसवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप सबकी नज़र में रहने के लिए बने हैं।",
+    "पर जब आप चमकते नहीं, | तब आपको कौन देखता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "नहरों का एक शहर था। | हर शाम एक औरत | ऊँची सीढ़ी चढ़ती | और काग़ज़ का चाँद जलाती।",
+    "हर खिड़की से, हर नाव से, | लोग ऊपर देखते। | और उनके चेहरे शांत हो जाते।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "इसे हमेशा पूरा होना चाहिए, | वह सोचती। | गोल और उजला, | बिना किसी छाया के।",
+    "उदास दिनों में भी | वह ऊपर चढ़ती, | और वहाँ मुस्कुराती, | जहाँ सब उसे देख सकते थे।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक शाम उसका मन इतना भारी था | कि उसने चाँद की | बस एक पतली फाँक खोली।",
+    "अब सब चले जाएँगे, उसने कहा। | और वह बैठ गई | अँधेरी तरफ़।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "पर नीचे से | कोई नहीं गया।",
+    "एक नाविक ने चप्पू रख दिया। | अच्छा हुआ, वह बोला। | आज मैं भी आराम करूँगा।",
+    "और पुल से | एक बच्ची ने हाथ हिलाया: | तुम पतली हो, | तब भी दिखती हो!"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में दसवाँ भाव | आकाश का सबसे ऊँचा बिंदु है, | सबकी नज़र में।",
+    "काम, सार्वजनिक भूमिका, प्रतिष्ठा।",
+    "और चंद्रमा है भावना, लय, | और देखभाल की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषी इसे | कोणों में सबसे बलवान कहते थे, | कर्म का स्थान। | रात में, बढ़ते चंद्रमा के साथ, | वे अधिकार की बात करते थे।",
+    "भारत में | यह कर्म का भाव है। | ग्रंथ सत्कर्म जोड़ते हैं, | और सज्जनों की सहायता: | केवल यश पर्याप्त नहीं।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान एक दिखता हुआ हृदय देखता है: | लोग आपको अपना मानते हैं, | ऐसे काम में जो पोषण दे, | देखभाल करे, सुने।",
+    "पर आपकी मनोदशा | बाहर से दिखती है, | और आपकी राह चरणों में चलती है।",
+    "गूढ़ परंपरा | चंद्रमा की ओर देखती है:",
+    "उसे सब देखते हैं, | उसका दूसरा पक्ष कम जानते हैं।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "दसवें भाव का चंद्रमा | हमेशा पूरा रहने को नहीं कहता।",
+    "वह कहता है, अपनी कलाएँ भी दिखाइए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह अब भी हर शाम | सीढ़ी चढ़ती है।",
+    "पर अब उसका चाँद | बढ़ता और घटता है, | उसी की तरह।",
+    "प्रतिष्ठा में भी | ज्वार-भाटा है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | दसवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder, like someone looking up; the last sentence grows calm.",
+  "p2": "Here she is a little tense and proud at first, then quietly sad, as if hiding something behind a smile.",
+  "p3": "Here she is tired and low, almost a whisper, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the first words are a surprise; the boatman is simple and relieved; the little girl is bright and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

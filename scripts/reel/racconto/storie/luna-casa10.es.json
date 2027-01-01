@@ -1,0 +1,229 @@
+{
+ "id": "luna-casa10",
+ "lang": "es",
+ "planet": "luna",
+ "house": 10,
+ "accent": [
+  88,
+  132,
+  255
+ ],
+ "title": [
+  "Luna",
+  "en casa 10"
+ ],
+ "labels": {
+  "place": "Casa 10",
+  "placeKeys": "trabajo · papel público · nombre",
+  "planet": "Luna",
+  "planetKeys": "emociones · ritmo · cuidado",
+  "t1": "Helenística",
+  "t1Text": "el lugar de la acción",
+  "t2": "Jyotish",
+  "t2Text": "la fama no basta",
+  "psy": "Psicológica",
+  "psyText": "un corazón a la vista",
+  "eso": "Esotérica",
+  "esoText": "pocos conocen su otra cara",
+  "cta1": "¿Tienes la Luna en casa 10?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.5,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en la casa diez?",
+    "Te habrán dicho | que naciste para que te vean.",
+    "Pero ¿te has preguntado alguna vez | quién te ve | cuando no brillas?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una ciudad de canales. | Cada noche una mujer | subía por una escalera altísima | y encendía una luna de papel.",
+    "Desde cada ventana, desde cada barca, | la gente miraba hacia arriba. | Y los rostros se calmaban."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Tiene que estar siempre llena, pensaba. | Redonda y brillante, | sin una sombra.",
+    "En los días tristes | subía igual, | y allá arriba sonreía, | donde todos podían verla."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una noche le pesaba tanto el corazón | que solo abrió | una rodaja fina de la luna.",
+    "Ahora se irán todos, dijo. | Y se sentó | en el lado oscuro."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Pero allá abajo | nadie se fue.",
+    "Un barquero dejó el remo. | Menos mal, dijo. | Esta noche yo también descanso.",
+    "Y desde el puente | una niña la saludó: | ¡te veo | aunque estés finita!"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa diez | es el punto más alto del cielo, | a la vista de todos.",
+    "Trabajo, papel público, reputación.",
+    "Y la Luna es emoción, ritmo, | la necesidad de cuidar."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos | la llamaban el más fuerte de los ángulos, | el lugar de la acción. | De noche, con la Luna creciente, | hablaban de autoridad.",
+    "En la India | es la casa de la acción. | Los textos añaden buenas obras | y ayuda a quien la merece: | la fama no basta."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve un corazón visible: | la gente te siente cerca, | en trabajos que nutren, | cuidan y escuchan.",
+    "Pero tus ánimos | se ven desde fuera, | y tu camino avanza por fases.",
+    "La tradición esotérica | levanta los ojos a la Luna:",
+    "todos la ven, | pocos conocen su otra cara."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en la casa diez | no te pide brillar siempre.",
+    "Te pide mostrar también tus fases."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Todavía sube la escalera | cada noche.",
+    "Pero ahora su luna | crece y mengua, | igual que ella.",
+    "También la reputación | tiene mareas."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en la casa diez?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder, like someone looking up; the last sentence grows calm.",
+  "p2": "Here she is a little tense and proud at first, then quietly sad, as if hiding something behind a smile.",
+  "p3": "Here she is tired and low, almost a whisper, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the first words are a surprise; the boatman is simple and relieved; the little girl is bright and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

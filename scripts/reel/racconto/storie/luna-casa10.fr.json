@@ -1,0 +1,229 @@
+{
+ "id": "luna-casa10",
+ "lang": "fr",
+ "planet": "luna",
+ "house": 10,
+ "accent": [
+  88,
+  132,
+  255
+ ],
+ "title": [
+  "Lune",
+  "en maison 10"
+ ],
+ "labels": {
+  "place": "Maison 10",
+  "placeKeys": "travail · rôle public · renom",
+  "planet": "Lune",
+  "planetKeys": "émotions · rythme · soin",
+  "t1": "Hellénistique",
+  "t1Text": "le lieu de l'action",
+  "t2": "Jyotish",
+  "t2Text": "la renommée ne suffit pas",
+  "psy": "Psychologique",
+  "psyText": "un cœur visible",
+  "eso": "Ésotérique",
+  "esoText": "peu connaissent l'autre face",
+  "cta1": "As-tu la Lune en maison 10 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "n": 7,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.5,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en maison dix ?",
+    "On t'a sans doute dit | que tu vis sous le regard de tous.",
+    "Mais t'es-tu déjà demandé | qui te voit | quand tu ne brilles pas ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une ville de canaux. | Chaque soir, une femme | montait à une très haute échelle | et allumait une lune de papier.",
+    "De chaque fenêtre, de chaque barque, | les gens levaient les yeux. | Et les visages s'apaisaient."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Elle doit toujours être pleine, pensait-elle. | Ronde et claire, | sans une ombre.",
+    "Les jours tristes, | elle montait quand même, | et là-haut elle souriait, | là où tous pouvaient la voir."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un soir, son cœur était si lourd | qu'elle n'ouvrit | qu'une fine tranche de la lune.",
+    "Maintenant, ils vont tous partir, dit-elle. | Et elle s'assit | du côté sombre."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Mais en bas, | personne ne partit.",
+    "Un batelier posa sa rame. | Tant mieux, dit-il. | Ce soir, je me repose aussi.",
+    "Et du pont, | une petite fille lui fit signe : | je te vois | même toute mince !"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison dix | est le point le plus haut du ciel, | à la vue de tous.",
+    "Travail, rôle public, réputation.",
+    "Et la Lune, c'est l'émotion, le rythme, | le besoin de prendre soin."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | l'appelaient le plus fort des angles, | le lieu de l'action. | La nuit, avec une Lune croissante, | ils parlaient d'autorité.",
+    "En Inde, | c'est la maison de l'action. | Les textes ajoutent les bonnes actions | et l'aide à qui la mérite : | la renommée ne suffit pas."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit un cœur visible : | les gens te sentent proche, | dans les métiers qui nourrissent, | soignent, écoutent.",
+    "Mais tes humeurs | se voient de l'extérieur, | et ton chemin avance par phases.",
+    "La tradition ésotérique | lève les yeux vers la Lune :",
+    "tous la voient, | peu en connaissent l'autre face."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en maison dix | n'exige pas un éclat constant.",
+    "Elle te demande de montrer tes phases."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Elle monte encore à l'échelle, | chaque soir.",
+    "Mais maintenant sa lune | croît et décroît, | comme elle.",
+    "La réputation aussi | a ses marées."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en maison dix ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and full of wonder, like someone looking up; the last sentence grows calm.",
+  "p2": "Here she is a little tense and proud at first, then quietly sad, as if hiding something behind a smile.",
+  "p3": "Here she is tired and low, almost a whisper, with a full pause between the two sentences.",
+  "p4": "Here she tells the most moving moment of the tale: the first words are a surprise; the boatman is simple and relieved; the little girl is bright and sure.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and serene, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
