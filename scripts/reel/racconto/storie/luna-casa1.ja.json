@@ -137,8 +137,8 @@
    "id": "hook",
    "lines": [
     "あなたの月は第一ハウスにありますか。",
-    "きっと言われたことがあるでしょう。| 感じすぎだと。",
-    "でも、考えたことはありますか。| それは誰の気持ちなのかを。",
+    "きっと言われたでしょう。| 感じすぎだと。",
+    "でも、それは | 誰の気持ちでしょう。",
     "ひとつ、物語をお話しします。"
    ]
   },
@@ -169,7 +169,7 @@
    "id": "p4",
    "lines": [
     "ある夜、娘はひとりで | 丘にのぼり、| 桶を置きました。",
-    "月が昇り、| 静かなミルクの中に | それが見えました。| 白く、静かに。",
+    "月が昇り、| 静かなミルクの中に | それが見えました。",
     "人の色が、| ひとつ、またひとつと | すべり落ちていきました。",
     "これが、私の色。"
    ]
@@ -194,7 +194,7 @@
    "lines": [
     "心理学が見るのは、| 顔に出る感情と、| すぐに入ってくる | 部屋の空気です。",
     "課題は、自分の気持ちと | 人の気持ちを見分けること。",
-    "秘教の伝統は言います。| 同じ月でも、| 同じ顔は二度とない。| そして月は潮を知っている。"
+    "秘教の伝統は言います。| 同じ月でも、| 同じ顔は二度とない。"
    ]
   },
   {
@@ -222,6 +222,11 @@
  ],
  "engine": "recita",
  "pause_max": 0.8,
+ "semi": {
+  "hook": 23,
+  "p4": 31,
+  "inner": 41
+ },
  "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
  "regia": {
   "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
