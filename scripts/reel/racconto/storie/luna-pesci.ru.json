@@ -1,0 +1,255 @@
+{
+ "id": "luna-pesci",
+ "lang": "ru",
+ "planet": "luna",
+ "sign": "pesci",
+ "accent": [
+  64,
+  216,
+  206
+ ],
+ "title": [
+  "Луна",
+  "в Рыбах"
+ ],
+ "labels": {
+  "place": "Рыбы",
+  "placeKeys": "сострадание · сны · вода",
+  "planet": "Луна",
+  "planetKeys": "чувства · инстинкт · покой",
+  "t1": "Эллинистическая",
+  "t1Text": "гостья среди друзей",
+  "t2": "Джйотиш",
+  "t2Text": "красивые глаза, учёность",
+  "psy": "Психологическая",
+  "psyText": "чувствовать всё",
+  "eso": "Эзотерическая",
+  "esoText": "один свет, один стол",
+  "cta1": "Ваша Луна в Рыбах?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and dreamy, like someone speaking beside a bed at night; the last sentence is lower.",
+  "p2": "Here the morning is bright for the travelers and heavy for the woman; the boy's question is light and curious, the last words are lost and very quiet.",
+  "p3": "Here she is hushed and uneasy, the wind outside; the last question is small and frightened.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper in the dark, then growing wonder, word by word; the last words are simple and sure.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в Рыбах?",
+    "Вам наверняка говорили, | что вы слишком чувствительны.",
+    "Но то, что вы чувствуете сегодня, | это правда ваше?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | хозяйка постоялого двора | на караванном пути. | Путники спали в её комнатах, | а ей снились их сны.",
+    "Красный конь купца. | Корабль вдовы. | И она просыпалась | с их слезами на лице."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Утром они уходили | с лёгким сердцем. | Она оставалась, | и всё было тяжёлым.",
+    "А тебе что снилось? | спросил её мальчик. | Она стала искать ответ. | Ответа не было."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Потом пришла песчаная буря. | На дороге никого. | Впервые | все комнаты были пусты.",
+    "Ей было страшно уснуть. | Без других | что от неё останется?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Она легла | у бассейна во дворе. | Сначала только темнота. | Только тишина.",
+    "Потом что-то шевельнулось. | Маленькое. | Серебряное. | Рыбка.",
+    "Она была ничья. | Вот эта, сказала женщина, | моя."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Рыбы — | знак воды, | обитель Юпитера.",
+    "Сострадание, сны, | последний шаг круга.",
+    "А Луна — это чувства, инстинкт, | потребность в безопасности."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Луна здесь среди друзей: | гостья Юпитера, | в знаке экзальтации Венеры.",
+    "Индийские классики говорят: | красивые глаза, | любовь к знанию | и к супругу."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит сострадание, | сны, которые говорят.",
+    "И тень: | впитывать чужую боль, | бежать от шума.",
+    "Эзотерическая традиция | смотрит на это полнолуние. | В иные годы в Китае | в эту ночь семьи | вместе любуются луной:",
+    "один свет, | разделённый за одним столом."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в Рыбах | не просит меньше чувств.",
+    "Она спрашивает: это ваше?"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Теперь путники вернулись, | и ей по-прежнему снятся | их сны.",
+    "Но каждое утро | она садится у воды: | это моё? | А что не её, отпускает.",
+    "Сочувствию | нужен берег."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в Рыбах?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ]
+}

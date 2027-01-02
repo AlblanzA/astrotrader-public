@@ -1,0 +1,255 @@
+{
+ "id": "luna-pesci",
+ "lang": "en",
+ "planet": "luna",
+ "sign": "pesci",
+ "accent": [
+  64,
+  216,
+  206
+ ],
+ "title": [
+  "The Moon",
+  "in Pisces"
+ ],
+ "labels": {
+  "place": "Pisces",
+  "placeKeys": "compassion · dreams · water",
+  "planet": "Moon",
+  "planetKeys": "feelings · instinct · safety",
+  "t1": "Hellenistic",
+  "t1Text": "a guest among friends",
+  "t2": "Jyotish",
+  "t2Text": "fine eyes, love of learning",
+  "psy": "Psychological",
+  "psyText": "feeling everything",
+  "eso": "Esoteric",
+  "esoText": "one light, one table",
+  "cta1": "Is your Moon in Pisces?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and dreamy, like someone speaking beside a bed at night; the last sentence is lower.",
+  "p2": "Here the morning is bright for the travelers and heavy for the woman; the boy's question is light and curious, the last words are lost and very quiet.",
+  "p3": "Here she is hushed and uneasy, the wind outside; the last question is small and frightened.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper in the dark, then growing wonder, word by word; the last words are simple and sure.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in Pisces?",
+    "You were probably told | that you are too sensitive.",
+    "But what you feel tonight, | is it really yours?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who kept an inn | on the caravan road. | Travelers slept in her rooms, | and she dreamed their dreams.",
+    "The merchant's red horse. | The widow's ship. | And she woke | with their tears on her face."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "In the morning they left | with a light heart. | She stayed behind, | and everything was heavy.",
+    "And you, what did you dream? | a boy asked her. | She looked for an answer. | She did not have one."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Then came the sandstorm. | No one on the road. | For the first time | every room was empty.",
+    "She was afraid to sleep. | Without the others, | what would be left of her?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "She lay down | beside the pool in the courtyard. | At first, only darkness. | Only silence.",
+    "Then something moved. | Small. | Silver. | A fish.",
+    "It had come from no one else. | This one, she said, | is mine."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Pisces | is a water sign, | domicile of Jupiter.",
+    "Compassion, dreams, | the last step of the circle.",
+    "And the Moon is feeling, instinct, | the need to be safe."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | the Moon is among friends here: | a guest of Jupiter, | in the sign where Venus is exalted.",
+    "The Indian classics say: | beautiful eyes, | a love of learning, | and of the one you marry."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees compassion, | dreams that speak.",
+    "And a shadow: | soaking up everyone's pain, | running away from noise.",
+    "The esoteric tradition | watches this full Moon. | Some years, in China, | it is the night when families | gather to look at it:",
+    "one light, | shared at one table."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in Pisces | does not ask you to feel less.",
+    "It asks you: is this yours?"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Now the travelers are back, | and she still dreams | their dreams.",
+    "But every morning | she sits by the pool and asks: | is this mine? | What is not, she lets go.",
+    "Empathy | needs a shore."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in Pisces?",
+    "Write its house in the comments."
+   ]
+  }
+ ]
+}

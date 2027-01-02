@@ -1,0 +1,255 @@
+{
+ "id": "luna-pesci",
+ "lang": "es",
+ "planet": "luna",
+ "sign": "pesci",
+ "accent": [
+  64,
+  216,
+  206
+ ],
+ "title": [
+  "Luna",
+  "en Piscis"
+ ],
+ "labels": {
+  "place": "Piscis",
+  "placeKeys": "compasión · sueños · agua",
+  "planet": "Luna",
+  "planetKeys": "emociones · instinto · seguridad",
+  "t1": "Helenística",
+  "t1Text": "huésped, entre amigos",
+  "t2": "Jyotish",
+  "t2Text": "ojos bellos, amor al saber",
+  "psy": "Psicológica",
+  "psyText": "sentirlo todo",
+  "eso": "Esotérica",
+  "esoText": "una luz, una mesa",
+  "cta1": "¿Tienes la Luna en Piscis?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and dreamy, like someone speaking beside a bed at night; the last sentence is lower.",
+  "p2": "Here the morning is bright for the travelers and heavy for the woman; the boy's question is light and curious, the last words are lost and very quiet.",
+  "p3": "Here she is hushed and uneasy, the wind outside; the last question is small and frightened.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper in the dark, then growing wonder, word by word; the last words are simple and sure.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en Piscis?",
+    "Te habrán dicho | que eres demasiado sensible.",
+    "Pero lo que sientes esta noche, | ¿es tuyo de verdad?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | que tenía una posada | en el camino de las caravanas. | Los viajeros dormían allí, | y ella soñaba sus sueños.",
+    "El caballo rojo del mercader. | El barco de la viuda. | Y despertaba | con sus lágrimas en la cara."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Por la mañana se marchaban | con el corazón ligero. | Ella se quedaba, | y todo pesaba.",
+    "Y tú, ¿qué has soñado? | le preguntó un niño. | Ella buscó una respuesta. | No la tenía."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Luego llegó la tormenta de arena. | Nadie en el camino. | Por primera vez | todas las habitaciones vacías.",
+    "Tenía miedo de dormir. | Sin los demás, | ¿qué quedaría de ella?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Se tumbó | junto a la fuente del patio. | Al principio, solo oscuridad. | Solo silencio.",
+    "Luego algo se movió. | Pequeño. | De plata. | Un pez.",
+    "No venía de nadie más. | Este, dijo, | es mío."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Piscis | es un signo de agua, | domicilio de Júpiter.",
+    "La compasión, los sueños, | el último paso del círculo.",
+    "Y la Luna es emoción, instinto, | la necesidad de sentirse a salvo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | aquí la Luna está entre amigos: | huésped de Júpiter, | en el signo que exalta a Venus.",
+    "Los clásicos de la India dicen: | ojos bellos, | amor por el saber | y por la persona desposada."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve compasión, | sueños que hablan.",
+    "Y una sombra: | absorber el dolor de todos, | huir del ruido.",
+    "La tradición esotérica | mira esta Luna llena. | Algunos años, en China, | es la noche en que las familias | se reúnen para mirarla:",
+    "una sola luz, | compartida en la misma mesa."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en Piscis | no te pide sentir menos.",
+    "Te pregunta: ¿esto es tuyo?"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ahora los viajeros han vuelto, | y ella todavía sueña | sus sueños.",
+    "Pero cada mañana | se sienta en la fuente y pregunta: | ¿esto es mío? | Lo que no lo es, lo deja ir.",
+    "La empatía | necesita una orilla."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en Piscis?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "luna-pesci",
+ "lang": "hi",
+ "planet": "luna",
+ "sign": "pesci",
+ "accent": [
+  64,
+  216,
+  206
+ ],
+ "title": [
+  "चंद्रमा",
+  "मीन में"
+ ],
+ "labels": {
+  "place": "मीन",
+  "placeKeys": "करुणा · सपने · जल",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · सहज-बोध · सुरक्षा",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "मित्रों के बीच अतिथि",
+  "t2": "ज्योतिष",
+  "t2Text": "सुंदर आँखें, विद्या",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "सब कुछ महसूस करना",
+  "eso": "गूढ़",
+  "esoText": "एक प्रकाश, एक मेज़",
+  "cta1": "क्या आपका चंद्रमा मीन में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and dreamy, like someone speaking beside a bed at night; the last sentence is lower.",
+  "p2": "Here the morning is bright for the travelers and heavy for the woman; the boy's question is light and curious, the last words are lost and very quiet.",
+  "p3": "Here she is hushed and uneasy, the wind outside; the last question is small and frightened.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper in the dark, then growing wonder, word by word; the last words are simple and sure.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा मीन में है?",
+    "आपसे शायद कहा गया होगा | कि आप बहुत संवेदनशील हैं।",
+    "पर आज रात जो आप महसूस करते हैं, | क्या वह सच में आपका है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक औरत थी | जो एक सराय चलाती थी, | काफ़िलों के रास्ते पर। | मुसाफ़िर उसके कमरों में सोते, | और वह उनके सपने देखती।",
+    "व्यापारी का लाल घोड़ा। | विधवा का जहाज़। | और वह जागती | तो चेहरे पर उनके आँसू होते।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "सुबह वे चले जाते, | हल्के मन से। | वह वहीं रह जाती, | और सब कुछ भारी लगता।",
+    "और तुमने क्या सपना देखा? | एक बच्चे ने पूछा। | उसने जवाब ढूँढा। | जवाब नहीं था।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "फिर रेत का तूफ़ान आया। | रास्ते पर कोई नहीं। | पहली बार | सारे कमरे ख़ाली थे।",
+    "उसे सोने से डर लगा। | दूसरों के बिना | उसका क्या बचेगा?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "वह लेट गई, | आँगन के कुंड के पास। | पहले, बस अँधेरा। | बस ख़ामोशी।",
+    "फिर कुछ हिला। | छोटा सा। | चाँदी जैसा। | एक मछली।",
+    "वह किसी और की नहीं थी। | यह वाली, उसने कहा, | मेरी है।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में मीन | जल तत्व की राशि है, | गुरु की स्वराशि।",
+    "करुणा, सपने, | चक्र का आख़िरी क़दम।",
+    "और चंद्रमा है भावना, सहज-बोध, | और सुरक्षा की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | चंद्रमा यहाँ मित्रों के बीच है: | गुरु का अतिथि, | शुक्र की उच्च राशि में।",
+    "भारत के शास्त्र कहते हैं: | सुंदर आँखें, | विद्या से प्रेम, | और जीवनसाथी से प्रेम।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान करुणा देखता है, | और बोलते हुए सपने।",
+    "और एक छाया: | सबकी पीड़ा सोख लेना, | शोर से भागना।",
+    "गूढ़ परंपरा | इस पूर्णिमा को देखती है। | चीन में किसी-किसी साल | इसी रात परिवार | मिलकर चाँद देखते हैं:",
+    "एक ही प्रकाश, | एक ही मेज़ पर बाँटा हुआ।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "मीन का चंद्रमा | कम महसूस करने को नहीं कहता।",
+    "वह पूछता है: यह आपका है?"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "अब मुसाफ़िर लौट आए हैं, | और वह आज भी | उनके सपने देखती है।",
+    "पर हर सुबह | वह कुंड के पास बैठकर पूछती है: | क्या यह मेरा है? | जो उसका नहीं, उसे जाने देती है।",
+    "सहानुभूति को | किनारा चाहिए।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | मीन में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "luna-pesci",
+ "lang": "fr",
+ "planet": "luna",
+ "sign": "pesci",
+ "accent": [
+  64,
+  216,
+  206
+ ],
+ "title": [
+  "Lune",
+  "en Poissons"
+ ],
+ "labels": {
+  "place": "Poissons",
+  "placeKeys": "compassion · rêves · eau",
+  "planet": "Lune",
+  "planetKeys": "émotions · instinct · sécurité",
+  "t1": "Hellénistique",
+  "t1Text": "l'invitée, entre amis",
+  "t2": "Jyotish",
+  "t2Text": "beaux yeux, goût du savoir",
+  "psy": "Psychologique",
+  "psyText": "tout ressentir",
+  "eso": "Ésotérique",
+  "esoText": "une lumière, une table",
+  "cta1": "As-tu la Lune en Poissons ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and dreamy, like someone speaking beside a bed at night; the last sentence is lower.",
+  "p2": "Here the morning is bright for the travelers and heavy for the woman; the boy's question is light and curious, the last words are lost and very quiet.",
+  "p3": "Here she is hushed and uneasy, the wind outside; the last question is small and frightened.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper in the dark, then growing wonder, word by word; the last words are simple and sure.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en Poissons ?",
+    "On t'a sans doute dit | que tu es trop sensible.",
+    "Mais ce que tu ressens ce soir, | est-ce vraiment à toi ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui tenait une auberge | sur la route des caravanes. | Les voyageurs dormaient chez elle, | et elle rêvait leurs rêves.",
+    "Le cheval rouge du marchand. | Le navire de la veuve. | Et elle s'éveillait | avec leurs larmes sur le visage."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Au matin, ils repartaient | le cœur léger. | Elle restait, | et tout était lourd.",
+    "Et toi, tu as rêvé de quoi ? | lui demanda un enfant. | Elle chercha une réponse. | Elle n'en avait pas."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Puis vint la tempête de sable. | Personne sur la route. | Pour la première fois, | toutes les chambres étaient vides.",
+    "Elle avait peur de dormir. | Sans les autres, | que resterait-il d'elle ?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Elle s'allongea | près du bassin de la cour. | D'abord, rien que le noir. | Rien que le silence.",
+    "Puis quelque chose bougea. | Petit. | Argenté. | Un poisson.",
+    "Il ne venait de personne d'autre. | Celui-ci, dit-elle, | est à moi."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, les Poissons | sont un signe d'eau, | domicile de Jupiter.",
+    "La compassion, les rêves, | le dernier pas du cercle.",
+    "Et la Lune, c'est l'émotion, l'instinct, | le besoin d'être en sécurité."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | la Lune est ici entre amis : | l'invitée de Jupiter, | dans le signe qui exalte Vénus.",
+    "Les classiques indiens disent : | de beaux yeux, | le goût du savoir, | l'amour du conjoint."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit la compassion, | des rêves qui parlent.",
+    "Et une ombre : | absorber la douleur de tous, | fuir le bruit.",
+    "La tradition ésotérique | regarde cette pleine Lune. | Certaines années, en Chine, | c'est la nuit où les familles | se réunissent pour la voir :",
+    "une seule lumière, | partagée à la même table."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en Poissons | ne te veut pas moins sensible.",
+    "Demande-toi si c'est à toi."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Les voyageurs sont revenus, | et elle rêve encore | leurs rêves.",
+    "Mais chaque matin, | assise au bord du bassin : | est-ce à moi ? | Sinon, elle le laisse partir.",
+    "L'empathie | a besoin d'un rivage."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en Poissons ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ]
+}

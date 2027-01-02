@@ -1,0 +1,255 @@
+{
+ "id": "luna-pesci",
+ "lang": "zh",
+ "planet": "luna",
+ "sign": "pesci",
+ "accent": [
+  64,
+  216,
+  206
+ ],
+ "title": [
+  "月亮",
+  "在雙魚座"
+ ],
+ "labels": {
+  "place": "雙魚座",
+  "placeKeys": "慈悲 · 夢 · 水",
+  "planet": "月亮",
+  "planetKeys": "情感 · 直覺 · 安全感",
+  "t1": "希臘化",
+  "t1Text": "與朋友同在的客人",
+  "t2": "吠陀占星",
+  "t2Text": "眼睛美麗，愛學問",
+  "psy": "心理",
+  "psyText": "感受一切",
+  "eso": "秘傳",
+  "esoText": "一輪光，一張桌",
+  "cta1": "你的月亮在雙魚座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and dreamy, like someone speaking beside a bed at night; the last sentence is lower.",
+  "p2": "Here the morning is bright for the travelers and heavy for the woman; the boy's question is light and curious, the last words are lost and very quiet.",
+  "p3": "Here she is hushed and uneasy, the wind outside; the last question is small and frightened.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper in the dark, then growing wonder, word by word; the last words are simple and sure.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在雙魚座嗎？",
+    "人們常說， | 你太敏感了。",
+    "可是你今晚感受到的， | 真的是你的嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人， | 開著一間客棧， | 就在商隊的路上。 | 旅人睡在她的房間裡， | 她卻夢見他們的夢。",
+    "商人的紅馬。 | 寡婦的船。 | 她醒來時， | 臉上是他們的眼淚。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "早晨，他們離開， | 心裡輕鬆。 | 她留下來， | 一切都很沉重。",
+    "那你夢見了什麼？ | 一個男孩問她。 | 她尋找答案。 | 她沒有答案。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "後來，沙暴來了。 | 路上沒有人。 | 第一次， | 所有的房間都空了。",
+    "她害怕睡著。 | 沒有了別人， | 她還剩下什麼？"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "她躺下來， | 就在院子的水池邊。 | 起初，只有黑暗。 | 只有寂靜。",
+    "然後，有什麼動了。 | 小小的。 | 銀色的。 | 一條魚。",
+    "牠不是從別人那裡來的。 | 這一條，她說， | 是我的。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，雙魚座 | 是水象星座， | 是木星的廟。",
+    "慈悲、夢、 | 圓圈的最後一步。",
+    "而月亮是情感，是直覺， | 是對安全感的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中， | 月亮在這裡與朋友同在： | 它是木星的客人， | 這裡也是金星的旺位。",
+    "印度的經典說： | 眼睛美麗， | 熱愛學問， | 也深愛伴侶。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到慈悲， | 和會說話的夢。",
+    "也有陰影： | 吸收所有人的痛苦， | 逃避喧囂。",
+    "秘傳的傳統 | 望著這輪滿月。 | 有些年份， | 它就是中秋的月亮， | 家人團聚，一同賞月：",
+    "同一張桌上， | 分享一輪光。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "雙魚座的月亮 | 並不要求你少些感受。",
+    "它問：是你的嗎？"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "如今旅人回來了， | 她依然夢見 | 他們的夢。",
+    "但每天早晨， | 她坐在水池邊問： | 這是我的嗎？ | 不是她的，她就放手。",
+    "共情 | 也需要岸。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在雙魚座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ]
+}

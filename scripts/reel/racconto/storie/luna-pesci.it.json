@@ -1,0 +1,255 @@
+{
+ "id": "luna-pesci",
+ "lang": "it",
+ "planet": "luna",
+ "sign": "pesci",
+ "accent": [
+  64,
+  216,
+  206
+ ],
+ "title": [
+  "Luna",
+  "in Pesci"
+ ],
+ "labels": {
+  "place": "Pesci",
+  "placeKeys": "compassione · sogni · acqua",
+  "planet": "Luna",
+  "planetKeys": "emozioni · istinto · sicurezza",
+  "t1": "Ellenistica",
+  "t1Text": "ospite, fra amici",
+  "t2": "Jyotish",
+  "t2Text": "occhi belli, amore del sapere",
+  "psy": "Psicologica",
+  "psyText": "sentire tutto",
+  "eso": "Esoterica",
+  "esoText": "una luce, una tavola",
+  "cta1": "Hai la Luna in Pesci?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and dreamy, like someone speaking beside a bed at night; the last sentence is lower.",
+  "p2": "Here the morning is bright for the travelers and heavy for the woman; the boy's question is light and curious, the last words are lost and very quiet.",
+  "p3": "Here she is hushed and uneasy, the wind outside; the last question is small and frightened.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper in the dark, then growing wonder, word by word; the last words are simple and sure.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in Pesci?",
+    "Ti avranno detto | che sei troppo sensibile.",
+    "Ma quello che senti stasera | è davvero tuo?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che teneva una locanda | sulla via delle carovane. | I viaggiatori dormivano da lei, | e lei sognava i loro sogni.",
+    "Il cavallo rosso del mercante. | La nave della vedova. | E si svegliava | con le loro lacrime sul viso."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Al mattino ripartivano | con il cuore leggero. | Lei restava, | e tutto pesava.",
+    "E tu, che cosa hai sognato? | le chiese un bambino. | Lei cercò una risposta. | Non ce l'aveva."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Poi venne la tempesta di sabbia. | Nessuno sulla strada. | Per la prima volta | tutte le stanze erano vuote.",
+    "Aveva paura di dormire. | Senza gli altri, | che cosa restava di lei?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Si distese | accanto alla vasca del cortile. | All'inizio, solo buio. | Solo silenzio.",
+    "Poi qualcosa si mosse. | Piccolo. | D'argento. | Un pesce.",
+    "Non veniva da nessun altro. | Questo, disse, | è mio."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia i Pesci | sono un segno d'acqua, | domicilio di Giove.",
+    "La compassione, i sogni, | l'ultimo passo del cerchio.",
+    "E la Luna è emozione, istinto, | il bisogno di sentirsi al sicuro."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | qui la Luna è fra amici: | ospite di Giove, | nel segno che esalta Venere.",
+    "I classici indiani dicono: | occhi belli, | amore per il sapere | e per chi si è sposato."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede compassione, | sogni che parlano.",
+    "E un'ombra: | assorbire il dolore di tutti, | fuggire dal rumore.",
+    "La tradizione esoterica | guarda questa Luna piena. | Certi anni, in Cina, | è la notte in cui le famiglie | si riuniscono a guardarla:",
+    "una luce sola, | divisa alla stessa tavola."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in Pesci | non ti chiede di sentire meno.",
+    "Ti chiede: questo è tuo?"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ora i viaggiatori sono tornati, | e lei sogna ancora | i loro sogni.",
+    "Ma ogni mattina | siede sulla vasca e si chiede: | questo è mio? | Ciò che non lo è, lo lascia andare.",
+    "L'empatia | ha bisogno di una riva."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in Pesci?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ]
+}

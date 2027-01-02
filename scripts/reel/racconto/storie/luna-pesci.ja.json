@@ -1,0 +1,255 @@
+{
+ "id": "luna-pesci",
+ "lang": "ja",
+ "planet": "luna",
+ "sign": "pesci",
+ "accent": [
+  64,
+  216,
+  206
+ ],
+ "title": [
+  "月",
+  "魚座"
+ ],
+ "labels": {
+  "place": "魚座",
+  "placeKeys": "思いやり · 夢 · 水",
+  "planet": "月",
+  "planetKeys": "感情 · 直感 · 安心",
+  "t1": "ヘレニズム",
+  "t1Text": "友に囲まれた客",
+  "t2": "ジョーティシュ",
+  "t2Text": "美しい目、学ぶ心",
+  "psy": "心理",
+  "psyText": "すべてを感じる",
+  "eso": "秘教",
+  "esoText": "ひとつの光を囲む",
+  "cta1": "あなたの月は魚座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and dreamy, like someone speaking beside a bed at night; the last sentence is lower.",
+  "p2": "Here the morning is bright for the travelers and heavy for the woman; the boy's question is light and curious, the last words are lost and very quiet.",
+  "p3": "Here she is hushed and uneasy, the wind outside; the last question is small and frightened.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper in the dark, then growing wonder, word by word; the last words are simple and sure.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は魚座にありますか。",
+    "きっと言われたでしょう。 | 感じやすすぎる、と。",
+    "でも、今夜のその気持ち、 | 本当にあなたのものですか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、ひとりの女が、 | 宿を営んでいました。 | 隊商の通る道でした。 | 旅人が部屋で眠ると、 | 女はその人の夢を見ました。",
+    "商人の赤い馬。 | 未亡人の船。 | 目を覚ますと、 | 頬に、人の涙がありました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "朝になると、旅人たちは | 軽い心で発ちました。 | 女は残り、 | 何もかもが重いのでした。",
+    "おばさんは、何の夢を見たの。 | 男の子がたずねました。 | 女は答えを探しました。 | 答えはありませんでした。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "やがて砂嵐が来ました。 | 道には誰もいません。 | 初めて、 | すべての部屋が空でした。",
+    "女は眠るのが怖くなりました。 | 人がいなければ、 | 私に何が残るのだろう。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "女は横になりました。 | 中庭の泉のそばです。 | 初めは、ただ暗闇。 | ただ静けさ。",
+    "すると、何かが動きました。 | 小さなもの。 | 銀色のもの。 | 魚でした。",
+    "誰の夢でもありません。 | これは、と女は言いました。 | 私のもの。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で魚座は、 | 水のサイン。 | 木星のドミサイルです。",
+    "思いやり、夢、 | 輪の最後の一歩。",
+    "そして月は、感情と直感、 | 安心を求める心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、 | ここの月は友に囲まれています。 | 木星の客で、 | 金星が高揚するサインです。",
+    "インドの古典は言います。 | 美しい目、 | 学びへの愛、 | そして伴侶への愛と。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、思いやりと、 | 語りかける夢です。",
+    "そして影。 | 人の痛みを吸いこみ、 | 騒がしさから逃げること。",
+    "秘教の伝統は、 | この満月を見つめます。 | 中国では年によって、 | この夜、家族が集まり、 | ともに月を眺めます。",
+    "ひとつの光を、 | 同じ食卓で。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "魚座の月は、 | 感じるなとは言いません。",
+    "それは、あなたのもの？"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "今、旅人たちは戻り、 | 女は今も、 | 人の夢を見ます。",
+    "けれど毎朝、 | 泉のふちで、たずねます。 | これは、私のもの？ | 違うものは、手放します。",
+    "共感には、 | 岸がいる。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 魚座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ]
+}

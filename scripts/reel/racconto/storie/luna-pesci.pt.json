@@ -1,0 +1,255 @@
+{
+ "id": "luna-pesci",
+ "lang": "pt",
+ "planet": "luna",
+ "sign": "pesci",
+ "accent": [
+  64,
+  216,
+  206
+ ],
+ "title": [
+  "Lua",
+  "em Peixes"
+ ],
+ "labels": {
+  "place": "Peixes",
+  "placeKeys": "compaixão · sonhos · água",
+  "planet": "Lua",
+  "planetKeys": "emoções · instinto · segurança",
+  "t1": "Helenística",
+  "t1Text": "hóspede, entre amigos",
+  "t2": "Jyotish",
+  "t2Text": "olhos belos, amor ao saber",
+  "psy": "Psicológica",
+  "psyText": "sentir tudo",
+  "eso": "Esotérica",
+  "esoText": "uma luz, uma mesa",
+  "cta1": "Sua Lua está em Peixes?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and dreamy, like someone speaking beside a bed at night; the last sentence is lower.",
+  "p2": "Here the morning is bright for the travelers and heavy for the woman; the boy's question is light and curious, the last words are lost and very quiet.",
+  "p3": "Here she is hushed and uneasy, the wind outside; the last question is small and frightened.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper in the dark, then growing wonder, word by word; the last words are simple and sure.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua em Peixes?",
+    "Devem ter lhe dito | que você é sensível demais.",
+    "Mas o que você sente esta noite | é mesmo seu?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que tinha uma pousada | no caminho das caravanas. | Os viajantes dormiam ali, | e ela sonhava os sonhos deles.",
+    "O cavalo vermelho do mercador. | O navio da viúva. | E ela acordava | com as lágrimas deles no rosto."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "De manhã eles partiam | com o coração leve. | Ela ficava, | e tudo pesava.",
+    "E você, o que sonhou? | perguntou um menino. | Ela procurou uma resposta. | Não tinha."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Então veio a tempestade de areia. | Ninguém na estrada. | Pela primeira vez | todos os quartos estavam vazios.",
+    "Ela teve medo de dormir. | Sem os outros, | o que restaria dela?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Deitou-se | ao lado da fonte do pátio. | No começo, só escuridão. | Só silêncio.",
+    "Então algo se mexeu. | Pequeno. | Prateado. | Um peixe.",
+    "Não vinha de mais ninguém. | Este, disse ela, | é meu."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Peixes | é um signo de água, | domicílio de Júpiter.",
+    "A compaixão, os sonhos, | o último passo do círculo.",
+    "E a Lua é emoção, instinto, | a necessidade de se sentir em segurança."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos, | aqui a Lua está entre amigos: | hóspede de Júpiter, | no signo que exalta Vênus.",
+    "Os clássicos da Índia dizem: | olhos belos, | amor pelo saber | e por quem se desposou."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê compaixão, | sonhos que falam.",
+    "E uma sombra: | absorver a dor de todos, | fugir do barulho.",
+    "A tradição esotérica | olha esta Lua cheia. | Em alguns anos, na China, | é a noite em que as famílias | se reúnem para olhá-la:",
+    "uma só luz, | dividida na mesma mesa."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua em Peixes | não pede que você sinta menos.",
+    "Ela pergunta: isto é seu?"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Agora os viajantes voltaram, | e ela ainda sonha | os sonhos deles.",
+    "Mas toda manhã | senta-se na fonte e pergunta: | isto é meu? | O que não é, ela deixa ir.",
+    "A empatia | precisa de uma margem."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | em Peixes?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ]
+}
