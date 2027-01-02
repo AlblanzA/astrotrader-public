@@ -1,0 +1,235 @@
+{
+ "id": "luna-vergine",
+ "lang": "zh",
+ "planet": "luna",
+ "sign": "vergine",
+ "accent": [
+  238,
+  92,
+  48
+ ],
+ "title": [
+  "月亮",
+  "在處女座"
+ ],
+ "labels": {
+  "place": "處女座",
+  "placeKeys": "照顧 · 精確 · 雙手",
+  "planet": "月亮",
+  "planetKeys": "情感 · 直覺 · 安全感",
+  "t1": "希臘化",
+  "t1Text": "夜間有自己的權威",
+  "t2": "吠陀占星",
+  "t2Text": "誠實，言語柔和",
+  "psy": "心理",
+  "psyText": "小動作裡的關愛",
+  "eso": "秘傳",
+  "esoText": "收穫之前的種子",
+  "cta1": "你的月亮在處女座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.5,
+   "n": 10,
+   "gap": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在處女座嗎？",
+    "人們常說，| 你太愛操心。",
+    "可是你有多久，| 沒有在做完之前休息？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一位老婦人，| 守著一座沙的花園。| 每天清晨她耙沙，| 一行又一行，| 繞過石頭。",
+    "人們疲憊地進來，| 平靜地離開。| 這是她 | 愛人的方式。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "可是她只看見 | 不對的地方。| 一道歪線。一片葉子。| 她又全部重來。",
+    "楓樹下有一張長椅。| 我會坐下的，她說，| 等一切都整齊。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "後來秋天到了。| 楓樹放開了 | 所有的葉子。| 她撿起一片，| 又落下三片。",
+    "天黑了。| 她的手在發抖，| 整座花園，| 一片通紅。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "這時，她的孫子 | 跑了過來，| 直直踩過沙地，| 端著一杯茶。",
+    "她看著那些腳印，| 又歪又深。| 從門口，| 一直到她面前。",
+    "第一次，| 她坐了下來。| 月亮升起，| 照著落葉。| 真美。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，處女座 | 是土象星座，| 是水星的廟。",
+    "照顧、精確、| 雙手的工作。",
+    "而月亮是情感，是直覺，| 是對安全感的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中，| 月亮是水星的客人。| 但在夜裡，| 它對土象星座 | 有自己的權威。",
+    "在印度，| 水星是月亮的朋友。| 經典說：誠實，| 言語柔和，| 擅長音樂與繪畫。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到專注，| 用行動表達的關愛。",
+    "也有陰影：| 憂慮，| 總覺得自己不夠好。",
+    "秘傳的傳統 | 望著月亮，| 經過那支麥穗：",
+    "收穫之前的 | 種子。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "處女座的月亮 | 並不要求你完美。",
+    "它請你先休息，再整理其他。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "每天清晨，| 她還是耙沙。| 但到了晚上，| 她放下耙子，| 長椅上坐著兩個人。",
+    "有一行腳印，| 她從不抹去。",
+    "愛，| 也可以凌亂。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在處女座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, quiet and bright like early morning, patient; the last sentence is fond.",
+  "p2": "Here she is a little anxious and precise, as if counting; the last sentence is light, like a promise always put off.",
+  "p3": "Here she is breathless at first, then tired and low, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: lively as the child runs, then slow and close on the footprints, then wonder, soft, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

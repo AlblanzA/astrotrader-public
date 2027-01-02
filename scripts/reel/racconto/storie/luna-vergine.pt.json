@@ -1,0 +1,235 @@
+{
+ "id": "luna-vergine",
+ "lang": "pt",
+ "planet": "luna",
+ "sign": "vergine",
+ "accent": [
+  238,
+  92,
+  48
+ ],
+ "title": [
+  "Lua",
+  "em Virgem"
+ ],
+ "labels": {
+  "place": "Virgem",
+  "placeKeys": "cuidado · precisão · mãos",
+  "planet": "Lua",
+  "planetKeys": "emoções · instinto · segurança",
+  "t1": "Helenística",
+  "t1Text": "à noite, tem autoridade",
+  "t2": "Jyotish",
+  "t2Text": "sincera, voz doce, hábil",
+  "psy": "Psicológica",
+  "psyText": "afeto em pequenos gestos",
+  "eso": "Esotérica",
+  "esoText": "a semente antes da colheita",
+  "cta1": "Sua Lua está em Virgem?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.5,
+   "n": 10,
+   "gap": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua em Virgem?",
+    "Devem ter lhe dito | que você se preocupa demais.",
+    "Mas há quanto tempo você não descansa | antes de terminar tudo?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma senhora | que cuidava de um jardim de areia. | Todo amanhecer ela o penteava, | linha por linha, | em volta das pedras.",
+    "Quem entrava cansado | saía em paz. | Era o jeito dela | de querer bem."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mas ela só via | o que estava errado. | Uma linha torta. Uma folha. | E começava tudo de novo.",
+    "Debaixo do bordo havia um banco. | Vou me sentar, dizia, | quando tudo estiver em ordem."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Então veio o outono. | O bordo deixou cair | todas as suas folhas. | Ela apanhou uma, | e caíram mais três.",
+    "Veio a noite. | As mãos dela tremiam, | e o jardim | estava coberto de vermelho."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Então o neto | veio correndo, | direto pela areia, | com uma xícara de chá.",
+    "Ela olhou as pegadas, | tortas, fundas. | Iam da porta | até ela.",
+    "E pela primeira vez | ela se sentou. | A lua nasceu | sobre as folhas. | Era lindo."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Virgem | é um signo de terra, | domicílio de Mercúrio.",
+    "O cuidado, a precisão, | o trabalho das mãos.",
+    "E a Lua é emoção, instinto, | a necessidade de se sentir em segurança."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos, | a Lua é hóspede de Mercúrio. | Mas, à noite, | tem sua própria autoridade | sobre os signos de terra.",
+    "Na Índia, | Mercúrio é amigo da Lua. | Os clássicos dizem: sincera, | de voz doce, | hábil na música e na pintura."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê atenção, | afeto que aparece nos gestos.",
+    "E uma sombra: | a preocupação, | nunca se sentir suficiente.",
+    "A tradição esotérica | olha a Lua passar | ao lado da espiga:",
+    "a semente | antes da colheita."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua em Virgem | não pede perfeição.",
+    "Pede que você descanse, mesmo na bagunça."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Todo amanhecer | ela ainda penteia a areia. | Mas, à noite, | deixa o ancinho, | e no banco são dois.",
+    "E uma fila de pegadas | ela nunca apaga.",
+    "O amor também | pode ser bagunçado."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | em Virgem?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, quiet and bright like early morning, patient; the last sentence is fond.",
+  "p2": "Here she is a little anxious and precise, as if counting; the last sentence is light, like a promise always put off.",
+  "p3": "Here she is breathless at first, then tired and low, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: lively as the child runs, then slow and close on the footprints, then wonder, soft, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

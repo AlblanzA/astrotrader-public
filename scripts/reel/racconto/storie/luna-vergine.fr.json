@@ -1,0 +1,235 @@
+{
+ "id": "luna-vergine",
+ "lang": "fr",
+ "planet": "luna",
+ "sign": "vergine",
+ "accent": [
+  238,
+  92,
+  48
+ ],
+ "title": [
+  "Lune",
+  "en Vierge"
+ ],
+ "labels": {
+  "place": "Vierge",
+  "placeKeys": "soin · précision · mains",
+  "planet": "Lune",
+  "planetKeys": "émotions · instinct · sécurité",
+  "t1": "Hellénistique",
+  "t1Text": "la nuit, elle a autorité",
+  "t2": "Jyotish",
+  "t2Text": "sincère, voix douce, habile",
+  "psy": "Psychologique",
+  "psyText": "l'affection dans les gestes",
+  "eso": "Ésotérique",
+  "esoText": "la graine avant la moisson",
+  "cta1": "As-tu la Lune en Vierge ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.5,
+   "n": 10,
+   "gap": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en Vierge ?",
+    "On t'a sans doute dit | que tu t'inquiètes trop.",
+    "Mais depuis quand ne te reposes-tu plus | avant d'avoir tout fini ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une vieille dame | qui soignait un jardin de sable. | À l'aube, elle le ratissait, | ligne après ligne, | autour des pierres.",
+    "On entrait fatigué, | on repartait apaisé. | C'était sa façon | d'aimer."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mais elle ne voyait | que ce qui n'allait pas. | Une ligne tordue. Une feuille. | Et elle recommençait tout.",
+    "Sous l'érable, il y avait un banc. | Je m'assiérai, disait-elle, | quand tout sera en ordre."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Puis l'automne arriva. | L'érable laissa partir | toutes ses feuilles. | Elle en ramassa une, | et trois autres tombèrent.",
+    "Le soir arriva. | Ses mains tremblaient, | et le jardin | était couvert de rouge."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Alors son petit-fils | arriva en courant, | tout droit sur le sable, | avec une tasse de thé.",
+    "Elle regarda les empreintes, | tordues, profondes. | Elles allaient de la porte | jusqu'à elle.",
+    "Et pour la première fois, | elle s'assit. | La lune se leva | sur les feuilles. | C'était beau."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la Vierge | est un signe de terre, | domicile de Mercure.",
+    "Le soin, la précision, | le travail des mains.",
+    "Et la Lune, c'est l'émotion, l'instinct, | le besoin d'être en sécurité."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | la Lune est l'invitée de Mercure. | Mais la nuit, | elle a sa propre autorité | sur les signes de terre.",
+    "En Inde, | Mercure est l'ami de la Lune. | Les classiques disent : sincère, | la voix douce, | habile en musique et en peinture."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit l'attention, | l'affection visible dans les gestes.",
+    "Et une ombre : | l'inquiétude, | ne jamais se sentir assez bien.",
+    "La tradition ésotérique | regarde la Lune passer | près de l'épi :",
+    "la graine | avant la moisson."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en Vierge | ne te demande pas la perfection.",
+    "Elle te demande du repos, même en désordre."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "À l'aube, | elle ratisse encore le sable. | Mais le soir, | elle pose le râteau, | et sur le banc, ils sont deux.",
+    "Et une ligne d'empreintes | qu'elle n'efface jamais.",
+    "L'amour aussi | peut être en désordre."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en Vierge ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, quiet and bright like early morning, patient; the last sentence is fond.",
+  "p2": "Here she is a little anxious and precise, as if counting; the last sentence is light, like a promise always put off.",
+  "p3": "Here she is breathless at first, then tired and low, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: lively as the child runs, then slow and close on the footprints, then wonder, soft, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

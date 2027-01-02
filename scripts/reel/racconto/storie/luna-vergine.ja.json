@@ -1,0 +1,235 @@
+{
+ "id": "luna-vergine",
+ "lang": "ja",
+ "planet": "luna",
+ "sign": "vergine",
+ "accent": [
+  238,
+  92,
+  48
+ ],
+ "title": [
+  "月",
+  "乙女座"
+ ],
+ "labels": {
+  "place": "乙女座",
+  "placeKeys": "気配り · 正確さ · 手",
+  "planet": "月",
+  "planetKeys": "感情 · 直感 · 安心",
+  "t1": "ヘレニズム",
+  "t1Text": "夜は、自分の権威をもつ",
+  "t2": "ジョーティシュ",
+  "t2Text": "誠実で、声がやわらかい",
+  "psy": "心理",
+  "psyText": "行いに表れる愛情",
+  "eso": "秘教",
+  "esoText": "収穫の前の種",
+  "cta1": "あなたの月は乙女座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.5,
+   "n": 10,
+   "gap": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は乙女座にありますか。",
+    "きっと言われたでしょう。| 心配しすぎだと。",
+    "でも、すべて終わる前に、| 休んだのはいつですか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、砂の庭を守る | おばあさんがいました。| 夜明けごとに砂をかきます。| ひとすじ、またひとすじ、| 石のまわりに。",
+    "疲れて来た人は、| 穏やかに帰りました。| それが、おばあさんの | 愛し方でした。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "でも目に入るのは、| だめなところばかり。| 曲がった線。落ち葉。| また、初めからやり直し。",
+    "楓の下に、長椅子がありました。| いつか座るわ。| すべて片づいたらね。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "やがて秋が来ました。| 楓は葉を、| みんな手放しました。| 一枚拾うと、| また三枚落ちます。",
+    "日が暮れました。| 手がふるえています。| 庭はすっかり、| 赤く染まりました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "そのとき、孫が | 走ってきました。| 砂の上をまっすぐに、| お茶を持って。",
+    "おばあさんは足跡を見ました。| 曲がって、深い足跡。| 戸口から、| 自分のところまで。",
+    "そして、はじめて | 腰をおろしました。| 月がのぼります。| 落ち葉の上に。| きれいでした。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で乙女座は、| 地のサイン。| 水星のドミサイルです。",
+    "気配り、正確さ、| 手の仕事。",
+    "そして月は、感情と直感、| 安心を求める心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 月は水星の客です。| けれど夜には、| 地のサインに、| 自分の権威をもちます。",
+    "インドでは、| 水星は月の友。| 古典は言います。誠実で、| 声がやわらかく、| 音楽と絵に長けると。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、気配りと、| 行いに表れる愛情です。",
+    "そして影。| 心配と、| いつも足りないという思い。",
+    "秘教の伝統は、| 麦の穂のそばを通る | 月を見つめます。",
+    "収穫の前の、| 種です。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "乙女座の月は、| 完璧を求めません。",
+    "途中でも、休んで。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "夜明けには今も、| 砂をかきます。| でも夕方には、| 熊手を置いて、| 長椅子にふたり。",
+    "ひとすじの足跡だけは、| けっして消しません。",
+    "愛も、| 散らかっていていい。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 乙女座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, quiet and bright like early morning, patient; the last sentence is fond.",
+  "p2": "Here she is a little anxious and precise, as if counting; the last sentence is light, like a promise always put off.",
+  "p3": "Here she is breathless at first, then tired and low, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: lively as the child runs, then slow and close on the footprints, then wonder, soft, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

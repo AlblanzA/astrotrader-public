@@ -1,0 +1,235 @@
+{
+ "id": "luna-vergine",
+ "lang": "en",
+ "planet": "luna",
+ "sign": "vergine",
+ "accent": [
+  238,
+  92,
+  48
+ ],
+ "title": [
+  "The Moon",
+  "in Virgo"
+ ],
+ "labels": {
+  "place": "Virgo",
+  "placeKeys": "care · precision · hands",
+  "planet": "Moon",
+  "planetKeys": "feelings · instinct · safety",
+  "t1": "Hellenistic",
+  "t1Text": "by night, it has authority",
+  "t2": "Jyotish",
+  "t2Text": "soft-spoken, sincere, skilled",
+  "psy": "Psychological",
+  "psyText": "affection in small deeds",
+  "eso": "Esoteric",
+  "esoText": "the seed before the harvest",
+  "cta1": "Is your Moon in Virgo?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.5,
+   "n": 10,
+   "gap": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in Virgo?",
+    "You were probably told | that you worry too much.",
+    "But when did you last rest | before everything was done?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once an old woman | who kept a garden of sand. | Every dawn she raked it, | line by line, | around the stones.",
+    "People came in tired, | and went away calm. | It was her way | of loving them."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "But she saw only | what was wrong. | A crooked line. A leaf. | And she raked it all again.",
+    "Under the maple was a bench. | I'll sit down, she said, | when everything is in order."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Then autumn came. | The maple let go | of all its leaves. | She picked up one, | and three more fell.",
+    "Evening came. | Her hands were shaking, | and the garden | was covered in red."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Then her grandson | came running, | straight across the sand, | with a cup of tea.",
+    "She looked at the footprints, | crooked, deep. | They went from the door | to her.",
+    "And for the first time | she sat down. | The moon rose | over the leaves. | It was beautiful."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Virgo | is an earth sign, | domicile of Mercury.",
+    "Care, precision, | the work of the hands.",
+    "And the Moon is feeling, instinct, | the need to be safe."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | the Moon is Mercury's guest. | But by night | it has a say | over the earth signs.",
+    "In India | Mercury is the Moon's friend. | The classics say: sincere, | soft-spoken, | skilled in music and painting."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees attention, | affection shown in small deeds.",
+    "And a shadow: | worry, | never feeling good enough.",
+    "The esoteric tradition | watches the Moon pass | beside the ear of grain:",
+    "the seed | before the harvest."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in Virgo | does not ask you to be perfect.",
+    "It asks you to rest before all is done."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She still rakes | every dawn. | But at evening | she puts down the rake, | and there are two on the bench.",
+    "And one line of footprints | she never smooths away.",
+    "Love can be untidy, too."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in Virgo?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, quiet and bright like early morning, patient; the last sentence is fond.",
+  "p2": "Here she is a little anxious and precise, as if counting; the last sentence is light, like a promise always put off.",
+  "p3": "Here she is breathless at first, then tired and low, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: lively as the child runs, then slow and close on the footprints, then wonder, soft, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

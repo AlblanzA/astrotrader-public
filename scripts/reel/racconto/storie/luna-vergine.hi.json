@@ -1,0 +1,235 @@
+{
+ "id": "luna-vergine",
+ "lang": "hi",
+ "planet": "luna",
+ "sign": "vergine",
+ "accent": [
+  238,
+  92,
+  48
+ ],
+ "title": [
+  "चंद्रमा",
+  "कन्या में"
+ ],
+ "labels": {
+  "place": "कन्या",
+  "placeKeys": "देखभाल · बारीकी · हाथ",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · सहज-बोध · सुरक्षा",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "रात में अपना अधिकार",
+  "t2": "ज्योतिष",
+  "t2Text": "सच्चा, मृदु वाणी, निपुण",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "छोटे कामों में स्नेह",
+  "eso": "गूढ़",
+  "esoText": "फ़सल से पहले का बीज",
+  "cta1": "क्या आपका चंद्रमा कन्या में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.5,
+   "n": 10,
+   "gap": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा कन्या में है?",
+    "आपसे शायद कहा गया होगा | कि आप बहुत चिंता करते हैं।",
+    "पर सब काम पूरा होने से पहले | आपने आख़िरी बार कब आराम किया?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक बूढ़ी औरत थी, | जो रेत का बग़ीचा सँभालती थी। | हर भोर वह रेत सँवारती, | एक-एक लकीर, | पत्थरों के चारों ओर।",
+    "लोग थके हुए आते, | और शांत होकर लौटते। | यही उसका | प्यार करने का तरीक़ा था।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "पर उसे दिखता था | केवल वही, जो ग़लत था। | एक टेढ़ी लकीर। एक पत्ता। | और वह फिर से शुरू करती।",
+    "मेपल के नीचे एक बेंच थी। | बैठूँगी, वह कहती, | जब सब कुछ ठीक हो जाएगा।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "फिर पतझड़ आया। | मेपल ने छोड़ दिए | अपने सारे पत्ते। | उसने एक उठाया, | और तीन और गिर गए।",
+    "शाम हो गई। | उसके हाथ काँप रहे थे, | और पूरा बग़ीचा | लाल हो चुका था।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "तभी उसका पोता | दौड़ता हुआ आया, | सीधे रेत के ऊपर से, | चाय का प्याला लिए।",
+    "उसने पैरों के निशान देखे, | टेढ़े, गहरे। | वे दरवाज़े से | उसी तक आते थे।",
+    "और पहली बार | वह बैठ गई। | चाँद निकला | पत्तों के ऊपर। | सब कुछ सुंदर था।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में कन्या | पृथ्वी तत्व की राशि है, | बुध की स्वराशि।",
+    "देखभाल, बारीकी, | हाथों का काम।",
+    "और चंद्रमा है भावना, सहज-बोध, | और सुरक्षा की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | चंद्रमा यहाँ बुध का अतिथि है। | पर रात में | पृथ्वी की राशियों पर | उसका अपना अधिकार है।",
+    "भारत में | बुध चंद्रमा का मित्र है। | शास्त्र कहते हैं: सत्यवादी, | मृदु वाणी, | संगीत और चित्रकला में निपुण।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान ध्यान देखता है, | कामों में दिखता स्नेह।",
+    "और एक छाया: | चिंता, | स्वयं को कभी पर्याप्त न मानना।",
+    "गूढ़ परंपरा | चंद्रमा को गुज़रते देखती है, | अन्न की बाली के पास:",
+    "वह बीज, | फ़सल से पहले।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "कन्या का चंद्रमा | पूर्णता नहीं माँगता।",
+    "वह कहता है, बिखराव में भी आराम कीजिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "हर भोर | वह अब भी रेत सँवारती है। | पर शाम को | वह पाँचा रख देती है, | और बेंच पर दो लोग होते हैं।",
+    "और पैरों के निशानों की एक क़तार | वह कभी नहीं मिटाती।",
+    "प्यार भी | बिखरा हुआ हो सकता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | कन्या में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, quiet and bright like early morning, patient; the last sentence is fond.",
+  "p2": "Here she is a little anxious and precise, as if counting; the last sentence is light, like a promise always put off.",
+  "p3": "Here she is breathless at first, then tired and low, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: lively as the child runs, then slow and close on the footprints, then wonder, soft, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "id": "luna-vergine",
+ "lang": "it",
+ "planet": "luna",
+ "sign": "vergine",
+ "accent": [
+  238,
+  92,
+  48
+ ],
+ "title": [
+  "Luna",
+  "in Vergine"
+ ],
+ "labels": {
+  "place": "Vergine",
+  "placeKeys": "cura · precisione · mani",
+  "planet": "Luna",
+  "planetKeys": "emozioni · istinto · sicurezza",
+  "t1": "Ellenistica",
+  "t1Text": "di notte ha autorità",
+  "t2": "Jyotish",
+  "t2Text": "sincera, voce dolce, abile",
+  "psy": "Psicologica",
+  "psyText": "affetto nei piccoli gesti",
+  "eso": "Esoterica",
+  "esoText": "il seme prima del raccolto",
+  "cta1": "Hai la Luna in Vergine?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.5,
+   "n": 10,
+   "gap": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in Vergine?",
+    "Ti avranno detto | che ti preoccupi troppo.",
+    "Ma da quanto tempo non riposi | prima di aver finito tutto?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna anziana | che curava un giardino di sabbia. | Ogni alba lo pettinava, | riga per riga, | attorno ai sassi.",
+    "Chi entrava stanco | usciva sereno. | Era il suo modo | di voler bene."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ma lei vedeva soltanto | ciò che non andava. | Una riga storta. Una foglia. | E ricominciava da capo.",
+    "Sotto l'acero c'era una panchina. | Mi siederò, diceva, | quando sarà tutto in ordine."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Poi venne l'autunno. | L'acero lasciò andare | tutte le sue foglie. | Lei ne raccolse una, | e ne caddero altre tre.",
+    "Venne la sera. | Le tremavano le mani, | e il giardino | era coperto di rosso."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Allora suo nipote | arrivò di corsa, | dritto sulla sabbia, | con una tazza di tè.",
+    "Lei guardò le impronte, | storte, profonde. | Andavano dalla porta | fino a lei.",
+    "E per la prima volta | si sedette. | La luna sorse | sopra le foglie. | Era bellissimo."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la Vergine | è un segno di terra, | domicilio di Mercurio.",
+    "La cura, la precisione, | il lavoro delle mani.",
+    "E la Luna è emozione, istinto, | il bisogno di sentirsi al sicuro."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | la Luna è ospite di Mercurio. | Ma di notte | ha una sua autorità | sui segni di terra.",
+    "In India | Mercurio è amico della Luna. | I classici dicono: sincera, | dalla voce dolce, | abile nella musica e nella pittura."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede attenzione, | affetto che si mostra nei gesti.",
+    "E un'ombra: | la preoccupazione, | non sentirsi mai abbastanza.",
+    "La tradizione esoterica | guarda la Luna passare | accanto alla spiga:",
+    "il seme | prima del raccolto."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in Vergine | non ti chiede la perfezione.",
+    "Ti chiede di riposare, anche nel disordine."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ogni alba | pettina ancora la sabbia. | Ma la sera | posa il rastrello, | e sulla panchina sono in due.",
+    "E una fila di impronte | non la cancella mai.",
+    "Anche l'amore | può essere disordinato."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in Vergine?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, quiet and bright like early morning, patient; the last sentence is fond.",
+  "p2": "Here she is a little anxious and precise, as if counting; the last sentence is light, like a promise always put off.",
+  "p3": "Here she is breathless at first, then tired and low, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: lively as the child runs, then slow and close on the footprints, then wonder, soft, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "id": "luna-vergine",
+ "lang": "es",
+ "planet": "luna",
+ "sign": "vergine",
+ "accent": [
+  238,
+  92,
+  48
+ ],
+ "title": [
+  "Luna",
+  "en Virgo"
+ ],
+ "labels": {
+  "place": "Virgo",
+  "placeKeys": "cuidado · precisión · manos",
+  "planet": "Luna",
+  "planetKeys": "emociones · instinto · seguridad",
+  "t1": "Helenística",
+  "t1Text": "de noche tiene autoridad",
+  "t2": "Jyotish",
+  "t2Text": "sincera, de voz dulce, hábil",
+  "psy": "Psicológica",
+  "psyText": "afecto en pequeños gestos",
+  "eso": "Esotérica",
+  "esoText": "la semilla antes de la cosecha",
+  "cta1": "¿Tienes la Luna en Virgo?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.5,
+   "n": 10,
+   "gap": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en Virgo?",
+    "Te habrán dicho | que te preocupas demasiado.",
+    "Pero ¿cuánto hace que no descansas | antes de haberlo terminado todo?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una anciana | que cuidaba un jardín de arena. | Cada amanecer lo peinaba, | línea a línea, | alrededor de las piedras.",
+    "Quien entraba cansado | salía en calma. | Era su manera | de querer."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Pero ella solo veía | lo que estaba mal. | Una línea torcida. Una hoja. | Y volvía a empezar.",
+    "Bajo el arce había un banco. | Me sentaré, decía, | cuando todo esté en orden."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Entonces llegó el otoño. | El arce dejó caer | todas sus hojas. | Ella recogió una, | y cayeron otras tres.",
+    "Llegó la noche. | Le temblaban las manos, | y el jardín | estaba cubierto de rojo."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Entonces su nieto | llegó corriendo, | derecho por la arena, | con una taza de té.",
+    "Ella miró las huellas, | torcidas, hondas. | Iban desde la puerta | hasta ella.",
+    "Y por primera vez | se sentó. | La luna salió | sobre las hojas. | Era hermoso."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Virgo | es un signo de tierra, | domicilio de Mercurio.",
+    "El cuidado, la precisión, | el trabajo de las manos.",
+    "Y la Luna es emoción, instinto, | la necesidad de sentirse a salvo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | la Luna es huésped de Mercurio. | Pero de noche | tiene su propia autoridad | sobre los signos de tierra.",
+    "En la India | Mercurio es amigo de la Luna. | Los clásicos dicen: sincera, | de voz dulce, | hábil en la música y la pintura."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve atención, | afecto que se muestra en los gestos.",
+    "Y una sombra: | la preocupación, | no sentirse nunca suficiente.",
+    "La tradición esotérica | mira la Luna pasar | junto a la espiga:",
+    "la semilla | antes de la cosecha."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en Virgo | no te pide perfección.",
+    "Te pide descansar, aun en el desorden."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Cada amanecer | sigue peinando la arena. | Pero al anochecer | deja el rastrillo, | y en el banco son dos.",
+    "Y una fila de huellas | no la borra nunca.",
+    "El amor también | puede ser desordenado."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en Virgo?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, quiet and bright like early morning, patient; the last sentence is fond.",
+  "p2": "Here she is a little anxious and precise, as if counting; the last sentence is light, like a promise always put off.",
+  "p3": "Here she is breathless at first, then tired and low, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: lively as the child runs, then slow and close on the footprints, then wonder, soft, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
