@@ -1,0 +1,258 @@
+{
+ "id": "sole-casa4",
+ "lang": "es",
+ "planet": "sole",
+ "house": 4,
+ "accent": [
+  236,
+  118,
+  78
+ ],
+ "title": [
+  "Sol",
+  "en casa 4"
+ ],
+ "labels": {
+  "place": "Casa 4",
+  "placeKeys": "hogar · padres · raíces",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "afanes, luego buena vejez",
+  "t2": "Jyotish",
+  "t2Text": "el rey lejos de su trono",
+  "psy": "Psicológica",
+  "psyText": "brillar es fundar",
+  "eso": "Esotérica",
+  "esoText": "el Sol de medianoche",
+  "cta1": "¿Tienes el Sol en casa 4?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.8,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "gap": 0.6,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    -1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and bright like a garden at noon; then lower and secret, as if going down under the earth.",
+  "p2": "Here she is tender and a little sad for the father; the son's words are proud and impatient.",
+  "p3": "Here she is hushed and worried, slower and slower; the last three words are small and lost.",
+  "p4": "Here she tells the most intense moment of the tale: very low and close, by lamplight, full of wonder before the handprints; then relief, as the water runs.",
+  "p5": "Here she is radiant and calm, with a smile she keeps for herself; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en la casa cuatro?",
+    "Te habrán dicho | que escondes tu luz.",
+    "Pero ¿qué sostienes tú, | que nadie ve?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "En medio del desierto | había un jardín verde. | Todos lo admiraban. | Nadie preguntaba | de dónde venía el agua.",
+    "Venía de debajo de la tierra. | Un hombre cavaba el canal | a la luz de una lámpara, | como había hecho su padre."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Cada noche volvía a casa | cubierto de barro, | y su hijo se avergonzaba.",
+    "Yo quiero vivir | donde todos puedan verme, | dijo. | Y se fue a vivir | a la torre más alta."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Entonces, un verano, | la fuente se detuvo. | Las hojas empezaron a caer.",
+    "Desde allí arriba | lo veía todo. | Pero no el porqué."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Esa noche tomó una lámpara, | y bajó al pozo. | Su padre estaba allí, | viejo, moviendo piedras con las manos.",
+    "En la pared estaban las huellas | de las manos que habían cavado allí. | Su abuelo. Su padre. | Luego, un espacio vacío.",
+    "Cavaron juntos, | hasta que el agua volvió a correr."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa cuatro | es el punto más bajo del cielo, | bajo nuestros pies.",
+    "Hogar, padres, orígenes, | vida privada.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos veían | preocupaciones por el padre | y por el patrimonio familiar. | Luego, una buena vejez.",
+    "En la India el Sol tiene más fuerza | en la décima casa. | Aquí | el rey está lejos de su trono."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología dice: | quién eres empieza en privado, | en la familia, | en el lugar al que perteneces.",
+    "Y brillas fundando: | un hogar, una familia, | una base interior.",
+    "La tradición esotérica | recuerda la hora. | Con el Sol aquí | se nace | poco antes de medianoche:",
+    "el Sol está ahí, | y nadie lo ve."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en la casa cuatro | no te pide que te vean.",
+    "Te pide echar raíces."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "A mediodía el sol bajó por el pozo, | y encendió el agua | bajo la tierra.",
+    "Arriba, el jardín volvía a ser verde. | Nadie sabía por qué. | Él sí.",
+    "Lo que no se ve | sostiene lo demás."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en la casa cuatro?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ]
+}

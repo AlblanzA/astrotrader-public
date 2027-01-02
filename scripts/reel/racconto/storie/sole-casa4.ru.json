@@ -1,0 +1,258 @@
+{
+ "id": "sole-casa4",
+ "lang": "ru",
+ "planet": "sole",
+ "house": 4,
+ "accent": [
+  236,
+  118,
+  78
+ ],
+ "title": [
+  "Солнце",
+  "в 4-м доме"
+ ],
+ "labels": {
+  "place": "4-й дом",
+  "placeKeys": "дом · родители · корни",
+  "planet": "Солнце",
+  "planetKeys": "личность · воля · свет",
+  "t1": "Эллинистическая",
+  "t1Text": "тревоги, затем покой",
+  "t2": "Джйотиш",
+  "t2Text": "царь вдали от трона",
+  "psy": "Психологическая",
+  "psyText": "сиять — значит создавать",
+  "eso": "Эзотерическая",
+  "esoText": "полуночное Солнце",
+  "cta1": "Ваше Солнце в 4-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.8,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "gap": 0.6,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    -1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and bright like a garden at noon; then lower and secret, as if going down under the earth.",
+  "p2": "Here she is tender and a little sad for the father; the son's words are proud and impatient.",
+  "p3": "Here she is hushed and worried, slower and slower; the last three words are small and lost.",
+  "p4": "Here she tells the most intense moment of the tale: very low and close, by lamplight, full of wonder before the handprints; then relief, as the water runs.",
+  "p5": "Here she is radiant and calm, with a smile she keeps for herself; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Солнце в четвёртом доме?",
+    "Вам наверняка говорили, | что вы прячете свой свет.",
+    "Но что держится на вас, | чего никто не видит?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Посреди пустыни | был зелёный сад. | Все им любовались. | Никто не спрашивал, | откуда берётся вода.",
+    "Она шла из-под земли. | Один человек рыл канал | при свете лампы, | как раньше его отец."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Каждый вечер он возвращался домой | весь в глине, | и сын его стыдился.",
+    "Я хочу жить там, | где меня видят все, | сказал сын. | И поселился | в самой высокой башне."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Но однажды летом | фонтан замолчал. | Листья начали опадать.",
+    "Сверху | он видел всё. | Но не видел почему."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "В ту ночь он взял лампу | и спустился в колодец. | Там был его отец, | старый, он руками разбирал камни.",
+    "На стене были отпечатки ладоней | всех, кто здесь копал. | Дед. Отец. | А дальше пустое место.",
+    "Они копали вместе, | пока не пошла вода."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии четвёртый дом — | самая низкая точка неба, | у нас под ногами.",
+    "Дом, родители, истоки, | частная жизнь.",
+    "А Солнце — это личность, воля, | свет, который мы несём."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи видели здесь | тревоги об отце | и о семейном имуществе. | А потом добрую старость.",
+    "В Индии Солнце сильнее всего | в десятом доме. | Здесь | царь далеко от трона."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология говорит: | личность начинается вдали от глаз, | в семье, | там, где вы свои.",
+    "И вы сияете, когда создаёте: | дом, семью, | внутреннюю опору.",
+    "Эзотерическая традиция | помнит час. | С Солнцем здесь | рождаются | незадолго до полуночи:",
+    "Солнце есть, | но его никто не видит."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Солнце в четвёртом доме | не просит быть на виду.",
+    "Оно просит пустить корни."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "В полдень солнце спустилось в колодец | и зажгло воду | под землёй.",
+    "Наверху сад снова был зелёным. | Никто не знал почему. | А он знал.",
+    "Невидимое | держит всё остальное."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваше Солнце | в четвёртом доме?",
+    "Напишите его знак в комментариях."
+   ]
+  }
+ ]
+}

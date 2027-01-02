@@ -1,0 +1,258 @@
+{
+ "id": "sole-casa4",
+ "lang": "hi",
+ "planet": "sole",
+ "house": 4,
+ "accent": [
+  236,
+  118,
+  78
+ ],
+ "title": [
+  "सूर्य",
+  "चतुर्थ भाव में"
+ ],
+ "labels": {
+  "place": "चौथा भाव",
+  "placeKeys": "घर · माता-पिता · जड़ें",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "चिंता, फिर अच्छा बुढ़ापा",
+  "t2": "ज्योतिष",
+  "t2Text": "सिंहासन से दूर राजा",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "नींव रखना ही चमक है",
+  "eso": "गूढ़",
+  "esoText": "आधी रात का सूर्य",
+  "cta1": "क्या आपका सूर्य चौथे भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.8,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "gap": 0.6,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    -1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and bright like a garden at noon; then lower and secret, as if going down under the earth.",
+  "p2": "Here she is tender and a little sad for the father; the son's words are proud and impatient.",
+  "p3": "Here she is hushed and worried, slower and slower; the last three words are small and lost.",
+  "p4": "Here she tells the most intense moment of the tale: very low and close, by lamplight, full of wonder before the handprints; then relief, as the water runs.",
+  "p5": "Here she is radiant and calm, with a smile she keeps for herself; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य चौथे भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप अपना प्रकाश छिपाते हैं।",
+    "पर आप क्या थामे हुए हैं | जो किसी को नहीं दिखता?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "रेगिस्तान के बीच में | एक हरा बगीचा था। | सब उसकी तारीफ़ करते थे। | कोई नहीं पूछता था | कि पानी कहाँ से आता है।",
+    "पानी धरती के नीचे से आता था। | एक आदमी नहर खोदता था | दीये की रोशनी में, | जैसे उसके पिता खोदते थे।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "हर शाम वह घर लौटता था | कीचड़ में सना हुआ, | और उसके बेटे को शर्म आती थी।",
+    "मैं वहाँ रहूँगा | जहाँ सब मुझे देख सकें, | बेटे ने कहा। | और वह रहने चला गया | सबसे ऊँची मीनार में।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "फिर एक गर्मी में | फ़व्वारा रुक गया। | पत्ते झड़ने लगे।",
+    "ऊपर से | उसे सब कुछ दिखता था। | पर कारण नहीं।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "उस रात उसने एक दीया उठाया | और कुएँ में उतर गया। | उसके पिता वहीं थे, | बूढ़े, हाथों से पत्थर हटाते हुए।",
+    "दीवार पर हाथों की छाप थी, | उन सबकी जिन्होंने वहाँ खोदा था। | उसके दादा। उसके पिता। | और फिर एक खाली जगह।",
+    "दोनों ने मिलकर खोदा, | जब तक पानी बहने नहीं लगा।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में चौथा भाव | आकाश का सबसे निचला बिंदु है, | हमारे पैरों के नीचे।",
+    "घर, माता-पिता, मूल, | निजी जीवन।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम साथ लाते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों ने देखी | पिता की चिंता | और पारिवारिक संपत्ति की चिंता। | फिर, एक अच्छा बुढ़ापा।",
+    "भारत में सूर्य सबसे बलवान है | दसवें भाव में। | यहाँ | राजा अपने सिंहासन से दूर है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान कहता है: | आपकी पहचान निजी जगह से शुरू होती है, | परिवार से, | उस जगह से जो आपकी अपनी है।",
+    "और आप नींव रखकर चमकते हैं: | एक घर, एक परिवार, | एक भीतरी आधार।",
+    "गूढ़ परंपरा | उस घड़ी को याद रखती है। | सूर्य यहाँ हो | तो जन्म होता है | आधी रात से कुछ पहले:",
+    "सूर्य वहीं है, | बस किसी को दिखता नहीं।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "चौथे भाव का सूर्य | दिखने को नहीं कहता।",
+    "वह कहता है: जड़ें जमाइए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "दोपहर में धूप कुएँ में उतरी, | और उसने पानी को जगमगा दिया | धरती के नीचे।",
+    "ऊपर, बगीचा फिर हरा था। | कोई नहीं जानता था क्यों। | वह जानता था।",
+    "जो दिखता नहीं, | वही बाकी को थामता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | चौथे भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ]
+}

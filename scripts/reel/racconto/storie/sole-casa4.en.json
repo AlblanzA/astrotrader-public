@@ -1,0 +1,258 @@
+{
+ "id": "sole-casa4",
+ "lang": "en",
+ "planet": "sole",
+ "house": 4,
+ "accent": [
+  236,
+  118,
+  78
+ ],
+ "title": [
+  "The Sun",
+  "in the 4th house"
+ ],
+ "labels": {
+  "place": "4th house",
+  "placeKeys": "home · parents · roots",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "worries, then a good old age",
+  "t2": "Jyotish",
+  "t2Text": "the king far from his throne",
+  "psy": "Psychological",
+  "psyText": "to shine is to found",
+  "eso": "Esoteric",
+  "esoText": "the Sun at midnight",
+  "cta1": "Is your Sun in the 4th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.8,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "gap": 0.6,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    -1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and bright like a garden at noon; then lower and secret, as if going down under the earth.",
+  "p2": "Here she is tender and a little sad for the father; the son's words are proud and impatient.",
+  "p3": "Here she is hushed and worried, slower and slower; the last three words are small and lost.",
+  "p4": "Here she tells the most intense moment of the tale: very low and close, by lamplight, full of wonder before the handprints; then relief, as the water runs.",
+  "p5": "Here she is radiant and calm, with a smile she keeps for herself; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in the fourth house?",
+    "You were probably told | that you hide your light.",
+    "But what do you hold up, | that no one sees?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "In the middle of the desert | there was a green garden. | Everyone admired it. | No one asked | where the water came from.",
+    "It came from under the earth. | A man dug the channel | by lamplight, | as his father had done."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Every evening he came home | covered in mud, | and his son was ashamed.",
+    "I want to live | where everyone can see me, | he said. | And he went up to live | in the highest tower."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Then, one summer, | the fountain stopped. | The leaves began to fall.",
+    "From up there | he could see everything. | But not why."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "That night he took a lamp, | and went down the well. | His father was there, | old, moving stones by hand.",
+    "On the wall were the handprints | of all who had dug there. | His grandfather. His father. | Then an empty space.",
+    "They dug together, | until the water ran."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, the fourth house | is the lowest point of the sky, | beneath our feet.",
+    "Home, parents, origins, | private life.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers saw | worries over the father | and the family estate. | Then, a good old age.",
+    "In India the Sun is strongest | in the tenth house. | Here | the king is far from his throne."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology says: | who you are begins in private, | in the family, | in the place where you belong.",
+    "And you shine by founding: | a home, a family, | a base within.",
+    "The esoteric tradition | remembers the hour. | With the Sun here | you are born | shortly before midnight:",
+    "the Sun is there, | and no one sees it."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in the fourth house | does not ask you to be seen.",
+    "It asks you to put down roots."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "At noon the sun came down the well, | and lit up the water | under the earth.",
+    "Above, the garden was green again. | No one knew why. | He did.",
+    "What cannot be seen | holds up the rest."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in the fourth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ]
+}

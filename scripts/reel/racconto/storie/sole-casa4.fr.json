@@ -1,0 +1,258 @@
+{
+ "id": "sole-casa4",
+ "lang": "fr",
+ "planet": "sole",
+ "house": 4,
+ "accent": [
+  236,
+  118,
+  78
+ ],
+ "title": [
+  "Soleil",
+  "en maison 4"
+ ],
+ "labels": {
+  "place": "Maison 4",
+  "placeKeys": "foyer · parents · racines",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "soucis, puis bonne vieillesse",
+  "t2": "Jyotish",
+  "t2Text": "le roi loin de son trône",
+  "psy": "Psychologique",
+  "psyText": "briller, c'est fonder",
+  "eso": "Ésotérique",
+  "esoText": "le Soleil de minuit",
+  "cta1": "As-tu le Soleil en maison 4 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.8,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "gap": 0.6,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    -1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and bright like a garden at noon; then lower and secret, as if going down under the earth.",
+  "p2": "Here she is tender and a little sad for the father; the son's words are proud and impatient.",
+  "p3": "Here she is hushed and worried, slower and slower; the last three words are small and lost.",
+  "p4": "Here she tells the most intense moment of the tale: very low and close, by lamplight, full of wonder before the handprints; then relief, as the water runs.",
+  "p5": "Here she is radiant and calm, with a smile she keeps for herself; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en maison quatre ?",
+    "On t'a sans doute dit | que tu caches ta lumière.",
+    "Mais que portes-tu, | que personne ne voit ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Au milieu du désert | il y avait un jardin vert. | Tout le monde l'admirait. | Personne ne demandait | d'où venait l'eau.",
+    "Elle venait de sous la terre. | Un homme creusait le canal | à la lueur d'une lampe, | comme son père avant lui."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Chaque soir, il rentrait | couvert de boue, | et son fils avait honte.",
+    "Moi, je veux vivre | là où tout le monde me voit, | dit-il. | Et il partit habiter | la plus haute tour."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Puis, un été, | la fontaine s'arrêta. | Les feuilles se mirent à tomber.",
+    "De là-haut, | il voyait tout. | Mais pas pourquoi."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Cette nuit-là, il prit une lampe | et descendit dans le puits. | Son père était là, | vieux, déplaçant les pierres à la main.",
+    "Sur la paroi, il y avait les empreintes | des mains qui avaient creusé là. | Son grand-père. Son père. | Puis une place vide.",
+    "Ils creusèrent ensemble, | jusqu'à ce que l'eau revienne."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison quatre | est le point le plus bas du ciel, | sous nos pieds.",
+    "Le foyer, les parents, les origines, | la vie privée.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens voyaient | des soucis pour le père | et le patrimoine familial. | Puis, une bonne vieillesse.",
+    "En Inde, le Soleil est le plus fort | dans la dixième maison. | Ici, | le roi est loin de son trône."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie dit : | qui tu es commence en privé, | dans la famille, | dans le lieu auquel tu appartiens.",
+    "Et tu brilles en fondant : | un foyer, une famille, | une base intérieure.",
+    "La tradition ésotérique | se souvient de l'heure. | Avec le Soleil ici, | on naît | peu avant minuit :",
+    "le Soleil est là, | et personne ne le voit."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en maison quatre | ne te demande pas d'être vu.",
+    "Il te demande de prendre racine."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "À midi, le soleil descendit dans le puits | et alluma l'eau | sous la terre.",
+    "En haut, le jardin était redevenu vert. | Personne ne savait pourquoi. | Lui, si.",
+    "Ce qui ne se voit pas | porte tout le reste."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en maison quatre ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ]
+}

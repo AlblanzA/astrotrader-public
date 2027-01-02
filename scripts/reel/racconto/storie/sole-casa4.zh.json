@@ -1,0 +1,258 @@
+{
+ "id": "sole-casa4",
+ "lang": "zh",
+ "planet": "sole",
+ "house": 4,
+ "accent": [
+  236,
+  118,
+  78
+ ],
+ "title": [
+  "太陽",
+  "在第4宮"
+ ],
+ "labels": {
+  "place": "第4宮",
+  "placeKeys": "家 · 父母 · 根源",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "先憂，後得安好晚年",
+  "t2": "吠陀占星",
+  "t2Text": "國王遠離寶座",
+  "psy": "心理",
+  "psyText": "奠基就是發光",
+  "eso": "秘傳",
+  "esoText": "午夜的太陽",
+  "cta1": "你的太陽在第4宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.8,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "gap": 0.6,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    -1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and bright like a garden at noon; then lower and secret, as if going down under the earth.",
+  "p2": "Here she is tender and a little sad for the father; the son's words are proud and impatient.",
+  "p3": "Here she is hushed and worried, slower and slower; the last three words are small and lost.",
+  "p4": "Here she tells the most intense moment of the tale: very low and close, by lamplight, full of wonder before the handprints; then relief, as the water runs.",
+  "p5": "Here she is radiant and calm, with a smile she keeps for herself; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在第四宮嗎？",
+    "人們常說， | 你把光藏了起來。",
+    "可是你默默撐起了什麼， | 卻沒有人看見？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "在沙漠中央， | 有一座綠色的花園。 | 人人都讚美它。 | 卻沒有人問， | 水是從哪裡來的。",
+    "水來自地底下。 | 有個男人在挖水道， | 靠著一盞燈的光， | 就像他父親當年一樣。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "每天晚上他回到家， | 渾身是泥， | 他的兒子覺得丟臉。",
+    "我要住在 | 人人都看得見我的地方， | 兒子說。 | 於是他搬了上去， | 住進最高的塔。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "後來，有一年夏天， | 噴泉停了。 | 樹葉開始掉落。",
+    "從高處， | 他什麼都看得見。 | 卻看不見原因。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "那天夜裡，他拿起一盞燈， | 走下了井。 | 他的父親就在那裡， | 老了，還在用手搬石頭。",
+    "牆上有許多手印， | 是在這裡挖過的人留下的。 | 他的祖父。他的父親。 | 然後，是一塊空白。",
+    "他們一起挖， | 直到水又流了起來。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第四宮 | 是天空的最低點， | 就在我們腳下。",
+    "家、父母、出身、 | 私人生活。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代占星師看到的是 | 對父親的擔憂， | 對家產的擔憂。 | 然後，是安好的晚年。",
+    "在印度，太陽最有力的位置 | 是第十宮。 | 在這裡， | 國王遠離寶座。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學說： | 你是誰，從私密處開始， | 從家庭開始， | 從你歸屬的地方開始。",
+    "你以奠基來發光： | 一個家，一份親情， | 一處內在的根基。",
+    "秘傳的傳統 | 記得那個時辰。 | 太陽在此的人， | 出生在 | 午夜之前不久：",
+    "太陽就在那裡， | 只是沒有人看見。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第四宮的太陽 | 並不要求你被看見。",
+    "它請你把根扎下。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "正午，陽光照進井裡， | 點亮了 | 地底下的水。",
+    "上面，花園又綠了。 | 沒有人知道為什麼。 | 他知道。",
+    "看不見的， | 托起其餘一切。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在第四宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ]
+}

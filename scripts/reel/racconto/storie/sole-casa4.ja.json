@@ -1,0 +1,258 @@
+{
+ "id": "sole-casa4",
+ "lang": "ja",
+ "planet": "sole",
+ "house": 4,
+ "accent": [
+  236,
+  118,
+  78
+ ],
+ "title": [
+  "太陽",
+  "第4ハウス"
+ ],
+ "labels": {
+  "place": "第4ハウス",
+  "placeKeys": "家 · 親 · ルーツ",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "心配、そしてよき老年",
+  "t2": "ジョーティシュ",
+  "t2Text": "玉座から遠い王",
+  "psy": "心理",
+  "psyText": "築くことで輝く",
+  "eso": "秘教",
+  "esoText": "真夜中の太陽",
+  "cta1": "あなたの太陽は第4ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.8,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.1,
+   "n": 4,
+   "gap": 0.6,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    -1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and bright like a garden at noon; then lower and secret, as if going down under the earth.",
+  "p2": "Here she is tender and a little sad for the father; the son's words are proud and impatient.",
+  "p3": "Here she is hushed and worried, slower and slower; the last three words are small and lost.",
+  "p4": "Here she tells the most intense moment of the tale: very low and close, by lamplight, full of wonder before the handprints; then relief, as the water runs.",
+  "p5": "Here she is radiant and calm, with a smile she keeps for herself; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は第四ハウスにありますか。",
+    "きっと言われたでしょう。 | 光を隠している、と。",
+    "でも、誰にも見えないところで、 | 何を支えていますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "砂漠の真ん中に、 | 緑の庭がありました。 | 誰もがほめました。 | でも、誰も聞きません。 | 水はどこから来るのか、と。",
+    "水は、地面の下から来ていました。 | ひとりの男が水路を掘っていました。 | ランプの明かりで。 | 父親がしていたように。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "毎晩、男は帰ってきました。 | 泥だらけで。 | 息子は、それが恥ずかしかった。",
+    "ぼくは、 | みんなに見える所で暮らす。 | 息子はそう言いました。 | そして、移り住みました。 | 一番高い塔の上に。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夏、 | 噴水が止まりました。 | 葉が落ちはじめました。",
+    "塔の上からは、 | 何もかも見えました。 | でも、理由は見えません。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "その夜、息子はランプを持って、 | 井戸を下りました。 | そこに、父がいました。 | 年老いて、手で石を運んでいました。",
+    "壁には、手の跡がありました。 | ここを掘った人たちの手です。 | 祖父の手。父の手。 | その隣は、空いていました。",
+    "ふたりは一緒に掘りました。 | 水が、また流れるまで。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第四ハウスは、 | 空のいちばん低い点。 | 私たちの足の下です。",
+    "家、親、ルーツ、 | 私生活。",
+    "そして太陽は、自分らしさと意志、 | 私たちが持つ光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師が見たのは、 | 父への心配と、 | 家の財産への心配。 | そのあとの、よき老年です。",
+    "インドでは、太陽が一番強いのは、 | 第十ハウス。 | ここでは、 | 王は玉座から遠いのです。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学は言います。 | あなたの核は、内側で育つ。 | 家族の中で、 | 帰る場所の中で。",
+    "そして、築くことで輝くと。 | 家を、家族を、 | 心の土台を。",
+    "秘教の伝統は、 | その時刻を覚えています。 | ここに太陽がある人は、 | 真夜中の少し前に | 生まれています。",
+    "太陽は、そこにある。 | ただ、誰にも見えないのです。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第四ハウスの太陽は、 | 目立つことを求めません。",
+    "根を、下ろして。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "正午、日の光が井戸に差しこみ、 | 水を照らしました。 | 地面の、ずっと下で。",
+    "上では、庭がまた緑になりました。 | 誰も理由を知りません。 | 彼だけが、知っていました。",
+    "見えないものが、 | すべてを支えている。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 第四ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ]
+}
