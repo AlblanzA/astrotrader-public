@@ -1118,13 +1118,37 @@
   {
    "id": "sole-toro",
    "stato": {
-    "in_lavorazione": "2027-01-02 12:47 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-02"
    }
   },
   {
    "id": "sole-gemelli",
    "stato": {
-    "in_lavorazione": "2027-01-02 12:47 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-02"
    }
   },
   {
