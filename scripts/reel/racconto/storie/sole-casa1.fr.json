@@ -1,0 +1,271 @@
+{
+ "id": "sole-casa1",
+ "lang": "fr",
+ "planet": "sole",
+ "house": 1,
+ "accent": [
+  255,
+  204,
+  58
+ ],
+ "title": [
+  "Soleil",
+  "en maison 1"
+ ],
+ "labels": {
+  "place": "Maison 1",
+  "placeKeys": "corps · caractère · débuts",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "le premier de la fratrie",
+  "t2": "Jyotish",
+  "t2Text": "brave et obstiné",
+  "psy": "Psychologique",
+  "psyText": "se laisser voir",
+  "eso": "Ésotérique",
+  "esoText": "le Soleil se lève avec toi",
+  "cta1": "As-tu le Soleil en maison 1 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.0,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.22
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, lively and proud, with the energy of a boy before dawn.",
+  "p2": "Here she is playful and a little sorry for the small ones; the boy's question is loud and happy, the answer is very soft.",
+  "p3": "Here she starts tense and quick, then everything stops: slow, hushed, exposed; the last sentence is frightened.",
+  "p4": "Here she tells the most moving moment of the tale: very quiet, listening, each sound a small surprise, then light and wonder; the youngest child's words are simple and loving.",
+  "p5": "Here she is joyful and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en maison un ?",
+    "On t'a sans doute dit | que tu prends | toute la place.",
+    "Mais qui es-tu, | quand tu ne fais pas de bruit ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois un garçon, | l'aîné de sept enfants. | Chaque jour, avant l'aube, | il montait au grand baobab | et battait le plus gros tambour.",
+    "Il frappait si fort | que les oiseaux s'enfuyaient. | Puis le soleil se levait, | et tous le regardaient."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ses frères et sœurs | jouaient aussi. | Une flûte. | Un hochet. | Des clochettes. | Mais qui les entendait ?",
+    "Vous avez entendu ma force ? | demandait-il. | Oui, répondaient-ils, | tout bas."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un matin, dans le noir, | il leva les bras | et frappa trop fort. | La peau se déchira.",
+    "Silence. | Il avait les mains vides. | Sans le tambour, pensa-t-il, | personne ne me verra."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Alors, derrière lui, | une flûte. | Puis le hochet. | Puis les clochettes. | Il ne les avait jamais entendus.",
+    "Et le soleil se leva | quand même.",
+    "Tous le regardaient. | Ce n'était pas le tambour, | dit la plus petite. | C'était toi."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison un | est la bande de ciel | qui va se lever à l'est.",
+    "Le corps, le caractère, | notre façon de commencer.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | c'est le gouvernail du thème. | Qui a le Soleil ici | est souvent l'aîné, | ou en tient le rôle.",
+    "Les classiques indiens disent : | bravoure, fierté, | et un caractère obstiné."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit quelqu'un | sans rideau : | qui tu es | se voit tout de suite.",
+    "Et un enjeu : | briller | sans occuper toute la pièce.",
+    "La tradition ésotérique | se souvient de l'heure. | Avec le Soleil ici, | on naît | peu avant l'aube :",
+    "le Soleil se lève | avec celui qui naît."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en maison un | ne te veut pas moins brillant.",
+    "Il te demande de faire place."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Le tambour a une peau neuve. | C'est encore lui qui commence, | mais doucement. | Puis il fait place.",
+    "Et chaque aube | a sept voix.",
+    "La lumière | n'a pas besoin de volume."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en maison un ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ]
+}

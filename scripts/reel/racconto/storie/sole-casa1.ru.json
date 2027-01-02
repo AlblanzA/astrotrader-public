@@ -1,0 +1,271 @@
+{
+ "id": "sole-casa1",
+ "lang": "ru",
+ "planet": "sole",
+ "house": 1,
+ "accent": [
+  255,
+  204,
+  58
+ ],
+ "title": [
+  "Солнце",
+  "в 1-м доме"
+ ],
+ "labels": {
+  "place": "1-й дом",
+  "placeKeys": "тело · характер · начало",
+  "planet": "Солнце",
+  "planetKeys": "личность · воля · свет",
+  "t1": "Эллинистическая",
+  "t1Text": "первый среди детей",
+  "t2": "Джйотиш",
+  "t2Text": "отважный и упрямый",
+  "psy": "Психологическая",
+  "psyText": "дать себя увидеть",
+  "eso": "Эзотерическая",
+  "esoText": "Солнце всходит с вами",
+  "cta1": "Ваше Солнце в 1-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.0,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.22
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, lively and proud, with the energy of a boy before dawn.",
+  "p2": "Here she is playful and a little sorry for the small ones; the boy's question is loud and happy, the answer is very soft.",
+  "p3": "Here she starts tense and quick, then everything stops: slow, hushed, exposed; the last sentence is frightened.",
+  "p4": "Here she tells the most moving moment of the tale: very quiet, listening, each sound a small surprise, then light and wonder; the youngest child's words are simple and loving.",
+  "p5": "Here she is joyful and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Солнце в первом доме?",
+    "Вам наверняка говорили, | что вы занимаете | всё место.",
+    "Но кто вы, | когда не шумите?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жил-был мальчик, | старший из семерых детей. | Каждый день перед рассветом | он шёл к большому баобабу | и бил в самый большой барабан.",
+    "Он бил так сильно, | что птицы улетали. | Потом вставало солнце, | и все смотрели на него."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Его братья и сёстры | тоже играли. | Флейта. | Погремушка. | Бубенчики. | Но кто их слышал?",
+    "Слышали, как я громко? | спрашивал он. | Да, отвечали они | тихо-тихо."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды утром, в темноте, | он поднял руки | и ударил слишком сильно. | Кожа лопнула.",
+    "Тишина. | Его руки были пусты. | Без барабана, подумал он, | никто меня не увидит."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "И тогда за его спиной | флейта. | Потом погремушка. | Потом бубенчики. | Он никогда их не слышал.",
+    "А солнце взошло | всё равно.",
+    "Все смотрели на него. | Дело было не в барабане, | сказала самая младшая. | А в тебе."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии первый дом — | это полоса неба, | что вот-вот взойдёт на востоке.",
+    "Тело, характер, | то, как мы начинаем.",
+    "А Солнце — это личность, воля, | свет, который мы несём."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | это кормило карты. | У кого Солнце здесь, | тот часто старший в семье | или берёт эту роль.",
+    "Индийские классики говорят: | отвага, гордость | и упрямый нрав."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит человека | без занавеса: | кто вы, | видно сразу.",
+    "И задачу: | сиять, | не занимая всю комнату.",
+    "Эзотерическая традиция | помнит час. | С Солнцем здесь | рождаются | незадолго до восхода:",
+    "Солнце восходит | вместе с рождённым."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Солнце в первом доме | не просит сиять меньше.",
+    "Оно просит дать место другим."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Теперь у барабана новая кожа. | Он по-прежнему начинает, | но тихо. | А потом даёт место другим.",
+    "И у каждого рассвета | семь голосов.",
+    "Свету | громкость не нужна."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваше Солнце | в первом доме?",
+    "Напишите его знак в комментариях."
+   ]
+  }
+ ]
+}

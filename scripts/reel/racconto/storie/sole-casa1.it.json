@@ -1,0 +1,271 @@
+{
+ "id": "sole-casa1",
+ "lang": "it",
+ "planet": "sole",
+ "house": 1,
+ "accent": [
+  255,
+  204,
+  58
+ ],
+ "title": [
+  "Sole",
+  "in casa 1"
+ ],
+ "labels": {
+  "place": "Casa 1",
+  "placeKeys": "corpo · carattere · inizi",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "il primo tra i fratelli",
+  "t2": "Jyotish",
+  "t2Text": "coraggioso e ostinato",
+  "psy": "Psicologica",
+  "psyText": "farsi vedere",
+  "eso": "Esoterica",
+  "esoText": "il Sole sorge con te",
+  "cta1": "Hai il Sole in casa 1?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.0,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.22
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, lively and proud, with the energy of a boy before dawn.",
+  "p2": "Here she is playful and a little sorry for the small ones; the boy's question is loud and happy, the answer is very soft.",
+  "p3": "Here she starts tense and quick, then everything stops: slow, hushed, exposed; the last sentence is frightened.",
+  "p4": "Here she tells the most moving moment of the tale: very quiet, listening, each sound a small surprise, then light and wonder; the youngest child's words are simple and loving.",
+  "p5": "Here she is joyful and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in casa uno?",
+    "Ti avranno detto | che occupi | tutto lo spazio.",
+    "Ma chi sei, | quando non fai rumore?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta un ragazzo, | il primo di sette fratelli. | Ogni giorno, prima dell'alba, | saliva al grande baobab | e suonava il tamburo più grande.",
+    "Batteva così forte | che gli uccelli volavano via. | Poi sorgeva il sole, | e tutti guardavano lui."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Anche i suoi fratelli | suonavano. | Un flauto. | Un sonaglio. | Dei campanellini. | Ma chi li sentiva?",
+    "Avete sentito com'ero forte? | chiedeva lui. | Sì, rispondevano, | pianissimo."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una mattina, nel buio, | alzò le braccia | e colpì troppo forte. | La pelle si spaccò.",
+    "Silenzio. | Aveva le mani vuote. | Senza il tamburo, pensò, | nessuno mi vedrà."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Allora, dietro di lui, | un flauto. | Poi il sonaglio. | Poi i campanellini. | Non li aveva mai sentiti.",
+    "E il sole sorse | lo stesso.",
+    "Tutti guardavano lui. | Non era mai stato il tamburo, | disse la più piccola. | Eri tu."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa uno | è la fascia di cielo | che sta per sorgere a est.",
+    "Il corpo, il carattere, | il modo in cui cominciamo.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | è il timone del tema. | Chi ha qui il Sole | è spesso il primogenito, | o ne prende il posto.",
+    "I classici indiani dicono: | coraggio, fierezza, | e un carattere ostinato."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede una persona | senza sipario: | chi sei | si vede subito.",
+    "E un compito: | splendere | senza occupare tutta la stanza.",
+    "La tradizione esoterica | ricorda l'ora. | Con il Sole qui | si nasce | poco prima dell'alba:",
+    "il Sole sorge | insieme a chi nasce."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in casa uno | non ti chiede di brillare meno.",
+    "Ti chiede di fare posto."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ora il tamburo ha una pelle nuova. | Comincia ancora lui, | ma piano. | Poi fa posto.",
+    "E ogni alba | ha sette voci.",
+    "La luce | non ha bisogno di volume."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in casa uno?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ]
+}

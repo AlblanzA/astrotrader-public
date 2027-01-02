@@ -1,0 +1,271 @@
+{
+ "id": "sole-casa1",
+ "lang": "ja",
+ "planet": "sole",
+ "house": 1,
+ "accent": [
+  255,
+  204,
+  58
+ ],
+ "title": [
+  "太陽",
+  "第1ハウス"
+ ],
+ "labels": {
+  "place": "第1ハウス",
+  "placeKeys": "身体 · 気質 · 始まり",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "きょうだいの一番上",
+  "t2": "ジョーティシュ",
+  "t2Text": "勇敢で頑固",
+  "psy": "心理",
+  "psyText": "姿を見せること",
+  "eso": "秘教",
+  "esoText": "太陽はあなたと昇る",
+  "cta1": "あなたの太陽は第1ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.0,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.22
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, lively and proud, with the energy of a boy before dawn.",
+  "p2": "Here she is playful and a little sorry for the small ones; the boy's question is loud and happy, the answer is very soft.",
+  "p3": "Here she starts tense and quick, then everything stops: slow, hushed, exposed; the last sentence is frightened.",
+  "p4": "Here she tells the most moving moment of the tale: very quiet, listening, each sound a small surprise, then light and wonder; the youngest child's words are simple and loving.",
+  "p5": "Here she is joyful and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は第一ハウスにありますか。",
+    "きっと言われたでしょう。 | ひとりで場所を | 取りすぎる、と。",
+    "でも、音を立てないとき、 | あなたは誰ですか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、ひとりの少年がいました。 | 七人きょうだいの一番上です。 | 毎日、夜明け前に、 | 大きなバオバブの木へ行き、 | 一番大きな太鼓を叩きました。",
+    "あまり強く叩くので、 | 鳥はみな飛んでいきました。 | やがて日が昇り、 | みんなが少年を見ました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "弟や妹たちも、 | 音を鳴らしていました。 | 笛。 | がらがら。 | 小さな鈴。 | でも、誰に聞こえたでしょう。",
+    "ぼくの音、すごかっただろう。 | 少年はたずねました。 | うん、とみんなは答えました。 | とても小さな声で。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある朝、暗闇の中で、 | 少年は腕を上げ、 | 強く叩きすぎました。 | 太鼓の皮が破れました。",
+    "静けさ。 | 両手は、からっぽです。 | 太鼓がなければ、 | 誰もぼくを見てくれない。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "そのとき、うしろで、 | 笛の音。 | それから、がらがら。 | それから、小さな鈴。 | 初めて聞く音でした。",
+    "それでも日は、 | 昇りました。",
+    "みんなが少年を見ていました。 | 太鼓じゃないよ、 | と一番下の妹が言いました。 | お兄ちゃんを見てたの。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第一ハウスは、 | 東の地平から、 | まもなく昇る空です。",
+    "身体、気質、 | 物事の始め方。",
+    "そして太陽は、自分らしさと意志、 | 私たちが持つ光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、 | ここはチャートの舵。 | ここに太陽を持つ人は、 | きょうだいの一番上か、 | その役を担うことが多いのです。",
+    "インドの古典は言います。 | 勇気、誇り、 | そして頑固な気質と。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、 | 幕のない人。 | 誰であるかが、 | すぐに見えます。",
+    "そして課題。 | 輝くこと。 | 部屋をひとり占めせずに。",
+    "秘教の伝統は、 | その時刻を覚えています。 | ここに太陽がある人は、 | 日の出の少し前に | 生まれています。",
+    "太陽は、 | 生まれる人とともに昇る。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第一ハウスの太陽は、 | 輝くなとは言いません。",
+    "場所を、ゆずってあげて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "今、太鼓の皮は新しくなりました。 | 始めるのは、今も少年です。 | でも、そっと。 | それから、場所をゆずります。",
+    "どの夜明けにも、 | 七つの声があります。",
+    "光に、 | 音量はいらない。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 第一ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ]
+}

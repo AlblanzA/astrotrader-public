@@ -1,0 +1,271 @@
+{
+ "id": "sole-casa1",
+ "lang": "hi",
+ "planet": "sole",
+ "house": 1,
+ "accent": [
+  255,
+  204,
+  58
+ ],
+ "title": [
+  "सूर्य",
+  "प्रथम भाव में"
+ ],
+ "labels": {
+  "place": "पहला भाव",
+  "placeKeys": "शरीर · स्वभाव · शुरुआत",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "भाई-बहनों में पहला",
+  "t2": "ज्योतिष",
+  "t2Text": "वीर और हठी",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "दिखाई देना",
+  "eso": "गूढ़",
+  "esoText": "सूर्य आपके साथ उगता है",
+  "cta1": "क्या आपका सूर्य पहले भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.0,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.22
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, lively and proud, with the energy of a boy before dawn.",
+  "p2": "Here she is playful and a little sorry for the small ones; the boy's question is loud and happy, the answer is very soft.",
+  "p3": "Here she starts tense and quick, then everything stops: slow, hushed, exposed; the last sentence is frightened.",
+  "p4": "Here she tells the most moving moment of the tale: very quiet, listening, each sound a small surprise, then light and wonder; the youngest child's words are simple and loving.",
+  "p5": "Here she is joyful and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य पहले भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप सारी जगह | घेर लेते हैं।",
+    "पर जब आप शोर नहीं करते, | तब आप कौन हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक लड़का था, | सात भाई-बहनों में सबसे बड़ा। | हर दिन, भोर से पहले, | वह बड़े बाओबाब पेड़ तक जाता | और सबसे बड़ा ढोल बजाता।",
+    "वह इतनी ज़ोर से बजाता | कि पक्षी उड़ जाते। | फिर सूरज निकलता, | और सब उसी को देखते।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "उसके भाई-बहन | भी बजाते थे। | एक बाँसुरी। | एक झुनझुना। | छोटी घंटियाँ। | पर उन्हें कौन सुनता?",
+    "सुना, मैंने कितनी ज़ोर से बजाया? | वह पूछता। | हाँ, वे कहते, | बहुत धीरे से।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक सुबह, अँधेरे में, | उसने बाँहें उठाईं | और बहुत ज़ोर से मारा। | ढोल की खाल फट गई।",
+    "ख़ामोशी। | उसके हाथ ख़ाली थे। | ढोल के बिना, उसने सोचा, | मुझे कोई नहीं देखेगा।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "तभी, उसके पीछे, | एक बाँसुरी। | फिर झुनझुना। | फिर छोटी घंटियाँ। | उसने इन्हें कभी नहीं सुना था।",
+    "और सूरज निकला, | फिर भी।",
+    "सब उसी को देख रहे थे। | बात ढोल की कभी नहीं थी, | सबसे छोटी बहन ने कहा। | बात तुम्हारी थी।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में पहला भाव | आकाश की वह पट्टी है | जो पूरब में उदय होने वाली है।",
+    "शरीर, स्वभाव, | और हमारी शुरुआत का ढंग।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम साथ लाते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | यह कुंडली की पतवार है। | जिसका सूर्य यहाँ हो, | वह अक्सर सबसे बड़ा होता है, | या वही भूमिका निभाता है।",
+    "भारत के शास्त्र कहते हैं: | वीरता, गर्व, | और हठी स्वभाव।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान ऐसा व्यक्ति देखता है | जिस पर परदा नहीं: | आप कौन हैं, | तुरंत दिख जाता है।",
+    "और एक चुनौती: | चमकना, | पर पूरा कमरा न घेर लेना।",
+    "गूढ़ परंपरा | उस घड़ी को याद रखती है। | सूर्य यहाँ हो | तो जन्म होता है | सूर्योदय से ठीक पहले:",
+    "सूर्य उगता है | जन्म लेने वाले के साथ।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "पहले भाव का सूर्य | कम चमकने को नहीं कहता।",
+    "वह जगह छोड़ने को कहता है।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "अब ढोल पर नई खाल है। | शुरुआत अब भी वही करता है, | पर धीरे से। | फिर वह जगह छोड़ देता है।",
+    "और हर भोर की | सात आवाज़ें हैं।",
+    "प्रकाश को | शोर की ज़रूरत नहीं।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | पहले भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ]
+}

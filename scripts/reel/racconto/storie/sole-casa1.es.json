@@ -1,0 +1,271 @@
+{
+ "id": "sole-casa1",
+ "lang": "es",
+ "planet": "sole",
+ "house": 1,
+ "accent": [
+  255,
+  204,
+  58
+ ],
+ "title": [
+  "Sol",
+  "en casa 1"
+ ],
+ "labels": {
+  "place": "Casa 1",
+  "placeKeys": "cuerpo · carácter · comienzos",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "el primero de los hermanos",
+  "t2": "Jyotish",
+  "t2Text": "valiente y obstinado",
+  "psy": "Psicológica",
+  "psyText": "dejarse ver",
+  "eso": "Esotérica",
+  "esoText": "el Sol nace contigo",
+  "cta1": "¿Tienes el Sol en casa 1?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.0,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.22
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, lively and proud, with the energy of a boy before dawn.",
+  "p2": "Here she is playful and a little sorry for the small ones; the boy's question is loud and happy, the answer is very soft.",
+  "p3": "Here she starts tense and quick, then everything stops: slow, hushed, exposed; the last sentence is frightened.",
+  "p4": "Here she tells the most moving moment of the tale: very quiet, listening, each sound a small surprise, then light and wonder; the youngest child's words are simple and loving.",
+  "p5": "Here she is joyful and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en la casa uno?",
+    "Te habrán dicho | que ocupas | todo el espacio.",
+    "Pero ¿quién eres | cuando no haces ruido?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez un muchacho, | el mayor de siete hermanos. | Cada día, antes del alba, | subía hasta el gran baobab | y tocaba el tambor más grande.",
+    "Golpeaba tan fuerte | que los pájaros huían. | Luego salía el sol, | y todos lo miraban a él."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Sus hermanos | también tocaban. | Una flauta. | Una maraca. | Unos cascabeles. | Pero ¿quién los oía?",
+    "¿Habéis oído qué fuerte? | preguntaba él. | Sí, respondían, | muy bajito."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una mañana, a oscuras, | levantó los brazos | y golpeó demasiado fuerte. | La piel se rompió.",
+    "Silencio. | Tenía las manos vacías. | Sin el tambor, pensó, | nadie me verá."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Entonces, detrás de él, | una flauta. | Luego la maraca. | Luego los cascabeles. | Nunca los había oído.",
+    "Y el sol salió | igual.",
+    "Todos lo miraban a él. | Nunca fue el tambor, | dijo la más pequeña. | Eras tú."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa uno | es la franja de cielo | que está por salir en el este.",
+    "El cuerpo, el carácter, | la manera de empezar.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | es el timón de la carta. | Quien tiene aquí el Sol | suele ser el primogénito, | o hace sus veces.",
+    "Los clásicos de la India dicen: | valor, orgullo, | y un carácter obstinado."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve a una persona | sin telón: | quién eres | se ve enseguida.",
+    "Y una tarea: | brillar | sin ocupar toda la sala.",
+    "La tradición esotérica | recuerda la hora. | Con el Sol aquí | se nace | poco antes del amanecer:",
+    "el Sol nace | junto a quien nace."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en la casa uno | no te pide brillar menos.",
+    "Te pide dejar sitio."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ahora el tambor tiene piel nueva. | Él sigue empezando, | pero bajito. | Luego deja sitio.",
+    "Y cada alba | tiene siete voces.",
+    "La luz | no necesita volumen."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en la casa uno?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ]
+}

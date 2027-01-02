@@ -1,0 +1,271 @@
+{
+ "id": "sole-casa1",
+ "lang": "zh",
+ "planet": "sole",
+ "house": 1,
+ "accent": [
+  255,
+  204,
+  58
+ ],
+ "title": [
+  "太陽",
+  "在第1宮"
+ ],
+ "labels": {
+  "place": "第1宮",
+  "placeKeys": "身體 · 性格 · 開始",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "手足之首",
+  "t2": "吠陀占星",
+  "t2Text": "勇敢而執拗",
+  "psy": "心理",
+  "psyText": "被人看見",
+  "eso": "秘傳",
+  "esoText": "太陽與你一同升起",
+  "cta1": "你的太陽在第1宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.0,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.22
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, lively and proud, with the energy of a boy before dawn.",
+  "p2": "Here she is playful and a little sorry for the small ones; the boy's question is loud and happy, the answer is very soft.",
+  "p3": "Here she starts tense and quick, then everything stops: slow, hushed, exposed; the last sentence is frightened.",
+  "p4": "Here she tells the most moving moment of the tale: very quiet, listening, each sound a small surprise, then light and wonder; the youngest child's words are simple and loving.",
+  "p5": "Here she is joyful and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在第一宮嗎？",
+    "人們常說， | 你佔據了 | 所有的空間。",
+    "可是當你不出聲時， | 你是誰？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個男孩， | 是七個孩子裡的老大。 | 每天天亮以前， | 他走到大猴麵包樹下， | 敲響最大的鼓。",
+    "他敲得那麼用力， | 鳥兒都飛走了。 | 然後太陽升起， | 大家都看著他。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "他的弟弟妹妹 | 也在演奏。 | 一支笛子。 | 一個沙鈴。 | 幾個小鈴鐺。 | 可是誰聽得見呢？",
+    "你們聽見我有多響嗎？ | 他問。 | 聽見了，他們說， | 聲音很輕。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天早晨，在黑暗中， | 他舉起雙臂， | 敲得太用力了。 | 鼓皮裂開了。",
+    "一片寂靜。 | 他的雙手空空的。 | 沒有了鼓，他想， | 就沒有人會看見我。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "這時，在他身後， | 一支笛子響了。 | 然後是沙鈴。 | 然後是小鈴鐺。 | 他從來沒有聽見過。",
+    "太陽照樣 | 升起來了。",
+    "大家都看著他。 | 從來就不是因為鼓， | 最小的妹妹說。 | 是因為你。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第一宮 | 是東方即將升起的 | 那一片天空。",
+    "身體、性格， | 我們如何開始。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中， | 這裡是星盤的船舵。 | 太陽在此的人， | 常是家中的老大， | 或擔起這樣的角色。",
+    "印度的經典說： | 勇武、驕傲， | 性情執拗。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到一個 | 沒有帷幕的人： | 你是誰， | 一眼就看得見。",
+    "也有一個課題： | 發光， | 卻不佔滿整個房間。",
+    "秘傳的傳統 | 記得那個時辰。 | 太陽在此的人， | 出生在 | 日出前不久：",
+    "太陽與新生者 | 一同升起。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第一宮的太陽 | 並不要求你少發光。",
+    "它請你留出位置。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "如今，鼓換了新皮。 | 依然由他開始， | 但很輕。 | 然後他留出位置。",
+    "每一個黎明， | 都有七種聲音。",
+    "光 | 不需要音量。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在第一宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "id": "sole-casa1",
+ "lang": "en",
+ "planet": "sole",
+ "house": 1,
+ "accent": [
+  255,
+  204,
+  58
+ ],
+ "title": [
+  "The Sun",
+  "in the 1st house"
+ ],
+ "labels": {
+  "place": "1st house",
+  "placeKeys": "body · character · beginnings",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "first among siblings",
+  "t2": "Jyotish",
+  "t2Text": "brave and stubborn",
+  "psy": "Psychological",
+  "psyText": "being seen",
+  "eso": "Esoteric",
+  "esoText": "the Sun rises with you",
+  "cta1": "Is your Sun in the 1st house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.45
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.0,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.2,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.22
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.7
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, lively and proud, with the energy of a boy before dawn.",
+  "p2": "Here she is playful and a little sorry for the small ones; the boy's question is loud and happy, the answer is very soft.",
+  "p3": "Here she starts tense and quick, then everything stops: slow, hushed, exposed; the last sentence is frightened.",
+  "p4": "Here she tells the most moving moment of the tale: very quiet, listening, each sound a small surprise, then light and wonder; the youngest child's words are simple and loving.",
+  "p5": "Here she is joyful and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in the first house?",
+    "You were probably told | that you take up | all the space.",
+    "But who are you, | when you make no noise?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a boy, | the eldest of seven. | Every day, before dawn, | he went up to the great baobab | and beat the biggest drum.",
+    "He beat it so hard | that the birds flew away. | Then the sun came up, | and everyone looked at him."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "His brothers and sisters | played too. | A flute. | A rattle. | Little bells. | But who could hear them?",
+    "Did you hear how loud I was? | he asked. | Yes, they said, | very softly."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One morning, in the dark, | he raised his arms | and struck too hard. | The skin split.",
+    "Silence. | His hands were empty. | Without the drum, he thought, | no one will see me."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Then, behind him, | a flute. | Then the rattle. | Then the little bells. | He had never heard them.",
+    "And the sun came up | all the same.",
+    "They were all looking at him. | It was never the drum, | said the youngest. | It was you."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, the first house | is the strip of sky | about to rise in the east.",
+    "The body, the character, | the way we begin.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | this is the helm of the chart. | Whoever has the Sun here | is often the eldest, | or acts like it.",
+    "The Indian classics say: | courage, pride, | and a stubborn temper."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees a person | without a curtain: | who you are | shows at once.",
+    "And a task: | to shine | without filling the whole room.",
+    "The esoteric tradition | remembers the hour. | With the Sun here | you are born | just before sunrise:",
+    "the Sun rises | with whoever is born."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in the first house | does not ask you to shine less.",
+    "It asks you to leave room."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Now the drum has a new skin. | He still begins, | but softly. | Then he leaves room.",
+    "And every dawn | has seven voices.",
+    "Light | needs no volume."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in the first house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ]
+}
