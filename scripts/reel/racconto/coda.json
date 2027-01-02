@@ -1152,10 +1152,16 @@
    }
   },
   {
-   "id": "sole-cancro"
+   "id": "sole-cancro",
+   "stato": {
+    "in_lavorazione": "2027-01-02 13:50 UTC"
+   }
   },
   {
-   "id": "sole-leone"
+   "id": "sole-leone",
+   "stato": {
+    "in_lavorazione": "2027-01-02 13:50 UTC"
+   }
   },
   {
    "id": "sole-vergine"
