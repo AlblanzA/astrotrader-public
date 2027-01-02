@@ -1,0 +1,266 @@
+{
+ "id": "sole-casa9",
+ "lang": "en",
+ "planet": "sole",
+ "house": 9,
+ "accent": [
+  44,
+  214,
+  206
+ ],
+ "title": [
+  "The Sun",
+  "in the 9th house"
+ ],
+ "labels": {
+  "place": "9th house",
+  "placeKeys": "journeys · study · meaning",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "the joy of the Sun",
+  "t2": "Jyotish",
+  "t2Text": "house of father and teacher",
+  "psy": "Psychological",
+  "psyText": "a guide who keeps learning",
+  "eso": "Esoteric",
+  "esoText": "here every gaze looks up",
+  "cta1": "Is your Sun in the 9th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 2,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.6,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a sea tale, wide and luminous, full of admiration for the navigator.",
+  "p2": "Here the boy's question is light and curious; the man's answer is quick and a little proud.",
+  "p3": "Here the voice darkens: the sea is black and the night is heavy; the last words are quiet and exposed.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper over the dark water, listening, then a smile opening in the voice, and courage.",
+  "p5": "Here she is luminous and wide open, like a dawn at sea; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in the ninth house?",
+    "You were probably told | that you have | an answer for everything.",
+    "But when did you last | ask a question?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a navigator | who crossed the ocean | with no compass. | He read the stars.",
+    "On every island | they called him master. | He had an answer | for everything."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "His old teacher had left him | a chart of sticks and shells. | Each shell, an island. | One corner was empty.",
+    "Why is it empty? | asked a boy in the canoe. | A mistake, | said the master."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Then the clouds came. | Three nights | without a single star.",
+    "Everyone looked at him. | For the first time | he had no answer."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "The boy put his hand in the water. | What is this wave? | he asked.",
+    "The master put his hand in too. | A slow, deep wave | was coming from a place | no one knew.",
+    "I don't know, he said. | And he smiled. | Let's go and see."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, the ninth house | is the sky just past | its highest point.",
+    "Faraway journeys, study, faith, | the search for meaning.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancients, | this is where the Sun rejoices: | builders of temples, | singers of hymns.",
+    "In India it is the house | of the father and the teacher. | One text sees only joy. | Another adds distance."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology says: | identity grows | with journeys, with study, | with trust in something larger.",
+    "You shine as a guide | only while you stay | a student.",
+    "The esoteric tradition | remembers the hour. | With the Sun here | you are born | soon after midday,",
+    "when every gaze | looks up."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in the ninth house | does not ask you for answers.",
+    "It asks you to keep searching."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "At dawn there was an island | without a name. | The boy tied a shell | in the empty corner.",
+    "And next to it | they left another space.",
+    "Going far, | to understand."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in the ninth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ]
+}

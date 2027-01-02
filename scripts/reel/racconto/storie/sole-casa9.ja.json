@@ -1,0 +1,266 @@
+{
+ "id": "sole-casa9",
+ "lang": "ja",
+ "planet": "sole",
+ "house": 9,
+ "accent": [
+  44,
+  214,
+  206
+ ],
+ "title": [
+  "太陽",
+  "第9ハウス"
+ ],
+ "labels": {
+  "place": "第9ハウス",
+  "placeKeys": "旅 · 学び · 意味",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "太陽の「喜び」の場所",
+  "t2": "ジョーティシュ",
+  "t2Text": "父と師のハウス",
+  "psy": "心理",
+  "psyText": "導く人は、学びつづける人",
+  "eso": "秘教",
+  "esoText": "誰もが空を見上げる",
+  "cta1": "あなたの太陽は第9ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 2,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.6,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a sea tale, wide and luminous, full of admiration for the navigator.",
+  "p2": "Here the boy's question is light and curious; the man's answer is quick and a little proud.",
+  "p3": "Here the voice darkens: the sea is black and the night is heavy; the last words are quiet and exposed.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper over the dark water, listening, then a smile opening in the voice, and courage.",
+  "p5": "Here she is luminous and wide open, like a dawn at sea; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は第九ハウスにありますか。",
+    "きっと言われたでしょう。 | 何にでも、 | 答えを持っている人だ、と。",
+    "でも、最後に問いかけたのは、 | いつですか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、ひとりの航海士が、 | 大海原を渡っていました。 | 羅針盤はありません。 | 星を読むのです。",
+    "どの島でも、 | 先生と呼ばれました。 | 何を聞かれても、 | 答えがありました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "老いた師が残したのは、 | 木の枝と貝がらの海図。 | 貝がらは、島。 | 隅がひとつ、空いていました。",
+    "どうして空いてるの？ | カヌーの男の子が聞きました。 | まちがいだよ、 | と先生は言いました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "やがて、雲が来ました。 | 三つの夜、 | 星はひとつも見えません。",
+    "みんなが彼を見ました。 | はじめて、 | 答えがありませんでした。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "男の子が、水に手を入れました。 | この波は、なに？ | と聞きました。",
+    "先生も、手を入れました。 | ゆっくりと、深い波が、 | 誰も知らない場所から | やって来ます。",
+    "わからない、と彼は言い、 | ほほえみました。 | 見に行こう。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第九ハウスは、 | いちばん高い所を | 過ぎたばかりの空です。",
+    "遠い旅、学び、信じること、 | 意味を探すこと。",
+    "そして太陽は、自分らしさと意志、 | 私たちの光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の人にとって、 | ここは太陽の喜びの場所。 | 神殿を建てる人、 | 讃歌をうたう人。",
+    "インドでは、 | 父と師のハウス。 | よいことだけを見る書もあれば、 | 距離を語る書もあります。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学は言います。 | 自分は、育っていく。 | 旅と、学びと、 | 大きなものへの信頼で。",
+    "人を導けるのは、 | 学ぶ人で | いるあいだだけ。",
+    "秘教の伝統は、 | 時刻を覚えています。 | ここに太陽がある人は、 | 正午を少し過ぎて | 生まれます。",
+    "誰もが、 | 空を見上げる時刻。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第九ハウスの太陽は、 | 答えを求めません。",
+    "探しつづけて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "夜明けに、島がありました。 | 名前のない島です。 | 男の子は、貝がらを結びました。 | 空いていた隅に。",
+    "そしてその隣に、 | もうひとつ、場所を残しました。",
+    "遠くへ行くのは、 | わかるため。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 第九ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "id": "sole-casa9",
+ "lang": "pt",
+ "planet": "sole",
+ "house": 9,
+ "accent": [
+  44,
+  214,
+  206
+ ],
+ "title": [
+  "Sol",
+  "na casa 9"
+ ],
+ "labels": {
+  "place": "Casa 9",
+  "placeKeys": "viagens · estudos · sentido",
+  "planet": "Sol",
+  "planetKeys": "identidade · vontade · luz",
+  "t1": "Helenística",
+  "t1Text": "o júbilo do Sol",
+  "t2": "Jyotish",
+  "t2Text": "casa do pai e do mestre",
+  "psy": "Psicológica",
+  "psyText": "guia, e sempre aprendiz",
+  "eso": "Esotérica",
+  "esoText": "aqui todo olhar se ergue",
+  "cta1": "Você tem o Sol na casa 9?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 2,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.6,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a sea tale, wide and luminous, full of admiration for the navigator.",
+  "p2": "Here the boy's question is light and curious; the man's answer is quick and a little proud.",
+  "p3": "Here the voice darkens: the sea is black and the night is heavy; the last words are quiet and exposed.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper over the dark water, listening, then a smile opening in the voice, and courage.",
+  "p5": "Here she is luminous and wide open, like a dawn at sea; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem o Sol na casa nove?",
+    "Devem ter lhe dito | que você tem | resposta para tudo.",
+    "Mas há quanto tempo | você não faz uma pergunta?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez um navegador | que cruzava o oceano | sem bússola. | Ele lia as estrelas.",
+    "Em cada ilha | o chamavam de mestre. | Ele tinha resposta | para tudo."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Sua velha mestra lhe deixou | uma carta de varetas e conchas. | Cada concha, uma ilha. | Um canto estava vazio.",
+    "Por que está vazio? | perguntou um menino na canoa. | É um erro, | disse o mestre."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Então vieram as nuvens. | Três noites | sem uma única estrela.",
+    "Todos olhavam para ele. | Pela primeira vez | ele não tinha resposta."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "O menino pôs a mão na água. | Que onda é esta? | perguntou.",
+    "O mestre também pôs a mão. | Uma onda lenta, profunda, | vinha de um lugar | que ninguém conhecia.",
+    "Não sei, ele disse. | E sorriu. | Vamos ver."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa nove | é o céu logo depois | do ponto mais alto.",
+    "Viagens distantes, estudos, fé, | a busca de sentido.",
+    "E o Sol é identidade, vontade, | a luz que levamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os antigos, | aqui o Sol tem o seu júbilo: | quem constrói templos, | quem canta hinos.",
+    "Na Índia é a casa | do pai e do mestre. | Um texto só vê o bem. | Outro acrescenta distância."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia diz: | a identidade cresce | com as viagens, com o estudo, | com a confiança em algo maior.",
+    "Você brilha como guia | desde que continue | aprendiz.",
+    "A tradição esotérica | lembra a hora. | Com o Sol aqui, | nasce-se | pouco depois do meio-dia,",
+    "quando todo olhar | se ergue."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "O Sol na casa nove | não pede respostas.",
+    "Ele pede que você siga buscando."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ao amanhecer havia uma ilha | sem nome. | O menino amarrou uma concha | no canto vazio.",
+    "E bem ao lado | deixaram outro espaço.",
+    "Ir longe, | para compreender."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem o Sol | na casa nove?",
+    "Escreva o signo dele nos comentários."
+   ]
+  }
+ ]
+}

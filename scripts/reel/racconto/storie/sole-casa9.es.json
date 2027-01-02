@@ -1,0 +1,266 @@
+{
+ "id": "sole-casa9",
+ "lang": "es",
+ "planet": "sole",
+ "house": 9,
+ "accent": [
+  44,
+  214,
+  206
+ ],
+ "title": [
+  "Sol",
+  "en casa 9"
+ ],
+ "labels": {
+  "place": "Casa 9",
+  "placeKeys": "viajes · estudios · sentido",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "el gozo del Sol",
+  "t2": "Jyotish",
+  "t2Text": "casa del padre y del maestro",
+  "psy": "Psicológica",
+  "psyText": "guía, y siempre aprendiz",
+  "eso": "Esotérica",
+  "esoText": "aquí toda mirada se alza",
+  "cta1": "¿Tienes el Sol en casa 9?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 2,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.6,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a sea tale, wide and luminous, full of admiration for the navigator.",
+  "p2": "Here the boy's question is light and curious; the man's answer is quick and a little proud.",
+  "p3": "Here the voice darkens: the sea is black and the night is heavy; the last words are quiet and exposed.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper over the dark water, listening, then a smile opening in the voice, and courage.",
+  "p5": "Here she is luminous and wide open, like a dawn at sea; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en la casa nueve?",
+    "Te habrán dicho | que tienes | una respuesta para todo.",
+    "Pero ¿cuánto hace | que no haces una pregunta?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez un navegante | que cruzaba el océano | sin brújula. | Leía las estrellas.",
+    "En cada isla | lo llamaban maestro. | Tenía una respuesta | para todo."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Su vieja maestra le había dejado | una carta de varillas y conchas. | Cada concha, una isla. | Una esquina estaba vacía.",
+    "¿Por qué está vacía? | preguntó un niño en la canoa. | Es un error, | dijo el maestro."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Entonces llegaron las nubes. | Tres noches | sin una sola estrella.",
+    "Todos lo miraban. | Por primera vez | no tenía respuesta."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "El niño metió la mano en el agua. | ¿Qué ola es esta? | preguntó.",
+    "El maestro también metió la mano. | Una ola lenta, profunda, | venía de un lugar | que nadie conocía.",
+    "No lo sé, dijo. | Y sonrió. | Vamos a ver."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa nueve | es el cielo justo después | del punto más alto.",
+    "Viajes lejanos, estudios, fe, | la búsqueda de sentido.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los antiguos, | aquí el Sol tiene su gozo: | quienes construyen templos, | quienes cantan himnos.",
+    "En la India es la casa | del padre y del maestro. | Un texto solo ve el bien. | Otro añade distancia."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología dice: | la identidad crece | con los viajes, con el estudio, | con la confianza en algo más grande.",
+    "Se brilla como guía | a condición de seguir siendo | aprendiz.",
+    "La tradición esotérica | recuerda la hora. | Con el Sol aquí | se nace | poco después del mediodía,",
+    "cuando toda mirada | se alza."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en la casa nueve | no te pide respuestas.",
+    "Te pide seguir buscando."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Al alba había una isla | sin nombre. | El niño ató una concha | en la esquina vacía.",
+    "Y justo al lado | dejaron otro espacio.",
+    "Ir lejos, | para comprender."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en la casa nueve?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ]
+}

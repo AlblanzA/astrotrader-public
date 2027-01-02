@@ -1,0 +1,266 @@
+{
+ "id": "sole-casa9",
+ "lang": "it",
+ "planet": "sole",
+ "house": 9,
+ "accent": [
+  44,
+  214,
+  206
+ ],
+ "title": [
+  "Sole",
+  "in casa 9"
+ ],
+ "labels": {
+  "place": "Casa 9",
+  "placeKeys": "viaggi · studi · senso",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "la gioia del Sole",
+  "t2": "Jyotish",
+  "t2Text": "casa del padre e del maestro",
+  "psy": "Psicologica",
+  "psyText": "guida, e sempre allievo",
+  "eso": "Esoterica",
+  "esoText": "qui ogni sguardo si alza",
+  "cta1": "Hai il Sole in casa 9?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 2,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.6,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a sea tale, wide and luminous, full of admiration for the navigator.",
+  "p2": "Here the boy's question is light and curious; the man's answer is quick and a little proud.",
+  "p3": "Here the voice darkens: the sea is black and the night is heavy; the last words are quiet and exposed.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper over the dark water, listening, then a smile opening in the voice, and courage.",
+  "p5": "Here she is luminous and wide open, like a dawn at sea; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in casa nove?",
+    "Ti avranno detto | che hai | una risposta per tutto.",
+    "Ma da quanto tempo | non fai una domanda?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta un navigatore | che attraversava l'oceano | senza bussola. | Leggeva le stelle.",
+    "Su ogni isola | lo chiamavano maestro. | Aveva una risposta | per ogni cosa."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "La sua vecchia maestra gli aveva lasciato | una carta di bastoncini e conchiglie. | Ogni conchiglia, un'isola. | Un angolo era vuoto.",
+    "Perché è vuoto? | chiese un bambino sulla canoa. | È un errore, | disse il maestro."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Poi vennero le nuvole. | Tre notti | senza una sola stella.",
+    "Tutti guardavano lui. | Per la prima volta | non aveva una risposta."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Il bambino mise la mano nell'acqua. | Che onda è questa? | chiese.",
+    "Anche il maestro mise la mano. | Un'onda lenta, profonda, | arrivava da un luogo | che nessuno conosceva.",
+    "Non lo so, disse. | E sorrise. | Andiamo a vedere."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa nove | è il cielo appena oltre | il punto più alto.",
+    "Viaggi lontani, studi, fede, | la ricerca di senso.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli antichi | qui il Sole è nella sua gioia: | chi costruisce templi, | chi canta inni.",
+    "In India è la casa | del padre e del maestro. | Un testo vede solo bene. | Un altro aggiunge distanza."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia dice: | l'identità cresce | con i viaggi, con lo studio, | con la fiducia in qualcosa di più grande.",
+    "Si splende come guide | a patto di restare | allievi.",
+    "La tradizione esoterica | ricorda l'ora. | Con il Sole qui | si nasce | poco dopo mezzogiorno,",
+    "quando ogni sguardo | si alza."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in casa nove | non ti chiede risposte.",
+    "Ti chiede di cercare ancora."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "All'alba c'era un'isola | senza nome. | Il bambino legò una conchiglia | nell'angolo vuoto.",
+    "E lì accanto | lasciarono un altro spazio.",
+    "Andare lontano, | per capire."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in casa nove?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ]
+}

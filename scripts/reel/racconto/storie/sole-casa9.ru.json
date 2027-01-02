@@ -1,0 +1,266 @@
+{
+ "id": "sole-casa9",
+ "lang": "ru",
+ "planet": "sole",
+ "house": 9,
+ "accent": [
+  44,
+  214,
+  206
+ ],
+ "title": [
+  "Солнце",
+  "в 9-м доме"
+ ],
+ "labels": {
+  "place": "9-й дом",
+  "placeKeys": "пути · учёба · смысл",
+  "planet": "Солнце",
+  "planetKeys": "личность · воля · свет",
+  "t1": "Эллинистическая",
+  "t1Text": "радость Солнца",
+  "t2": "Джйотиш",
+  "t2Text": "дом отца и учителя",
+  "psy": "Психологическая",
+  "psyText": "ведёт тот, кто учится",
+  "eso": "Эзотерическая",
+  "esoText": "здесь каждый взгляд — вверх",
+  "cta1": "Ваше Солнце в 9-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 2,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.6,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a sea tale, wide and luminous, full of admiration for the navigator.",
+  "p2": "Here the boy's question is light and curious; the man's answer is quick and a little proud.",
+  "p3": "Here the voice darkens: the sea is black and the night is heavy; the last words are quiet and exposed.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper over the dark water, listening, then a smile opening in the voice, and courage.",
+  "p5": "Here she is luminous and wide open, like a dawn at sea; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Солнце в девятом доме?",
+    "Вам наверняка говорили, | что у вас | на всё есть ответ.",
+    "Но когда вы в последний раз | задавали вопрос?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жил-был мореход, | который пересекал океан | без компаса. | Он читал звёзды.",
+    "На каждом острове | его звали учителем. | У него был ответ | на всё."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Старая наставница оставила ему | карту из палочек и ракушек. | Каждая ракушка — остров. | Один угол был пуст.",
+    "Почему здесь пусто? | спросил мальчик в лодке. | Это ошибка, | сказал учитель."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Потом пришли тучи. | Три ночи | без единой звезды.",
+    "Все смотрели на него. | Впервые | у него не было ответа."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Мальчик опустил руку в воду. | Что это за волна? | спросил он.",
+    "Опустил руку и учитель. | Медленная, глубокая волна | шла оттуда, | где никто не бывал.",
+    "Не знаю, сказал он. | И улыбнулся. | Поплывём и увидим."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии девятый дом — | это небо сразу за | самой высокой точкой.",
+    "Дальние пути, учёба, вера, | поиск смысла.",
+    "А Солнце — это личность, воля, | свет, который мы несём."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних | здесь Солнце радуется: | те, кто строит храмы, | те, кто поёт гимны.",
+    "В Индии это дом | отца и учителя. | Один текст видит только благо. | Другой добавляет расстояние."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология говорит: | личность растёт | в пути, в учёбе, | в доверии к чему-то большему.",
+    "Вы светите как проводник, | пока остаётесь | учеником.",
+    "Эзотерическая традиция | помнит час. | С Солнцем здесь | рождаются | вскоре после полудня,",
+    "когда каждый взгляд | поднимается вверх."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Солнце в девятом доме | не просит ответов.",
+    "Оно просит искать дальше."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "На рассвете показался остров | без имени. | Мальчик привязал ракушку | в пустой угол.",
+    "А рядом | они оставили ещё одно место.",
+    "Идти далеко, | чтобы понять."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваше Солнце | в девятом доме?",
+    "Напишите его знак в комментариях."
+   ]
+  }
+ ]
+}

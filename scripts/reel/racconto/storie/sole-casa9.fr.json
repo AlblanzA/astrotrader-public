@@ -1,0 +1,266 @@
+{
+ "id": "sole-casa9",
+ "lang": "fr",
+ "planet": "sole",
+ "house": 9,
+ "accent": [
+  44,
+  214,
+  206
+ ],
+ "title": [
+  "Soleil",
+  "en maison 9"
+ ],
+ "labels": {
+  "place": "Maison 9",
+  "placeKeys": "voyages · études · sens",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "la joie du Soleil",
+  "t2": "Jyotish",
+  "t2Text": "maison du père et du maître",
+  "psy": "Psychologique",
+  "psyText": "guide, et toujours élève",
+  "eso": "Ésotérique",
+  "esoText": "ici, chaque regard se lève",
+  "cta1": "As-tu le Soleil en maison 9 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 2,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.6,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a sea tale, wide and luminous, full of admiration for the navigator.",
+  "p2": "Here the boy's question is light and curious; the man's answer is quick and a little proud.",
+  "p3": "Here the voice darkens: the sea is black and the night is heavy; the last words are quiet and exposed.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper over the dark water, listening, then a smile opening in the voice, and courage.",
+  "p5": "Here she is luminous and wide open, like a dawn at sea; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en maison neuf ?",
+    "On t'a sans doute dit | que tu as | réponse à tout.",
+    "Mais depuis quand | n'as-tu pas posé de question ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois un navigateur | qui traversait l'océan | sans boussole. | Il lisait les étoiles.",
+    "Sur chaque île, | on l'appelait maître. | Il avait une réponse | à tout."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Sa vieille maîtresse lui avait laissé | une carte de tiges et de coquillages. | Chaque coquillage, une île. | Un coin était vide.",
+    "Pourquoi est-ce vide ? | demanda un enfant sur la pirogue. | C'est une erreur, | dit le maître."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Puis les nuages sont venus. | Trois nuits | sans une seule étoile.",
+    "Tous le regardaient. | Pour la première fois, | il n'avait pas de réponse."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "L'enfant a mis la main dans l'eau. | C'est quoi, cette vague ? | demanda-t-il.",
+    "Le maître y a mis la sienne. | Une vague lente, profonde, | venait d'un lieu | que nul ne connaissait.",
+    "Je ne sais pas, dit-il. | Et il a souri. | Allons voir."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison neuf, | c'est le ciel juste après | le point le plus haut.",
+    "Voyages lointains, études, foi, | la quête de sens.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les anciens, | ici, le Soleil a sa joie : | ceux qui bâtissent des temples, | ceux qui chantent des hymnes.",
+    "En Inde, c'est la maison | du père et du maître. | Un texte n'y voit que du bien. | Un autre ajoute la distance."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie dit : | l'identité grandit | par les voyages, par l'étude, | par la confiance en plus grand que soi.",
+    "On brille comme guide | à condition de rester | élève.",
+    "La tradition ésotérique | se souvient de l'heure. | Avec le Soleil ici, | on naît | peu après midi,",
+    "quand chaque regard | se lève."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en maison neuf | ne te demande pas de réponses.",
+    "Il te demande de chercher encore."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "À l'aube, il y avait une île | sans nom. | L'enfant a noué un coquillage | dans le coin vide.",
+    "Et juste à côté, | ils ont laissé une autre place.",
+    "Aller loin, | pour comprendre."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en maison neuf ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "id": "sole-casa9",
+ "lang": "hi",
+ "planet": "sole",
+ "house": 9,
+ "accent": [
+  44,
+  214,
+  206
+ ],
+ "title": [
+  "सूर्य",
+  "नवम भाव में"
+ ],
+ "labels": {
+  "place": "नौवाँ भाव",
+  "placeKeys": "यात्रा · अध्ययन · अर्थ",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "सूर्य का हर्ष",
+  "t2": "ज्योतिष",
+  "t2Text": "पिता और गुरु का घर",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "मार्गदर्शक, और सदा शिष्य",
+  "eso": "गूढ़",
+  "esoText": "यहाँ हर नज़र ऊपर उठती है",
+  "cta1": "क्या आपका सूर्य नौवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 2,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.6,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a sea tale, wide and luminous, full of admiration for the navigator.",
+  "p2": "Here the boy's question is light and curious; the man's answer is quick and a little proud.",
+  "p3": "Here the voice darkens: the sea is black and the night is heavy; the last words are quiet and exposed.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper over the dark water, listening, then a smile opening in the voice, and courage.",
+  "p5": "Here she is luminous and wide open, like a dawn at sea; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य नौवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आपके पास | हर बात का जवाब है।",
+    "पर आख़िरी बार आपने | सवाल कब पूछा था?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक नाविक था | जो महासागर पार करता था, | बिना दिशासूचक के। | वह तारों को पढ़ता था।",
+    "हर द्वीप पर | लोग उसे गुरु कहते थे। | उसके पास जवाब था | हर बात का।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "उसकी बूढ़ी गुरु ने उसे दिया था | तीलियों और सीपियों का नक्शा। | हर सीपी, एक द्वीप। | एक कोना ख़ाली था।",
+    "यह ख़ाली क्यों है? | नाव में एक बच्चे ने पूछा। | यह एक भूल है, | गुरु ने कहा।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "फिर बादल आ गए। | तीन रातें, | और एक भी तारा नहीं।",
+    "सब उसकी ओर देख रहे थे। | पहली बार | उसके पास जवाब नहीं था।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "बच्चे ने पानी में हाथ डाला। | यह कैसी लहर है? | उसने पूछा।",
+    "गुरु ने भी हाथ डाला। | एक धीमी, गहरी लहर | आ रही थी उस जगह से | जिसे कोई नहीं जानता था।",
+    "मुझे नहीं पता, उसने कहा। | और वह मुस्कुराया। | चलो, देखते हैं।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में नौवाँ भाव | वह आकाश है जो | सबसे ऊँचे बिंदु के ठीक बाद है।",
+    "दूर की यात्राएँ, अध्ययन, आस्था, | अर्थ की खोज।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम साथ लाते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन लोगों के लिए | यहाँ सूर्य हर्षित होता है: | मंदिर बनाने वाले, | स्तुति गाने वाले।",
+    "भारत में यह घर है | पिता और गुरु का। | एक ग्रंथ केवल शुभ देखता है। | दूसरा दूरी भी जोड़ता है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान कहता है: | पहचान बढ़ती है | यात्रा से, अध्ययन से, | किसी बड़ी चीज़ पर भरोसे से।",
+    "आप मार्ग दिखाते हैं | जब तक आप बने रहें | एक शिष्य।",
+    "गूढ़ परंपरा | उस घड़ी को याद रखती है। | सूर्य यहाँ हो | तो जन्म होता है | दोपहर के कुछ ही बाद,",
+    "जब हर नज़र | ऊपर उठती है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "नौवें भाव का सूर्य | आपसे जवाब नहीं माँगता।",
+    "वह कहता है: खोजते रहिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "भोर में एक द्वीप था, | बिना नाम का। | बच्चे ने एक सीपी बाँध दी | उस ख़ाली कोने में।",
+    "और उसके पास ही | उन्होंने एक और जगह छोड़ दी।",
+    "दूर जाना, | समझने के लिए।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | नौवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ]
+}

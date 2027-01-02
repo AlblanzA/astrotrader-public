@@ -1,0 +1,266 @@
+{
+ "id": "sole-casa9",
+ "lang": "zh",
+ "planet": "sole",
+ "house": 9,
+ "accent": [
+  44,
+  214,
+  206
+ ],
+ "title": [
+  "太陽",
+  "在第9宮"
+ ],
+ "labels": {
+  "place": "第9宮",
+  "placeKeys": "遠行 · 求學 · 意義",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "太陽的喜樂之位",
+  "t2": "吠陀占星",
+  "t2Text": "父親與老師之宮",
+  "psy": "心理",
+  "psyText": "引路人，也是學生",
+  "eso": "秘傳",
+  "esoText": "在這裡，人人仰望",
+  "cta1": "你的太陽在第9宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 2,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.55
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "oars",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ]
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.6,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a sea tale, wide and luminous, full of admiration for the navigator.",
+  "p2": "Here the boy's question is light and curious; the man's answer is quick and a little proud.",
+  "p3": "Here the voice darkens: the sea is black and the night is heavy; the last words are quiet and exposed.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper over the dark water, listening, then a smile opening in the voice, and courage.",
+  "p5": "Here she is luminous and wide open, like a dawn at sea; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在第九宮嗎？",
+    "人們常說， | 無論什麼事， | 你都有答案。",
+    "可是，你有多久 | 沒有提過問題了？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一位航海人， | 橫渡大海， | 從不用羅盤。 | 他會讀星星。",
+    "在每一座島上， | 人們都叫他大師。 | 無論什麼事， | 他都有答案。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "年老的女老師留給他 | 一張木條和貝殼編的海圖。 | 每個貝殼，是一座島。 | 有一個角落是空的。",
+    "這裡為什麼是空的？ | 船上的男孩問。 | 那是個錯誤， | 大師說。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "後來，烏雲來了。 | 整整三夜， | 一顆星也沒有。",
+    "所有人都看著他。 | 這是第一次， | 他沒有答案。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "男孩把手伸進水裡。 | 這是什麼浪？ | 他問。",
+    "大師也把手伸進水裡。 | 一道緩慢而深沉的浪， | 正從遠處湧來， | 那裡沒有人去過。",
+    "我不知道，他說。 | 他笑了。 | 我們去看看吧。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第九宮 | 是剛剛越過 | 最高點的天空。",
+    "遠行、求學、信仰， | 對意義的追尋。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "對古人來說， | 太陽在這裡最喜樂： | 有人建造廟宇， | 有人吟唱聖詩。",
+    "在印度，這是 | 父親與老師的宮位。 | 一部典籍只看見美好。 | 另一部說到距離。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學說： | 自我會成長， | 在旅途中，在學習裡， | 在對更大事物的信任裡。",
+    "你能為人引路， | 只要你一直 | 是個學生。",
+    "秘傳的傳統 | 記得那個時辰。 | 太陽在此的人， | 出生在 | 正午過後不久，",
+    "那時，每道目光 | 都向上仰望。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第九宮的太陽 | 並不向你要答案。",
+    "它請你繼續尋找。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "黎明時，出現了一座島， | 它沒有名字。 | 男孩把一個貝殼 | 繫在空著的角落。",
+    "就在旁邊， | 他們又留下一個空位。",
+    "遠行， | 是為了明白。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在第九宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ]
+}
