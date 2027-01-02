@@ -1,0 +1,247 @@
+{
+ "id": "sole-casa10",
+ "lang": "ru",
+ "planet": "sole",
+ "house": 10,
+ "accent": [
+  238,
+  62,
+  72
+ ],
+ "title": [
+  "Солнце",
+  "в 10-м доме"
+ ],
+ "labels": {
+  "place": "10-й дом",
+  "placeKeys": "дело · роль · репутация",
+  "planet": "Солнце",
+  "planetKeys": "личность · воля · свет",
+  "t1": "Эллинистическая",
+  "t1Text": "цари и правители",
+  "t2": "Джйотиш",
+  "t2Text": "царь на своём троне",
+  "psy": "Психологическая",
+  "psyText": "публичное призвание",
+  "eso": "Эзотерическая",
+  "esoText": "в полдень теней мало",
+  "cta1": "Ваше Солнце в 10-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.1,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.4,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the theatre, hushed and full of wonder, as if the curtain were rising.",
+  "p2": "Here she is amused at first, then the girl's question is simple and clear; the man's answer is light, with a crack in it.",
+  "p3": "Here the voice grows quiet and cold, like an empty hall in the snow; the last words fall slowly.",
+  "p4": "Here she tells the most intimate moment of the tale: almost a whisper, listening to the footsteps, then a tender smile; the girl's words are soft and amazed.",
+  "p5": "Here she is warm and serene, like a light in a window at night; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Солнце в десятом доме?",
+    "Вам наверняка говорили, | что вы рождены | быть на виду.",
+    "Но когда гаснет свет, | что остаётся?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жил-был актёр, | который играл короля. | Каждый вечер — | золотая корона.",
+    "Когда он поднимал руку, | весь театр | затаивал дыхание."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Занавес опускался, | а корону он не снимал. | На улице, дома, | даже во сне.",
+    "А без неё ты кто? | спросила девушка с метлой. | Без неё? | Да кто на меня посмотрит?"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Но однажды зимним вечером | снег закрыл все дороги. | Занавес всё равно поднялся. | Все кресла были пусты.",
+    "Он поднял руку. | Тишина. Никто даже не кашлянул. | А корона | была из бумаги и клея."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Он снял её. | Поставил на табурет. | И впервые | услышал свои шаги.",
+    "Он сел на край сцены | и тихо-тихо запел | песню из своего детства.",
+    "В последнем ряду | девушка перестала мести. | Так вот ты какой, сказала она."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии десятый дом — | это высшая точка неба, | у всех на виду.",
+    "Дело, роль в обществе, | репутация.",
+    "А Солнце — это личность, воля, | свет, который мы несём."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних | это место действия. | Они говорили о царях или просто | о честной семье.",
+    "В Индии Солнце здесь | в полной силе: | полдень — его трон."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология говорит: | личность ищет роль, | дело, признание, | место среди людей.",
+    "Но на высоте | ты у всех на виду.",
+    "Эзотерическая традиция | помнит час. | С Солнцем здесь | рождаются | незадолго до полудня,",
+    "когда теней мало."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Солнце в десятом доме | не просит сойти со сцены.",
+    "Оно спрашивает: кто вы без зрителей?"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Он и теперь король, каждый вечер. | Но когда опускается занавес, | корона остаётся на гвозде.",
+    "А на пустой сцене | всегда горит маленькая лампа.",
+    "То, что мы делаем, | видно издалека."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваше Солнце | в десятом доме?",
+    "Напишите его знак в комментариях."
+   ]
+  }
+ ]
+}

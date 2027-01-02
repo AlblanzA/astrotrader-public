@@ -1,0 +1,247 @@
+{
+ "id": "sole-casa10",
+ "lang": "es",
+ "planet": "sole",
+ "house": 10,
+ "accent": [
+  238,
+  62,
+  72
+ ],
+ "title": [
+  "Sol",
+  "en casa 10"
+ ],
+ "labels": {
+  "place": "Casa 10",
+  "placeKeys": "trabajo · papel · reputación",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "reyes y gobernantes",
+  "t2": "Jyotish",
+  "t2Text": "el rey en su trono",
+  "psy": "Psicológica",
+  "psyText": "una vocación pública",
+  "eso": "Esotérica",
+  "esoText": "a mediodía hay pocas sombras",
+  "cta1": "¿Tienes el Sol en casa 10?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.1,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.4,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the theatre, hushed and full of wonder, as if the curtain were rising.",
+  "p2": "Here she is amused at first, then the girl's question is simple and clear; the man's answer is light, with a crack in it.",
+  "p3": "Here the voice grows quiet and cold, like an empty hall in the snow; the last words fall slowly.",
+  "p4": "Here she tells the most intimate moment of the tale: almost a whisper, listening to the footsteps, then a tender smile; the girl's words are soft and amazed.",
+  "p5": "Here she is warm and serene, like a light in a window at night; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en la casa diez?",
+    "Te habrán dicho | que naciste | para que te vean.",
+    "Pero cuando se apagan las luces, | ¿qué queda?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez un actor | que hacía de rey. | Cada noche, | una corona de oro.",
+    "Cuando alzaba el brazo, | todo el teatro | contenía la respiración."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Cuando caía el telón, | se dejaba la corona puesta. | En la calle, en casa, | hasta dormido.",
+    "Y sin ella, ¿quién eres? | preguntó la chica de la escoba. | ¿Sin ella? | ¿Y quién me miraría?"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Hasta que una noche de invierno | la nieve cerró los caminos. | El telón se alzó igual. | Todas las butacas estaban vacías.",
+    "Alzó el brazo. | Nada. Ni una tos. | Y la corona | era solo papel y cola."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Se la quitó. | La dejó sobre un taburete. | Por primera vez | oyó sus propios pasos.",
+    "Se sentó al borde del escenario | y cantó, muy bajito, | una canción de cuando era niño.",
+    "En la última fila, | la chica dejó de barrer. | Así que este eres tú, dijo."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa diez | es el punto más alto del cielo, | a la vista de todos.",
+    "El trabajo, el papel público, | la reputación.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los antiguos, | es el lugar de la acción. | Hablaban de reyes, o simplemente | de una familia honesta.",
+    "En la India, el Sol aquí | tiene toda su fuerza: | el mediodía es su trono."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología dice: | la identidad pide un papel, | un trabajo, un reconocimiento, | un lugar entre los demás.",
+    "Pero en lo alto | también se está expuesto.",
+    "La tradición esotérica | recuerda la hora. | Con el Sol aquí | se nace | poco antes del mediodía,",
+    "cuando hay pocas sombras."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en la casa diez | no te pide que bajes.",
+    "Te pregunta quién eres cuando nadie mira."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Sigue siendo el rey, cada noche. | Pero cuando cae el telón, | la corona se queda en su clavo.",
+    "Y en el escenario vacío | queda encendida una lamparita.",
+    "Lo que hacemos | se ve de lejos."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en la casa diez?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ]
+}

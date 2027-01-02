@@ -1,0 +1,247 @@
+{
+ "id": "sole-casa10",
+ "lang": "en",
+ "planet": "sole",
+ "house": 10,
+ "accent": [
+  238,
+  62,
+  72
+ ],
+ "title": [
+  "The Sun",
+  "in the 10th house"
+ ],
+ "labels": {
+  "place": "10th house",
+  "placeKeys": "work · public role · reputation",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "kings and rulers",
+  "t2": "Jyotish",
+  "t2Text": "the king on his throne",
+  "psy": "Psychological",
+  "psyText": "a public calling",
+  "eso": "Esoteric",
+  "esoText": "at noon there are few shadows",
+  "cta1": "Is your Sun in the 10th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.1,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.4,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the theatre, hushed and full of wonder, as if the curtain were rising.",
+  "p2": "Here she is amused at first, then the girl's question is simple and clear; the man's answer is light, with a crack in it.",
+  "p3": "Here the voice grows quiet and cold, like an empty hall in the snow; the last words fall slowly.",
+  "p4": "Here she tells the most intimate moment of the tale: almost a whisper, listening to the footsteps, then a tender smile; the girl's words are soft and amazed.",
+  "p5": "Here she is warm and serene, like a light in a window at night; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in the tenth house?",
+    "You were probably told | that you were born | to be seen.",
+    "But when the lights go out, | what is left?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once an actor | who played the king. | Every evening, | a golden crown.",
+    "When he raised his arm, | the whole theatre | held its breath."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "When the curtain fell, | he kept the crown on. | In the street. At home. | Even asleep.",
+    "And without it, who are you? | asked the girl with the broom. | Without it? | Who would look at me?"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Then one winter evening | the snow closed every road. | The curtain rose all the same. | Every seat was empty.",
+    "He raised his arm. | Nothing. Not even a cough. | And the crown | was only paper and glue."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "He took it off. | He set it on a stool. | For the first time | he heard his own footsteps.",
+    "He sat on the edge of the stage | and sang, very softly, | a song from when he was a boy.",
+    "In the last row | the girl stopped sweeping. | So this is you, she said."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, the tenth house | is the highest point of the sky, | in full view.",
+    "Work, public role, | reputation.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancients, | this is the place of action. | They spoke of kings, or simply | of an honest family.",
+    "In India, the Sun here | has its full strength: | noon is its throne."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology says: | identity asks for a role, | for work, for recognition, | for a place among others.",
+    "But up high, | one is also exposed.",
+    "The esoteric tradition | remembers the hour. | With the Sun here | you are born | just before midday,",
+    "when shadows are few."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in the tenth house | does not ask you to step down.",
+    "It asks who you are when no one watches."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "He is still the king, every evening. | But when the curtain falls, | the crown stays on its nail.",
+    "And on the empty stage | a small lamp stays lit.",
+    "What we do | can be seen from afar."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in the tenth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ]
+}

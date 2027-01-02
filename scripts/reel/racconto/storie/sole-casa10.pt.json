@@ -1,0 +1,247 @@
+{
+ "id": "sole-casa10",
+ "lang": "pt",
+ "planet": "sole",
+ "house": 10,
+ "accent": [
+  238,
+  62,
+  72
+ ],
+ "title": [
+  "Sol",
+  "na casa 10"
+ ],
+ "labels": {
+  "place": "Casa 10",
+  "placeKeys": "trabalho · papel · reputação",
+  "planet": "Sol",
+  "planetKeys": "identidade · vontade · luz",
+  "t1": "Helenística",
+  "t1Text": "reis e governantes",
+  "t2": "Jyotish",
+  "t2Text": "o rei em seu trono",
+  "psy": "Psicológica",
+  "psyText": "uma vocação pública",
+  "eso": "Esotérica",
+  "esoText": "ao meio-dia há poucas sombras",
+  "cta1": "Você tem o Sol na casa 10?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.1,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.4,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the theatre, hushed and full of wonder, as if the curtain were rising.",
+  "p2": "Here she is amused at first, then the girl's question is simple and clear; the man's answer is light, with a crack in it.",
+  "p3": "Here the voice grows quiet and cold, like an empty hall in the snow; the last words fall slowly.",
+  "p4": "Here she tells the most intimate moment of the tale: almost a whisper, listening to the footsteps, then a tender smile; the girl's words are soft and amazed.",
+  "p5": "Here she is warm and serene, like a light in a window at night; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem o Sol na casa dez?",
+    "Devem ter lhe dito | que você nasceu | para ser visto.",
+    "Mas quando as luzes se apagam, | o que fica?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez um ator | que fazia o rei. | Toda noite, | uma coroa de ouro.",
+    "Quando ele erguia o braço, | o teatro inteiro | prendia a respiração."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Quando a cortina caía, | ele ficava com a coroa. | Na rua, em casa, | até dormindo.",
+    "E sem ela, quem é você? | perguntou a moça da vassoura. | Sem ela? | E quem olharia para mim?"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Até que, numa noite de inverno, | a neve fechou as estradas. | A cortina subiu mesmo assim. | Todas as poltronas estavam vazias.",
+    "Ele ergueu o braço. | Nada. Nem uma tosse. | E a coroa | era só papel e cola."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ele a tirou. | Deixou-a sobre um banquinho. | Pela primeira vez | ouviu os próprios passos.",
+    "Sentou-se na beira do palco | e cantou, bem baixinho, | uma canção de quando era menino.",
+    "Na última fila, | a moça parou de varrer. | Então este é você, disse ela."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa dez | é o ponto mais alto do céu, | à vista de todos.",
+    "O trabalho, o papel público, | a reputação.",
+    "E o Sol é identidade, vontade, | a luz que levamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os antigos, | é o lugar da ação. | Falavam de reis, ou simplesmente | de uma família honesta.",
+    "Na Índia, o Sol aqui | tem toda a sua força: | o meio-dia é o seu trono."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia diz: | a identidade pede um papel, | um trabalho, um reconhecimento, | um lugar entre os outros.",
+    "Mas no alto | também se fica exposto.",
+    "A tradição esotérica | lembra a hora. | Com o Sol aqui, | nasce-se | pouco antes do meio-dia,",
+    "quando há poucas sombras."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "O Sol na casa dez | não pede que você desça.",
+    "Ele pergunta quem você é sem plateia."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ele ainda é o rei, toda noite. | Mas quando a cortina cai, | a coroa fica no seu prego.",
+    "E no palco vazio | uma pequena lâmpada fica acesa.",
+    "O que fazemos | se vê de longe."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem o Sol | na casa dez?",
+    "Escreva o signo dele nos comentários."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "id": "sole-casa10",
+ "lang": "hi",
+ "planet": "sole",
+ "house": 10,
+ "accent": [
+  238,
+  62,
+  72
+ ],
+ "title": [
+  "सूर्य",
+  "दशम भाव में"
+ ],
+ "labels": {
+  "place": "दसवाँ भाव",
+  "placeKeys": "काम · भूमिका · प्रतिष्ठा",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "राजा और शासक",
+  "t2": "ज्योतिष",
+  "t2Text": "राजा अपने सिंहासन पर",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "सार्वजनिक आह्वान",
+  "eso": "गूढ़",
+  "esoText": "दोपहर में परछाइयाँ कम होती हैं",
+  "cta1": "क्या आपका सूर्य दसवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.1,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.4,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the theatre, hushed and full of wonder, as if the curtain were rising.",
+  "p2": "Here she is amused at first, then the girl's question is simple and clear; the man's answer is light, with a crack in it.",
+  "p3": "Here the voice grows quiet and cold, like an empty hall in the snow; the last words fall slowly.",
+  "p4": "Here she tells the most intimate moment of the tale: almost a whisper, listening to the footsteps, then a tender smile; the girl's words are soft and amazed.",
+  "p5": "Here she is warm and serene, like a light in a window at night; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य दसवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप जन्मे हैं | सबकी नज़र में रहने के लिए।",
+    "पर जब रोशनी बुझ जाए, | तब क्या बचता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक समय की बात है, एक अभिनेता | राजा की भूमिका करता था। | हर शाम, | सिर पर सोने का मुकुट।",
+    "जब वह हाथ उठाता, | तो पूरा रंगमंच | साँस रोक लेता।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "परदा गिर जाता, | पर वह मुकुट नहीं उतारता। | सड़क पर, घर में, | यहाँ तक कि नींद में भी।",
+    "और इसके बिना तुम कौन हो? | झाड़ू वाली लड़की ने पूछा। | इसके बिना? | मुझे देखेगा कौन?"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "फिर सर्दी की एक शाम | बर्फ़ ने सारे रास्ते बंद कर दिए। | परदा फिर भी उठा। | हर कुर्सी ख़ाली थी।",
+    "उसने हाथ उठाया। | कुछ नहीं। एक खाँसी तक नहीं। | और वह मुकुट | बस काग़ज़ और गोंद का था।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "उसने मुकुट उतारा। | उसे एक तिपाई पर रख दिया। | पहली बार | उसने अपने क़दमों की आहट सुनी।",
+    "वह मंच के किनारे बैठ गया | और बहुत धीमे से गाने लगा, | अपने बचपन का एक गीत।",
+    "आख़िरी पंक्ति में | लड़की की झाड़ू रुक गई। | तो यह हो तुम, उसने कहा।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में दसवाँ भाव | आकाश का सबसे ऊँचा बिंदु है, | सबकी नज़र के सामने।",
+    "काम, समाज में भूमिका, | प्रतिष्ठा।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम साथ लाते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन लोगों के लिए | यह कर्म का स्थान है। | वे राजाओं की बात करते थे, | या बस एक ईमानदार परिवार की।",
+    "भारत में यहाँ सूर्य को | पूरा बल मिलता है: | दोपहर उसका सिंहासन है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान कहता है: | पहचान एक भूमिका चाहती है, | काम, मान्यता, | लोगों के बीच एक जगह।",
+    "पर ऊँचाई पर | हम खुले में भी होते हैं।",
+    "गूढ़ परंपरा | उस घड़ी को याद रखती है। | सूर्य यहाँ हो | तो जन्म होता है | दोपहर से कुछ पहले,",
+    "जब परछाइयाँ कम होती हैं।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "दसवें भाव का सूर्य | मंच छोड़ने को नहीं कहता।",
+    "वह पूछता है: कोई न देखे, तब आप कौन हैं?"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह आज भी हर शाम राजा है। | पर जब परदा गिरता है, | मुकुट अपनी कील पर टँगा रहता है।",
+    "और ख़ाली मंच पर | एक छोटा दीया जलता रहता है।",
+    "हम जो करते हैं, | वह दूर से दिखता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | दसवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "id": "sole-casa10",
+ "lang": "ja",
+ "planet": "sole",
+ "house": 10,
+ "accent": [
+  238,
+  62,
+  72
+ ],
+ "title": [
+  "太陽",
+  "第10ハウス"
+ ],
+ "labels": {
+  "place": "第10ハウス",
+  "placeKeys": "仕事 · 役割 · 評判",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "王と統治者",
+  "t2": "ジョーティシュ",
+  "t2Text": "玉座についた王",
+  "psy": "心理",
+  "psyText": "公の使命",
+  "eso": "秘教",
+  "esoText": "正午には影が少ない",
+  "cta1": "あなたの太陽は第10ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.1,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.4,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the theatre, hushed and full of wonder, as if the curtain were rising.",
+  "p2": "Here she is amused at first, then the girl's question is simple and clear; the man's answer is light, with a crack in it.",
+  "p3": "Here the voice grows quiet and cold, like an empty hall in the snow; the last words fall slowly.",
+  "p4": "Here she tells the most intimate moment of the tale: almost a whisper, listening to the footsteps, then a tender smile; the girl's words are soft and amazed.",
+  "p5": "Here she is warm and serene, like a light in a window at night; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は第十ハウスにありますか。",
+    "きっと言われたでしょう。 | 人の目を集めるために、 | 生まれてきたのだと。",
+    "でも、明かりが消えたら、 | 何が残りますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、王様の役を演じる | ひとりの役者がいました。 | 毎晩かぶるのは、 | 金色の冠です。",
+    "彼が腕を上げると、 | 劇場じゅうが | 息をのみました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "幕が下りても、 | 彼は冠を脱ぎません。 | 道を歩く時も、家でも、 | 眠る時さえも。",
+    "それがなかったら、あなたは誰？ | ほうきを持った娘が聞きました。 | これがなかったら？ | 誰が僕を見るだろう。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある冬の夜、 | 雪がすべての道をふさぎました。 | それでも幕は上がります。 | 客席には、誰もいません。",
+    "彼は腕を上げました。 | 咳ひとつ、聞こえません。 | そして冠は、 | ただの紙と、のりでした。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "彼は冠を脱ぎ、 | そっと置きました。 | 初めて、 | 自分の足音が聞こえました。",
+    "舞台のふちに腰を下ろし、 | とても小さな声で、 | 子どものころの歌を歌いました。",
+    "いちばん後ろの席で、 | 娘がほうきを止めました。 | これが、あなたなのね。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第十ハウスは、 | 空のいちばん高い所。 | 誰の目にも見える場所です。",
+    "仕事、社会での役割、 | そして評判。",
+    "そして太陽は、自分らしさと意志、 | 私たちの光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の人にとって、 | ここは行いの場所。 | 王を語り、あるいはただ、 | 誠実な家を語りました。",
+    "インドでは、ここの太陽は | 力に満ちています。 | 正午が、その玉座です。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学は言います。 | 自分らしさは、役割を求める。 | 仕事と、認められること、 | 人の中の居場所を。",
+    "でも高い所では、 | 人目にもさらされます。",
+    "秘教の伝統は、 | 時刻を覚えています。 | ここに太陽がある人は、 | 正午の少し前に | 生まれます。",
+    "影が、 | いちばん少ない時刻。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十ハウスの太陽は、 | 降りろとは言いません。",
+    "観客がいない時、あなたは誰？"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "彼は今も、毎晩、王様です。 | でも幕が下りると、 | 冠は釘にかかったまま。",
+    "誰もいない舞台には、 | 小さな明かりがひとつ。",
+    "私たちの行いは、 | 遠くからも見えるのです。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 第十ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ]
+}

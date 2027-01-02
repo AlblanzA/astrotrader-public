@@ -1,0 +1,247 @@
+{
+ "id": "sole-casa10",
+ "lang": "zh",
+ "planet": "sole",
+ "house": 10,
+ "accent": [
+  238,
+  62,
+  72
+ ],
+ "title": [
+  "太陽",
+  "在第10宮"
+ ],
+ "labels": {
+  "place": "第10宮",
+  "placeKeys": "工作 · 角色 · 名聲",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "君王與統治者",
+  "t2": "吠陀占星",
+  "t2Text": "國王登臨寶座",
+  "psy": "心理",
+  "psyText": "面向公眾的使命",
+  "eso": "秘傳",
+  "esoText": "正午時分，影子最少",
+  "cta1": "你的太陽在第10宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.1,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.4,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the theatre, hushed and full of wonder, as if the curtain were rising.",
+  "p2": "Here she is amused at first, then the girl's question is simple and clear; the man's answer is light, with a crack in it.",
+  "p3": "Here the voice grows quiet and cold, like an empty hall in the snow; the last words fall slowly.",
+  "p4": "Here she tells the most intimate moment of the tale: almost a whisper, listening to the footsteps, then a tender smile; the girl's words are soft and amazed.",
+  "p5": "Here she is warm and serene, like a light in a window at night; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在第十宮嗎？",
+    "人們常說， | 你生來 | 就要被人看見。",
+    "可是，燈熄了以後， | 還剩下什麼？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一位演員， | 他扮演國王。 | 每天晚上， | 頭戴一頂金色的王冠。",
+    "他一舉起手臂， | 整個劇院 | 都屏住了呼吸。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "大幕落下以後， | 他還戴著王冠。 | 走在街上，回到家裡， | 連睡覺也戴著。",
+    "不戴它，你是誰？ | 拿掃帚的姑娘問。 | 不戴它？ | 那誰還會看我呢？"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "後來，一個冬天的晚上， | 大雪封住了所有的路。 | 大幕還是拉開了。 | 每一個座位都是空的。",
+    "他舉起手臂。 | 沒有回應，一聲咳嗽也沒有。 | 而那頂王冠， | 只是紙和膠水做的。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "他摘下王冠， | 輕輕放在小凳子上。 | 他第一次 | 聽見了自己的腳步聲。",
+    "他在舞台邊上坐下， | 很輕很輕地 | 唱起一首小時候的歌。",
+    "最後一排， | 姑娘停下了掃帚。 | 她說：原來這才是你。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第十宮 | 是天空的最高點， | 人人都看得見。",
+    "工作、公眾角色、 | 名聲。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "對古人來說， | 這是行動的位置。 | 他們說到君王， | 或者，一個正直的家庭。",
+    "在印度，太陽在這裡 | 力量最圓滿： | 正午是它的寶座。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學說： | 自我需要一個角色， | 需要工作，需要認可， | 需要在人群中的位置。",
+    "可是身在高處， | 也最顯露。",
+    "秘傳的傳統 | 記得那個時辰。 | 太陽在此的人， | 出生在 | 正午前不久，",
+    "那時，影子最少。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十宮的太陽 | 並不要你走下舞台。",
+    "沒有觀眾時，你是誰？"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "他每晚依然是國王。 | 但是大幕落下以後， | 王冠就掛在釘子上。",
+    "空空的舞台上， | 總有一盞小燈亮著。",
+    "我們所做的， | 遠處也看得見。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在第十宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ]
+}

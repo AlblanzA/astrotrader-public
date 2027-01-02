@@ -1,0 +1,247 @@
+{
+ "id": "sole-casa10",
+ "lang": "fr",
+ "planet": "sole",
+ "house": 10,
+ "accent": [
+  238,
+  62,
+  72
+ ],
+ "title": [
+  "Soleil",
+  "en maison 10"
+ ],
+ "labels": {
+  "place": "Maison 10",
+  "placeKeys": "travail · rôle · réputation",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "rois et gouvernants",
+  "t2": "Jyotish",
+  "t2Text": "le roi sur son trône",
+  "psy": "Psychologique",
+  "psyText": "une vocation publique",
+  "eso": "Ésotérique",
+  "esoText": "à midi, les ombres sont rares",
+  "cta1": "As-tu le Soleil en maison 10 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.1,
+   "n": 3,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.6,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.4,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the theatre, hushed and full of wonder, as if the curtain were rising.",
+  "p2": "Here she is amused at first, then the girl's question is simple and clear; the man's answer is light, with a crack in it.",
+  "p3": "Here the voice grows quiet and cold, like an empty hall in the snow; the last words fall slowly.",
+  "p4": "Here she tells the most intimate moment of the tale: almost a whisper, listening to the footsteps, then a tender smile; the girl's words are soft and amazed.",
+  "p5": "Here she is warm and serene, like a light in a window at night; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en maison dix ?",
+    "On t'a sans doute dit | que tu es fait | pour être vu.",
+    "Mais quand les lumières s'éteignent, | que reste-t-il ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois un acteur | qui jouait le roi. | Chaque soir, | une couronne d'or.",
+    "Quand il levait le bras, | tout le théâtre | retenait son souffle."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Quand le rideau tombait, | il gardait la couronne. | Dans la rue, à la maison, | même en dormant.",
+    "Et sans elle, qui es-tu ? | demanda la fille au balai. | Sans elle ? | Mais qui me regarderait ?"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Puis, un soir d'hiver, | la neige ferma les routes. | Le rideau se leva quand même. | Tous les fauteuils étaient vides.",
+    "Il leva le bras. | Rien. Pas même une toux. | Et la couronne | n'était que papier et colle."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Il l'enleva. | Il la posa sur un tabouret. | Pour la première fois, | il entendit ses propres pas.",
+    "Il s'assit au bord de la scène | et chanta, tout bas, | une chanson de son enfance.",
+    "Au dernier rang, | la fille cessa de balayer. | Alors c'est toi, dit-elle."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison dix, | c'est le point le plus haut du ciel, | à la vue de tous.",
+    "Le travail, le rôle public, | la réputation.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les anciens, | c'est le lieu de l'action. | Ils parlaient de rois, ou simplement | d'une famille honnête.",
+    "En Inde, le Soleil ici | a toute sa force : | midi est son trône."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie dit : | l'identité demande un rôle, | un travail, une reconnaissance, | une place parmi les autres.",
+    "Mais en hauteur, | on est aussi exposé.",
+    "La tradition ésotérique | se souvient de l'heure. | Avec le Soleil ici, | on naît | peu avant midi,",
+    "quand les ombres sont rares."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en maison dix | ne te demande pas de descendre.",
+    "Il demande qui tu es quand nul ne regarde."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Il est toujours le roi, chaque soir. | Mais quand le rideau tombe, | la couronne reste à son clou.",
+    "Et sur la scène vide, | une petite lampe reste allumée.",
+    "Ce que nous faisons | se voit de loin."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en maison dix ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ]
+}
