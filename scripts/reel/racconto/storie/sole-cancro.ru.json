@@ -1,0 +1,267 @@
+{
+ "id": "sole-cancro",
+ "lang": "ru",
+ "planet": "sole",
+ "sign": "cancro",
+ "accent": [
+  96,
+  214,
+  255
+ ],
+ "title": [
+  "Солнце",
+  "в Раке"
+ ],
+ "labels": {
+  "place": "Рак",
+  "placeKeys": "забота · память · корни",
+  "planet": "Солнце",
+  "planetKeys": "личность · воля · свет",
+  "t1": "Эллинистическая",
+  "t1Text": "царь в доме царицы",
+  "t2": "Джйотиш",
+  "t2Text": "в доме подруги",
+  "psy": "Психологическая",
+  "psyText": "принадлежать",
+  "eso": "Эзотерическая",
+  "esoText": "на вершине свет замирает",
+  "cta1": "Ваше Солнце в Раке?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.6,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "n": 4,
+   "gap": 0.9,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.8,
+   "n": 3,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 2.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.5,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the sea at night, soft and full of affection; the man's words are tender.",
+  "p2": "Here she is busy and careful, one thing after another; the girl's question is light and clear, the man's answer very sure.",
+  "p3": "Here the voice lowers and quickens with the little ones, then it grows still; the last words are almost whispered, with a sudden understanding.",
+  "p4": "Here she tells the heart of the tale: very close, she barely breathes, then opens wide with wonder in front of the sea.",
+  "p5": "Here she is serene and warm, years have passed; the return is told with quiet wonder, and the last sentence is slow and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Солнце в Раке?",
+    "Вам наверняка говорили, | что вы живёте, чтобы оберегать.",
+    "Но то, что вы бережёте, | ещё может выйти наружу?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "На берегу моря жил человек | в доме на сваях. | Каждое лето, по ночам, | приплывали черепахи.",
+    "Они оставляли в песке яйца | и возвращались в море. | А он оставался их сторожить. | Здесь вам ничто не грозит, говорил он."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Вокруг гнезда он поставил ограду, | от крабов | и от чаек. | А потом сделал и крышу.",
+    "А как же они выйдут? | спросила девочка. | Там море, ответил он. | А здесь они дома."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды ночью песок зашевелился. | Одна головка, а за ней ещё сотня. | Они бежали к Луне | и наткнулись на ограду.",
+    "Они устало кружили на месте. | Я защитил их от всего, | подумал он. | Даже от моря."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Он встал на колени | и вынул один кол. | Потом ещё один, | пока не открылась дверь.",
+    "Первая маленькая черепашка | прошла по его открытой ладони. | Он не подталкивал её. | И не удерживал.",
+    "А за ней и все остальные, | к самой воде, | полной лунного света."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Рак — | четвёртый знак: | вода, обитель Луны.",
+    "Забота, память, корни.",
+    "А Солнце — это личность, воля, | свет, который мы несём."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Солнце здесь в гостях у Луны: | дневной царь | в доме царицы.",
+    "В Индии Луна | дружественна Солнцу. | Классики говорят о людях пылких, | что трудятся для других."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит | дар принадлежать: | забота, память, верность.",
+    "Тень: защищаться | раньше, чем вас тронут.",
+    "Эзотерическая традиция | смотрит на солнцестояние: | на северном небе | Солнце выше всего.",
+    "И на вершине | свет замирает."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Солнце в Раке | не просит меньше беречь.",
+    "Оно просит открытой двери."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Теперь в его оградах есть дверь | со стороны моря. | Каждое лето он открывает её | и просто смотрит.",
+    "Прошли годы, и однажды ночью | из моря вышла большая черепаха. | Она переплыла океан, | чтобы вернуться сюда.",
+    "Панцирь защищает, | но не решает."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваше Солнце | в Раке?",
+    "Напишите его дом в комментариях."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "id": "sole-cancro",
+ "lang": "ja",
+ "planet": "sole",
+ "sign": "cancro",
+ "accent": [
+  96,
+  214,
+  255
+ ],
+ "title": [
+  "太陽",
+  "蟹座"
+ ],
+ "labels": {
+  "place": "蟹座",
+  "placeKeys": "世話 · 記憶 · ルーツ",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "女王の家に住む王",
+  "t2": "ジョーティシュ",
+  "t2Text": "友の家にいる",
+  "psy": "心理",
+  "psyText": "属すること",
+  "eso": "秘教",
+  "esoText": "頂で、光はひと休みする",
+  "cta1": "あなたの太陽は蟹座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.6,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "n": 4,
+   "gap": 0.9,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.8,
+   "n": 3,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 2.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.5,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the sea at night, soft and full of affection; the man's words are tender.",
+  "p2": "Here she is busy and careful, one thing after another; the girl's question is light and clear, the man's answer very sure.",
+  "p3": "Here the voice lowers and quickens with the little ones, then it grows still; the last words are almost whispered, with a sudden understanding.",
+  "p4": "Here she tells the heart of the tale: very close, she barely breathes, then opens wide with wonder in front of the sea.",
+  "p5": "Here she is serene and warm, years have passed; the return is told with quiet wonder, and the last sentence is slow and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は蟹座にありますか。",
+    "きっと言われたでしょう。 | 守るために生きる人だと。",
+    "でも、守っているものは、 | 今も外へ出られますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "浜辺に、男が住んでいました。 | 高い柱の上の家です。 | 夏の夜、 | ウミガメが来ます。",
+    "砂に卵を残し、 | 海へ帰ります。 | 彼は残って見守りました。 | ここなら安全だ、と。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "巣のまわりに、柵を作りました。 | カニを防ぎ、 | カモメを防ぎ、 | 屋根もつけました。",
+    "どうやって外に出るの？ | と、女の子が聞きました。 | 外は海だ、と男は言います。 | ここが家だよ。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夜、砂が動きました。 | 小さな頭がひとつ、やがて百。 | 月へ向かって走り、 | 柵にぶつかりました。",
+    "疲れて、ぐるぐる回ります。 | 僕は、すべてから守った。 | 彼は気づきました。 | 海からさえも。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "彼はひざをつき、 | 杭を一本抜きました。 | そして、もう一本。 | やがて、扉ができました。",
+    "最初の小さなカメが、 | 開いた手のひらを渡ります。 | 彼は押しません。 | 引きとめもしません。",
+    "みんなが続きます。 | 水ぎわまで、 | 月の光が満ちる海へ。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で蟹座は、 | 四番目のサイン。 | 水のサインで、月のドミサイルです。",
+    "世話、記憶、ルーツ。",
+    "そして太陽は、自分らしさと意志、 | 私たちの光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、 | 太陽はここでは月の客。 | 昼の王が、 | 女王の家にいるのです。",
+    "インドでは、月は | 太陽の友です。 | 古典が語るのは、熱い心で、 | 人のために働く人。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、 | 属するという才能。 | 世話と、記憶と、忠実さ。",
+    "影は、触れられる前に、 | 身を守ってしまうこと。",
+    "秘教の伝統は、 | 夏至を見つめます。 | 北の空で、太陽が | 最も高くなる日。",
+    "その頂で、 | 光はひと休みします。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "蟹座の太陽は、 | 守るなとは言いません。",
+    "扉をひとつ、開けておいて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "今、柵には扉があります。 | 海のほうを向いた扉です。 | 夏が来るたびに開けて、 | 見守ります。",
+    "何年もたった、ある夜、 | 大きなウミガメが現れました。 | 海を越えて、 | 帰ってきたのです。",
+    "殻は守ります。 | でも、決めはしません。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 蟹座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ]
+}

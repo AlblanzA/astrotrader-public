@@ -1,0 +1,267 @@
+{
+ "id": "sole-cancro",
+ "lang": "es",
+ "planet": "sole",
+ "sign": "cancro",
+ "accent": [
+  96,
+  214,
+  255
+ ],
+ "title": [
+  "Sol",
+  "en Cáncer"
+ ],
+ "labels": {
+  "place": "Cáncer",
+  "placeKeys": "cuidado · memoria · raíces",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "el rey en casa de la reina",
+  "t2": "Jyotish",
+  "t2Text": "en casa de una amiga",
+  "psy": "Psicológica",
+  "psyText": "pertenecer",
+  "eso": "Esotérica",
+  "esoText": "en la cima, la luz hace una pausa",
+  "cta1": "¿Tienes el Sol en Cáncer?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.6,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "n": 4,
+   "gap": 0.9,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.8,
+   "n": 3,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 2.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.5,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the sea at night, soft and full of affection; the man's words are tender.",
+  "p2": "Here she is busy and careful, one thing after another; the girl's question is light and clear, the man's answer very sure.",
+  "p3": "Here the voice lowers and quickens with the little ones, then it grows still; the last words are almost whispered, with a sudden understanding.",
+  "p4": "Here she tells the heart of the tale: very close, she barely breathes, then opens wide with wonder in front of the sea.",
+  "p5": "Here she is serene and warm, years have passed; the return is told with quiet wonder, and the last sentence is slow and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en Cáncer?",
+    "Te habrán dicho | que vives para proteger.",
+    "Pero lo que proteges, | ¿todavía puede salir?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "En una playa vivía un hombre, | en una casa sobre pilotes. | Cada verano, de noche, | llegaban las tortugas.",
+    "Dejaban los huevos en la arena | y volvían al mar. | Él se quedaba a cuidarlos. | Aquí estáis a salvo, decía."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Alrededor del nido hizo una cerca, | contra los cangrejos, | contra las gaviotas. | Después le puso un techo.",
+    "¿Y cómo van a salir? | preguntó una niña. | Ahí fuera está el mar, dijo él. | Aquí están en casa."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una noche la arena se movió. | Una cabecita, y luego otras cien. | Corrían hacia la Luna, | y encontraron la cerca.",
+    "Daban vueltas, cansadas. | Las he protegido de todo, | pensó él. | También del mar."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Se arrodilló | y quitó una estaca. | Después otra, | hasta que hubo una puerta.",
+    "La primera tortuguita | cruzó su mano abierta. | Él no la empujó. | Tampoco la retuvo.",
+    "Y luego todas las demás, | hasta el agua | llena de Luna."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Cáncer | es el cuarto signo: | agua, domicilio de la Luna.",
+    "Cuidado, memoria, raíces.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | el Sol es huésped de la Luna: | el rey del día | en casa de la reina.",
+    "En la India, la Luna | es amiga del Sol. | Los clásicos hablan de gente ardiente, | que trabaja para los demás."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve | el don de pertenecer: | cuidado, memoria, lealtad.",
+    "La sombra: defenderse | antes de que alguien nos toque.",
+    "La tradición esotérica | mira el solsticio: | en el cielo del norte | el Sol está en lo más alto.",
+    "Y en la cima, | la luz hace una pausa."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en Cáncer | no te pide proteger menos.",
+    "Te pide dejar una puerta abierta."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ahora sus cercas tienen una puerta, | del lado del mar. | Cada verano él la abre, | y se queda mirando.",
+    "Años después, una noche, | salió del mar una gran tortuga. | Había cruzado el océano | para volver aquí.",
+    "El caparazón protege, | no decide."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en Cáncer?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ]
+}

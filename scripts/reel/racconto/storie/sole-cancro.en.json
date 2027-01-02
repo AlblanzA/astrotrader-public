@@ -1,0 +1,267 @@
+{
+ "id": "sole-cancro",
+ "lang": "en",
+ "planet": "sole",
+ "sign": "cancro",
+ "accent": [
+  96,
+  214,
+  255
+ ],
+ "title": [
+  "The Sun",
+  "in Cancer"
+ ],
+ "labels": {
+  "place": "Cancer",
+  "placeKeys": "care · memory · roots",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "the king in the queen's house",
+  "t2": "Jyotish",
+  "t2Text": "in the house of a friend",
+  "psy": "Psychological",
+  "psyText": "to belong",
+  "eso": "Esoteric",
+  "esoText": "at the top, light pauses",
+  "cta1": "Is your Sun in Cancer?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.6,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "n": 4,
+   "gap": 0.9,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.8,
+   "n": 3,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 2.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.5,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the sea at night, soft and full of affection; the man's words are tender.",
+  "p2": "Here she is busy and careful, one thing after another; the girl's question is light and clear, the man's answer very sure.",
+  "p3": "Here the voice lowers and quickens with the little ones, then it grows still; the last words are almost whispered, with a sudden understanding.",
+  "p4": "Here she tells the heart of the tale: very close, she barely breathes, then opens wide with wonder in front of the sea.",
+  "p5": "Here she is serene and warm, years have passed; the return is told with quiet wonder, and the last sentence is slow and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in Cancer?",
+    "You were probably told | that you live to protect.",
+    "But what you protect, | can it still go out?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "On a beach lived a man | in a house on stilts. | Every summer, at night, | the turtles came.",
+    "They laid their eggs in the sand | and went back to the sea. | He stayed to watch over them. | Here you are safe, he said."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Around the nest he built a fence, | against the crabs, | against the gulls. | Then he built a roof.",
+    "And how will they get out? | asked a little girl. | Out there is the sea, he said. | Here they are home."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One night the sand moved. | One small head, then a hundred. | They ran towards the Moon, | and they found the fence.",
+    "They turned in circles, tired. | I protected them from everything, | he thought. | Even from the sea."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "He knelt down | and pulled out a stake. | Then another, | until there was a door.",
+    "The first little turtle | crossed his open hand. | He did not push it. | He did not hold it.",
+    "Then all the others, | down to the water | full of Moon."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Cancer | is the fourth sign: | water, the domicile of the Moon.",
+    "Care, memory, roots.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | the Sun is a guest of the Moon: | the king of the day | in the queen's house.",
+    "In India, the Moon | is a friend of the Sun. | The classics speak of ardent people, | who work for others."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees | the gift of belonging: | care, memory, loyalty.",
+    "The shadow: defending yourself | before anyone has touched you.",
+    "The esoteric tradition | watches the solstice: | the northern Sun | at its highest.",
+    "And at the top, | light pauses."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in Cancer | does not ask you to protect less.",
+    "It asks you to leave a door open."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Now his fences have a door, | on the side of the sea. | Every summer he opens it, | and watches.",
+    "Years later, one night, | a great turtle came from the sea. | She had crossed the ocean | to come back here.",
+    "The shell protects, | it does not decide."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in Cancer?",
+    "Write its house in the comments."
+   ]
+  }
+ ]
+}

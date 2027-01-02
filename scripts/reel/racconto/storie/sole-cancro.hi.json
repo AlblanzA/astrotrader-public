@@ -1,0 +1,267 @@
+{
+ "id": "sole-cancro",
+ "lang": "hi",
+ "planet": "sole",
+ "sign": "cancro",
+ "accent": [
+  96,
+  214,
+  255
+ ],
+ "title": [
+  "सूर्य",
+  "कर्क राशि में"
+ ],
+ "labels": {
+  "place": "कर्क",
+  "placeKeys": "देखभाल · स्मृति · जड़ें",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "रानी के घर में राजा",
+  "t2": "ज्योतिष",
+  "t2Text": "मित्र के घर में",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "अपनापन",
+  "eso": "गूढ़",
+  "esoText": "शिखर पर प्रकाश ठहरता है",
+  "cta1": "क्या आपका सूर्य कर्क में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.6,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "n": 4,
+   "gap": 0.9,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.8,
+   "n": 3,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 2.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.5,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the sea at night, soft and full of affection; the man's words are tender.",
+  "p2": "Here she is busy and careful, one thing after another; the girl's question is light and clear, the man's answer very sure.",
+  "p3": "Here the voice lowers and quickens with the little ones, then it grows still; the last words are almost whispered, with a sudden understanding.",
+  "p4": "Here she tells the heart of the tale: very close, she barely breathes, then opens wide with wonder in front of the sea.",
+  "p5": "Here she is serene and warm, years have passed; the return is told with quiet wonder, and the last sentence is slow and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य कर्क में है?",
+    "आपसे शायद कहा गया होगा | कि आप रक्षा करने के लिए जीते हैं।",
+    "पर जिसे आप बचाते हैं, | क्या वह अब भी बाहर जा सकता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "समुद्र के किनारे एक आदमी रहता था, | खंभों पर बने घर में। | हर गर्मी में, रात को, | कछुए आते थे।",
+    "वे रेत में अंडे देते | और समुद्र में लौट जाते। | वह रुककर पहरा देता। | यहाँ तुम सुरक्षित हो, वह कहता।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "घोंसले के चारों ओर उसने बाड़ बनाई, | केकड़ों से बचाने के लिए, | समुद्री चिड़ियों से बचाने के लिए। | फिर उसने छत भी डाल दी।",
+    "और वे बाहर कैसे निकलेंगे? | एक छोटी लड़की ने पूछा। | बाहर तो समुद्र है, उसने कहा। | यहाँ वे अपने घर में हैं।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक रात रेत हिली। | एक नन्हा सिर, फिर सौ और। | वे चाँद की ओर दौड़े, | और बाड़ से टकरा गए।",
+    "वे थककर गोल-गोल घूमते रहे। | मैंने इन्हें हर चीज़ से बचाया, | उसने सोचा। | समुद्र से भी।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "वह घुटनों के बल बैठा | और एक खूँटा निकाल दिया। | फिर एक और, | जब तक एक दरवाज़ा न बन गया।",
+    "पहला नन्हा कछुआ | उसकी खुली हथेली से गुज़रा। | उसने उसे धकेला नहीं। | और रोका भी नहीं।",
+    "फिर बाक़ी सब भी चल पड़े, | पानी तक, | जो चाँदनी से भरा था।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में कर्क | चौथी राशि है: | जल तत्व, चंद्रमा की स्वराशि।",
+    "देखभाल, स्मृति और जड़ें।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम लिए चलते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | सूर्य यहाँ चंद्रमा का अतिथि है: | दिन का राजा, | रानी के घर में।",
+    "भारत में चंद्रमा | सूर्य का मित्र है। | शास्त्र ऐसे तेजस्वी लोगों की बात करते हैं | जो दूसरों के लिए काम करते हैं।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान यहाँ देखता है | अपनेपन का गुण: | देखभाल, स्मृति और निष्ठा।",
+    "छाया: किसी के छूने से पहले ही | अपना बचाव करना।",
+    "गूढ़ परंपरा | अयनांत को देखती है: | उत्तर के आकाश में | सूर्य सबसे ऊँचा होता है।",
+    "और शिखर पर | प्रकाश ठहरता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "कर्क का सूर्य | कम बचाने को नहीं कहता।",
+    "वह कहता है: एक दरवाज़ा खुला रखिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "अब उसकी बाड़ में एक दरवाज़ा है, | समुद्र की ओर। | हर गर्मी में वह उसे खोलता है, | और देखता रहता है।",
+    "बरसों बाद, एक रात, | समुद्र से एक बड़ा कछुआ निकला। | वह पूरा महासागर पार करके | यहाँ लौटा था।",
+    "कवच बचाता है, | निर्णय नहीं लेता।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | कर्क में है?",
+    "टिप्पणी में उसका भाव लिखिए।"
+   ]
+  }
+ ]
+}

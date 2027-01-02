@@ -1,0 +1,267 @@
+{
+ "id": "sole-cancro",
+ "lang": "zh",
+ "planet": "sole",
+ "sign": "cancro",
+ "accent": [
+  96,
+  214,
+  255
+ ],
+ "title": [
+  "太陽",
+  "在巨蟹座"
+ ],
+ "labels": {
+  "place": "巨蟹座",
+  "placeKeys": "照料 · 記憶 · 根源",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "國王住在王后家",
+  "t2": "吠陀占星",
+  "t2Text": "住在朋友的家",
+  "psy": "心理",
+  "psyText": "歸屬",
+  "eso": "秘傳",
+  "esoText": "到了頂點，光稍作停留",
+  "cta1": "你的太陽在巨蟹座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.6,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "n": 4,
+   "gap": 0.9,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.8,
+   "n": 3,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 2.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.5,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the sea at night, soft and full of affection; the man's words are tender.",
+  "p2": "Here she is busy and careful, one thing after another; the girl's question is light and clear, the man's answer very sure.",
+  "p3": "Here the voice lowers and quickens with the little ones, then it grows still; the last words are almost whispered, with a sudden understanding.",
+  "p4": "Here she tells the heart of the tale: very close, she barely breathes, then opens wide with wonder in front of the sea.",
+  "p5": "Here she is serene and warm, years have passed; the return is told with quiet wonder, and the last sentence is slow and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在巨蟹座嗎？",
+    "人們常說， | 你為了守護而活。",
+    "可是，你守護的一切， | 還出得去嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "海灘上住著一個人， | 他的木屋立在高腳上。 | 每年夏天的夜裡， | 海龜都會來。",
+    "牠們把蛋留在沙裡， | 又回到海中。 | 他留下來守著。 | 在這裡很安全，他說。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "他在巢的四周圍起柵欄， | 擋住螃蟹， | 也擋住海鷗。 | 後來又蓋上了屋頂。",
+    "那牠們怎麼出去呢？ | 一個小女孩問。 | 外面是大海，他說。 | 這裡才是家。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天夜裡，沙子動了。 | 先是一個小腦袋，然後是一百個。 | 牠們朝著月亮跑去， | 卻碰到了柵欄。",
+    "牠們累了，還在繞圈。 | 我替牠們擋住了一切， | 他想。 | 連大海也擋住了。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "他跪了下來， | 拔起一根木樁。 | 然後又是一根， | 直到有了一扇門。",
+    "第一隻小海龜 | 爬過他張開的手掌。 | 他沒有推牠， | 也沒有留住牠。",
+    "接著是所有的小海龜， | 一直爬到水邊， | 水裡滿是月光。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，巨蟹座 | 是第四個星座： | 屬水，是月亮的廟。",
+    "照料、記憶、根源。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中， | 太陽是月亮的客人： | 白晝的國王， | 住在王后的家。",
+    "在印度，月亮 | 是太陽的朋友。 | 經典說到熱情的人， | 他們為別人工作。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是 | 歸屬的天賦： | 照料、記憶和忠誠。",
+    "陰影面：還沒被碰到， | 就先保護自己。",
+    "秘傳的傳統 | 注視著夏至： | 在北方的天空， | 太陽走到最高處。",
+    "到了頂點， | 光稍作停留。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "巨蟹座的太陽 | 並不要你少守護。",
+    "它請你留一扇開著的門。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "如今，他的柵欄有了門， | 朝著大海。 | 每年夏天，他打開門， | 靜靜地看著。",
+    "多年後的一個夜裡， | 一隻大海龜從海中上岸。 | 牠游過了整個大洋， | 回到這裡。",
+    "外殼用來保護， | 不替你做決定。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在巨蟹座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "id": "sole-cancro",
+ "lang": "it",
+ "planet": "sole",
+ "sign": "cancro",
+ "accent": [
+  96,
+  214,
+  255
+ ],
+ "title": [
+  "Sole",
+  "in Cancro"
+ ],
+ "labels": {
+  "place": "Cancro",
+  "placeKeys": "cura · memoria · radici",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "il re in casa della regina",
+  "t2": "Jyotish",
+  "t2Text": "in casa di un'amica",
+  "psy": "Psicologica",
+  "psyText": "appartenere",
+  "eso": "Esoterica",
+  "esoText": "in cima, la luce sosta",
+  "cta1": "Hai il Sole in Cancro?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.6,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "n": 4,
+   "gap": 0.9,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.8,
+   "n": 3,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 2.2,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.5,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of the sea at night, soft and full of affection; the man's words are tender.",
+  "p2": "Here she is busy and careful, one thing after another; the girl's question is light and clear, the man's answer very sure.",
+  "p3": "Here the voice lowers and quickens with the little ones, then it grows still; the last words are almost whispered, with a sudden understanding.",
+  "p4": "Here she tells the heart of the tale: very close, she barely breathes, then opens wide with wonder in front of the sea.",
+  "p5": "Here she is serene and warm, years have passed; the return is told with quiet wonder, and the last sentence is slow and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in Cancro?",
+    "Ti avranno detto | che vivi per proteggere.",
+    "Ma ciò che proteggi | può ancora uscire?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Su una spiaggia viveva un uomo, | in una casa su palafitte. | Ogni estate, di notte, | arrivavano le tartarughe.",
+    "Lasciavano le uova nella sabbia | e tornavano in mare. | Lui restava a vegliare. | Qui siete al sicuro, diceva."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Attorno al nido fece un recinto, | contro i granchi, | contro i gabbiani. | Poi ci mise anche un tetto.",
+    "E come faranno a uscire? | chiese una bambina. | Là fuori c'è il mare, disse lui. | Qui sono a casa."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una notte la sabbia si mosse. | Una testolina, poi altre cento. | Correvano verso la Luna, | e trovarono il recinto.",
+    "Giravano in tondo, stanche. | Le ho protette da tutto, | pensò lui. | Anche dal mare."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Si inginocchiò | e tolse un paletto. | Poi un altro, | finché ci fu una porta.",
+    "La prima piccola tartaruga | attraversò la sua mano aperta. | Lui non la spinse. | E non la trattenne.",
+    "Poi tutte le altre, | giù fino all'acqua | piena di Luna."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia il Cancro | è il quarto segno: | acqua, domicilio della Luna.",
+    "Cura, memoria, radici.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | qui il Sole è ospite della Luna: | il re del giorno | in casa della regina.",
+    "In India la Luna | è amica del Sole. | I classici parlano di gente ardente, | che lavora per gli altri."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede | il dono di appartenere: | cura, memoria, fedeltà.",
+    "L'ombra: difendersi | prima che qualcuno ci tocchi.",
+    "La tradizione esoterica | guarda il solstizio: | nel cielo del nord | il Sole è nel punto più alto.",
+    "E in cima, | la luce sosta."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in Cancro | non ti chiede di proteggere meno.",
+    "Ti chiede una porta aperta."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ora i suoi recinti hanno una porta, | dalla parte del mare. | Ogni estate lui la apre, | e resta a guardare.",
+    "Anni dopo, una notte, | dal mare uscì una grande tartaruga. | Aveva attraversato l'oceano | per tornare qui.",
+    "Il guscio protegge, | non decide."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in Cancro?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ]
+}
