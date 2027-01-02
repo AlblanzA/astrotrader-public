@@ -149,6 +149,9 @@
   }
  ],
  "engine": "recita",
+ "semi": {
+  "cta": 31
+ },
  "pause_max": 1.0,
  "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
  "regia": {
@@ -248,7 +251,7 @@
    "id": "cta",
    "lines": [
     "¿Tienes la Luna | en Acuario?",
-    "Escribe su casa en los comentarios."
+    "Escribe en los comentarios en qué casa está."
    ]
   }
  ]
