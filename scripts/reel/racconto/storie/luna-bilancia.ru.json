@@ -1,0 +1,246 @@
+{
+ "id": "luna-bilancia",
+ "lang": "ru",
+ "planet": "luna",
+ "sign": "bilancia",
+ "accent": [
+  255,
+  104,
+  190
+ ],
+ "title": [
+  "Луна",
+  "в Весах"
+ ],
+ "labels": {
+  "place": "Весы",
+  "placeKeys": "равновесие · красота · связь",
+  "planet": "Луна",
+  "planetKeys": "чувства · инстинкт · покой",
+  "t1": "Эллинистическая",
+  "t1Text": "в гостях у Венеры",
+  "t2": "Джйотиш",
+  "t2Text": "острый ум, страсть к пути",
+  "psy": "Психологическая",
+  "psyText": "искусство мириться",
+  "eso": "Эзотерическая",
+  "esoText": "две чаши, одно сердце",
+  "cta1": "Ваша Луна в Весах?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.0,
+   "n": 6,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 2,
+   "gap": 2.2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.6,
+   "n": 4,
+   "gap": 0.8,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в Весах?",
+    "Вам наверняка говорили, | что вы хотите угодить всем.",
+    "Но когда вас спрашивают, чего вы хотите, | вы знаете ответ?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была канатоходка | в бродячем цирке. | Её канат тянулся под куполом | от края до края.",
+    "Внизу сидели две деревни, | каждая на своей стороне. | Они не разговаривали много лет. | Но ради неё | все вместе смотрели вверх."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ближе к нам! кричали одни. | Нет, к нам! кричали другие. | И она наклонялась | то туда, то сюда, | чтобы угодить всем.",
+    "А ты, спросил мальчик, | куда хочешь пойти? | Куда захочешь ты, | сказала она."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды вечером | закричали все сразу. | Канат задрожал, | и она вместе с ним.",
+    "Она замерла на середине, | высоко, в темноте. | Она больше не знала, | какой путь её."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Она закрыла глаза. | Вдохнула. | И под всеми голосами | услышала один, тихий: | свой.",
+    "Я хочу остаться здесь, | сказала она. | И села | посреди воздуха.",
+    "Канат успокоился. | Все замолчали. | И сквозь вершину шатра | вошла полная луна."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Весы — | знак воздуха, | обитель Венеры.",
+    "Равновесие, красота, | связь с другим.",
+    "А Луна — это чувства, инстинкт, | потребность в безопасности."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Луна здесь в гостях у Венеры: | изящество и мера | под одной крышей.",
+    "И в Индии | хозяйка здесь Венера. | Классики говорят: острый ум, | любовь к странствиям."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит доброту, | искусство мириться.",
+    "И тень: | страх ссоры, | настроение, зависящее от других.",
+    "Эзотерическая традиция | смотрит на полнолуние в Весах, | первое северной весной:",
+    "две чаши, | и сердце между ними."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в Весах | не просит угождать всем.",
+    "Она просит знать, чего хотите вы."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Она и теперь ходит | от края до края. | Но сначала | кладёт руку на сердце | и спрашивает себя.",
+    "А там, внизу, | две деревни | сидят рядом.",
+    "Мир | начинается внутри."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в Весах?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and full of wonder, like the lights of a circus; the last sentence is softer.",
+  "p2": "Here she is lively, playing the two voices lightly; then the boy's question is simple, and the answer is quick, a little empty.",
+  "p3": "Here she is tense and low, holding her breath; the last sentence is lost, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she breathes, then simple and sure, then a wonder that opens, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

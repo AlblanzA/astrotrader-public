@@ -1,0 +1,246 @@
+{
+ "id": "luna-bilancia",
+ "lang": "pt",
+ "planet": "luna",
+ "sign": "bilancia",
+ "accent": [
+  255,
+  104,
+  190
+ ],
+ "title": [
+  "Lua",
+  "em Libra"
+ ],
+ "labels": {
+  "place": "Libra",
+  "placeKeys": "equilíbrio · beleza · vínculo",
+  "planet": "Lua",
+  "planetKeys": "emoções · instinto · segurança",
+  "t1": "Helenística",
+  "t1Text": "hóspede de Vênus",
+  "t2": "Jyotish",
+  "t2Text": "mente aguda, ama viajar",
+  "psy": "Psicológica",
+  "psyText": "a arte de fazer as pazes",
+  "eso": "Esotérica",
+  "esoText": "dois pratos, um coração",
+  "cta1": "Sua Lua está em Libra?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.0,
+   "n": 6,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 2,
+   "gap": 2.2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.6,
+   "n": 4,
+   "gap": 0.8,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua em Libra?",
+    "Devem ter lhe dito | que você quer agradar a todos.",
+    "Mas quando perguntam o que você quer, | você sabe?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma equilibrista | num circo viajante. | Sua corda cruzava a lona | de um lado ao outro.",
+    "Embaixo sentavam-se duas aldeias, | uma de cada lado. | Não se falavam havia anos. | Mas por ela | olhavam juntas para o alto."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mais perto de nós! gritava um lado. | Não, de nós! gritava o outro. | E ela se inclinava, | um pouco aqui, um pouco ali, | para agradar a todos.",
+    "E você, perguntou um menino, | aonde quer ir? | Aonde você quiser, | disse ela."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma noite | gritaram todos ao mesmo tempo. | A corda começou a tremer, | e ela junto com a corda.",
+    "Parou no meio do caminho, | no alto, no escuro. | Já não sabia | qual era o seu caminho."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Fechou os olhos. | Respirou. | E debaixo de todas aquelas vozes | ouviu uma bem pequena: | a sua.",
+    "Quero ficar aqui, | disse ela. | E sentou-se | no meio do ar.",
+    "A corda se aquietou. | Todos se calaram. | E pelo alto da lona | entrou a lua cheia."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Libra | é um signo de ar, | domicílio de Vênus.",
+    "O equilíbrio, a beleza, | o vínculo com o outro.",
+    "E a Lua é emoção, instinto, | a necessidade de se sentir em segurança."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos, | aqui a Lua é hóspede de Vênus: | graça e medida | sob o mesmo teto.",
+    "Também na Índia | a dona da casa é Vênus. | Os clássicos dizem: mente aguda, | amor pelas viagens."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê gentileza, | a arte de fazer as pazes.",
+    "E uma sombra: | o medo do conflito, | um humor que depende dos outros.",
+    "A tradição esotérica | olha a Lua cheia em Libra, | a primeira da primavera do norte:",
+    "dois pratos, | um coração no meio."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua em Libra | não pede que você agrade a todos.",
+    "Pede que você saiba o que quer."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ela ainda atravessa, | de um lado ao outro. | Mas antes | põe a mão no coração, | e pergunta a si mesma.",
+    "E lá embaixo | as duas aldeias | sentam-se juntas.",
+    "A paz | começa por dentro."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | em Libra?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and full of wonder, like the lights of a circus; the last sentence is softer.",
+  "p2": "Here she is lively, playing the two voices lightly; then the boy's question is simple, and the answer is quick, a little empty.",
+  "p3": "Here she is tense and low, holding her breath; the last sentence is lost, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she breathes, then simple and sure, then a wonder that opens, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

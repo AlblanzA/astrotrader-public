@@ -1,0 +1,246 @@
+{
+ "id": "luna-bilancia",
+ "lang": "it",
+ "planet": "luna",
+ "sign": "bilancia",
+ "accent": [
+  255,
+  104,
+  190
+ ],
+ "title": [
+  "Luna",
+  "in Bilancia"
+ ],
+ "labels": {
+  "place": "Bilancia",
+  "placeKeys": "equilibrio · bellezza · legame",
+  "planet": "Luna",
+  "planetKeys": "emozioni · istinto · sicurezza",
+  "t1": "Ellenistica",
+  "t1Text": "ospite di Venere",
+  "t2": "Jyotish",
+  "t2Text": "mente acuta, ama viaggiare",
+  "psy": "Psicologica",
+  "psyText": "l'arte di fare pace",
+  "eso": "Esoterica",
+  "esoText": "due piatti, un cuore",
+  "cta1": "Hai la Luna in Bilancia?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.0,
+   "n": 6,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 2,
+   "gap": 2.2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.6,
+   "n": 4,
+   "gap": 0.8,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in Bilancia?",
+    "Ti avranno detto | che vuoi accontentare tutti.",
+    "Ma quando ti chiedono che cosa vuoi, | tu lo sai?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una funambola | in un circo viaggiante. | La sua corda attraversava il tendone | da una parte all'altra.",
+    "Sotto sedevano due paesi, | uno per parte. | Non si parlavano da anni. | Ma per lei | alzavano gli occhi insieme."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Più vicino a noi! gridava una parte. | No, a noi! gridava l'altra. | E lei si piegava, | un po' di qua, un po' di là, | per accontentare tutti.",
+    "E tu, chiese un bambino, | dove vuoi andare? | Dove vuoi tu, | rispose lei."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una sera | gridarono tutti insieme. | La corda cominciò a tremare, | e lei con la corda.",
+    "Si fermò a metà, | in alto, nel buio. | Non sapeva più | quale fosse la sua strada."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Chiuse gli occhi. | Respirò. | E sotto tutte quelle voci | ne sentì una piccola: | la sua.",
+    "Voglio restare qui, | disse. | E si sedette | in mezzo all'aria.",
+    "La corda si fermò. | Tutti fecero silenzio. | E dalla cima del tendone | entrò la luna piena."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la Bilancia | è un segno d'aria, | domicilio di Venere.",
+    "L'equilibrio, la bellezza, | il legame con l'altro.",
+    "E la Luna è emozione, istinto, | il bisogno di sentirsi al sicuro."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | qui la Luna è ospite di Venere: | grazia e misura | sotto un solo tetto.",
+    "Anche in India | la padrona di casa è Venere. | I classici dicono: mente acuta, | amore per i viaggi."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede gentilezza, | l'arte di fare pace.",
+    "E un'ombra: | la paura del conflitto, | l'umore che dipende dagli altri.",
+    "La tradizione esoterica | guarda la Luna piena in Bilancia, | la prima della primavera del nord:",
+    "due piatti, | un cuore nel mezzo."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in Bilancia | non ti chiede di piacere a tutti.",
+    "Ti chiede di sapere che cosa vuoi."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Lei attraversa ancora, | da una parte all'altra. | Ma prima | si posa una mano sul cuore, | e lo chiede a sé stessa.",
+    "E là sotto | i due paesi | siedono vicini.",
+    "La pace | comincia dentro."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in Bilancia?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and full of wonder, like the lights of a circus; the last sentence is softer.",
+  "p2": "Here she is lively, playing the two voices lightly; then the boy's question is simple, and the answer is quick, a little empty.",
+  "p3": "Here she is tense and low, holding her breath; the last sentence is lost, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she breathes, then simple and sure, then a wonder that opens, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

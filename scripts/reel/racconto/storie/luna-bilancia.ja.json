@@ -1,0 +1,246 @@
+{
+ "id": "luna-bilancia",
+ "lang": "ja",
+ "planet": "luna",
+ "sign": "bilancia",
+ "accent": [
+  255,
+  104,
+  190
+ ],
+ "title": [
+  "月",
+  "天秤座"
+ ],
+ "labels": {
+  "place": "天秤座",
+  "placeKeys": "均衡 · 美 · 絆",
+  "planet": "月",
+  "planetKeys": "感情 · 直感 · 安心",
+  "t1": "ヘレニズム",
+  "t1Text": "金星の客",
+  "t2": "ジョーティシュ",
+  "t2Text": "鋭い知性、旅を愛する",
+  "psy": "心理",
+  "psyText": "仲直りの技",
+  "eso": "秘教",
+  "esoText": "ふたつの皿、ひとつの心",
+  "cta1": "あなたの月は天秤座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.0,
+   "n": 6,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 2,
+   "gap": 2.2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.6,
+   "n": 4,
+   "gap": 0.8,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は天秤座にありますか。",
+    "きっと言われたでしょう。| みんなに合わせすぎだと。",
+    "でも、何がほしいと聞かれたら、| 答えられますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、旅のサーカスに、| 綱渡りの娘がいました。| 綱はテントの端から、| 端まで。",
+    "下には、ふたつの村。| 右と左に座ります。| 何年も口をききません。| でも娘のためなら、| みんなで見上げました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "こっちへ！と片方が叫びます。| いや、こっちへ！ともう片方。| 娘は体を傾けました。| こちらへ、あちらへ。| みんなのために。",
+    "きみは、と男の子が聞きました。| どこへ行きたいの？| あなたの好きなところへ。| 娘は言いました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある晩、| みんなが一度に叫びました。| 綱がふるえだし、| 娘もふるえました。",
+    "途中で足が止まりました。| 高い、闇の中。| もうわかりません。| 自分の道がどちらか。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "娘は目を閉じました。| 息をします。| たくさんの声の下に、| 小さな声がしました。| 自分の声です。",
+    "ここにいたい。| 娘は言いました。| そして座りました。| 空のまんなかに。",
+    "綱は静まり、| みんなが黙りました。| テントのてっぺんから、| 満月が入ってきました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で天秤座は、| 風のサイン。| 金星のドミサイルです。",
+    "均衡、美しさ、| 人との絆。",
+    "そして月は、感情と直感、| 安心を求める心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 月はここで金星の客。| 優雅さと節度が、| ひとつ屋根の下にあります。",
+    "インドでも、| 主は金星です。| 古典は言います。鋭い知性と、| 旅を愛する心だと。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、優しさと、| 仲直りの技です。",
+    "そして影。| 対立への恐れ、| 相手しだいの気分。",
+    "秘教の伝統は、| 天秤座の満月を見つめます。| 北の春の、最初の満月。",
+    "ふたつの皿と、| まんなかの心です。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "天秤座の月は、| 合わせろとは言いません。",
+    "自分の望みを、知って。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "娘は今も渡ります。| 端から端まで。| でも、その前に、| 胸に手をあてて、| 自分に聞くのです。",
+    "そして下では、| ふたつの村が、| 並んで座っています。",
+    "平和は、| 内側から始まります。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 天秤座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and full of wonder, like the lights of a circus; the last sentence is softer.",
+  "p2": "Here she is lively, playing the two voices lightly; then the boy's question is simple, and the answer is quick, a little empty.",
+  "p3": "Here she is tense and low, holding her breath; the last sentence is lost, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she breathes, then simple and sure, then a wonder that opens, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "id": "luna-bilancia",
+ "lang": "zh",
+ "planet": "luna",
+ "sign": "bilancia",
+ "accent": [
+  255,
+  104,
+  190
+ ],
+ "title": [
+  "月亮",
+  "在天秤座"
+ ],
+ "labels": {
+  "place": "天秤座",
+  "placeKeys": "平衡 · 美 · 關係",
+  "planet": "月亮",
+  "planetKeys": "情感 · 直覺 · 安全感",
+  "t1": "希臘化",
+  "t1Text": "金星的客人",
+  "t2": "吠陀占星",
+  "t2Text": "悟性敏銳，喜愛旅行",
+  "psy": "心理",
+  "psyText": "化解爭執的藝術",
+  "eso": "秘傳",
+  "esoText": "兩個秤盤，一顆心",
+  "cta1": "你的月亮在天秤座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.0,
+   "n": 6,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 2,
+   "gap": 2.2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.6,
+   "n": 4,
+   "gap": 0.8,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在天秤座嗎？",
+    "人們常說，| 你想讓每個人都滿意。",
+    "可是問你想要什麼，| 你知道嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一位走鋼索的女子，| 在流浪的馬戲團裡。| 她的繩索橫過帳篷，| 從這邊到那邊。",
+    "下面坐著兩個村子，| 一邊一個。| 他們多年不說話。| 但為了她，| 大家一起抬頭。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "靠近我們！一邊喊。| 不，靠近我們！另一邊喊。| 於是她傾斜，| 一下這邊，一下那邊，| 讓大家滿意。",
+    "那你呢？一個男孩問，| 你想去哪裡？| 你說去哪就去哪，| 她說。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天晚上，| 所有人同時大喊。| 繩索開始顫抖，| 她也顫抖。",
+    "她停在半路，| 高高的黑暗裡。| 她不再知道，| 哪條路是自己的。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "她閉上眼睛。| 呼吸。| 在所有聲音下面，| 她聽見一個很輕的：| 她自己的。",
+    "我想留在這裡，| 她說。| 於是她坐下，| 坐在半空中。",
+    "繩索靜了。| 大家都安靜了。| 從帳篷的頂端，| 滿月走了進來。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，天秤座 | 是風象星座，| 是金星的廟。",
+    "平衡、美、| 與他人的關係。",
+    "而月亮是情感，是直覺，| 是對安全感的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中，| 月亮是金星的客人：| 優雅與分寸，| 同在一個屋簷下。",
+    "在印度，| 主人也是金星。| 經典說：悟性敏銳，| 喜愛旅行。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到和善，| 化解爭執的藝術。",
+    "也有陰影：| 害怕衝突，| 心情取決於別人。",
+    "秘傳的傳統 | 望著天秤座的滿月，| 北方春天的第一個滿月：",
+    "兩個秤盤，| 中間一顆心。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "天秤座的月亮 | 並不要求你討好。",
+    "它請你問自己：你想要什麼？"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她還是走過繩索，| 從這邊到那邊。| 但首先，| 她把手放在心上，| 問一問自己。",
+    "而在下面，| 兩個村子 | 並肩坐著。",
+    "和平，| 從內心開始。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在天秤座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and full of wonder, like the lights of a circus; the last sentence is softer.",
+  "p2": "Here she is lively, playing the two voices lightly; then the boy's question is simple, and the answer is quick, a little empty.",
+  "p3": "Here she is tense and low, holding her breath; the last sentence is lost, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she breathes, then simple and sure, then a wonder that opens, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

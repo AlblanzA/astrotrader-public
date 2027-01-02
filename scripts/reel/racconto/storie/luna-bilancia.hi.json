@@ -1,0 +1,246 @@
+{
+ "id": "luna-bilancia",
+ "lang": "hi",
+ "planet": "luna",
+ "sign": "bilancia",
+ "accent": [
+  255,
+  104,
+  190
+ ],
+ "title": [
+  "चंद्रमा",
+  "तुला में"
+ ],
+ "labels": {
+  "place": "तुला",
+  "placeKeys": "संतुलन · सौंदर्य · संबंध",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · सहज-बोध · सुरक्षा",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "शुक्र का अतिथि",
+  "t2": "ज्योतिष",
+  "t2Text": "तीक्ष्ण बुद्धि, यात्रा प्रिय",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "मेल कराने की कला",
+  "eso": "गूढ़",
+  "esoText": "दो पलड़े, एक हृदय",
+  "cta1": "क्या आपका चंद्रमा तुला में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.0,
+   "n": 6,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 2,
+   "gap": 2.2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.6,
+   "n": 4,
+   "gap": 0.8,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा तुला में है?",
+    "आपसे शायद कहा गया होगा | कि आप सबको ख़ुश रखते हैं।",
+    "पर जब कोई पूछे कि आप क्या चाहते हैं, | तो क्या आप जानते हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक घुमंतू सर्कस में | रस्सी पर चलने वाली एक लड़की थी। | उसकी रस्सी तंबू के आर-पार थी, | एक छोर से दूसरे छोर तक।",
+    "नीचे दो गाँव बैठते थे, | एक इधर, एक उधर। | बरसों से उनमें बातचीत बंद थी। | पर उसके लिए | सब एक साथ ऊपर देखते।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "हमारे पास आओ! एक ओर से आवाज़ आती। | नहीं, हमारे पास! दूसरी ओर से। | और वह झुक जाती, | थोड़ा इधर, थोड़ा उधर, | सबको ख़ुश करने के लिए।",
+    "और तुम, एक लड़के ने पूछा, | कहाँ जाना चाहती हो? | जहाँ तुम चाहो, | उसने कहा।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक शाम | सब एक साथ चिल्लाए। | रस्सी काँपने लगी, | और वह भी काँप उठी।",
+    "वह बीच में रुक गई, | ऊँचाई पर, अँधेरे में। | अब उसे पता न था | कि उसका रास्ता कौन-सा है।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "उसने आँखें बंद कीं। | साँस ली। | और उन सब आवाज़ों के नीचे | एक धीमी आवाज़ सुनी: | अपनी।",
+    "मैं यहीं रहना चाहती हूँ, | उसने कहा। | और वह बैठ गई, | हवा के बीचोबीच।",
+    "रस्सी थम गई। | सब चुप हो गए। | और तंबू की चोटी से | पूरा चाँद भीतर आया।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में तुला | वायु तत्व की राशि है, | शुक्र की स्वराशि।",
+    "संतुलन, सौंदर्य, | दूसरे से संबंध।",
+    "और चंद्रमा है भावना, सहज-बोध, | और सुरक्षा की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | चंद्रमा यहाँ शुक्र का अतिथि है: | सौम्यता और मर्यादा | एक ही छत के नीचे।",
+    "भारत में भी | स्वामी शुक्र है। | शास्त्र कहते हैं: तीक्ष्ण बुद्धि, | और यात्रा से प्रेम।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान दयालुता देखता है, | मेल कराने की कला।",
+    "और एक छाया: | टकराव का डर, | दूसरों पर निर्भर मन।",
+    "गूढ़ परंपरा | तुला की पूर्णिमा को देखती है, | उत्तरी वसंत की पहली पूर्णिमा:",
+    "दो पलड़े, | और बीच में एक हृदय।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "तुला का चंद्रमा | सबको ख़ुश करने को नहीं कहता।",
+    "वह कहता है, अपनी चाह को जानिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह अब भी रस्सी पार करती है, | एक छोर से दूसरे छोर तक। | पर पहले | वह दिल पर हाथ रखती है, | और अपने आप से पूछती है।",
+    "और नीचे | दोनों गाँव | साथ-साथ बैठते हैं।",
+    "शांति | भीतर से शुरू होती है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | तुला में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and full of wonder, like the lights of a circus; the last sentence is softer.",
+  "p2": "Here she is lively, playing the two voices lightly; then the boy's question is simple, and the answer is quick, a little empty.",
+  "p3": "Here she is tense and low, holding her breath; the last sentence is lost, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she breathes, then simple and sure, then a wonder that opens, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

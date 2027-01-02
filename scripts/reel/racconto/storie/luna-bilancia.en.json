@@ -1,0 +1,246 @@
+{
+ "id": "luna-bilancia",
+ "lang": "en",
+ "planet": "luna",
+ "sign": "bilancia",
+ "accent": [
+  255,
+  104,
+  190
+ ],
+ "title": [
+  "The Moon",
+  "in Libra"
+ ],
+ "labels": {
+  "place": "Libra",
+  "placeKeys": "balance · beauty · bond",
+  "planet": "Moon",
+  "planetKeys": "feelings · instinct · safety",
+  "t1": "Hellenistic",
+  "t1Text": "a guest of Venus",
+  "t2": "Jyotish",
+  "t2Text": "a keen mind, love of travel",
+  "psy": "Psychological",
+  "psyText": "the art of making peace",
+  "eso": "Esoteric",
+  "esoText": "two pans, one heart",
+  "cta1": "Is your Moon in Libra?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.0,
+   "n": 6,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 2,
+   "gap": 2.2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.6,
+   "n": 4,
+   "gap": 0.8,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in Libra?",
+    "You were probably told | that you please everyone.",
+    "But when they ask what you want, | do you know?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a tightrope walker | in a traveling circus. | Her rope crossed the tent | from side to side.",
+    "Two villages sat below, | one on each side. | They no longer spoke. | But for her | they all looked up together."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Closer to us! cried one side. | No, to us! cried the other. | And she leaned, | a little here, a little there, | to please both.",
+    "And you, a boy asked, | where do you want to go? | Wherever you like, | she said."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One evening | they all shouted at once. | The rope began to shake, | and she shook with it.",
+    "She stopped halfway, | high in the dark. | She no longer knew | which way was hers."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "She closed her eyes. | She breathed. | And under all those voices | she heard a quiet one: | her own.",
+    "I want to stay here, | she said. | And she sat down | in the middle of the air.",
+    "The rope grew still. | Everyone fell silent. | Through the top of the tent | came the full moon."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Libra | is an air sign, | domicile of Venus.",
+    "Balance, beauty, | the bond with another.",
+    "And the Moon is feeling, instinct, | the need to be safe."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | the Moon is a guest of Venus: | grace and measure | under one roof.",
+    "In India too | Venus is the host. | The classics say: a keen mind, | a love of travel."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees kindness, | the art of making peace.",
+    "And a shadow: | fear of conflict, | a mood that depends on others.",
+    "The esoteric tradition | watches the full Moon in Libra, | the first of the northern spring:",
+    "two pans, | one heart in between."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in Libra | does not ask you to please.",
+    "It asks you to know what you want."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She still crosses, | from side to side. | But first | she lays a hand on her heart, | and asks herself.",
+    "And down below | the two villages | sit side by side.",
+    "Peace | starts inside."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in Libra?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and full of wonder, like the lights of a circus; the last sentence is softer.",
+  "p2": "Here she is lively, playing the two voices lightly; then the boy's question is simple, and the answer is quick, a little empty.",
+  "p3": "Here she is tense and low, holding her breath; the last sentence is lost, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she breathes, then simple and sure, then a wonder that opens, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

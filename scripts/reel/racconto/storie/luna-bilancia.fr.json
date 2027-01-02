@@ -1,0 +1,246 @@
+{
+ "id": "luna-bilancia",
+ "lang": "fr",
+ "planet": "luna",
+ "sign": "bilancia",
+ "accent": [
+  255,
+  104,
+  190
+ ],
+ "title": [
+  "Lune",
+  "en Balance"
+ ],
+ "labels": {
+  "place": "Balance",
+  "placeKeys": "équilibre · beauté · lien",
+  "planet": "Lune",
+  "planetKeys": "émotions · instinct · sécurité",
+  "t1": "Hellénistique",
+  "t1Text": "l'invitée de Vénus",
+  "t2": "Jyotish",
+  "t2Text": "esprit vif, goût des voyages",
+  "psy": "Psychologique",
+  "psyText": "l'art de faire la paix",
+  "eso": "Ésotérique",
+  "esoText": "deux plateaux, un cœur",
+  "cta1": "As-tu la Lune en Balance ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.0,
+   "n": 6,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 2,
+   "gap": 2.2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.6,
+   "n": 4,
+   "gap": 0.8,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en Balance ?",
+    "On t'a sans doute dit | que tu veux plaire à tous.",
+    "Mais quand on te demande ce que tu veux, | le sais-tu ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une funambule | dans un cirque ambulant. | Sa corde traversait le chapiteau | d'un côté à l'autre.",
+    "En bas, il y avait deux villages, | un de chaque côté. | Ils ne se parlaient plus. | Mais pour elle, | ils levaient les yeux ensemble."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Plus près de nous ! criait un côté. | Non, de nous ! criait l'autre. | Et elle se penchait, | un peu ici, un peu là, | pour leur plaire à tous.",
+    "Et toi, demanda un enfant, | où veux-tu aller ? | Où tu voudras, | dit-elle."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un soir, | ils crièrent tous à la fois. | La corde se mit à trembler, | et elle avec la corde.",
+    "Elle s'arrêta au milieu, | tout en haut, dans le noir. | Elle ne savait plus | quel chemin était le sien."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Elle ferma les yeux. | Elle respira. | Et sous toutes ces voix, | elle en entendit une, petite : | la sienne.",
+    "Je veux rester ici, | dit-elle. | Et elle s'assit | au milieu de l'air.",
+    "La corde se calma. | Tout le monde se tut. | Et par le haut du chapiteau | entra la pleine lune."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la Balance | est un signe d'air, | domicile de Vénus.",
+    "L'équilibre, la beauté, | le lien avec l'autre.",
+    "Et la Lune, c'est l'émotion, l'instinct, | le besoin d'être en sécurité."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | la Lune est l'invitée de Vénus : | grâce et mesure | sous un même toit.",
+    "En Inde aussi, | l'hôtesse est Vénus. | Les classiques disent : esprit vif, | amour des voyages."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit la gentillesse, | l'art de faire la paix.",
+    "Et une ombre : | la peur du conflit, | une humeur qui dépend des autres.",
+    "La tradition ésotérique | regarde la pleine Lune en Balance, | la première du printemps du nord :",
+    "deux plateaux, | un cœur au milieu."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en Balance | ne te demande pas de plaire.",
+    "Elle te demande de savoir ce que tu veux."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Elle traverse encore, | d'un côté à l'autre. | Mais d'abord, | elle pose la main sur son cœur, | et se le demande à elle-même.",
+    "Et tout en bas, | les deux villages | sont assis ensemble.",
+    "La paix | commence en soi."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en Balance ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and full of wonder, like the lights of a circus; the last sentence is softer.",
+  "p2": "Here she is lively, playing the two voices lightly; then the boy's question is simple, and the answer is quick, a little empty.",
+  "p3": "Here she is tense and low, holding her breath; the last sentence is lost, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she breathes, then simple and sure, then a wonder that opens, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "id": "luna-bilancia",
+ "lang": "es",
+ "planet": "luna",
+ "sign": "bilancia",
+ "accent": [
+  255,
+  104,
+  190
+ ],
+ "title": [
+  "Luna",
+  "en Libra"
+ ],
+ "labels": {
+  "place": "Libra",
+  "placeKeys": "equilibrio · belleza · vínculo",
+  "planet": "Luna",
+  "planetKeys": "emociones · instinto · seguridad",
+  "t1": "Helenística",
+  "t1Text": "huésped de Venus",
+  "t2": "Jyotish",
+  "t2Text": "mente aguda, ama los viajes",
+  "psy": "Psicológica",
+  "psyText": "el arte de hacer las paces",
+  "eso": "Esotérica",
+  "esoText": "dos platillos, un corazón",
+  "cta1": "¿Tienes la Luna en Libra?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.0,
+   "n": 6,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.4,
+   "n": 2,
+   "gap": 2.2,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.6,
+   "n": 4,
+   "gap": 0.8,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en Libra?",
+    "Te habrán dicho | que quieres contentar a todos.",
+    "Pero cuando te preguntan qué quieres, | ¿tú lo sabes?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una equilibrista | en un circo ambulante. | Su cuerda cruzaba la carpa | de un lado al otro.",
+    "Abajo se sentaban dos pueblos, | uno a cada lado. | No se hablaban desde hacía años. | Pero por ella | miraban juntos hacia arriba."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "¡Más cerca de nosotros! gritaba un lado. | ¡No, de nosotros! gritaba el otro. | Y ella se inclinaba, | un poco aquí, un poco allá, | para contentarlos.",
+    "¿Y tú, preguntó un niño, | adónde quieres ir? | Adonde tú quieras, | dijo ella."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una noche | gritaron todos a la vez. | La cuerda empezó a temblar, | y ella con la cuerda.",
+    "Se detuvo a medio camino, | en lo alto, en la oscuridad. | Ya no sabía | cuál era su camino."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Cerró los ojos. | Respiró. | Y bajo todas aquellas voces | oyó una muy pequeña: | la suya.",
+    "Quiero quedarme aquí, | dijo. | Y se sentó | en medio del aire.",
+    "La cuerda se calmó. | Todos callaron. | Y por lo alto de la carpa | entró la luna llena."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Libra | es un signo de aire, | domicilio de Venus.",
+    "El equilibrio, la belleza, | el vínculo con el otro.",
+    "Y la Luna es emoción, instinto, | la necesidad de sentirse a salvo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | aquí la Luna es huésped de Venus: | gracia y medida | bajo un mismo techo.",
+    "También en la India | la anfitriona es Venus. | Los clásicos dicen: mente aguda, | amor por los viajes."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve amabilidad, | el arte de hacer las paces.",
+    "Y una sombra: | el miedo al conflicto, | un ánimo que depende de otros.",
+    "La tradición esotérica | mira la Luna llena en Libra, | la primera de la primavera del norte:",
+    "dos platillos, | un corazón en medio."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en Libra | no te pide gustar a todos.",
+    "Te pide saber qué quieres."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ella sigue cruzando, | de un lado al otro. | Pero antes | se pone una mano en el corazón, | y se lo pregunta a sí misma.",
+    "Y allá abajo | los dos pueblos | se sientan juntos.",
+    "La paz | empieza dentro."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en Libra?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and full of wonder, like the lights of a circus; the last sentence is softer.",
+  "p2": "Here she is lively, playing the two voices lightly; then the boy's question is simple, and the answer is quick, a little empty.",
+  "p3": "Here she is tense and low, holding her breath; the last sentence is lost, almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she breathes, then simple and sure, then a wonder that opens, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
