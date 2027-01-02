@@ -1,0 +1,265 @@
+{
+ "id": "luna-cancro",
+ "lang": "en",
+ "planet": "luna",
+ "sign": "cancro",
+ "accent": [
+  64,
+  206,
+  226
+ ],
+ "title": [
+  "The Moon",
+  "in Cancer"
+ ],
+ "labels": {
+  "place": "Cancer",
+  "placeKeys": "home · memory · belonging",
+  "planet": "Moon",
+  "planetKeys": "feelings · instinct · safety",
+  "t1": "Hellenistic",
+  "t1Text": "its own domicile",
+  "t2": "Jyotish",
+  "t2Text": "won over by kind words",
+  "psy": "Psychological",
+  "psyText": "care and deep intuition",
+  "eso": "Esoteric",
+  "esoText": "a light for the coldest nights",
+  "cta1": "Is your Moon in Cancer?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 7.2,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in Cancer?",
+    "You were probably told | that you are too sensitive.",
+    "But when something hurts you, | do you say so?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who kept a hot spring | high in the snow. | Travelers arrived frozen. | She poured the water, | and they came back to life.",
+    "She remembered every name, | and how each one | took their tea."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "But when someone hurt her, | a hard word, a missing goodbye, | she smiled: it's nothing. | And she laid a stone | on the mouth of the spring.",
+    "One stone. Then another. | And every winter | the water was a little colder."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One night, | the coldest of the year, | the water stopped. | She sat by the dark pool, | under the full moon.",
+    "An old friend | came in from the snow. | She looked at the stones, | and asked softly: | which one is mine?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "It's nothing, she began. | Then she stopped. | This one, she said. | You left | without saying goodbye.",
+    "Her friend took the stone | in her arms. | I'm sorry, she said. | I never knew.",
+    "And where the stone had been, | a thread of steam. | Then the water came back, | warm."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Cancer | is a water sign, | the domicile of the Moon.",
+    "Home, memory, | the need to belong.",
+    "And here the Moon is at home: | feeling, instinct, care."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers | gave Cancer to the Moon. | In the birth chart of the world | Cancer is rising, | with the Moon in it.",
+    "In India it is the only sign | the Moon owns. | The classics say: | it is won over | by kind words."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees memory, care, | deep intuition.",
+    "And a shadow: | moods like tides, | hurt kept in silence.",
+    "The esoteric tradition sees | the full moon of winter:",
+    "brightest | on the coldest nights."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in Cancer | does not ask you to feel less.",
+    "It asks you to say what hurts."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Travelers still arrive frozen, | she still pours the water. | But when something hurts, | she says so.",
+    "The stones became a bench | beside the warm pool. | There is room | for two.",
+    "Kindness | is the key."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in Cancer?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, first cold and quiet like snow, then warm and welcoming; the last sentence is fond and smiling.",
+  "p2": "Here she is light on the words it's nothing, as if hiding something; then slower, quieter, a little colder with each sentence.",
+  "p3": "Here she is hushed and close, in the silence of a winter night; the friend's question is very soft and kind.",
+  "p4": "Here she tells the most moving moment of the tale: hesitant at first, then sincere and simple; in the end wonder grows, warm, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

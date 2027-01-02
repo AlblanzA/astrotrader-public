@@ -1,0 +1,265 @@
+{
+ "id": "luna-cancro",
+ "lang": "es",
+ "planet": "luna",
+ "sign": "cancro",
+ "accent": [
+  64,
+  206,
+  226
+ ],
+ "title": [
+  "Luna",
+  "en Cáncer"
+ ],
+ "labels": {
+  "place": "Cáncer",
+  "placeKeys": "hogar · memoria · raíces",
+  "planet": "Luna",
+  "planetKeys": "emociones · instinto · seguridad",
+  "t1": "Helenística",
+  "t1Text": "en su domicilio",
+  "t2": "Jyotish",
+  "t2Text": "la amabilidad la conquista",
+  "psy": "Psicológica",
+  "psyText": "cuidado e intuición profunda",
+  "eso": "Esotérica",
+  "esoText": "luz de las noches más frías",
+  "cta1": "¿Tienes la Luna en Cáncer?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 7.2,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en Cáncer?",
+    "Te habrán dicho | que eres demasiado sensible.",
+    "Pero cuando algo te duele, | ¿lo dices?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | que tenía una fuente de agua caliente, | allá arriba, entre la nieve. | Los viajeros llegaban helados. | Ella vertía el agua, | y volvían a la vida.",
+    "Recordaba el nombre de todos, | y cómo tomaba cada uno | su té."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Pero si alguien la hería, | una palabra dura, un adiós olvidado, | ella sonreía: no es nada. | Y ponía una piedra | en la boca de la fuente.",
+    "Una piedra. Luego otra. | Y cada invierno | el agua estaba un poco más fría."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una noche, | la más fría del año, | el agua se detuvo. | Ella se sentó junto al estanque oscuro, | bajo la luna llena.",
+    "Una vieja amiga | llegó desde la nieve. | Miró las piedras, | y preguntó en voz baja: | ¿cuál es la mía?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "No es nada, empezó ella. | Luego se detuvo. | Esta, dijo. | Te fuiste | sin decirme adiós.",
+    "La amiga tomó la piedra | entre los brazos. | Perdóname, dijo. | No lo sabía.",
+    "Y donde estaba la piedra, | un hilo de vapor. | Luego volvió el agua, | caliente."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Cáncer | es un signo de agua, | domicilio de la Luna.",
+    "El hogar, la memoria, | la necesidad de pertenecer.",
+    "Y aquí la Luna está en su casa: | emoción, instinto, cuidado."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos | dieron Cáncer a la Luna. | En la carta natal del mundo | Cáncer asciende, | y la Luna está allí.",
+    "En la India es el único signo | que pertenece a la Luna. | Los clásicos dicen: | se gana con palabras amables, | y ama el agua."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve memoria, cuidado, | una intuición profunda.",
+    "Y una sombra: | humores como mareas, | el dolor guardado en silencio.",
+    "La tradición esotérica ve | la luna llena de invierno:",
+    "la más brillante | en las noches más frías."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en Cáncer | no te pide que sientas menos.",
+    "Te pide que digas lo que te duele."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Los viajeros aún llegan helados, | y ella aún vierte el agua. | Pero cuando algo le duele, | lo dice.",
+    "Las piedras son ahora un banco | junto al agua caliente. | Hay sitio | para dos.",
+    "La amabilidad | es la llave."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en Cáncer?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, first cold and quiet like snow, then warm and welcoming; the last sentence is fond and smiling.",
+  "p2": "Here she is light on the words it's nothing, as if hiding something; then slower, quieter, a little colder with each sentence.",
+  "p3": "Here she is hushed and close, in the silence of a winter night; the friend's question is very soft and kind.",
+  "p4": "Here she tells the most moving moment of the tale: hesitant at first, then sincere and simple; in the end wonder grows, warm, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

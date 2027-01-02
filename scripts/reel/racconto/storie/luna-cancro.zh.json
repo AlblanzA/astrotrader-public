@@ -1,0 +1,265 @@
+{
+ "id": "luna-cancro",
+ "lang": "zh",
+ "planet": "luna",
+ "sign": "cancro",
+ "accent": [
+  64,
+  206,
+  226
+ ],
+ "title": [
+  "月亮",
+  "在巨蟹座"
+ ],
+ "labels": {
+  "place": "巨蟹座",
+  "placeKeys": "家 · 記憶 · 歸屬",
+  "planet": "月亮",
+  "planetKeys": "情感 · 直覺 · 安全感",
+  "t1": "希臘化",
+  "t1Text": "月亮的廟",
+  "t2": "吠陀占星",
+  "t2Text": "好言好語便能打動",
+  "psy": "心理",
+  "psyText": "照料與深邃的直覺",
+  "eso": "秘傳",
+  "esoText": "最冷的夜裡的光",
+  "cta1": "你的月亮在巨蟹座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 7.2,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在巨蟹座嗎？",
+    "人們常說，| 你太敏感。",
+    "可是當你受傷的時候，| 你會說出來嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人，| 守著一口溫泉，| 在高高的雪山上。| 旅人來時都凍僵了。| 她倒上熱水，| 他們就活了過來。",
+    "她記得每個名字，| 也記得每個人 | 愛喝的茶。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "可是有人傷了她，| 一句重話，不告而別，| 她就笑笑：沒什麼。| 然後把一塊石頭，| 放在泉口。",
+    "一塊石頭。又一塊。| 每過一個冬天，| 水就涼了一點。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "有一夜，| 一年中最冷的夜，| 水停了。| 她坐在黑暗的池邊，| 頭上是滿月。",
+    "一位老朋友，| 從雪中走來。| 她看著那些石頭，| 輕輕地問：| 哪一塊是我的？"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "沒什麼，她剛開口。| 又停住了。| 這一塊，她說。| 你走的時候，| 沒有跟我告別。",
+    "朋友把石頭 | 抱在懷裡。| 對不起，她說。| 我不知道。",
+    "在石頭原來的地方，| 升起一縷熱氣。| 然後水回來了，| 是暖的。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，巨蟹座 | 是水象星座，| 是月亮的廟。",
+    "家、記憶、| 對歸屬的需要。",
+    "月亮在這裡回到了家：| 情感、直覺、照料。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代的占星師，| 把巨蟹座給了月亮。| 在世界的本命盤裡，| 巨蟹正在上升，| 月亮就在其中。",
+    "在印度，| 這是月亮唯一的星座。| 經典說：好言好語，| 便能打動它。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到記憶、照料，| 還有深邃的直覺。",
+    "也有陰影：| 情緒如潮汐，| 委屈藏在沉默裡。",
+    "秘傳的傳統看見 | 冬天的滿月：",
+    "最冷的夜裡，| 它最明亮。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "巨蟹座的月亮 | 並不要求你少一點感受。",
+    "它請你說出哪裡疼。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "旅人還是凍僵了來，| 她還是倒上熱水。| 可是她受傷時，| 會說出來。",
+    "石頭成了長凳，| 就在溫泉旁。| 那裡的位子，| 夠兩個人坐。",
+    "善意，| 就是鑰匙。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在巨蟹座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, first cold and quiet like snow, then warm and welcoming; the last sentence is fond and smiling.",
+  "p2": "Here she is light on the words it's nothing, as if hiding something; then slower, quieter, a little colder with each sentence.",
+  "p3": "Here she is hushed and close, in the silence of a winter night; the friend's question is very soft and kind.",
+  "p4": "Here she tells the most moving moment of the tale: hesitant at first, then sincere and simple; in the end wonder grows, warm, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

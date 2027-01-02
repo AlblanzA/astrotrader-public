@@ -1,0 +1,265 @@
+{
+ "id": "luna-cancro",
+ "lang": "ru",
+ "planet": "luna",
+ "sign": "cancro",
+ "accent": [
+  64,
+  206,
+  226
+ ],
+ "title": [
+  "Луна",
+  "в Раке"
+ ],
+ "labels": {
+  "place": "Рак",
+  "placeKeys": "дом · память · корни",
+  "planet": "Луна",
+  "planetKeys": "чувства · инстинкт · покой",
+  "t1": "Эллинистическая",
+  "t1Text": "в своей обители",
+  "t2": "Джйотиш",
+  "t2Text": "откликается на доброту",
+  "psy": "Психологическая",
+  "psyText": "забота и интуиция",
+  "eso": "Эзотерическая",
+  "esoText": "свет самых холодных ночей",
+  "cta1": "Ваша Луна в Раке?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 7.2,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в Раке?",
+    "Вам наверняка говорили, | что вы слишком чувствительны.",
+    "Но когда вам больно, | вы об этом говорите?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | у которой был горячий источник | высоко в снегах. | Путники приходили замёрзшими. | Она лила тёплую воду, | и они оживали.",
+    "Она помнила каждое имя | и знала, какой чай | любит каждый."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Но если её обижали — | резкое слово, забытое прощание, — | она улыбалась: ничего. | И клала камень | на исток воды.",
+    "Один камень. Потом другой. | И с каждой зимой | вода была чуть холоднее."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды ночью, | самой холодной в году, | вода остановилась. | Женщина села у тёмной воды, | под полной луной.",
+    "Старая подруга | пришла из снегов. | Она посмотрела на камни | и тихо спросила: | какой из них мой?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ничего, начала она. | И замолчала. | Вот этот, сказала она. | Ты уехала | и не попрощалась.",
+    "Подруга взяла камень | на руки. | Прости меня, сказала она. | Я не знала.",
+    "И там, где был камень, — | тонкая струйка пара. | Потом вернулась вода, | тёплая."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Рак — | знак воды, | обитель Луны.",
+    "Дом, память, | потребность быть своим.",
+    "И здесь Луна у себя дома: | чувства, инстинкт, забота."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи | отдали Рака Луне. | В гороскопе мира | восходит Рак, | и Луна стоит в нём.",
+    "В Индии это единственный знак, | которым владеет Луна. | Классики говорят: | её покоряют добрые слова, | и она любит воду."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит память, заботу, | глубокую интуицию.",
+    "И тень: | настроения, как приливы, | и боль, о которой молчат.",
+    "Эзотерическая традиция видит | полную луну зимы:",
+    "она ярче всего | в самые холодные ночи."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в Раке | не просит быть холоднее.",
+    "Она просит сказать, где болит."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Путники всё так же замерзают, | и она всё так же льёт воду. | Но когда ей больно, | она об этом говорит.",
+    "Камни стали скамьёй | у тёплой воды. | Там есть место | для двоих.",
+    "Доброта — | это ключ."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в Раке?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, first cold and quiet like snow, then warm and welcoming; the last sentence is fond and smiling.",
+  "p2": "Here she is light on the words it's nothing, as if hiding something; then slower, quieter, a little colder with each sentence.",
+  "p3": "Here she is hushed and close, in the silence of a winter night; the friend's question is very soft and kind.",
+  "p4": "Here she tells the most moving moment of the tale: hesitant at first, then sincere and simple; in the end wonder grows, warm, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

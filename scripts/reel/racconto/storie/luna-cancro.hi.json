@@ -1,0 +1,265 @@
+{
+ "id": "luna-cancro",
+ "lang": "hi",
+ "planet": "luna",
+ "sign": "cancro",
+ "accent": [
+  64,
+  206,
+  226
+ ],
+ "title": [
+  "चंद्रमा",
+  "कर्क में"
+ ],
+ "labels": {
+  "place": "कर्क",
+  "placeKeys": "घर · स्मृति · अपनापन",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · सहज-बोध · सुरक्षा",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "अपनी ही राशि में",
+  "t2": "ज्योतिष",
+  "t2Text": "मीठे शब्दों से जीता जाए",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "देखभाल और गहरा बोध",
+  "eso": "गूढ़",
+  "esoText": "सबसे ठंडी रातों का प्रकाश",
+  "cta1": "क्या आपका चंद्रमा कर्क में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 7.2,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा कर्क में है?",
+    "आपसे शायद कहा गया होगा | कि आप बहुत भावुक हैं।",
+    "पर जब कुछ दुखता है, | तो क्या आप कहते हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक स्त्री थी, | जो गरम पानी का सोता सँभालती थी, | ऊँचे बर्फ़ीले पहाड़ पर। | यात्री ठिठुरते हुए आते। | वह गरम पानी डालती, | और उनमें जान लौट आती।",
+    "उसे हर एक का नाम याद था, | और यह भी कि कौन | कैसी चाय पीता है।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "पर जब कोई उसे दुख देता, | कड़वी बात, या बिना विदा के जाना, | वह मुस्कुराती: कुछ नहीं। | और एक पत्थर रख देती | सोते के मुँह पर।",
+    "एक पत्थर। फिर एक और। | और हर सर्दी में | पानी थोड़ा और ठंडा हो जाता।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक रात, | साल की सबसे ठंडी रात, | पानी रुक गया। | वह अँधेरे कुंड के पास बैठ गई, | पूरे चाँद के नीचे।",
+    "एक पुरानी सहेली | बर्फ़ में से आई। | उसने पत्थरों को देखा, | और धीरे से पूछा: | इनमें मेरा कौन सा है?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "कुछ नहीं, उसने कहना चाहा। | फिर वह रुक गई। | यह वाला, वह बोली। | तुम चली गई थीं, | बिना विदा लिए।",
+    "सहेली ने वह पत्थर | बाँहों में उठा लिया। | मुझे माफ़ कर दो, वह बोली। | मुझे पता नहीं था।",
+    "और जहाँ पत्थर था, | वहाँ से भाप की एक लकीर उठी। | फिर पानी लौट आया, | गरम।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में कर्क | जल तत्व की राशि है, | चंद्रमा की स्वराशि।",
+    "घर, स्मृति, | और अपनेपन की ज़रूरत।",
+    "और यहाँ चंद्रमा अपने घर में है: | भावना, सहज-बोध, देखभाल।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों ने | कर्क राशि चंद्रमा को दी। | संसार की जन्म कुंडली में | कर्क लग्न है, | और चंद्रमा उसी में है।",
+    "भारत में यह एकमात्र राशि है | जिसका स्वामी चंद्रमा है। | शास्त्र कहते हैं: | मीठे शब्दों से जीता जाता है, | और जल का प्रेमी है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान स्मृति और देखभाल देखता है, | और गहरा अंतर्ज्ञान।",
+    "और एक छाया: | ज्वार-भाटे जैसा मन, | चुपचाप रखा हुआ दुख।",
+    "गूढ़ परंपरा देखती है | सर्दियों का पूरा चाँद:",
+    "सबसे ठंडी रातों में | सबसे उजला।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "कर्क का चंद्रमा | कम महसूस करने को नहीं कहता।",
+    "वह कहता है, जो दुखे, उसे कहिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "यात्री अब भी ठिठुरते हुए आते हैं, | और वह अब भी पानी डालती है। | पर जब कुछ दुखता है, | तो वह कह देती है।",
+    "वे पत्थर अब एक बेंच हैं, | गरम कुंड के पास। | वहाँ जगह है | दो लोगों की।",
+    "दयालुता ही | चाबी है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | कर्क में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, first cold and quiet like snow, then warm and welcoming; the last sentence is fond and smiling.",
+  "p2": "Here she is light on the words it's nothing, as if hiding something; then slower, quieter, a little colder with each sentence.",
+  "p3": "Here she is hushed and close, in the silence of a winter night; the friend's question is very soft and kind.",
+  "p4": "Here she tells the most moving moment of the tale: hesitant at first, then sincere and simple; in the end wonder grows, warm, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

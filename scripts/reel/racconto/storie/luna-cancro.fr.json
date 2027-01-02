@@ -1,0 +1,265 @@
+{
+ "id": "luna-cancro",
+ "lang": "fr",
+ "planet": "luna",
+ "sign": "cancro",
+ "accent": [
+  64,
+  206,
+  226
+ ],
+ "title": [
+  "Lune",
+  "en Cancer"
+ ],
+ "labels": {
+  "place": "Cancer",
+  "placeKeys": "foyer · mémoire · racines",
+  "planet": "Lune",
+  "planetKeys": "émotions · instinct · sécurité",
+  "t1": "Hellénistique",
+  "t1Text": "dans son domicile",
+  "t2": "Jyotish",
+  "t2Text": "les mots doux la gagnent",
+  "psy": "Psychologique",
+  "psyText": "soin et intuition profonde",
+  "eso": "Ésotérique",
+  "esoText": "lueur des nuits froides",
+  "cta1": "As-tu la Lune en Cancer ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 7.2,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en Cancer ?",
+    "On t'a sans doute dit | que tu es trop sensible.",
+    "Mais quand quelque chose te blesse, | est-ce que tu le dis ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui gardait une source chaude, | là-haut, dans la neige. | Les voyageurs arrivaient gelés. | Elle versait l'eau, | et ils revenaient à la vie.",
+    "Elle se rappelait tous les noms, | et comment chacun | prenait son thé."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mais si quelqu'un la blessait, | un mot dur, un adieu oublié, | elle souriait : ce n'est rien. | Et elle posait une pierre | sur la bouche de la source.",
+    "Une pierre. Puis une autre. | Et chaque hiver, | l'eau était un peu plus froide."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Une nuit, | la plus froide de l'année, | l'eau s'arrêta. | Elle s'assit près du bassin sombre, | sous la pleine lune.",
+    "Une vieille amie | arriva de la neige. | Elle regarda les pierres, | et demanda tout bas : | laquelle est la mienne ?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ce n'est rien, commença-t-elle. | Puis elle s'arrêta. | Celle-ci, dit-elle. | Tu es partie | sans me dire au revoir.",
+    "L'amie prit la pierre | dans ses bras. | Pardonne-moi, dit-elle. | Je ne savais pas.",
+    "Et à la place de la pierre, | un fil de vapeur. | Puis l'eau revint, | chaude."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Cancer | est un signe d'eau, | domicile de la Lune.",
+    "Le foyer, la mémoire, | le besoin d'appartenir.",
+    "Et ici, la Lune est chez elle : | émotion, instinct, soin."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens | donnèrent le Cancer à la Lune. | Dans le thème natal du monde, | le Cancer se lève, | et la Lune est là.",
+    "En Inde, c'est le seul signe | qui appartient à la Lune. | Les classiques disent : | on la gagne par des mots doux, | et elle aime l'eau."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit la mémoire, | le soin, une intuition profonde.",
+    "Et une ombre : | des humeurs comme des marées, | la peine gardée en silence.",
+    "La tradition ésotérique voit | la pleine lune d'hiver :",
+    "la plus brillante | dans les nuits les plus froides."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en Cancer ne te | demande pas de sentir moins.",
+    "Elle te demande de dire ta peine."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Les voyageurs arrivent encore gelés, | et elle verse encore l'eau. | Mais quand quelque chose la blesse, | elle le dit.",
+    "Les pierres sont devenues un banc | près du bassin chaud. | Il y a de la place | pour deux.",
+    "La douceur | est la clé."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en Cancer ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, first cold and quiet like snow, then warm and welcoming; the last sentence is fond and smiling.",
+  "p2": "Here she is light on the words it's nothing, as if hiding something; then slower, quieter, a little colder with each sentence.",
+  "p3": "Here she is hushed and close, in the silence of a winter night; the friend's question is very soft and kind.",
+  "p4": "Here she tells the most moving moment of the tale: hesitant at first, then sincere and simple; in the end wonder grows, warm, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

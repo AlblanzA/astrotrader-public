@@ -1,0 +1,265 @@
+{
+ "id": "luna-cancro",
+ "lang": "ja",
+ "planet": "luna",
+ "sign": "cancro",
+ "accent": [
+  64,
+  206,
+  226
+ ],
+ "title": [
+  "月",
+  "蟹座"
+ ],
+ "labels": {
+  "place": "蟹座",
+  "placeKeys": "家 · 記憶 · 居場所",
+  "planet": "月",
+  "planetKeys": "感情 · 直感 · 安心",
+  "t1": "ヘレニズム",
+  "t1Text": "月自身のドミサイル",
+  "t2": "ジョーティシュ",
+  "t2Text": "優しい言葉に動かされる",
+  "psy": "心理",
+  "psyText": "世話と深い直感",
+  "eso": "秘教",
+  "esoText": "いちばん寒い夜の光",
+  "cta1": "あなたの月は蟹座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 7.2,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "gap": 0.9,
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は蟹座にありますか。",
+    "きっと言われたでしょう。| 感じやすすぎると。",
+    "でも、傷ついたとき、| それを口にしていますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、ひとりの女がいました。| 温かい泉を守っていました。| 高い雪山の上です。| 旅人は、凍えてやって来ます。| 女が湯を注ぐと、| みな生き返ります。",
+    "女は名前を覚えています。| それぞれの好きな、| お茶のことも。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "でも、誰かに傷つけられると、| きつい言葉、消えた挨拶、| 女は笑います。なんでもないの。| そして石をひとつ、| 泉の口に置きます。",
+    "石がひとつ。またひとつ。| 冬が来るたびに、| 湯は少しずつ冷めました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夜、| 一年でいちばん寒い夜、| 水が止まりました。| 女は暗い池のそばに座りました。| 空には満月。",
+    "古い友が、| 雪の中から来ました。| 石を見て、| そっと聞きます。| 私の石は、どれ？"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "なんでもないの、と言いかけて、| 女は黙りました。| これよ。| あなたは行ってしまった。| さよならも言わずに。",
+    "友はその石を、| 胸に抱きました。| ごめんなさい。| 知らなかったの。",
+    "石のあった場所から、| ひとすじの湯気。| そして水が戻りました。| 温かい水が。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で蟹座は、| 水のサイン。| 月のドミサイルです。",
+    "家、記憶、| 居場所を求める心。",
+    "ここで月は、わが家にいます。| 感情、直感、いたわり。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、| 蟹座を月に与えました。| 世界の誕生図では、| 蟹座が昇り、| 月がそこにいます。",
+    "インドでは、| 月の持つ唯一のサイン。| 古典は言います。| 優しい言葉に動かされると。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、記憶と世話、| そして深い直感です。",
+    "そして影。| 潮のような気分、| 黙って抱える痛み。",
+    "秘教の伝統が見るのは、| 冬の満月。",
+    "いちばん寒い夜に、| いちばん明るいのです。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "蟹座の月は、感じる心を | 減らせとは言いません。",
+    "痛いと、言ってみて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "旅人は今も凍えて来ます。| 女は今も湯を注ぎます。| でも傷ついたときは、| そう言います。",
+    "石はベンチになりました。| 温かい泉のそばです。| そこには、| ふたり座れます。",
+    "優しさが、| 鍵になります。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 蟹座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, first cold and quiet like snow, then warm and welcoming; the last sentence is fond and smiling.",
+  "p2": "Here she is light on the words it's nothing, as if hiding something; then slower, quieter, a little colder with each sentence.",
+  "p3": "Here she is hushed and close, in the silence of a winter night; the friend's question is very soft and kind.",
+  "p4": "Here she tells the most moving moment of the tale: hesitant at first, then sincere and simple; in the end wonder grows, warm, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
