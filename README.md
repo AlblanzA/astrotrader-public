@@ -59,7 +59,9 @@ See `DEPLOY_INSTRUCTIONS.md` for the full step-by-step guide (DNS, GitHub Pages,
 
 ## License
 
-Code in this repo: © 2026 Alberto Nicola Lanzafame. All rights reserved.
+© 2026–2027 Alberto Nicola Lanzafame. All rights reserved.
+
+This repository is public so that the site can be served and its automation can run. It is **not open source**: no licence is granted. Everything in it — code, scripts, texts, stories, images, video and audio — is protected by copyright (Italian Law 633/1941, EU Directive 2001/29/EC). Copying, redistributing or building derivative works from it requires prior written permission.
 
 "AstroTrader Pro" is a trademark of Alberto Nicola Lanzafame (Italian trademark application UIBM n. 2026000082570 of 05/05/2026, pending examination).
 
