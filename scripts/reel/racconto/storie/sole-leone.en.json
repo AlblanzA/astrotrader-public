@@ -1,0 +1,278 @@
+{
+ "id": "sole-leone",
+ "lang": "en",
+ "planet": "sole",
+ "sign": "leone",
+ "accent": [
+  255,
+  196,
+  40
+ ],
+ "title": [
+  "The Sun",
+  "in Leo"
+ ],
+ "labels": {
+  "place": "Leo",
+  "placeKeys": "warmth · courage · heart",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "the Sun at home",
+  "t2": "Jyotish",
+  "t2Text": "the king loves open country",
+  "psy": "Psychological",
+  "psyText": "the courage to be seen",
+  "eso": "Esoteric",
+  "esoText": "a king among the stars",
+  "cta1": "Is your Sun in Leo?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 5.0,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.2,
+   "n": 6,
+   "gap": 0.35,
+   "g": 0.12
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 2.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a summer tale, sunny and amused; she smiles at the man's pride without judging him.",
+  "p2": "Here she is brisk and a little sharp, like the cuts of a sickle; the girl's question is simple, the man's answer proud.",
+  "p3": "Here the voice darkens with the wind, then it falls still; the last question is small, lost, almost whispered.",
+  "p4": "Here she tells the heart of the tale: slow and heavy at first, then surprised, then warmer and warmer like a hand that opens.",
+  "p5": "Here she is bright and happy, a laugh is hidden in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in Leo?",
+    "You were probably told | that you want every eye on you.",
+    "But when nobody is looking, | do you still give your warmth?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "On a golden hill a man | grew the tallest sunflower | in the valley. | Every summer he won the prize.",
+    "People came and looked up. | And he stood beside it, | as if they were looking | at him."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "He cut down all the others. | All the water, | all the light, | for that one flower.",
+    "Isn't it lonely? | asked a little girl. | It is the first, he said. | That is different."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "On the night before the feast | the wind came. | It shook the hill, | and there was nothing to lean on.",
+    "At dawn the great stem was broken. | Now who will look at me? | he thought."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "He sat down on the ground | and took the flower in his arms. | It was heavy.",
+    "He turned it over. | It was full of seeds, | hundreds of seeds. | He had never looked.",
+    "He filled his hands | and went down to the valley. | A seed for every garden, | a seed for every open hand."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Leo | is the fifth sign: | fire, the domicile of the Sun.",
+    "Warmth, courage, | the joy of giving.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | the Sun is at home here. | In the birth chart of the world, | it stands in Leo.",
+    "In India too, this is its own sign, | where it acts at its best. | The classics speak of strength, | and a love of forests and mountains."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees | warmth, generosity, | the courage to be seen.",
+    "The shadow: pride, | living on applause.",
+    "The esoteric tradition | looks at the stars. | On the Lion's heart shines Regulus, | the little king:",
+    "a king | among the stars."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in Leo | does not ask you to shine less.",
+    "It asks you to give your light away."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "The next summer | the whole valley was gold, | even the rooftops. | And nobody gave a prize.",
+    "Which one is yours? | asked the little girl. | He looked around, and laughed. | I don't know, he said.",
+    "The Sun does not ask | to be looked at."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in Leo?",
+    "Write its house in the comments."
+   ]
+  }
+ ]
+}

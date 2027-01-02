@@ -1,0 +1,278 @@
+{
+ "id": "sole-leone",
+ "lang": "fr",
+ "planet": "sole",
+ "sign": "leone",
+ "accent": [
+  255,
+  196,
+  40
+ ],
+ "title": [
+  "Soleil",
+  "en Lion"
+ ],
+ "labels": {
+  "place": "Lion",
+  "placeKeys": "chaleur · courage · cœur",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "le Soleil chez lui",
+  "t2": "Jyotish",
+  "t2Text": "le roi aime les grands espaces",
+  "psy": "Psychologique",
+  "psyText": "le courage de se montrer",
+  "eso": "Ésotérique",
+  "esoText": "un roi parmi les étoiles",
+  "cta1": "As-tu le Soleil en Lion ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 5.0,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.2,
+   "n": 6,
+   "gap": 0.35,
+   "g": 0.12
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 2.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a summer tale, sunny and amused; she smiles at the man's pride without judging him.",
+  "p2": "Here she is brisk and a little sharp, like the cuts of a sickle; the girl's question is simple, the man's answer proud.",
+  "p3": "Here the voice darkens with the wind, then it falls still; the last question is small, lost, almost whispered.",
+  "p4": "Here she tells the heart of the tale: slow and heavy at first, then surprised, then warmer and warmer like a hand that opens.",
+  "p5": "Here she is bright and happy, a laugh is hidden in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en Lion ?",
+    "On t'a sans doute dit | que tu veux tous les regards.",
+    "Mais quand personne ne regarde, | donnes-tu encore ta chaleur ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Sur une colline dorée, un homme | cultivait le plus grand tournesol | de la vallée. | Chaque été, il gagnait le prix.",
+    "Les gens venaient et levaient les yeux. | Et lui se tenait à côté, | comme si c'était lui | qu'on regardait."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Il coupa tous les autres. | Toute l'eau | et toute la lumière | pour cette seule fleur.",
+    "Elle ne se sent pas seule ? | demanda une petite fille. | Elle est la première, dit-il. | C'est différent."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "La nuit d'avant la fête, | le vent arriva. | Il secoua la colline, | et il n'y avait rien pour s'appuyer.",
+    "À l'aube, la grande tige était brisée. | Et maintenant, qui me regardera ? | pensa-t-il."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Il s'assit par terre | et prit la fleur dans ses bras. | Elle était lourde.",
+    "Il la retourna. | Elle était pleine de graines, | des centaines de graines. | Il n'avait jamais regardé.",
+    "Il s'en remplit les mains | et descendit dans la vallée. | Une graine pour chaque jardin, | une graine pour chaque main ouverte."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Lion | est le cinquième signe : | feu, domicile du Soleil.",
+    "La chaleur, le courage, | la joie de donner.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | le Soleil est ici chez lui. | Dans le thème natal du monde, | il est justement en Lion.",
+    "En Inde aussi, c'est son signe, | là où il agit le mieux. | Les classiques parlent de force, | et d'amour des forêts et des montagnes."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit | la chaleur, la générosité, | le courage de se montrer.",
+    "L'ombre : l'orgueil, | vivre d'applaudissements.",
+    "La tradition ésotérique | regarde les étoiles. | Sur le cœur du Lion brille Régulus, | le petit roi :",
+    "un roi | parmi les étoiles."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en Lion | ne t'empêche pas de briller.",
+    "Il te demande d'offrir ta lumière."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "L'été suivant, | toute la vallée était en or, | même les toits. | Et personne ne donna de prix.",
+    "Lequel est le tien ? | demanda la petite fille. | Il regarda autour de lui, et rit. | Je ne sais pas, dit-il.",
+    "Le Soleil ne demande pas | qu'on le regarde."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en Lion ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "id": "sole-leone",
+ "lang": "it",
+ "planet": "sole",
+ "sign": "leone",
+ "accent": [
+  255,
+  196,
+  40
+ ],
+ "title": [
+  "Sole",
+  "in Leone"
+ ],
+ "labels": {
+  "place": "Leone",
+  "placeKeys": "calore · coraggio · cuore",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "il Sole a casa sua",
+  "t2": "Jyotish",
+  "t2Text": "il re ama gli spazi aperti",
+  "psy": "Psicologica",
+  "psyText": "il coraggio di farsi vedere",
+  "eso": "Esoterica",
+  "esoText": "un re fra le stelle",
+  "cta1": "Hai il Sole in Leone?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 5.0,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.2,
+   "n": 6,
+   "gap": 0.35,
+   "g": 0.12
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 2.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a summer tale, sunny and amused; she smiles at the man's pride without judging him.",
+  "p2": "Here she is brisk and a little sharp, like the cuts of a sickle; the girl's question is simple, the man's answer proud.",
+  "p3": "Here the voice darkens with the wind, then it falls still; the last question is small, lost, almost whispered.",
+  "p4": "Here she tells the heart of the tale: slow and heavy at first, then surprised, then warmer and warmer like a hand that opens.",
+  "p5": "Here she is bright and happy, a laugh is hidden in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in Leone?",
+    "Ti avranno detto | che vuoi tutti gli occhi su di te.",
+    "Ma quando nessuno guarda, | dai ancora il tuo calore?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Su una collina d'oro un uomo | coltivava il girasole più alto | di tutta la valle. | Ogni estate vinceva il premio.",
+    "La gente veniva e alzava gli occhi. | E lui gli stava accanto, | come se guardassero | lui."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Tagliò tutti gli altri. | Tutta l'acqua | e tutta la luce | per quell'unico fiore.",
+    "Non si sente solo? | chiese una bambina. | È il primo, disse lui. | È diverso."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "La notte prima della festa | arrivò il vento. | Scosse la collina, | e non c'era niente a cui appoggiarsi.",
+    "All'alba il grande stelo era spezzato. | E adesso chi mi guarderà? | pensò."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Si sedette per terra | e prese il fiore fra le braccia. | Era pesante.",
+    "Lo girò. | Era pieno di semi, | centinaia di semi. | Non aveva mai guardato.",
+    "Si riempì le mani | e scese nella valle. | Un seme per ogni giardino, | un seme per ogni mano aperta."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia il Leone | è il quinto segno: | fuoco, domicilio del Sole.",
+    "Il calore, il coraggio, | la gioia di dare.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | qui il Sole è a casa sua. | Nel tema natale del mondo | sta proprio in Leone.",
+    "Anche in India è il suo segno, | dove agisce al meglio. | I classici parlano di forza, | e di amore per i boschi e le montagne."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede | calore, generosità, | il coraggio di farsi vedere.",
+    "L'ombra: l'orgoglio, | vivere di applausi.",
+    "La tradizione esoterica | guarda le stelle. | Sul cuore del Leone brilla Regolo, | il piccolo re:",
+    "un re | fra le stelle."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in Leone | non ti chiede di brillare meno.",
+    "Ti chiede di donare la tua luce."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "L'estate dopo | tutta la valle era d'oro, | perfino i tetti. | E nessuno diede un premio.",
+    "Qual è il tuo? | chiese la bambina. | Lui si guardò intorno, e rise. | Non lo so, disse.",
+    "Il Sole non chiede | di essere guardato."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in Leone?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ]
+}

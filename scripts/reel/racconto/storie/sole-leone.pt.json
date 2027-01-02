@@ -1,0 +1,278 @@
+{
+ "id": "sole-leone",
+ "lang": "pt",
+ "planet": "sole",
+ "sign": "leone",
+ "accent": [
+  255,
+  196,
+  40
+ ],
+ "title": [
+  "Sol",
+  "em Leão"
+ ],
+ "labels": {
+  "place": "Leão",
+  "placeKeys": "calor · coragem · coração",
+  "planet": "Sol",
+  "planetKeys": "identidade · vontade · luz",
+  "t1": "Helenística",
+  "t1Text": "o Sol em casa",
+  "t2": "Jyotish",
+  "t2Text": "o rei ama os espaços abertos",
+  "psy": "Psicológica",
+  "psyText": "a coragem de se mostrar",
+  "eso": "Esotérica",
+  "esoText": "um rei entre as estrelas",
+  "cta1": "Você tem o Sol em Leão?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 5.0,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.2,
+   "n": 6,
+   "gap": 0.35,
+   "g": 0.12
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 2.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a summer tale, sunny and amused; she smiles at the man's pride without judging him.",
+  "p2": "Here she is brisk and a little sharp, like the cuts of a sickle; the girl's question is simple, the man's answer proud.",
+  "p3": "Here the voice darkens with the wind, then it falls still; the last question is small, lost, almost whispered.",
+  "p4": "Here she tells the heart of the tale: slow and heavy at first, then surprised, then warmer and warmer like a hand that opens.",
+  "p5": "Here she is bright and happy, a laugh is hidden in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem o Sol em Leão?",
+    "Devem ter lhe dito | que você quer todos os olhares.",
+    "Mas quando ninguém olha, | você ainda dá o seu calor?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Em uma colina dourada, um homem | cultivava o girassol mais alto | de todo o vale. | Todo verão ele ganhava o prêmio.",
+    "As pessoas vinham e olhavam para cima. | E ele ficava ao lado, | como se olhassem | para ele."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Cortou todos os outros. | Toda a água | e toda a luz | para aquela única flor.",
+    "Ela não se sente sozinha? | perguntou uma menina. | Ela é a primeira, disse ele. | É diferente."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Na noite antes da festa | veio o vento. | Sacudiu a colina, | e não havia nada em que se apoiar.",
+    "Ao amanhecer, o grande caule estava quebrado. | E agora, quem vai olhar para mim? | pensou."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ele se sentou no chão | e pegou a flor nos braços. | Era pesada.",
+    "Virou a flor. | Estava cheia de sementes, | centenas de sementes. | Ele nunca tinha reparado.",
+    "Encheu as mãos | e desceu até o vale. | Uma semente para cada jardim, | uma semente para cada mão aberta."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Leão | é o quinto signo: | fogo, domicílio do Sol.",
+    "O calor, a coragem, | a alegria de dar.",
+    "E o Sol é identidade, vontade, | a luz que levamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos | aqui o Sol está em casa. | No mapa natal do mundo | ele está justamente em Leão.",
+    "Também na Índia é o seu signo, | onde age melhor. | Os clássicos falam de força, | e de amor pelas florestas e montanhas."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê | calor, generosidade, | a coragem de se mostrar.",
+    "A sombra: o orgulho, | viver de aplausos.",
+    "A tradição esotérica | olha as estrelas. | No coração do Leão brilha Régulo, | o pequeno rei:",
+    "um rei | entre as estrelas."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "O Sol em Leão | não pede que você brilhe menos.",
+    "Pede que você doe a sua luz."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "No verão seguinte, | o vale inteiro era de ouro, | até os telhados. | E ninguém deu prêmio nenhum.",
+    "Qual é o seu? | perguntou a menina. | Ele olhou em volta, e riu. | Não sei, disse.",
+    "O Sol não pede | para ser olhado."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem o Sol | em Leão?",
+    "Escreva a casa dele nos comentários."
+   ]
+  }
+ ]
+}

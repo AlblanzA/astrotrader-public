@@ -1,0 +1,278 @@
+{
+ "id": "sole-leone",
+ "lang": "es",
+ "planet": "sole",
+ "sign": "leone",
+ "accent": [
+  255,
+  196,
+  40
+ ],
+ "title": [
+  "Sol",
+  "en Leo"
+ ],
+ "labels": {
+  "place": "Leo",
+  "placeKeys": "calidez · valor · corazón",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "el Sol en su casa",
+  "t2": "Jyotish",
+  "t2Text": "el rey ama el campo abierto",
+  "psy": "Psicológica",
+  "psyText": "el valor de dejarse ver",
+  "eso": "Esotérica",
+  "esoText": "un rey entre las estrellas",
+  "cta1": "¿Tienes el Sol en Leo?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 5.0,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.2,
+   "n": 6,
+   "gap": 0.35,
+   "g": 0.12
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 2.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a summer tale, sunny and amused; she smiles at the man's pride without judging him.",
+  "p2": "Here she is brisk and a little sharp, like the cuts of a sickle; the girl's question is simple, the man's answer proud.",
+  "p3": "Here the voice darkens with the wind, then it falls still; the last question is small, lost, almost whispered.",
+  "p4": "Here she tells the heart of the tale: slow and heavy at first, then surprised, then warmer and warmer like a hand that opens.",
+  "p5": "Here she is bright and happy, a laugh is hidden in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en Leo?",
+    "Te habrán dicho | que quieres todas las miradas.",
+    "Pero cuando nadie mira, | ¿sigues dando tu calor?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "En una colina dorada, un hombre | cultivaba el girasol más alto | de todo el valle. | Cada verano ganaba el premio.",
+    "La gente venía y levantaba la vista. | Y él se ponía a su lado, | como si lo miraran | a él."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Cortó todos los demás. | Toda el agua | y toda la luz | para esa única flor.",
+    "¿No se siente sola? | preguntó una niña. | Es la primera, dijo él. | Es distinto."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "La noche antes de la fiesta | llegó el viento. | Sacudió la colina, | y no había nada en que apoyarse.",
+    "Al alba, el gran tallo estaba roto. | ¿Y ahora quién me mirará? | pensó."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Se sentó en el suelo | y tomó la flor en sus brazos. | Pesaba mucho.",
+    "Le dio la vuelta. | Estaba llena de semillas, | cientos de semillas. | Nunca se había fijado.",
+    "Se llenó las manos | y bajó al valle. | Una semilla para cada jardín, | una semilla para cada mano abierta."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Leo | es el quinto signo: | fuego, domicilio del Sol.",
+    "La calidez, el valor, | la alegría de dar.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | aquí el Sol está en su casa. | En la carta natal del mundo | está justo en Leo.",
+    "También en la India es su signo, | donde actúa mejor. | Los clásicos hablan de fuerza, | y de amor por los bosques y las montañas."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve | calidez, generosidad, | el valor de dejarse ver.",
+    "La sombra: el orgullo, | vivir del aplauso.",
+    "La tradición esotérica | mira las estrellas. | En el corazón del León brilla Régulo, | el pequeño rey:",
+    "un rey | entre las estrellas."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en Leo | no te pide brillar menos.",
+    "Te pide regalar tu luz."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Al verano siguiente, | todo el valle era de oro, | hasta los tejados. | Y nadie dio ningún premio.",
+    "¿Cuál es el tuyo? | preguntó la niña. | Él miró a su alrededor, y se rio. | No lo sé, dijo.",
+    "El Sol no pide | que lo miren."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en Leo?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ]
+}

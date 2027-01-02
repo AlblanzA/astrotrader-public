@@ -1,0 +1,278 @@
+{
+ "id": "sole-leone",
+ "lang": "ja",
+ "planet": "sole",
+ "sign": "leone",
+ "accent": [
+  255,
+  196,
+  40
+ ],
+ "title": [
+  "太陽",
+  "獅子座"
+ ],
+ "labels": {
+  "place": "獅子座",
+  "placeKeys": "温かさ · 勇気 · 心",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "わが家にいる太陽",
+  "t2": "ジョーティシュ",
+  "t2Text": "王は広い野を愛する",
+  "psy": "心理",
+  "psyText": "人前に立つ勇気",
+  "eso": "秘教",
+  "esoText": "星々のなかの王",
+  "cta1": "あなたの太陽は獅子座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 5.0,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.2,
+   "n": 6,
+   "gap": 0.35,
+   "g": 0.12
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 2.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a summer tale, sunny and amused; she smiles at the man's pride without judging him.",
+  "p2": "Here she is brisk and a little sharp, like the cuts of a sickle; the girl's question is simple, the man's answer proud.",
+  "p3": "Here the voice darkens with the wind, then it falls still; the last question is small, lost, almost whispered.",
+  "p4": "Here she tells the heart of the tale: slow and heavy at first, then surprised, then warmer and warmer like a hand that opens.",
+  "p5": "Here she is bright and happy, a laugh is hidden in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は獅子座にありますか。",
+    "きっと言われたでしょう。 | みんなの目を集めたい人だと。",
+    "でも、誰も見ていない時も、 | 温かさを配っていますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "金色の丘に、男がいました。 | 育てていたのは、 | 谷でいちばん高いひまわり。 | 夏のたびに、賞をもらいました。",
+    "人々は来て、見上げます。 | 彼はその横に立ちました。 | まるで、自分が | 見られているように。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "ほかの花は、みんな切りました。 | 水もすべて、 | 光もすべて、 | その一輪のために。",
+    "さみしくないの？ | と、女の子が聞きました。 | 一番なんだ、と男は言います。 | それとは違うよ。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "祭りの前の夜、 | 風が来ました。 | 丘がゆれます。 | 支えは、ありません。",
+    "夜明け、高い茎は折れていました。 | もう誰が僕を見るだろう。 | 彼は思いました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "彼は地面に座って、 | 花を腕に抱きました。 | 重たい花でした。",
+    "裏返してみると、 | 種がぎっしり。 | 何百もの種です。 | 見たことが、なかったのです。",
+    "両手いっぱいにすくって、 | 谷へおりました。 | どの庭にも、種をひとつ。 | どの手にも、種をひとつ。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で獅子座は、 | 五番目のサイン。 | 火のサイン、太陽のドミサイルです。",
+    "温かさと勇気、 | 与える喜び。",
+    "そして太陽は、自分らしさと意志、 | 私たちの光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、 | 太陽はここでは、わが家にいます。 | 世界の誕生図でも、 | 獅子座にあります。",
+    "インドでも、ここは自分のサイン。 | 最もよく働く場所です。 | 古典が語るのは、力と、 | 森と山への愛です。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、 | 温かさと、気前のよさ、 | 人前に立つ勇気。",
+    "影は、誇りの高さ。 | 拍手で生きること。",
+    "秘教の伝統は、 | 星を見つめます。 | 獅子の心臓に輝くのは、 | 小さな王、レグルス。",
+    "星々のなかの、 | 王です。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "獅子座の太陽は、 | 輝くなとは言いません。",
+    "その光を、分けてあげて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "次の夏、 | 谷じゅうが金色でした。 | 屋根の上までも。 | 賞は、もうありません。",
+    "あなたのはどれ？ | と、女の子が聞きました。 | 彼は見まわして、笑いました。 | わからないよ。",
+    "太陽は、見てほしいと | 頼みません。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 獅子座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "id": "sole-leone",
+ "lang": "zh",
+ "planet": "sole",
+ "sign": "leone",
+ "accent": [
+  255,
+  196,
+  40
+ ],
+ "title": [
+  "太陽",
+  "在獅子座"
+ ],
+ "labels": {
+  "place": "獅子座",
+  "placeKeys": "溫暖 · 勇氣 · 心",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "太陽在自己家",
+  "t2": "吠陀占星",
+  "t2Text": "王者愛曠野",
+  "psy": "心理",
+  "psyText": "敢於被看見",
+  "eso": "秘傳",
+  "esoText": "群星中的王者",
+  "cta1": "你的太陽在獅子座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 5.0,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.2,
+   "n": 6,
+   "gap": 0.35,
+   "g": 0.12
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 2.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a summer tale, sunny and amused; she smiles at the man's pride without judging him.",
+  "p2": "Here she is brisk and a little sharp, like the cuts of a sickle; the girl's question is simple, the man's answer proud.",
+  "p3": "Here the voice darkens with the wind, then it falls still; the last question is small, lost, almost whispered.",
+  "p4": "Here she tells the heart of the tale: slow and heavy at first, then surprised, then warmer and warmer like a hand that opens.",
+  "p5": "Here she is bright and happy, a laugh is hidden in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在獅子座嗎？",
+    "人們常說， | 你想要所有人的目光。",
+    "可是，沒有人看的時候， | 你還會給出溫暖嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "金色的山丘上，有一個人， | 他種的向日葵 | 是山谷裡最高的。 | 每年夏天，他都得獎。",
+    "人們來了，抬頭仰望。 | 他就站在旁邊， | 好像大家看的 | 是他。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "他砍掉了其他所有的花。 | 所有的水， | 所有的光， | 都給這一朵。",
+    "它不孤單嗎？ | 一個小女孩問。 | 它是第一名，他說。 | 那不一樣。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "節日的前一夜， | 起風了。 | 風搖動整座山丘， | 它沒有東西可以依靠。",
+    "天亮時，高高的花莖斷了。 | 現在，還有誰會看我？ | 他想。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "他坐在地上， | 把花抱進懷裡。 | 它好重。",
+    "他把花轉過來。 | 裡面全是種子， | 有好幾百顆。 | 他從來沒有看過。",
+    "他捧起滿滿一把， | 走下山谷。 | 每個花園一顆種子， | 每隻張開的手一顆種子。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，獅子座 | 是第五個星座： | 屬火，是太陽的廟。",
+    "溫暖、勇氣， | 還有給予的快樂。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中， | 太陽在這裡回到了家。 | 在世界的本命盤裡， | 它就在獅子座。",
+    "在印度，這也是它的星座， | 它在這裡發揮得最好。 | 經典說到力量， | 也說到對森林和高山的愛。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是 | 溫暖、慷慨， | 和被人看見的勇氣。",
+    "陰影面：驕傲， | 靠掌聲活著。",
+    "秘傳的傳統 | 注視著星空。 | 獅子的心臟上有一顆亮星， | 名字叫小王：",
+    "它是 | 群星中的王者。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "獅子座的太陽 | 並不要你少發光。",
+    "它請你把光送給別人。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "第二年夏天， | 整個山谷都變成金色， | 連屋頂也是。 | 沒有人頒獎。",
+    "哪一朵是你的？ | 小女孩問。 | 他看看四周，笑了。 | 我不知道，他說。",
+    "太陽從不要求 | 被人看見。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在獅子座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ]
+}
