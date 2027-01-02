@@ -756,10 +756,16 @@
    }
   },
   {
-   "id": "luna-vergine"
+   "id": "luna-vergine",
+   "stato": {
+    "in_lavorazione": "2027-01-02 02:47 UTC"
+   }
   },
   {
-   "id": "luna-bilancia"
+   "id": "luna-bilancia",
+   "stato": {
+    "in_lavorazione": "2027-01-02 02:47 UTC"
+   }
   },
   {
    "id": "luna-scorpione"
