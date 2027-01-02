@@ -1,0 +1,241 @@
+{
+ "id": "sole-casa12",
+ "lang": "es",
+ "planet": "sole",
+ "house": 12,
+ "accent": [
+  190,
+  176,
+  255
+ ],
+ "title": [
+  "Sol",
+  "en casa 12"
+ ],
+ "labels": {
+  "place": "Casa 12",
+  "placeKeys": "soledad · secretos · vida interior",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "luz tras la niebla",
+  "t2": "Jyotish",
+  "t2Text": "perderse para encontrarse",
+  "psy": "Psicológica",
+  "psyText": "madurar lejos de las miradas",
+  "eso": "Esotérica",
+  "esoText": "todo amanecer empieza abajo",
+  "cta1": "¿Tienes el Sol en casa 12?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.8,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of high mountains, airy and bright, with the joy of people singing as they cross.",
+  "p2": "Here she lowers her voice, as if sharing a secret before dawn; then the traveller is curious and the answer is careless and light.",
+  "p3": "Here the voice grows quiet and lonely, close to the microphone; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: slow at first, then amazed, holding her breath, and at the end a tender discovery.",
+  "p5": "Here she is warm and smiling, moved by something simple; the last sentence is calm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en la casa doce?",
+    "Te habrán dicho | que te escondes demasiado.",
+    "Pero ¿alguien te ha dicho | cuánta luz llevas?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "En lo alto de las montañas, | entre dos paredes de roca, | había un puente de hierba trenzada.",
+    "Cada mañana | todo el pueblo lo cruzaba, | cantando."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Nadie sabía | que antes del alba, en la niebla, | un hombre trenzaba sus cuerdas, | una por una.",
+    "¿Quién cuida este puente? | preguntó un viajero. | Nadie, le dijeron. | Se sostiene solo."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Él estaba allí, con su cesto. | No dijo nada.",
+    "Pero aquella noche | la cuerda le pesaba en las manos. | Nadie, pensó. | Quizá yo no soy nadie."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Perdió la noción del tiempo. | El sol salió a su espalda, | y él seguía en el puente.",
+    "Y allí, delante de él, | sobre la niebla, había un gigante, | con un anillo de colores | alrededor de la cabeza.",
+    "Él alzó una mano. | El gigante alzó la mano. | Era él."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa doce | es el cielo recién salido, | aún bajo en el este.",
+    "Soledad, secretos, | vida interior.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | es un lugar duro: | origen humilde, años trabajosos. | La luz está, | pero no llega.",
+    "En la India es la casa | de las pérdidas y las tierras lejanas. | Pero también de la liberación: | lo que pierde el ego, | puede ganarlo el espíritu."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología dice: | la identidad madura sin testigos, | en la soledad, en la imaginación, | en el servicio sin aplausos.",
+    "Hace falta tiempo | para reconocer la propia luz: | los demás rara vez la nombran.",
+    "La tradición esotérica | recuerda la hora. | Con el Sol aquí | se nace | poco después del amanecer,",
+    "y todo amanecer | empieza abajo."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en la casa doce | no te pide aplausos.",
+    "Te pide ver tu propia luz."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Se rio, | solo, por encima de las nubes.",
+    "Sigue trenzando el puente, | y nadie lo sabe todavía. | Pero ahora espera al sol, | y saluda a su propia luz.",
+    "La niebla | no apaga el Sol."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en la casa doce?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ]
+}

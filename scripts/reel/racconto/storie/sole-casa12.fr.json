@@ -1,0 +1,241 @@
+{
+ "id": "sole-casa12",
+ "lang": "fr",
+ "planet": "sole",
+ "house": 12,
+ "accent": [
+  190,
+  176,
+  255
+ ],
+ "title": [
+  "Soleil",
+  "en maison 12"
+ ],
+ "labels": {
+  "place": "Maison 12",
+  "placeKeys": "solitude · secrets · vie intérieure",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "la lumière derrière la brume",
+  "t2": "Jyotish",
+  "t2Text": "se perdre, pour se trouver",
+  "psy": "Psychologique",
+  "psyText": "mûrir loin des regards",
+  "eso": "Ésotérique",
+  "esoText": "l'aurore commence tout en bas",
+  "cta1": "As-tu le Soleil en maison 12 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.8,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of high mountains, airy and bright, with the joy of people singing as they cross.",
+  "p2": "Here she lowers her voice, as if sharing a secret before dawn; then the traveller is curious and the answer is careless and light.",
+  "p3": "Here the voice grows quiet and lonely, close to the microphone; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: slow at first, then amazed, holding her breath, and at the end a tender discovery.",
+  "p5": "Here she is warm and smiling, moved by something simple; the last sentence is calm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en maison douze ?",
+    "On t'a sans doute dit | que tu te caches trop.",
+    "Mais t'a-t-on déjà dit | quelle lumière tu portes ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Là-haut, dans les montagnes, | entre deux parois de roche, | il y avait un pont d'herbe tressée.",
+    "Chaque matin, | tout le village le traversait | en chantant."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Personne ne savait | qu'avant l'aube, dans la brume, | un homme en tressait les cordes, | une à une.",
+    "Qui prend soin de ce pont ? | demanda un voyageur. | Personne, lui dit-on. | Il tient tout seul."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Il était là, avec son panier. | Il ne dit rien.",
+    "Mais cette nuit-là, | la corde pesait dans ses mains. | Personne, pensa-t-il. | Peut-être ne suis-je personne."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Il ne vit pas passer les heures. | Le soleil se leva derrière lui, | et il était encore sur le pont.",
+    "Et là, devant lui, | sur la brume, se tenait un géant, | avec un anneau de couleurs | autour de la tête.",
+    "Il leva la main. | Le géant leva la main. | C'était lui."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison douze, | c'est le ciel tout juste levé, | encore bas à l'est.",
+    "Solitude, secrets, | vie intérieure.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | c'est un lieu dur : | origine humble, années laborieuses. | La lumière est là, | mais elle n'arrive pas.",
+    "En Inde, c'est la maison | des pertes et des terres lointaines. | Mais aussi de la libération : | ce que l'ego perd, | l'esprit peut le gagner."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie dit : | l'identité mûrit loin des regards, | dans la solitude, dans l'imagination, | dans le service sans applaudissements.",
+    "Il faut du temps | pour reconnaître sa lumière : | les autres la nomment rarement.",
+    "La tradition ésotérique | se souvient de l'heure. | Avec le Soleil ici, | on naît | peu après le lever du soleil,",
+    "et chaque aurore | commence tout en bas."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en maison douze | ne demande pas de bravos.",
+    "Il te demande de voir ta lumière."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Il se mit à rire, | seul, au-dessus des nuages.",
+    "Il tresse encore le pont, | et personne ne le sait. | Mais maintenant il attend le soleil, | et salue sa propre lumière.",
+    "La brume | n'éteint pas le Soleil."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en maison douze ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ]
+}

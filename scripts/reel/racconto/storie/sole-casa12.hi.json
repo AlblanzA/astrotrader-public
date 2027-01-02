@@ -1,0 +1,241 @@
+{
+ "id": "sole-casa12",
+ "lang": "hi",
+ "planet": "sole",
+ "house": 12,
+ "accent": [
+  190,
+  176,
+  255
+ ],
+ "title": [
+  "सूर्य",
+  "द्वादश भाव में"
+ ],
+ "labels": {
+  "place": "बारहवाँ भाव",
+  "placeKeys": "एकांत · रहस्य · भीतर का जीवन",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "धुंध के पीछे प्रकाश",
+  "t2": "ज्योतिष",
+  "t2Text": "खोकर स्वयं को पाना",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "नज़रों से दूर पकना",
+  "eso": "गूढ़",
+  "esoText": "हर सूर्योदय नीचे से शुरू",
+  "cta1": "क्या आपका सूर्य बारहवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.8,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of high mountains, airy and bright, with the joy of people singing as they cross.",
+  "p2": "Here she lowers her voice, as if sharing a secret before dawn; then the traveller is curious and the answer is careless and light.",
+  "p3": "Here the voice grows quiet and lonely, close to the microphone; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: slow at first, then amazed, holding her breath, and at the end a tender discovery.",
+  "p5": "Here she is warm and smiling, moved by something simple; the last sentence is calm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य बारहवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप बहुत छिपते हैं।",
+    "पर क्या किसी ने बताया | कि आपमें कितना प्रकाश है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "ऊँचे पहाड़ों में, | दो चट्टानों के बीच, | घास से बुना एक पुल था।",
+    "हर सुबह | पूरा गाँव गाते हुए | उसे पार करता था।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "कोई नहीं जानता था | कि भोर से पहले, धुंध में, | एक आदमी उसकी रस्सियाँ बुनता है, | एक के बाद एक।",
+    "इस पुल की देखभाल कौन करता है? | एक यात्री ने पूछा। | कोई नहीं, लोगों ने कहा। | यह अपने आप टिका है।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "वह वहीं था, अपनी टोकरी के साथ। | उसने कुछ नहीं कहा।",
+    "पर उस रात | रस्सी उसके हाथों में भारी लगी। | कोई नहीं, उसने सोचा। | शायद मैं कोई नहीं हूँ।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "उसे समय का ध्यान न रहा। | सूरज उसकी पीठ के पीछे उगा, | और वह अब भी पुल पर था।",
+    "और वहाँ, उसके सामने, | धुंध पर एक विशाल आकृति खड़ी थी, | जिसके सिर के चारों ओर | रंगों का एक घेरा था।",
+    "उसने हाथ उठाया। | उस आकृति ने भी हाथ उठाया। | वह वही था।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में बारहवाँ भाव | वह आकाश है जो अभी-अभी उगा है, | पूर्व में अब भी नीचे।",
+    "एकांत, रहस्य, | भीतर का जीवन।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम लिए चलते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | यह कठोर स्थान है: | साधारण मूल, परिश्रम के वर्ष। | प्रकाश है, | पर पहुँचता नहीं।",
+    "भारत में यह भाव है | हानि का, और दूर देशों का। | पर मोक्ष का भी: | जो अहं खोता है, | उसे आत्मा पा सकती है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान कहता है: | पहचान नज़रों से दूर पकती है, | एकांत में, कल्पना में, | बिना तालियों की सेवा में।",
+    "अपना प्रकाश पहचानने में | समय लगता है: | दूसरे उसे कम ही बताते हैं।",
+    "गूढ़ परंपरा को | वह घड़ी याद है। | यहाँ सूर्य हो तो | जन्म होता है | सूर्योदय के कुछ ही बाद,",
+    "और हर सूर्योदय | नीचे से शुरू होता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "बारहवें भाव का सूर्य | तालियाँ नहीं माँगता।",
+    "वह कहता है: अपना प्रकाश देखिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह हँस पड़ा, | अकेला, बादलों के ऊपर।",
+    "वह आज भी पुल बुनता है, | और आज भी कोई नहीं जानता। | पर अब वह सूरज का इंतज़ार करता है, | और अपने प्रकाश को नमस्ते कहता है।",
+    "धुंध | सूर्य को नहीं बुझाती।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | बारहवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखिए।"
+   ]
+  }
+ ]
+}

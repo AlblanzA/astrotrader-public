@@ -1,0 +1,241 @@
+{
+ "id": "sole-casa12",
+ "lang": "ja",
+ "planet": "sole",
+ "house": 12,
+ "accent": [
+  190,
+  176,
+  255
+ ],
+ "title": [
+  "太陽",
+  "第12ハウス"
+ ],
+ "labels": {
+  "place": "第12ハウス",
+  "placeKeys": "孤独 · 秘密 · 内なる暮らし",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "霧の向こうの光",
+  "t2": "ジョーティシュ",
+  "t2Text": "自分を失い、出会う",
+  "psy": "心理",
+  "psyText": "人目のない所で熟す",
+  "eso": "秘教",
+  "esoText": "日の出は低い所から",
+  "cta1": "あなたの太陽は第12ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.8,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of high mountains, airy and bright, with the joy of people singing as they cross.",
+  "p2": "Here she lowers her voice, as if sharing a secret before dawn; then the traveller is curious and the answer is careless and light.",
+  "p3": "Here the voice grows quiet and lonely, close to the microphone; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: slow at first, then amazed, holding her breath, and at the end a tender discovery.",
+  "p5": "Here she is warm and smiling, moved by something simple; the last sentence is calm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は第十二ハウスにありますか。",
+    "きっと言われたでしょう。 | 隠れてばかりいる、と。",
+    "でも、どれほどの光を持っているか、 | 聞いたことはありますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "高い山の上、 | ふたつの崖のあいだに、 | 草で編んだ橋がありました。",
+    "毎朝、 | 村のみんなが歌いながら、 | その橋を渡りました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "誰も知りませんでした。 | 夜明け前、霧の中で、 | ひとりの男が縄を編み直し、 | 橋を守っていることを。",
+    "この橋は、誰が守っているのですか、 | と旅人がたずねました。 | 誰も、とみんなは言いました。 | ひとりでに、もっているのさ。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "彼は、籠を背負って、そこにいました。 | 何も言いませんでした。",
+    "でもその夜、 | 縄は、手の中で重くなりました。 | 誰も、と彼は思いました。 | 私は、誰でもないのかもしれない。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "彼は時間を忘れていました。 | 背中から太陽が昇っても、 | まだ橋の上にいました。",
+    "すると、目の前の霧に、 | 大きな人が立っていました。 | 頭のまわりには、 | 虹色の輪がありました。",
+    "彼は手を上げました。 | 大きな人も、手を上げました。 | それは、彼自身でした。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第十二ハウスは、 | 昇ったばかりの空。 | まだ東の低い所にあります。",
+    "孤独、秘密、 | 内なる暮らし。",
+    "そして太陽は、自分らしさと意志、 | 私たちの光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、 | ここは厳しい場所。 | 慎ましい生まれと、苦労の年月。 | 光はあるのに、 | 届かないのです。",
+    "インドでは、 | 失うことと、遠い土地のハウス。 | けれど、解き放たれる場所でもある。 | 自我が失うものを、 | 魂が得ることもあります。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学は言います。 | 自分は、人目のない所で熟す。 | 孤独の中で、想像の中で、 | 拍手を求めない働きの中で。",
+    "自分の光に気づくには、 | 時間がかかります。 | 人は、めったに言ってくれないから。",
+    "秘教の伝統は、 | 時刻を覚えています。 | ここに太陽がある人は、 | 日の出の少しあとに | 生まれます。",
+    "どの日の出も、 | 低い所から始まります。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十二ハウスの太陽は、 | 拍手を求めません。",
+    "光を、見て。あなたの光を。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "彼は笑いました。 | ひとり、雲の上で。",
+    "今も、橋を編んでいます。 | 今も、誰も知りません。 | でも今は、太陽を待って、 | 自分の光に、挨拶をします。",
+    "霧は、 | 太陽を消せません。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 第十二ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ]
+}

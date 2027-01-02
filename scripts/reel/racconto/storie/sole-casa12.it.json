@@ -1,0 +1,241 @@
+{
+ "id": "sole-casa12",
+ "lang": "it",
+ "planet": "sole",
+ "house": 12,
+ "accent": [
+  190,
+  176,
+  255
+ ],
+ "title": [
+  "Sole",
+  "in casa 12"
+ ],
+ "labels": {
+  "place": "Casa 12",
+  "placeKeys": "solitudine · segreti · vita interiore",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "luce dietro la nebbia",
+  "t2": "Jyotish",
+  "t2Text": "perdersi, per trovarsi",
+  "psy": "Psicologica",
+  "psyText": "maturare lontano dagli occhi",
+  "eso": "Esoterica",
+  "esoText": "ogni alba comincia dal basso",
+  "cta1": "Hai il Sole in casa 12?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.8,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of high mountains, airy and bright, with the joy of people singing as they cross.",
+  "p2": "Here she lowers her voice, as if sharing a secret before dawn; then the traveller is curious and the answer is careless and light.",
+  "p3": "Here the voice grows quiet and lonely, close to the microphone; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: slow at first, then amazed, holding her breath, and at the end a tender discovery.",
+  "p5": "Here she is warm and smiling, moved by something simple; the last sentence is calm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in casa dodici?",
+    "Ti avranno detto | che ti nascondi troppo.",
+    "Ma qualcuno ti ha mai detto | quanta luce porti?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "In alto, fra le montagne, | fra due pareti di roccia, | c'era un ponte d'erba intrecciata.",
+    "Ogni mattina | tutto il paese lo attraversava, | cantando."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Nessuno sapeva | che prima dell'alba, nella nebbia, | un uomo ne intrecciava le funi, | una per una.",
+    "Chi si prende cura di questo ponte? | chiese un viandante. | Nessuno, risposero. | Si regge da solo."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Lui era lì, con il suo cesto. | Non disse niente.",
+    "Ma quella notte | la fune gli pesava fra le mani. | Nessuno, pensò. | Forse io non sono nessuno."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Perse il conto delle ore. | Il sole sorse alle sue spalle, | e lui era ancora sul ponte.",
+    "E lì, davanti a lui, | sulla nebbia, c'era un gigante, | con un anello di colori | attorno alla testa.",
+    "Lui alzò una mano. | Il gigante alzò la mano. | Era lui."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa dodici | è il cielo appena sorto, | ancora basso a est.",
+    "Solitudine, segreti, | vita interiore.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | è un luogo duro: | origini umili, anni faticosi. | La luce c'è, | ma non arriva.",
+    "In India è la casa | delle perdite e delle terre lontane. | Ma anche della liberazione: | ciò che l'ego perde, | lo spirito può guadagnare."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia dice: | l'identità matura lontano dagli occhi, | nella solitudine, nell'immaginazione, | nel servizio senza applausi.",
+    "Serve tempo | per riconoscere la propria luce: | gli altri di rado la nominano.",
+    "La tradizione esoterica | ricorda l'ora. | Con il Sole qui | si nasce | poco dopo l'alba,",
+    "e ogni alba | comincia dal basso."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in casa dodici | non ti chiede applausi.",
+    "Ti chiede di vedere la tua luce."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Rise, | da solo, sopra le nuvole.",
+    "Intreccia ancora il ponte, | e ancora nessuno lo sa. | Ma adesso aspetta il sole, | e saluta la sua luce.",
+    "La nebbia | non spegne il Sole."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in casa dodici?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ]
+}

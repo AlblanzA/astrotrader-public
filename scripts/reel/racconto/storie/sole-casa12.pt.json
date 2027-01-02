@@ -1,0 +1,241 @@
+{
+ "id": "sole-casa12",
+ "lang": "pt",
+ "planet": "sole",
+ "house": 12,
+ "accent": [
+  190,
+  176,
+  255
+ ],
+ "title": [
+  "Sol",
+  "na casa 12"
+ ],
+ "labels": {
+  "place": "Casa 12",
+  "placeKeys": "solidão · segredos · vida interior",
+  "planet": "Sol",
+  "planetKeys": "identidade · vontade · luz",
+  "t1": "Helenística",
+  "t1Text": "luz atrás da névoa",
+  "t2": "Jyotish",
+  "t2Text": "perder-se para se encontrar",
+  "psy": "Psicológica",
+  "psyText": "amadurecer longe dos olhares",
+  "eso": "Esotérica",
+  "esoText": "todo amanhecer começa embaixo",
+  "cta1": "Você tem o Sol na casa 12?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.8,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of high mountains, airy and bright, with the joy of people singing as they cross.",
+  "p2": "Here she lowers her voice, as if sharing a secret before dawn; then the traveller is curious and the answer is careless and light.",
+  "p3": "Here the voice grows quiet and lonely, close to the microphone; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: slow at first, then amazed, holding her breath, and at the end a tender discovery.",
+  "p5": "Here she is warm and smiling, moved by something simple; the last sentence is calm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem o Sol na casa doze?",
+    "Devem ter lhe dito | que você se esconde demais.",
+    "Mas alguém já lhe disse | quanta luz você leva?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "No alto das montanhas, | entre duas paredes de pedra, | havia uma ponte de capim trançado.",
+    "Toda manhã | a vila inteira a atravessava, | cantando."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ninguém sabia | que antes do amanhecer, na névoa, | um homem trançava as suas cordas, | uma por uma.",
+    "Quem cuida desta ponte? | perguntou um viajante. | Ninguém, responderam. | Ela se sustenta sozinha."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Ele estava ali, com o seu cesto. | Não disse nada.",
+    "Mas naquela noite | a corda lhe pesava nas mãos. | Ninguém, pensou. | Talvez eu não seja ninguém."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ele perdeu a noção do tempo. | O sol nasceu às suas costas, | e ele ainda estava na ponte.",
+    "E ali, na frente dele, | sobre a névoa, havia um gigante, | com um anel de cores | em volta da cabeça.",
+    "Ele levantou a mão. | O gigante levantou a mão. | Era ele."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa doze | é o céu que acabou de nascer, | ainda baixo no leste.",
+    "Solidão, segredos, | vida interior.",
+    "E o Sol é identidade, vontade, | a luz que levamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos | é um lugar duro: | origem humilde, anos trabalhosos. | A luz existe, | mas não chega.",
+    "Na Índia é a casa | das perdas e das terras distantes. | Mas também da libertação: | o que o ego perde, | o espírito pode ganhar."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia diz: | a identidade amadurece sem plateia, | na solidão, na imaginação, | no serviço sem aplausos.",
+    "É preciso tempo | para reconhecer a própria luz: | os outros raramente a nomeiam.",
+    "A tradição esotérica | lembra a hora. | Com o Sol aqui, | nasce-se | pouco depois do amanhecer,",
+    "e todo amanhecer | começa embaixo."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "O Sol na casa doze | não pede aplausos.",
+    "Ele pede que você veja a sua luz."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ele riu, | sozinho, acima das nuvens.",
+    "Ele ainda trança a ponte, | e ainda ninguém sabe. | Mas agora espera o sol, | e saúda a sua própria luz.",
+    "A névoa | não apaga o Sol."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem o Sol | na casa doze?",
+    "Escreva o signo dele nos comentários."
+   ]
+  }
+ ]
+}

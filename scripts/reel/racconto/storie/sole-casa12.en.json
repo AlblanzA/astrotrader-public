@@ -1,0 +1,241 @@
+{
+ "id": "sole-casa12",
+ "lang": "en",
+ "planet": "sole",
+ "house": 12,
+ "accent": [
+  190,
+  176,
+  255
+ ],
+ "title": [
+  "The Sun",
+  "in the 12th house"
+ ],
+ "labels": {
+  "place": "12th house",
+  "placeKeys": "solitude · secrets · inner life",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "light behind the mist",
+  "t2": "Jyotish",
+  "t2Text": "losing oneself, to be found",
+  "psy": "Psychological",
+  "psyText": "ripening out of sight",
+  "eso": "Esoteric",
+  "esoText": "every sunrise begins low",
+  "cta1": "Is your Sun in the 12th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.8,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of high mountains, airy and bright, with the joy of people singing as they cross.",
+  "p2": "Here she lowers her voice, as if sharing a secret before dawn; then the traveller is curious and the answer is careless and light.",
+  "p3": "Here the voice grows quiet and lonely, close to the microphone; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: slow at first, then amazed, holding her breath, and at the end a tender discovery.",
+  "p5": "Here she is warm and smiling, moved by something simple; the last sentence is calm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in the twelfth house?",
+    "You were probably told | that you hide too much.",
+    "But has anyone told you | how much light you carry?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "High in the mountains, | between two cliffs, | there was a bridge woven of grass.",
+    "Every morning | the whole village crossed it, | singing."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "No one knew | that before dawn, in the mist, | a man wove its ropes again, | one by one.",
+    "Who looks after this bridge? | asked a traveller. | No one, they said. | It holds by itself."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "He was there, with his basket. | He said nothing.",
+    "But that night | the rope was heavy in his hands. | No one, he thought. | Perhaps I am no one."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "He lost track of time. | The sun rose behind him, | and he was still on the bridge.",
+    "And there, in front of him, | on the mist, stood a giant, | with a ring of colours | around its head.",
+    "He raised a hand. | The giant raised its hand. | It was him."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology the twelfth house | is the sky that has just risen, | still low in the east.",
+    "Solitude, secrets, | inner life.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | it is a hard place: | humble origins, laborious years. | The light is there, | but it does not reach.",
+    "In India it is the house | of losses and distant lands. | But also of liberation: | what the ego loses, | the spirit may gain."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology says: | identity ripens out of sight, | in solitude, in imagination, | in service without applause.",
+    "It takes time | to recognise your own light: | others rarely name it.",
+    "The esoteric tradition | remembers the hour. | With the Sun here | you are born | soon after sunrise,",
+    "and every sunrise | begins low."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in the twelfth house | does not ask for applause.",
+    "It asks you to see your own light."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "He laughed, | alone, above the clouds.",
+    "He still weaves the bridge, | and still no one knows. | But now he waits for the sun, | and greets his own light.",
+    "The mist | does not put out the Sun."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in the twelfth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ]
+}

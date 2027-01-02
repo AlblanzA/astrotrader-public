@@ -1,0 +1,241 @@
+{
+ "id": "sole-casa12",
+ "lang": "zh",
+ "planet": "sole",
+ "house": 12,
+ "accent": [
+  190,
+  176,
+  255
+ ],
+ "title": [
+  "太陽",
+  "在第12宮"
+ ],
+ "labels": {
+  "place": "第12宮",
+  "placeKeys": "獨處 · 秘密 · 內在生活",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "霧後之光",
+  "t2": "吠陀占星",
+  "t2Text": "失去自己，才找到自己",
+  "psy": "心理",
+  "psyText": "在視線之外成熟",
+  "eso": "秘傳",
+  "esoText": "日出都從低處開始",
+  "cta1": "你的太陽在第12宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.8,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of high mountains, airy and bright, with the joy of people singing as they cross.",
+  "p2": "Here she lowers her voice, as if sharing a secret before dawn; then the traveller is curious and the answer is careless and light.",
+  "p3": "Here the voice grows quiet and lonely, close to the microphone; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: slow at first, then amazed, holding her breath, and at the end a tender discovery.",
+  "p5": "Here she is warm and smiling, moved by something simple; the last sentence is calm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在第十二宮嗎？",
+    "人們常說， | 你太愛躲起來。",
+    "可是有人告訴過你， | 你帶著多少光嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "在高高的山上， | 兩座懸崖之間， | 有一座用草編成的橋。",
+    "每天早晨， | 全村的人唱著歌， | 從橋上走過。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "誰也不知道， | 天亮之前，在霧裡， | 有一個人重新編著繩索， | 一根接著一根。",
+    "是誰在照看這座橋？ | 一位旅人問。 | 沒有人，他們說。 | 橋自己就很結實。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "他就在旁邊，背著籃子。 | 他什麼也沒說。",
+    "可是那天夜裡， | 繩子在他手中變得很重。 | 沒有人，他想。 | 也許，我誰也不是。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "他忘記了時間。 | 太陽從他背後升起， | 而他還在橋上。",
+    "就在他的面前， | 霧上站著一個巨人， | 有一圈彩色的光環， | 圍繞在頭上。",
+    "他舉起一隻手。 | 巨人也舉起了手。 | 原來，那就是他自己。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第十二宮 | 是剛剛升起的天空， | 仍低懸在東方。",
+    "獨處、秘密、 | 內在的生活。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中， | 這是一個艱苦的位置： | 出身寒微，歲月勞碌。 | 光在那裡， | 卻照不到。",
+    "在印度，這是 | 損失與遠方的宮位。 | 但它也代表解脫： | 小我所失去的， | 精神或許能得到。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學說： | 自我在視線之外成熟， | 在獨處中，在想像裡， | 在不求掌聲的付出中。",
+    "認出自己的光， | 需要時間， | 因為別人很少說起它。",
+    "秘傳的傳統 | 記得那個時辰。 | 太陽在此的人， | 出生在 | 日出後不久，",
+    "而每一次日出， | 都從低處開始。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十二宮的太陽 | 並不向你要掌聲。",
+    "它請你看見自己的光。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "他笑了， | 獨自一人，在雲海之上。",
+    "他仍然在編那座橋， | 仍然沒有人知道。 | 但現在，他會等太陽升起， | 向自己的光問好。",
+    "霧， | 不能熄滅太陽。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在第十二宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ]
+}

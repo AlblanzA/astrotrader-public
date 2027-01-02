@@ -1,0 +1,241 @@
+{
+ "id": "sole-casa12",
+ "lang": "ru",
+ "planet": "sole",
+ "house": 12,
+ "accent": [
+  190,
+  176,
+  255
+ ],
+ "title": [
+  "Солнце",
+  "в 12-м доме"
+ ],
+ "labels": {
+  "place": "12-й дом",
+  "placeKeys": "уединение · тайны · душа",
+  "planet": "Солнце",
+  "planetKeys": "личность · воля · свет",
+  "t1": "Эллинистическая",
+  "t1Text": "свет за туманом",
+  "t2": "Джйотиш",
+  "t2Text": "потерять и найти себя",
+  "psy": "Психологическая",
+  "psyText": "зреть вдали от глаз",
+  "eso": "Эзотерическая",
+  "esoText": "рассвет начинается внизу",
+  "cta1": "Ваше Солнце в 12-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.8,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of high mountains, airy and bright, with the joy of people singing as they cross.",
+  "p2": "Here she lowers her voice, as if sharing a secret before dawn; then the traveller is curious and the answer is careless and light.",
+  "p3": "Here the voice grows quiet and lonely, close to the microphone; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: slow at first, then amazed, holding her breath, and at the end a tender discovery.",
+  "p5": "Here she is warm and smiling, moved by something simple; the last sentence is calm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Солнце в двенадцатом доме?",
+    "Вам наверняка говорили, | что вы слишком прячетесь.",
+    "Но говорил ли вам кто-нибудь, | сколько света вы несёте?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Высоко в горах, | между двумя скалами, | висел мост, сплетённый из травы.",
+    "Каждое утро | по нему с песней проходила | вся деревня."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Никто не знал, | что перед рассветом, в тумане, | один человек заново плёл канаты, | один за другим.",
+    "Кто заботится об этом мосте? | спросил путник. | Никто, ответили ему. | Он держится сам."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Он стоял рядом, с корзиной. | И ничего не сказал.",
+    "Но в ту ночь | канат был тяжёлым в его руках. | Никто, подумал он. | Может быть, я и есть никто."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Он забыл о времени. | Солнце взошло у него за спиной, | а он всё ещё был на мосту.",
+    "И прямо перед ним, | на тумане, стоял великан, | с разноцветным кольцом | вокруг головы.",
+    "Он поднял руку. | Великан тоже поднял руку. | Это был он сам."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии двенадцатый дом — | это небо, которое только взошло | и ещё низко на востоке.",
+    "Уединение, тайны, | внутренняя жизнь.",
+    "А Солнце — это личность, воля, | свет, который мы несём."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | это тяжёлое место: | скромное начало, трудные годы. | Свет есть, | но он не доходит.",
+    "В Индии это дом | потерь и дальних земель. | Но ещё и освобождения: | то, что теряет эго, | может обрести дух."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология говорит: | личность зреет вдали от глаз, | в уединении, в воображении, | в служении без аплодисментов.",
+    "Нужно время, | чтобы узнать свой свет: | другие редко о нём говорят.",
+    "Эзотерическая традиция | помнит час. | С Солнцем здесь | рождаются | вскоре после восхода,",
+    "а каждый рассвет | начинается внизу."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Солнце | в двенадцатом доме | не просит оваций.",
+    "Оно просит увидеть свой свет."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Он засмеялся, | один, над облаками.",
+    "Он всё так же плетёт мост, | и никто об этом не знает. | Но теперь он ждёт солнце | и приветствует свой свет.",
+    "Туман | не гасит Солнце."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваше Солнце | в двенадцатом доме?",
+    "Напишите его знак в комментариях."
+   ]
+  }
+ ]
+}
