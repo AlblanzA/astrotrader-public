@@ -1,0 +1,282 @@
+{
+ "id": "sole-vergine",
+ "lang": "fr",
+ "planet": "sole",
+ "sign": "vergine",
+ "accent": [
+  246,
+  222,
+  150
+ ],
+ "title": [
+  "Soleil",
+  "en Vierge"
+ ],
+ "labels": {
+  "place": "Vierge",
+  "placeKeys": "soin · précision · méthode",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "le roi vérifie l'inventaire",
+  "t2": "Jyotish",
+  "t2Text": "la lumière devient précise",
+  "psy": "Psychologique",
+  "psyText": "être utile, être entier",
+  "eso": "Ésotérique",
+  "esoText": "on récolte ce qui a mûri",
+  "cta1": "As-tu le Soleil en Vierge ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 5.2,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.25
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 2.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 4.2,
+   "n": 8,
+   "gap": 0.34,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "n": 4,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 3.2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "cta",
+    0
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a cosy city tale, warm and amused, as if showing a little secret room under the street.",
+  "p2": "Here she is quiet and a little dry while he lists his mistakes; the girl's question is light and simple, like a bell.",
+  "p3": "Here a brief smile, then the voice grows heavier, page after page; his thought is small and tired, almost whispered.",
+  "p4": "Here she tells the heart of the tale: silence first, then wonder that grows step by step, until the voice is full of light.",
+  "p5": "Here she is bright and tender, a smile in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en Vierge ?",
+    "On t'a sans doute dit | que pour toi, rien n'est jamais bien.",
+    "Mais le soir, que comptes-tu ? | Seulement ce qui a raté ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Sous la rue, | un cordonnier avait son atelier. | De sa fenêtre, | il ne voyait que des pieds.",
+    "Les bottes rouges, c'était le boulanger, | les petits souliers allaient à l'école. | Il les avait tous réparés."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Chaque soir, il ouvrait un cahier | et notait ses erreurs : | une couture lâche, | un talon de travers.",
+    "Et l'autre cahier, où est-il ? | demanda une petite fille. | Quel autre ? | Celui des choses réussies."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Il rit. Mais cet hiver-là, | le cahier était plein. | Il le lut en entier, | de la première page à la dernière.",
+    "Voilà donc qui je suis, pensa-t-il. | Il éteignit la lampe, | et la neige couvrit la fenêtre."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Puis, un soir, | un bruit au-dessus de sa tête. | Un pas, puis dix, | puis toute la ville.",
+    "Il monta sur un tabouret | et essuya la vitre. | On dansait dans la neige.",
+    "Bottes rouges, petits souliers : | chaque pas était son ouvrage. | Et rien de tout cela | n'était dans le cahier."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la Vierge | est le sixième signe : | terre, domicile de Mercure.",
+    "Le soin, la précision, | le travail bien fait.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | le Soleil est ici l'invité de Mercure : | il travaille avec méthode. | Ils parlent de gens modestes, | dignes de confiance.",
+    "En Inde, Mercure est neutre | envers le Soleil. | Les classiques parlent d'écriture, | de peinture et de mathématiques."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit | le soin, le discernement, | l'amour du travail bien fait.",
+    "L'ombre : | ne voir que ce qui manque.",
+    "La tradition ésotérique | regarde le ciel des moissons. | Dans la main de la Vierge brille Spica, | l'épi de blé :",
+    "on récolte | ce qui a mûri."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en Vierge | ne te demande pas moins de soin.",
+    "Il te demande de compter ce qui va."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Il cherche encore le talon de travers | et le redresse. | Mais maintenant, | il y a deux cahiers.",
+    "Dans le second, | la première ligne dit : | ce soir, | tout le monde a dansé.",
+    "La précision | est une forme d'amour."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en Vierge ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "id": "sole-vergine",
+ "lang": "es",
+ "planet": "sole",
+ "sign": "vergine",
+ "accent": [
+  246,
+  222,
+  150
+ ],
+ "title": [
+  "Sol",
+  "en Virgo"
+ ],
+ "labels": {
+  "place": "Virgo",
+  "placeKeys": "cuidado · precisión · método",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "el rey revisa el inventario",
+  "t2": "Jyotish",
+  "t2Text": "la luz aprende la precisión",
+  "psy": "Psicológica",
+  "psyText": "ser útil, ser entero",
+  "eso": "Esotérica",
+  "esoText": "se recoge lo que ha madurado",
+  "cta1": "¿Tienes el Sol en Virgo?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 5.2,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.25
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 2.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 4.2,
+   "n": 8,
+   "gap": 0.34,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "n": 4,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 3.2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "cta",
+    0
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a cosy city tale, warm and amused, as if showing a little secret room under the street.",
+  "p2": "Here she is quiet and a little dry while he lists his mistakes; the girl's question is light and simple, like a bell.",
+  "p3": "Here a brief smile, then the voice grows heavier, page after page; his thought is small and tired, almost whispered.",
+  "p4": "Here she tells the heart of the tale: silence first, then wonder that grows step by step, until the voice is full of light.",
+  "p5": "Here she is bright and tender, a smile in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en Virgo?",
+    "Te habrán dicho | que para ti nada está nunca bien.",
+    "Pero por la noche, ¿qué cuentas? | ¿Solo lo que salió mal?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Debajo de la calle | un zapatero tenía su taller. | Desde su ventana | solo veía pies.",
+    "Las botas rojas eran del panadero, | los zapatos pequeños iban a la escuela. | Los había arreglado todos él."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Cada noche abría un cuaderno | y escribía sus errores: | una puntada floja, | un tacón torcido.",
+    "¿Y dónde está el otro cuaderno? | preguntó una niña. | ¿Qué otro? | El de las cosas que salieron bien."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Él se rio. Pero aquel invierno | el cuaderno estaba lleno. | Lo leyó entero, | de la primera página a la última.",
+    "Así que esto soy yo, pensó. | Apagó la lámpara, | y la nieve cubrió la ventana."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Entonces, una noche, | un ruido sobre su cabeza. | Un paso, luego diez, | luego todo el pueblo.",
+    "Se subió a un taburete | y limpió el cristal. | Bailaban en la nieve.",
+    "Botas rojas, zapatos pequeños: | cada paso era obra suya. | Y nada de eso | estaba en el cuaderno."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Virgo | es el sexto signo: | tierra, domicilio de Mercurio.",
+    "El cuidado, la precisión, | el trabajo bien hecho.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | el Sol es aquí huésped de Mercurio: | trabaja con método. | Hablan de gente modesta, | digna de confianza.",
+    "En la India, Mercurio es neutral | con el Sol. | Los clásicos hablan de escritura, | de pintura y de matemáticas."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve | cuidado, discernimiento, | el amor por el trabajo bien hecho.",
+    "La sombra: | ver solo lo que falta.",
+    "La tradición esotérica | mira el cielo de la cosecha. | En la mano de la Virgen brilla Spica, | la espiga de trigo:",
+    "se recoge | lo que ha madurado."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en Virgo | no te pide menos cuidado.",
+    "Te pide contar lo que sale bien."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Todavía busca el tacón torcido | y lo endereza. | Pero ahora | los cuadernos son dos.",
+    "En el segundo | la primera línea dice: | esta noche | bailaron todos.",
+    "La precisión | es una forma de amor."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en Virgo?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "id": "sole-vergine",
+ "lang": "it",
+ "planet": "sole",
+ "sign": "vergine",
+ "accent": [
+  246,
+  222,
+  150
+ ],
+ "title": [
+  "Sole",
+  "in Vergine"
+ ],
+ "labels": {
+  "place": "Vergine",
+  "placeKeys": "cura · precisione · metodo",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "il re controlla l'inventario",
+  "t2": "Jyotish",
+  "t2Text": "la luce impara la precisione",
+  "psy": "Psicologica",
+  "psyText": "essere utili, essere interi",
+  "eso": "Esoterica",
+  "esoText": "si raccoglie ciò che è maturo",
+  "cta1": "Hai il Sole in Vergine?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 5.2,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.25
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 2.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 4.2,
+   "n": 8,
+   "gap": 0.34,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "n": 4,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 3.2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "cta",
+    0
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a cosy city tale, warm and amused, as if showing a little secret room under the street.",
+  "p2": "Here she is quiet and a little dry while he lists his mistakes; the girl's question is light and simple, like a bell.",
+  "p3": "Here a brief smile, then the voice grows heavier, page after page; his thought is small and tired, almost whispered.",
+  "p4": "Here she tells the heart of the tale: silence first, then wonder that grows step by step, until the voice is full of light.",
+  "p5": "Here she is bright and tender, a smile in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in Vergine?",
+    "Ti avranno detto | che per te niente va mai bene.",
+    "Ma la sera, che cosa conti? | Solo quello che è andato storto?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Sotto la strada | un calzolaio aveva la bottega. | Dalla sua finestra | vedeva soltanto piedi.",
+    "Gli stivali rossi erano del fornaio, | le scarpe piccole andavano a scuola. | Le aveva riparate tutte lui."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ogni sera apriva un quaderno | e scriveva i suoi errori: | un punto allentato, | un tacco storto.",
+    "E l'altro quaderno dov'è? | chiese una bambina. | Quale altro? | Quello delle cose riuscite bene."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Lui rise. Ma quell'inverno | il quaderno era pieno. | Lo lesse tutto, | dalla prima pagina all'ultima.",
+    "Ecco chi sono, pensò. | Spense la lampada, | e la neve coprì la finestra."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Poi, una sera, | un rumore sopra la testa. | Un passo, poi dieci, | poi tutto il paese.",
+    "Salì su uno sgabello | e pulì il vetro. | Ballavano nella neve.",
+    "Stivali rossi, scarpe piccole: | ogni passo era lavoro suo. | E niente di tutto questo | era nel quaderno."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la Vergine | è il sesto segno: | terra, domicilio di Mercurio.",
+    "La cura, la precisione, | il lavoro fatto bene.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | qui il Sole è ospite di Mercurio: | lavora con metodo. | Parlano di gente modesta, | di cui ci si può fidare.",
+    "In India Mercurio è neutrale | verso il Sole. | I classici parlano di scrittura, | di pittura e di matematica."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede | cura, discernimento, | l'amore per il lavoro ben fatto.",
+    "L'ombra: | vedere solo ciò che manca.",
+    "La tradizione esoterica | guarda il cielo del raccolto. | In mano alla Vergine brilla Spica, | la spiga di grano:",
+    "si raccoglie | ciò che è maturato."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in Vergine | non ti chiede meno cura.",
+    "Ti chiede di contare il buono."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Cerca ancora il tacco storto | e lo raddrizza. | Ma adesso | i quaderni sono due.",
+    "Nel secondo | la prima riga dice: | stasera | hanno ballato tutti.",
+    "La precisione | è una forma d'amore."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in Vergine?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "id": "sole-vergine",
+ "lang": "pt",
+ "planet": "sole",
+ "sign": "vergine",
+ "accent": [
+  246,
+  222,
+  150
+ ],
+ "title": [
+  "Sol",
+  "em Virgem"
+ ],
+ "labels": {
+  "place": "Virgem",
+  "placeKeys": "cuidado · precisão · método",
+  "planet": "Sol",
+  "planetKeys": "identidade · vontade · luz",
+  "t1": "Helenística",
+  "t1Text": "o rei confere o inventário",
+  "t2": "Jyotish",
+  "t2Text": "a luz aprende a precisão",
+  "psy": "Psicológica",
+  "psyText": "ser útil, ser inteiro",
+  "eso": "Esotérica",
+  "esoText": "colhe-se o que amadureceu",
+  "cta1": "Você tem o Sol em Virgem?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 5.2,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.25
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 2.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 4.2,
+   "n": 8,
+   "gap": 0.34,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "n": 4,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 3.2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "cta",
+    0
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a cosy city tale, warm and amused, as if showing a little secret room under the street.",
+  "p2": "Here she is quiet and a little dry while he lists his mistakes; the girl's question is light and simple, like a bell.",
+  "p3": "Here a brief smile, then the voice grows heavier, page after page; his thought is small and tired, almost whispered.",
+  "p4": "Here she tells the heart of the tale: silence first, then wonder that grows step by step, until the voice is full of light.",
+  "p5": "Here she is bright and tender, a smile in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem o Sol em Virgem?",
+    "Devem ter lhe dito | que para você nada está bom.",
+    "Mas à noite, o que você conta? | Só o que deu errado?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Embaixo da rua | um sapateiro tinha a sua oficina. | Da janela | ele só via pés.",
+    "As botas vermelhas eram do padeiro, | os sapatos pequenos iam para a escola. | Ele tinha consertado todos."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Toda noite abria um caderno | e escrevia os seus erros: | um ponto frouxo, | um salto torto.",
+    "E o outro caderno, onde está? | perguntou uma menina. | Que outro? | O das coisas que deram certo."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Ele riu. Mas naquele inverno | o caderno ficou cheio. | Ele leu tudo, | da primeira página à última.",
+    "Então é isto que eu sou, pensou. | Apagou a lâmpada, | e a neve cobriu a janela."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Então, uma noite, | um barulho sobre a cabeça. | Um passo, depois dez, | depois a cidade inteira.",
+    "Subiu em um banquinho | e limpou o vidro. | Estavam dançando na neve.",
+    "Botas vermelhas, sapatos pequenos: | cada passo era trabalho dele. | E nada disso | estava no caderno."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Virgem | é o sexto signo: | terra, domicílio de Mercúrio.",
+    "O cuidado, a precisão, | o trabalho bem feito.",
+    "E o Sol é identidade, vontade, | a luz que levamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos | o Sol aqui é hóspede de Mercúrio: | trabalha com método. | Falam de gente modesta, | digna de confiança.",
+    "Na Índia, Mercúrio é neutro | com o Sol. | Os clássicos falam de escrita, | de pintura e de matemática."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê | cuidado, discernimento, | o amor pelo trabalho bem feito.",
+    "A sombra: | ver só o que falta.",
+    "A tradição esotérica | olha o céu da colheita. | Na mão da Virgem brilha Spica, | a espiga de trigo:",
+    "colhe-se | o que amadureceu."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "O Sol em Virgem | não pede menos cuidado.",
+    "Pede que conte o que dá certo."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ele ainda procura o salto torto | e o endireita. | Mas agora | são dois cadernos.",
+    "No segundo | a primeira linha diz: | esta noite | todos dançaram.",
+    "A precisão | é uma forma de amor."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem o Sol | em Virgem?",
+    "Escreva a casa dele nos comentários."
+   ]
+  }
+ ]
+}

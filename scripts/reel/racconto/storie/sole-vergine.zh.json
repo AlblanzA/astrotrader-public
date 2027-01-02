@@ -1,0 +1,282 @@
+{
+ "id": "sole-vergine",
+ "lang": "zh",
+ "planet": "sole",
+ "sign": "vergine",
+ "accent": [
+  246,
+  222,
+  150
+ ],
+ "title": [
+  "太陽",
+  "在處女座"
+ ],
+ "labels": {
+  "place": "處女座",
+  "placeKeys": "細心 · 精確 · 方法",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "國王清點賬冊",
+  "t2": "吠陀占星",
+  "t2Text": "光學會了精確",
+  "psy": "心理",
+  "psyText": "有用，也完整",
+  "eso": "秘傳",
+  "esoText": "成熟的，便收割",
+  "cta1": "你的太陽在處女座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 5.2,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.25
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 2.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 4.2,
+   "n": 8,
+   "gap": 0.34,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "n": 4,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 3.2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "cta",
+    0
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a cosy city tale, warm and amused, as if showing a little secret room under the street.",
+  "p2": "Here she is quiet and a little dry while he lists his mistakes; the girl's question is light and simple, like a bell.",
+  "p3": "Here a brief smile, then the voice grows heavier, page after page; his thought is small and tired, almost whispered.",
+  "p4": "Here she tells the heart of the tale: silence first, then wonder that grows step by step, until the voice is full of light.",
+  "p5": "Here she is bright and tender, a smile in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在處女座嗎？",
+    "人們常說， | 你對什麼都不滿意。",
+    "可是到了晚上，你數的是什麼？ | 只有做錯的事嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "在街道下面， | 有一間鞋匠的小店。 | 從他的窗戶， | 只看得見人們的腳。",
+    "紅靴子是麵包師傅， | 小鞋子是上學的孩子。 | 每一雙都是他修好的。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "每天晚上，他打開一本筆記， | 寫下自己的錯誤： | 一個鬆掉的針腳， | 一個歪掉的鞋跟。",
+    "另一本筆記在哪裡？ | 一個小女孩問。 | 哪一本？ | 記著做得好的那一本。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "他笑了。可是那年冬天， | 筆記寫滿了。 | 他從頭讀起， | 一直讀到最後一頁。",
+    "原來這就是我，他想。 | 他熄了燈， | 雪蓋住了窗戶。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "有一天晚上， | 頭頂傳來了聲音。 | 一個腳步，然後十個， | 然後是整座小城。",
+    "他爬上凳子， | 擦亮了玻璃。 | 人們在雪中跳舞。",
+    "紅靴子，還有小鞋子， | 每一步都有他的手藝。 | 而這一切， | 筆記裡都沒有寫。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，處女座 | 是第六個星座： | 屬土，是水星的廟。",
+    "細心、精確， | 還有把事情做好。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中， | 太陽在這裡是水星的客人， | 做事很有方法。 | 他們說到謙遜的人， | 也說到值得信賴的人。",
+    "在印度，水星對太陽 | 保持中立。 | 經典說到書寫， | 也說到繪畫和數學。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是 | 細心、辨別力， | 和對好手藝的熱愛。",
+    "陰影面： | 只看見缺少的東西。",
+    "秘傳的傳統 | 注視著收穫時節的天空。 | 少女手中有一顆亮星， | 它的名字是麥穗：",
+    "成熟的， | 便收割。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "處女座的太陽 | 並不要你少用心。",
+    "它請你數數做好的事。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "他還是會找出歪掉的鞋跟， | 把它修正。 | 但是現在， | 筆記有兩本。",
+    "在第二本裡， | 第一行寫著： | 今天晚上， | 大家都跳舞了。",
+    "精確， | 也是一種愛。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在處女座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ]
+}

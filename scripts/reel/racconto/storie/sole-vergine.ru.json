@@ -1,0 +1,282 @@
+{
+ "id": "sole-vergine",
+ "lang": "ru",
+ "planet": "sole",
+ "sign": "vergine",
+ "accent": [
+  246,
+  222,
+  150
+ ],
+ "title": [
+  "Солнце",
+  "в Деве"
+ ],
+ "labels": {
+  "place": "Дева",
+  "placeKeys": "забота · точность · метод",
+  "planet": "Солнце",
+  "planetKeys": "личность · воля · свет",
+  "t1": "Эллинистическая",
+  "t1Text": "царь сверяет опись",
+  "t2": "Джйотиш",
+  "t2Text": "свет учится точности",
+  "psy": "Психологическая",
+  "psyText": "быть полезным и целым",
+  "eso": "Эзотерическая",
+  "esoText": "собирают то, что созрело",
+  "cta1": "Ваше Солнце в Деве?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 5.2,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.25
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 2.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 4.2,
+   "n": 8,
+   "gap": 0.34,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "n": 4,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 3.2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "cta",
+    0
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a cosy city tale, warm and amused, as if showing a little secret room under the street.",
+  "p2": "Here she is quiet and a little dry while he lists his mistakes; the girl's question is light and simple, like a bell.",
+  "p3": "Here a brief smile, then the voice grows heavier, page after page; his thought is small and tired, almost whispered.",
+  "p4": "Here she tells the heart of the tale: silence first, then wonder that grows step by step, until the voice is full of light.",
+  "p5": "Here she is bright and tender, a smile in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Солнце в Деве?",
+    "Вам наверняка говорили, | что вам всё не так.",
+    "Но что вы считаете по вечерам? | Только то, что не вышло?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Под самой улицей | была мастерская сапожника. | Из своего окна | он видел одни только ноги.",
+    "Красные сапожки носил пекарь, | маленькие ботинки бежали в школу. | Все их чинил он."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Каждый вечер он открывал тетрадь | и записывал свои ошибки: | слабый стежок, | кривой каблук.",
+    "А где другая тетрадь? | спросила девочка. | Какая другая? | Та, где всё, что получилось."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Он засмеялся. Но той зимой | тетрадь закончилась. | Он прочёл её всю, | от первой страницы до последней.",
+    "Так вот кто я, подумал он. | Он погасил лампу, | и снег закрыл окно."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "И вот однажды вечером | над головой раздался звук. | Один шаг, потом десять, | потом весь город.",
+    "Он встал на табурет | и протёр стекло. | Они танцевали на снегу.",
+    "Красные сапожки, маленькие ботинки: | каждый шаг был его работой. | И ничего из этого | не было в тетради."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Дева — | шестой знак: | земля, обитель Меркурия.",
+    "Забота, точность, | хорошо сделанная работа.",
+    "А Солнце — это личность, воля, | свет, который мы несём."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Солнце здесь гость Меркурия: | оно трудится методично. | Они говорят о людях скромных, | которым можно доверять.",
+    "В Индии Меркурий нейтрален | к Солнцу. | Классики говорят о письме, | о живописи и математике."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит | заботу, умение различать, | любовь к хорошей работе.",
+    "Тень: | видеть только то, чего не хватает.",
+    "Эзотерическая традиция | смотрит на небо в пору жатвы. | В руке Девы сияет Спика, | хлебный колос:",
+    "собирают то, | что созрело."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Солнце в Деве | не просит меньше заботы.",
+    "Оно просит видеть то, что удалось."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Он и теперь ищет кривой каблук | и выправляет его. | Но теперь | тетрадей две.",
+    "Во второй | первая строка гласит: | сегодня вечером | танцевали все.",
+    "Точность — | это форма любви."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваше Солнце | в Деве?",
+    "Напишите его дом в комментариях."
+   ]
+  }
+ ]
+}

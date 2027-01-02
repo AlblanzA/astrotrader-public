@@ -1,0 +1,282 @@
+{
+ "id": "sole-vergine",
+ "lang": "en",
+ "planet": "sole",
+ "sign": "vergine",
+ "accent": [
+  246,
+  222,
+  150
+ ],
+ "title": [
+  "The Sun",
+  "in Virgo"
+ ],
+ "labels": {
+  "place": "Virgo",
+  "placeKeys": "care · precision · method",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "the king checks the inventory",
+  "t2": "Jyotish",
+  "t2Text": "light learns precision",
+  "psy": "Psychological",
+  "psyText": "being useful, being whole",
+  "eso": "Esoteric",
+  "esoText": "what has ripened is gathered",
+  "cta1": "Is your Sun in Virgo?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 5.2,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.25
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 2.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 4.2,
+   "n": 8,
+   "gap": 0.34,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "n": 4,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 3.2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "cta",
+    0
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a cosy city tale, warm and amused, as if showing a little secret room under the street.",
+  "p2": "Here she is quiet and a little dry while he lists his mistakes; the girl's question is light and simple, like a bell.",
+  "p3": "Here a brief smile, then the voice grows heavier, page after page; his thought is small and tired, almost whispered.",
+  "p4": "Here she tells the heart of the tale: silence first, then wonder that grows step by step, until the voice is full of light.",
+  "p5": "Here she is bright and tender, a smile in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in Virgo?",
+    "You were probably told | that nothing is good enough for you.",
+    "But at night, what do you count? | Only what went wrong?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Below the street | a cobbler had his shop. | From his window | he saw only feet.",
+    "Red boots meant the baker, | tiny shoes meant the school. | He had mended them all."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Every night he opened a notebook | and wrote down his mistakes: | a loose stitch, | a crooked heel.",
+    "And where is the other notebook? | asked a little girl. | Which one? | The one for what went well."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "He laughed. But that winter | the notebook was full. | He read it all, | from the first page to the last.",
+    "So this is who I am, he thought. | He put out the lamp, | and snow covered the window."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Then, one evening, | a sound above his head. | One step, then ten, | then the whole town.",
+    "He climbed on a stool | and wiped the glass. | They were dancing in the snow.",
+    "Red boots, tiny shoes: | every step was his work. | And none of it | was in the notebook."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Virgo | is the sixth sign: | earth, the domicile of Mercury.",
+    "Care, precision, | work done well.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | the Sun is Mercury's guest here: | it works with method. | They speak of modest people, | people you can trust.",
+    "In India, Mercury is neutral | towards the Sun. | The classics speak of writing, | painting and mathematics."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees | care, discernment, | the love of work well done.",
+    "The shadow: | seeing only what is missing.",
+    "The esoteric tradition | looks at the sky at harvest time. | In the Maiden's hand shines Spica, | the ear of grain:",
+    "what has ripened | is gathered."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in Virgo | does not ask you to care less.",
+    "It asks you to count what works."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "He still looks for the crooked heel | and sets it right. | But now | there are two notebooks.",
+    "In the second one | the first line says: | tonight | they all danced.",
+    "Precision | is a form of love."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in Virgo?",
+    "Write its house in the comments."
+   ]
+  }
+ ]
+}

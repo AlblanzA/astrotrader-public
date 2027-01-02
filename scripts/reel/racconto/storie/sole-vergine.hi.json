@@ -1,0 +1,282 @@
+{
+ "id": "sole-vergine",
+ "lang": "hi",
+ "planet": "sole",
+ "sign": "vergine",
+ "accent": [
+  246,
+  222,
+  150
+ ],
+ "title": [
+  "सूर्य",
+  "कन्या राशि में"
+ ],
+ "labels": {
+  "place": "कन्या",
+  "placeKeys": "देखभाल · बारीकी · विधि",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "राजा सूची जाँचता है",
+  "t2": "ज्योतिष",
+  "t2Text": "प्रकाश बारीकी सीखता है",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "उपयोगी होना, पूर्ण होना",
+  "eso": "गूढ़",
+  "esoText": "जो पका, वही बटोरा",
+  "cta1": "क्या आपका सूर्य कन्या में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 5.2,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.25
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 2.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 4.2,
+   "n": 8,
+   "gap": 0.34,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "n": 4,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 3.2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "cta",
+    0
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a cosy city tale, warm and amused, as if showing a little secret room under the street.",
+  "p2": "Here she is quiet and a little dry while he lists his mistakes; the girl's question is light and simple, like a bell.",
+  "p3": "Here a brief smile, then the voice grows heavier, page after page; his thought is small and tired, almost whispered.",
+  "p4": "Here she tells the heart of the tale: silence first, then wonder that grows step by step, until the voice is full of light.",
+  "p5": "Here she is bright and tender, a smile in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य कन्या में है?",
+    "आपसे शायद कहा गया होगा | कि आपको कुछ भी ठीक नहीं लगता।",
+    "पर रात को आप क्या गिनते हैं? | सिर्फ़ वही, जो बिगड़ गया?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "सड़क के नीचे | एक मोची की दुकान थी। | अपनी खिड़की से | उसे सिर्फ़ पैर दिखते थे।",
+    "लाल जूते नानबाई के थे, | छोटे जूते स्कूल के बच्चों के। | सब उसी ने ठीक किए थे।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "हर रात वह एक कॉपी खोलता | और अपनी ग़लतियाँ लिखता: | एक ढीला टाँका, | एक टेढ़ी एड़ी।",
+    "और दूसरी कॉपी कहाँ है? | एक छोटी लड़की ने पूछा। | कौन सी दूसरी? | वह, जिसमें अच्छे काम लिखे हों।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "वह हँस पड़ा। पर उस सर्दी में | कॉपी भर गई। | उसने पूरी पढ़ डाली, | पहले पन्ने से आख़िरी तक।",
+    "तो मैं यही हूँ, उसने सोचा। | उसने दीया बुझा दिया, | और बर्फ़ ने खिड़की ढक दी।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "फिर एक शाम | सिर के ऊपर आहट हुई। | एक क़दम, फिर दस, | फिर पूरा शहर।",
+    "वह स्टूल पर चढ़ा | और काँच पोंछा। | लोग बर्फ़ में नाच रहे थे।",
+    "लाल जूते और छोटे जूते, | हर क़दम में उसी का काम था। | और इसमें से कुछ भी | कॉपी में नहीं था।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में कन्या | छठी राशि है: | पृथ्वी तत्व, बुध की स्वराशि।",
+    "देखभाल, बारीकी, | और मन से किया गया काम।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम लिए चलते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | सूर्य यहाँ बुध का अतिथि है, | और विधि से काम करता है। | वे विनम्र लोगों की बात करते हैं, | जिन पर भरोसा किया जा सके।",
+    "भारत में बुध | सूर्य के प्रति सम है। | शास्त्र लेखन की बात करते हैं, | और चित्रकला और गणित की।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान यहाँ देखता है | सावधानी, विवेक, | और अच्छे काम से प्रेम।",
+    "छाया: | केवल कमी को देखना।",
+    "गूढ़ परंपरा | फ़सल के समय का आकाश देखती है। | कन्या के हाथ में चित्रा तारा चमकता है, | अन्न की बाली:",
+    "जो पक गया, | वही बटोरा जाता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "कन्या का सूर्य | कम मेहनत को नहीं कहता।",
+    "वह कहता है: जो बना, उसे भी गिनिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह आज भी टेढ़ी एड़ी ढूँढता है | और उसे सीधा करता है। | पर अब | कॉपियाँ दो हैं।",
+    "दूसरी कॉपी में | पहली पंक्ति कहती है: | आज रात | सब नाचे।",
+    "बारीकी भी | प्रेम का एक रूप है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | कन्या में है?",
+    "टिप्पणी में उसका भाव लिखिए।"
+   ]
+  }
+ ]
+}

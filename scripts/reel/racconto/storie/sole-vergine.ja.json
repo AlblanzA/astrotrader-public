@@ -1,0 +1,282 @@
+{
+ "id": "sole-vergine",
+ "lang": "ja",
+ "planet": "sole",
+ "sign": "vergine",
+ "accent": [
+  246,
+  222,
+  150
+ ],
+ "title": [
+  "太陽",
+  "乙女座"
+ ],
+ "labels": {
+  "place": "乙女座",
+  "placeKeys": "気配り · 正確さ · 手順",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "王が在庫を確かめる",
+  "t2": "ジョーティシュ",
+  "t2Text": "光が正確さを学ぶ",
+  "psy": "心理",
+  "psyText": "役に立ち、欠けのない私",
+  "eso": "秘教",
+  "esoText": "実ったものを刈り入れる",
+  "cta1": "あなたの太陽は乙女座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.6,
+   "n": 8,
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 5.2,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.25
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 2.6,
+   "n": 1,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 2.6,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 4.2,
+   "n": 8,
+   "gap": 0.34,
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.6,
+   "n": 4,
+   "gap": 0.55,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 3.2,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "cta",
+    0
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a cosy city tale, warm and amused, as if showing a little secret room under the street.",
+  "p2": "Here she is quiet and a little dry while he lists his mistakes; the girl's question is light and simple, like a bell.",
+  "p3": "Here a brief smile, then the voice grows heavier, page after page; his thought is small and tired, almost whispered.",
+  "p4": "Here she tells the heart of the tale: silence first, then wonder that grows step by step, until the voice is full of light.",
+  "p5": "Here she is bright and tender, a smile in the voice; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は乙女座にありますか。",
+    "きっと言われたでしょう。 | 何にも満足しない人だと。",
+    "でも夜、数えるのは、 | 失敗したことだけですか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "通りの下に、 | 靴職人の店がありました。 | 窓から見えるのは、 | 人々の足だけ。",
+    "赤いブーツはパン屋さん、 | 小さな靴は学校の子。 | みんな彼が直しました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "毎晩、彼はノートに | 失敗を書きました。 | ゆるんだ縫い目や、 | 曲がったかかとを。",
+    "もう一冊のノートはどこ？ | と、女の子が聞きました。 | もう一冊って？ | うまくいったことの。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "彼は笑いました。でもその冬、 | ノートはいっぱいに。 | 彼は読みました。 | 最初から最後まで。",
+    "これが私か、と彼は思います。 | 明かりを消すと、 | 雪が窓をおおいました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "ある晩のこと、 | 頭の上で音がしました。 | 足音がひとつ、やがて十。 | そして、町じゅうの足音。",
+    "彼は踏み台にのぼり、 | 窓をふきました。 | みんな、雪の中で踊っています。",
+    "赤いブーツも、小さな靴も、 | 一歩一歩が彼の仕事です。 | けれど、そのことは、 | ノートにないのです。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で乙女座は、 | 六番目のサイン。 | 地のサインで、水星のドミサイルです。",
+    "気配りと正確さ、 | ていねいな仕事。",
+    "そして太陽は、自分らしさと意志、 | 私たちの光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、 | 太陽はここでは水星の客人。 | 手順よく働きます。 | 語られるのは、慎み深く、 | 頼れる人々です。",
+    "インドでは、水星は太陽に | 中立です。 | 古典が語るのは、書くこと、 | 絵と数学です。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、 | 気配りと、見分ける力、 | よい仕事への愛。",
+    "影は、 | 足りないものばかり見ること。",
+    "秘教の伝統は、 | 収穫期の空を見つめます。 | 乙女の手に輝くのは、 | 麦の穂の星、スピカ。",
+    "実ったものを、 | 刈り入れるのです。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "乙女座の太陽は、 | 手を抜けとは言いません。",
+    "できたことも、数えてみて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "彼は今も、曲がったかかとを | 直します。 | でも今は、 | ノートが二冊あります。",
+    "二冊目の | 最初の行は、こうです。 | 今夜、 | みんなが踊った。",
+    "正確さは、 | 愛のかたちです。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 乙女座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ]
+}
