@@ -1,0 +1,277 @@
+{
+ "id": "luna-leone",
+ "lang": "es",
+ "planet": "luna",
+ "sign": "leone",
+ "accent": [
+  255,
+  76,
+  92
+ ],
+ "title": [
+  "Luna",
+  "en Leo"
+ ],
+ "labels": {
+  "place": "Leo",
+  "placeKeys": "corazón · orgullo · generosidad",
+  "planet": "Luna",
+  "planetKeys": "emociones · instinto · seguridad",
+  "t1": "Helenística",
+  "t1Text": "huésped del Sol",
+  "t2": "Jyotish",
+  "t2Text": "generosa, orgullosa, audaz",
+  "psy": "Psicológica",
+  "psyText": "calidez y alegría de dar",
+  "eso": "Esotérica",
+  "esoText": "quiere dejarse ver",
+  "cta1": "¿Tienes la Luna en Leo?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en Leo?",
+    "Te habrán dicho | que necesitas un público.",
+    "Pero ¿qué pasa en tu corazón | cuando nadie aplaude?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | que hacía fuegos artificiales. | Rojos para los novios, | azules para los pescadores: | uno para cada ser querido.",
+    "La noche de la fiesta | encendía el cielo, | y el pueblo aplaudía. | Solo entonces | se sentía querida."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Un año hizo | el más hermoso de todos: | dorado, lento, | que caía como un sauce.",
+    "Subió. Se abrió. | Llenó todo el cielo. | Y cuando se apagó, | nadie aplaudió."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Ya no me quieren, | dijo. | Cerró el taller, | y todo el invierno | el cielo siguió oscuro.",
+    "Entonces llamó una niña. | No aplaudiste, le dijo ella. | No podía, dijo la niña. | Le daba la mano | a mi abuela."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ella volvió a pensar | en aquel silencio. | Todo el pueblo, | de la mano.",
+    "Esa noche subió sola | a la terraza más alta, | con una luz pequeña. | La encendió para nadie.",
+    "Se abrió, dorada. | Y ella lloró, y rio, | sin que nadie mirara."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Leo | es un signo de fuego, | domicilio del Sol.",
+    "El corazón, el orgullo, | la alegría de dar.",
+    "Y la Luna es emoción, instinto, | la necesidad de sentirse a salvo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | la Luna es aquí una huésped, | en el palacio del Sol: | toma prestada su luz, | y también sus modales.",
+    "En la India | el Sol es amigo de la Luna. | Los clásicos dicen: generosa, | orgullosa, audaz, | lenta para olvidar una ofensa."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve calidez, lealtad, | la alegría de dar.",
+    "Y una sombra: | el orgullo herido, | necesitar el aplauso | para sentirse querido.",
+    "La tradición esotérica ve | la Luna llena y el Sol | en tronos opuestos:",
+    "una noche | que quiere dejarse ver."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en Leo | no te pide que brilles menos.",
+    "Te pide que sientas, aun sin aplausos."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ahora el dorado | es siempre el último. | Nadie aplaude. | Todos buscan una mano.",
+    "Y una mano pequeña | encuentra la suya.",
+    "El afecto | no es un espectáculo."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en Leo?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and colourful, full of affection; the last sentence is softer, like a small secret.",
+  "p2": "Here she is full of wonder, slower and slower as the golden light falls; the last two words are quiet and bare.",
+  "p3": "Here she is hurt and closed, in a low voice; then the child's answer is simple, clear and innocent.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she understands, then intimate, then a wonder that opens, moved, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

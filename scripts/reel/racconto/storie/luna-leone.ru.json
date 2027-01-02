@@ -1,0 +1,277 @@
+{
+ "id": "luna-leone",
+ "lang": "ru",
+ "planet": "luna",
+ "sign": "leone",
+ "accent": [
+  255,
+  76,
+  92
+ ],
+ "title": [
+  "Луна",
+  "во Льве"
+ ],
+ "labels": {
+  "place": "Лев",
+  "placeKeys": "сердце · гордость · щедрость",
+  "planet": "Луна",
+  "planetKeys": "чувства · инстинкт · покой",
+  "t1": "Эллинистическая",
+  "t1Text": "гостья Солнца",
+  "t2": "Джйотиш",
+  "t2Text": "щедрая, гордая, смелая",
+  "psy": "Психологическая",
+  "psyText": "тепло и радость дарить",
+  "eso": "Эзотерическая",
+  "esoText": "хочет быть увиденной",
+  "cta1": "Ваша Луна во Льве?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна во Льве?",
+    "Вам наверняка говорили, | что вам нужна публика.",
+    "Но что происходит в вашем сердце, | когда никто не хлопает?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | которая делала фейерверки. | Красные — для молодожёнов, | синие — для рыбаков: | для каждого, кого любила.",
+    "В ночь праздника | она зажигала небо, | и вся деревня хлопала. | И только тогда | она чувствовала, что любима."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Однажды она сделала | самый красивый из всех: | золотой, медленный, | он падал, как ветви ивы.",
+    "Он взлетел. Раскрылся. | Заполнил всё небо. | А когда он погас, | никто не захлопал."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Меня больше не любят, | сказала она. | Она закрыла мастерскую, | и всю зиму | небо оставалось тёмным.",
+    "Потом постучала девочка. | Ты не хлопала, сказала женщина. | Я не могла, ответила девочка. | Я держала за руку | мою бабушку."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Женщина вспомнила | ту тишину. | Вся деревня, | рука в руке.",
+    "В тот вечер она одна поднялась | на самую высокую террасу, | с маленьким огнём. | Она зажгла его ни для кого.",
+    "Он раскрылся, золотой. | И она плакала, и смеялась, | и никто не смотрел."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Лев — | знак огня, | обитель Солнца.",
+    "Сердце, гордость, | радость дарить.",
+    "А Луна — это чувства, инстинкт, | потребность в безопасности."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Луна здесь гостья, | во дворце Солнца: | она берёт у него свет, | а с ним и манеры.",
+    "В Индии | Солнце — друг Луны. | Классики говорят: щедрая, | гордая, смелая, | не скоро забывает обиду."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит тепло, верность, | радость дарить.",
+    "И тень: | раненая гордость, | нужда в аплодисментах, | чтобы чувствовать любовь.",
+    "Эзотерическая традиция видит | полную Луну и Солнце | на тронах друг против друга:",
+    "это ночь, | которая хочет быть увиденной."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна во Льве | не просит сиять меньше.",
+    "Она просит чувствовать и без оваций."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Теперь золотой — | всегда последний. | Никто не хлопает. | Каждый ищет чью-то руку.",
+    "И маленькая рука | находит её руку.",
+    "Нежность — | это не представление."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | во Льве?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and colourful, full of affection; the last sentence is softer, like a small secret.",
+  "p2": "Here she is full of wonder, slower and slower as the golden light falls; the last two words are quiet and bare.",
+  "p3": "Here she is hurt and closed, in a low voice; then the child's answer is simple, clear and innocent.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she understands, then intimate, then a wonder that opens, moved, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

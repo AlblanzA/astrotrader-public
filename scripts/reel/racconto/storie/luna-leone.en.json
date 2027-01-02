@@ -1,0 +1,277 @@
+{
+ "id": "luna-leone",
+ "lang": "en",
+ "planet": "luna",
+ "sign": "leone",
+ "accent": [
+  255,
+  76,
+  92
+ ],
+ "title": [
+  "The Moon",
+  "in Leo"
+ ],
+ "labels": {
+  "place": "Leo",
+  "placeKeys": "heart · pride · generosity",
+  "planet": "Moon",
+  "planetKeys": "feelings · instinct · safety",
+  "t1": "Hellenistic",
+  "t1Text": "a guest in the Sun's palace",
+  "t2": "Jyotish",
+  "t2Text": "generous, proud and bold",
+  "psy": "Psychological",
+  "psyText": "warmth and the joy of giving",
+  "eso": "Esoteric",
+  "esoText": "a night that wants to be seen",
+  "cta1": "Is your Moon in Leo?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in Leo?",
+    "You were probably told | that you need an audience.",
+    "But what happens in your heart | when no one claps?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who made fireworks. | Red for the newlyweds, | blue for the fishermen: | one for everyone she loved.",
+    "On the night of the festival | she lit up the sky, | and the village clapped. | Only then | did she feel loved."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "One year she made | the most beautiful of all: | gold, slow, | falling like a willow.",
+    "It rose. It opened. | It filled the whole sky. | And when it went out, | nobody clapped."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "They don't love me anymore, | she said. | She closed the workshop, | and all winter | the sky stayed dark.",
+    "Then a child knocked. | You didn't clap, she said. | I couldn't, said the child. | I was holding | my grandmother's hand."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "She thought back | to that silence. | The whole village, | hand in hand.",
+    "That evening she climbed alone | to the highest terrace, | with one small light. | She lit it for no one.",
+    "It opened, gold. | And she cried, and laughed, | with no one watching."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Leo | is a fire sign, | the domicile of the Sun.",
+    "The heart, pride, | the joy of giving.",
+    "And the Moon is feeling, instinct, | the need to be safe."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | the Moon is a guest here, | in the palace of the Sun: | it borrows its light, | and its manner too.",
+    "In India | the Sun is the Moon's friend. | The classics say: generous, | proud, bold, | slow to forget an offence."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees warmth, loyalty, | the joy of giving.",
+    "And a shadow: | wounded pride, | needing applause | to feel loved.",
+    "The esoteric tradition sees | the full Moon and the Sun | on facing thrones:",
+    "a night | that wants to be seen."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in Leo | does not ask you to shine less.",
+    "It asks you to feel, even unseen."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Now the golden one | is always the last. | No one claps. | Everyone looks for a hand.",
+    "And a small one | finds hers.",
+    "Affection | is not a performance."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in Leo?",
+    "Write its house in the comments."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and colourful, full of affection; the last sentence is softer, like a small secret.",
+  "p2": "Here she is full of wonder, slower and slower as the golden light falls; the last two words are quiet and bare.",
+  "p3": "Here she is hurt and closed, in a low voice; then the child's answer is simple, clear and innocent.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she understands, then intimate, then a wonder that opens, moved, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

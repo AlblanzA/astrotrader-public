@@ -1,0 +1,277 @@
+{
+ "id": "luna-leone",
+ "lang": "hi",
+ "planet": "luna",
+ "sign": "leone",
+ "accent": [
+  255,
+  76,
+  92
+ ],
+ "title": [
+  "चंद्रमा",
+  "सिंह में"
+ ],
+ "labels": {
+  "place": "सिंह",
+  "placeKeys": "हृदय · स्वाभिमान · उदारता",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · सहज-बोध · सुरक्षा",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "सूर्य के महल का अतिथि",
+  "t2": "ज्योतिष",
+  "t2Text": "उदार, स्वाभिमानी, साहसी",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "ऊष्मा और देने का आनंद",
+  "eso": "गूढ़",
+  "esoText": "वह रात जो दिखना चाहे",
+  "cta1": "क्या आपका चंद्रमा सिंह में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा सिंह में है?",
+    "आपसे शायद कहा गया होगा | कि आपको दर्शक चाहिए।",
+    "पर आपके हृदय में क्या होता है, | जब कोई ताली नहीं बजाता?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक स्त्री थी, | जो आतिशबाज़ी बनाती थी। | लाल, नए जोड़ों के लिए, | नीली, मछुआरों के लिए: | हर प्रिय के लिए एक।",
+    "उत्सव की रात | वह आकाश रोशन करती, | और सारा गाँव ताली बजाता। | बस तभी | उसे लगता कि उससे प्रेम है।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "एक साल उसने बनाई | सबसे सुंदर आतिशबाज़ी: | सुनहरी, धीमी, | बेंत के पेड़ जैसी झरती हुई।",
+    "वह उठी। वह खिली। | उसने सारा आकाश भर दिया। | और जब वह बुझी, | किसी ने ताली नहीं बजाई।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "अब वे मुझसे प्रेम नहीं करते, | उसने कहा। | उसने अपनी दुकान बंद कर दी, | और पूरी सर्दी | आकाश अँधेरा रहा।",
+    "फिर एक बच्ची ने दस्तक दी। | तुमने ताली नहीं बजाई, वह बोली। | कैसे बजाती, बच्ची ने कहा। | मैंने हाथ थामा था, | अपनी दादी का।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "उसने फिर सोचा | उस ख़ामोशी के बारे में। | सारा गाँव, | हाथ में हाथ लिए।",
+    "उस शाम वह अकेली चढ़ी | सबसे ऊँचे खेत तक, | एक छोटी सी रोशनी लेकर। | उसने उसे किसी के लिए नहीं जलाया।",
+    "वह खिली, सुनहरी। | और वह रोई, और हँसी, | जब कोई देख नहीं रहा था।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में सिंह | अग्नि तत्व की राशि है, | सूर्य की स्वराशि।",
+    "हृदय, स्वाभिमान, | और देने का आनंद।",
+    "और चंद्रमा है भावना, सहज-बोध, | और सुरक्षा की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | चंद्रमा यहाँ अतिथि है, | सूर्य के महल में: | वह उससे प्रकाश उधार लेता है, | और उसका अंदाज़ भी।",
+    "भारत में | सूर्य चंद्रमा का मित्र है। | शास्त्र कहते हैं: उदार, | स्वाभिमानी, साहसी, | अपमान देर से भूलने वाला।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान ऊष्मा और निष्ठा देखता है, | और देने का आनंद।",
+    "और एक छाया: | आहत अभिमान, | प्रेम महसूस करने के लिए | तालियों की ज़रूरत।",
+    "गूढ़ परंपरा देखती है | पूर्ण चंद्रमा और सूर्य को | आमने-सामने के सिंहासनों पर:",
+    "वह रात | जो दिखना चाहती है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "सिंह का चंद्रमा | कम चमकने को नहीं कहता।",
+    "वह कहता है, बिना तालियों के भी भावुक हों।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "अब सुनहरी आतिशबाज़ी | हमेशा आख़िर में होती है। | कोई ताली नहीं बजाता। | सब एक हाथ ढूँढ़ते हैं।",
+    "और एक छोटा सा हाथ | उसका हाथ ढूँढ़ लेता है।",
+    "स्नेह | कोई प्रदर्शन नहीं है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | सिंह में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and colourful, full of affection; the last sentence is softer, like a small secret.",
+  "p2": "Here she is full of wonder, slower and slower as the golden light falls; the last two words are quiet and bare.",
+  "p3": "Here she is hurt and closed, in a low voice; then the child's answer is simple, clear and innocent.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she understands, then intimate, then a wonder that opens, moved, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

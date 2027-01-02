@@ -1,0 +1,277 @@
+{
+ "id": "luna-leone",
+ "lang": "ja",
+ "planet": "luna",
+ "sign": "leone",
+ "accent": [
+  255,
+  76,
+  92
+ ],
+ "title": [
+  "月",
+  "獅子座"
+ ],
+ "labels": {
+  "place": "獅子座",
+  "placeKeys": "心 · 誇り · 気前のよさ",
+  "planet": "月",
+  "planetKeys": "感情 · 直感 · 安心",
+  "t1": "ヘレニズム",
+  "t1Text": "太陽の宮殿の客",
+  "t2": "ジョーティシュ",
+  "t2Text": "気前よく、誇り高い",
+  "psy": "心理",
+  "psyText": "温かさと、与える喜び",
+  "eso": "秘教",
+  "esoText": "見てほしいと願う夜",
+  "cta1": "あなたの月は獅子座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は獅子座にありますか。",
+    "きっと言われたでしょう。| 観客が要る人だと。",
+    "でも、誰も拍手しないとき、| 心の中はどうなりますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、女がいました。| 花火を作る女です。| 赤は新郎新婦に。| 青は漁師たちに。| 愛する人みんなに、ひとつずつ。",
+    "祭りの夜、| 女は空を照らし、| 村じゅうが拍手しました。| そのときだけ、| 愛されていると感じました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "ある年、女は作りました。| いちばん美しい花火を。| 金色で、ゆっくり、| 柳のように落ちます。",
+    "昇って、開いて、| 空いっぱいに広がりました。| そして消えたとき、| 誰も拍手しませんでした。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "もう愛されていないのね。| 女は言いました。| 仕事場を閉め、| 冬のあいだずっと、| 空は暗いままでした。",
+    "女の子が戸を叩きました。| 拍手しなかったわね。| できなかったの、と女の子。| 手をつないでいたから。| おばあちゃんと。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "女は思い出しました。| あの静けさを。| 村じゅうが、| 手をつないでいました。",
+    "その晩、ひとりで登りました。| いちばん高い棚田へ。| 小さな火を持って。| 誰のためでもなく灯します。",
+    "金色に、開きました。| 女は泣いて、笑いました。| 誰も見ていないところで。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で獅子座は、| 火のサイン。| 太陽のドミサイルです。",
+    "心、誇り、| 与える喜び。",
+    "そして月は、感情と直感、| 安心を求める心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 月はここでは客人です。| 太陽の宮殿で、| 光とふるまいを借ります。",
+    "インドでは、| 太陽は月の友。| 古典は言います。気前がよく、| 誇り高く、大胆で、| 無礼を長く忘れないと。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、温かさと忠実さ、| 与える喜びです。",
+    "そして影。| 傷ついた誇り、| 拍手がないと、| 愛を感じられないこと。",
+    "秘教の伝統が見るのは、| 向かい合う玉座の、| 満月と太陽。",
+    "見てほしいと願う、| 夜です。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "獅子座の月は、輝きを | 減らせとは言いません。",
+    "拍手がなくても、心を動かして。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "今では金色の花火が、| いつも最後です。| 誰も拍手しません。| みんな手を探します。",
+    "そして小さな手が、| 女の手を見つけます。",
+    "愛情は、| 見せ物ではありません。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 獅子座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and colourful, full of affection; the last sentence is softer, like a small secret.",
+  "p2": "Here she is full of wonder, slower and slower as the golden light falls; the last two words are quiet and bare.",
+  "p3": "Here she is hurt and closed, in a low voice; then the child's answer is simple, clear and innocent.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she understands, then intimate, then a wonder that opens, moved, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

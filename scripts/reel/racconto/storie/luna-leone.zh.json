@@ -1,0 +1,277 @@
+{
+ "id": "luna-leone",
+ "lang": "zh",
+ "planet": "luna",
+ "sign": "leone",
+ "accent": [
+  255,
+  76,
+  92
+ ],
+ "title": [
+  "月亮",
+  "在獅子座"
+ ],
+ "labels": {
+  "place": "獅子座",
+  "placeKeys": "心 · 自豪 · 慷慨",
+  "planet": "月亮",
+  "planetKeys": "情感 · 直覺 · 安全感",
+  "t1": "希臘化",
+  "t1Text": "太陽宮中的客人",
+  "t2": "吠陀占星",
+  "t2Text": "慷慨、自豪、勇敢",
+  "psy": "心理",
+  "psyText": "溫暖與給予的喜悅",
+  "eso": "秘傳",
+  "esoText": "想被看見的夜晚",
+  "cta1": "你的月亮在獅子座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在獅子座嗎？",
+    "人們常說，| 你需要觀眾。",
+    "可是沒有人鼓掌的時候，| 你的心裡會怎麼樣？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人，| 她會做煙火。| 紅色的給新人，| 藍色的給漁夫：| 她愛的人都有。",
+    "節日的夜晚，| 她點亮天空，| 全村都鼓掌。| 只有那時候，| 她才覺得被愛。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "有一年她做了 | 最美的一個：| 金色的，慢慢的，| 像垂柳一樣落下。",
+    "它升起。它綻放。| 它佈滿了天空。| 當它熄滅的時候，| 沒有人鼓掌。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "他們不愛我了，| 她說。| 她關上了作坊，| 整個冬天，| 天空都是黑的。",
+    "有個小女孩來敲門。| 你沒有鼓掌，她說。| 我不能呀，女孩說。| 我正牽著 | 奶奶的手。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "她又想起 | 那一片寂靜。| 全村的人，| 手牽著手。",
+    "那天晚上她一個人，| 走上最高的梯田，| 帶著小小的火光。| 她不為誰，點亮了它。",
+    "它綻放了，金色的。| 她哭了，又笑了，| 沒有人在看。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，獅子座 | 是火象星座，| 是太陽的廟。",
+    "心、自豪、| 給予的喜悅。",
+    "而月亮是情感，是直覺，| 是對安全感的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中，| 月亮在這裡是客人，| 住在太陽的宮殿：| 它借來了光，| 也借來了氣派。",
+    "在印度，| 太陽是月亮的朋友。| 經典說：慷慨、自豪、| 勇敢，受了冒犯 | 久久不忘。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到溫暖、忠誠，| 還有給予的喜悅。",
+    "也有陰影：| 受傷的自尊，| 需要掌聲，| 才覺得被愛。",
+    "秘傳的傳統看見 | 滿月與太陽，| 在相對的王座上：",
+    "那是一個 | 想被看見的夜晚。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "獅子座的月亮 | 並不要求你少發一點光。",
+    "它請你感動，不為掌聲。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "現在金色的那個，| 總是最後一個。| 沒有人鼓掌。| 人人都在找一隻手。",
+    "有一隻小小的手，| 找到了她的手。",
+    "情感，| 不是表演。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在獅子座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and colourful, full of affection; the last sentence is softer, like a small secret.",
+  "p2": "Here she is full of wonder, slower and slower as the golden light falls; the last two words are quiet and bare.",
+  "p3": "Here she is hurt and closed, in a low voice; then the child's answer is simple, clear and innocent.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she understands, then intimate, then a wonder that opens, moved, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}

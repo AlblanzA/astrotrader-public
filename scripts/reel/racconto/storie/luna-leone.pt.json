@@ -1,0 +1,277 @@
+{
+ "id": "luna-leone",
+ "lang": "pt",
+ "planet": "luna",
+ "sign": "leone",
+ "accent": [
+  255,
+  76,
+  92
+ ],
+ "title": [
+  "Lua",
+  "em Leão"
+ ],
+ "labels": {
+  "place": "Leão",
+  "placeKeys": "coração · orgulho · entrega",
+  "planet": "Lua",
+  "planetKeys": "emoções · instinto · segurança",
+  "t1": "Helenística",
+  "t1Text": "hóspede do Sol",
+  "t2": "Jyotish",
+  "t2Text": "generosa, orgulhosa, ousada",
+  "psy": "Psicológica",
+  "psyText": "calor e alegria de dar",
+  "eso": "Esotérica",
+  "esoText": "uma noite que quer ser vista",
+  "cta1": "Você tem a Lua em Leão?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "gap": 0.7,
+   "g": 0.45
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.0,
+   "n": 1,
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua em Leão?",
+    "Devem ter lhe dito | que você precisa de plateia.",
+    "Mas o que acontece no seu coração | quando ninguém aplaude?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que fazia fogos de artifício. | Vermelhos para os noivos, | azuis para os pescadores: | um para cada pessoa querida.",
+    "Na noite da festa | ela acendia o céu, | e a aldeia aplaudia. | Só então | ela se sentia amada."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Certo ano ela fez | o mais bonito de todos: | dourado, lento, | caindo como um salgueiro.",
+    "Subiu. Abriu-se. | Encheu o céu inteiro. | E quando se apagou, | ninguém aplaudiu."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Eles não me amam mais, | disse ela. | Fechou a oficina, | e durante todo o inverno | o céu ficou escuro.",
+    "Então uma menina bateu à porta. | Você não aplaudiu, disse ela. | Eu não podia, disse a menina. | Estava segurando a mão | da minha avó."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ela pensou de novo | naquele silêncio. | A aldeia inteira, | de mãos dadas.",
+    "Naquela noite subiu sozinha | ao terraço mais alto, | com uma luz pequena. | Acendeu-a para ninguém.",
+    "Abriu-se, dourada. | E ela chorou, e riu, | sem ninguém olhando."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Leão | é um signo de fogo, | domicílio do Sol.",
+    "O coração, o orgulho, | a alegria de dar.",
+    "E a Lua é emoção, instinto, | a necessidade de se sentir em segurança."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos, | aqui a Lua é hóspede, | no palácio do Sol: | toma emprestada a sua luz, | e também os seus modos.",
+    "Na Índia, | o Sol é amigo da Lua. | Os clássicos dizem: generosa, | orgulhosa, ousada, | lenta para esquecer uma ofensa."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê calor, lealdade, | a alegria de dar.",
+    "E uma sombra: | o orgulho ferido, | precisar de aplausos | para se sentir amado.",
+    "A tradição esotérica vê | a Lua cheia e o Sol | em tronos opostos:",
+    "uma noite | que quer ser vista."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua em Leão | não pede que você brilhe menos.",
+    "Pede que você sinta, mesmo sem aplausos."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Agora o dourado | é sempre o último. | Ninguém aplaude. | Todos procuram uma mão.",
+    "E uma mão pequena | encontra a dela.",
+    "O afeto | não é um espetáculo."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | em Leão?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, lively and colourful, full of affection; the last sentence is softer, like a small secret.",
+  "p2": "Here she is full of wonder, slower and slower as the golden light falls; the last two words are quiet and bare.",
+  "p3": "Here she is hurt and closed, in a low voice; then the child's answer is simple, clear and innocent.",
+  "p4": "Here she tells the most moving moment of the tale: very close and slow as she understands, then intimate, then a wonder that opens, moved, until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ }
+}
