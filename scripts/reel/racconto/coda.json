@@ -1190,13 +1190,37 @@
   {
    "id": "sole-vergine",
    "stato": {
-    "in_lavorazione": "2027-01-02 14:48 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-02"
    }
   },
   {
    "id": "sole-bilancia",
    "stato": {
-    "in_lavorazione": "2027-01-02 14:48 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-02"
    }
   },
   {
