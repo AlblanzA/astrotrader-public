@@ -182,6 +182,9 @@
   "p4": "Here she tells the most moving moment of the tale: very quiet, listening, each sound a small surprise, then light and wonder; the youngest child's words are simple and loving.",
   "p5": "Here she is joyful and calm, with a smile; the last sentence is tender and sure."
  },
+ "semi": {
+  "p4": 31
+ },
  "scenes": [
   {
    "id": "hook",
@@ -216,9 +219,9 @@
   {
    "id": "p4",
    "lines": [
-    "そのとき、うしろで、 | 笛の音。 | それから、がらがら。 | それから、小さな鈴。 | 初めて聞く音でした。",
-    "それでも日は、 | 昇りました。",
-    "みんなが少年を見ていました。 | 太鼓じゃないよ、 | と一番下の妹が言いました。 | お兄ちゃんを見てたの。"
+    "すると、うしろから | 笛の音が聞こえました。 | 続いて、がらがらの音が、 | 小さな鈴の音が、 | 初めて耳に届きました。",
+    "それでも太陽は、 | 昇りました。",
+    "みんなが少年を見ていました。 | 太鼓じゃなかったんだよ、 | と一番下の妹が言いました。 | ずっとお兄ちゃんを見てたの。"
    ]
   },
   {

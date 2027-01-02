@@ -183,6 +183,9 @@
   "p4": "Here she tells the most intense moment of the tale: almost a whisper in the dark, then surprise, then deep warmth; the captain speaks gently.",
   "p5": "Here she is luminous and rested, slow and full of wonder; the last sentence is tender and sure."
  },
+ "semi": {
+  "p4": 31
+ },
  "scenes": [
   {
    "id": "hook",
@@ -217,9 +220,9 @@
   {
    "id": "p4",
    "lines": [
-    "Dans le noir, la musique se tut. | Maintenant, ils vont me renvoyer, | pensa-t-il.",
-    "Mais quelqu'un descendait l'escalier. | La cuisinière. Les musiciens. | Le capitaine. | Et chacun prit une pelle.",
-    "Va te reposer, | dit le capitaine. | Le feu, on s'en occupe."
+    "Dans le noir, la musique se tut. | Maintenant, ils vont me renvoyer, | se dit-il.",
+    "Mais quelqu'un descendait l'escalier. | La cuisinière et les musiciens, | puis le capitaine lui-même, | et chacun prit une pelle.",
+    "Va donc te reposer, | lui dit le capitaine. | Le feu, c'est nous qui le gardons."
    ]
   },
   {
