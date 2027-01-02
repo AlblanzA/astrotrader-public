@@ -1,0 +1,266 @@
+{
+ "id": "luna-sagittario",
+ "lang": "zh",
+ "planet": "luna",
+ "sign": "sagittario",
+ "accent": [
+  255,
+  172,
+  58
+ ],
+ "title": [
+  "月亮",
+  "在射手座"
+ ],
+ "labels": {
+  "place": "射手座",
+  "placeKeys": "信任 · 距離 · 遠方",
+  "planet": "月亮",
+  "planetKeys": "情感 · 直覺 · 安全感",
+  "t1": "希臘化",
+  "t1Text": "木星的客人",
+  "t2": "吠陀占星",
+  "t2Text": "只為善意所動",
+  "psy": "心理",
+  "psyText": "在路上的心",
+  "eso": "秘傳",
+  "esoText": "召喚遠行的月亮",
+  "cta1": "你的月亮在射手座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.3,
+   "n": 2,
+   "gap": 1.2,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and joyful, like music on a river; the last sentence is quick and a little too light.",
+  "p2": "Here she is cheerful and fast, always leaving; then, about the child, she slows down and becomes tender.",
+  "p3": "Here she is low and serious, with rain all around; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: hushed as she sees the marks, then simple and firm as she ties the knot, then warm and quiet until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and full of wonder, then affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在射手座嗎？",
+    "人們常說，| 你是自由的靈魂。",
+    "可是當事情讓你痛，| 你會留下，還是離開？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人，| 住在一條彩繪的船上，| 沿著森林裡的大河漂流。| 每到一個村子她就唱歌，| 大家都笑了。",
+    "可是只要有人哭，| 她就解開繩子。| 我很快回來！"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "在每個碼頭，她都這麼說。| 很快！很快！| 每個河灣後面，| 都有新的地方。",
+    "有個碼頭，一個小女孩 | 在木樁上刻下記號，| 一個承諾，一道刻痕。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天傍晚，她回到那裡。| 雨季開始了。| 風颳走了 | 朋友家的屋頂。",
+    "那一夜沒有歌聲。| 朋友在哭。| 而她的手，| 已經放在繩子上。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "這時她看見了刻痕。| 四十個承諾。| 全是她的。",
+    "她重新繫好繩子。| 一個結。又一個。| 我留下，她說。",
+    "一連好多天，她們搬樹葉，| 修屋頂，| 煮熱湯。| 這不是冒險。| 可是她在。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，射手座 | 是火象星座，| 是木星的廟。",
+    "信任、距離、| 懷念從未去過的地方。",
+    "而月亮是情感，是直覺，| 是對安全感的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中，| 月亮是木星的客人，| 主人很慷慨。| 靈魂輕快，| 隨時改變主意。",
+    "在印度，經典說：| 善言辭，慷慨。| 從不屈服於強迫，| 只為善意所動。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到信任、幽默，| 能鼓舞他人的喜悅。",
+    "也有陰影：| 逃離痛苦，| 許諾太多。",
+    "秘傳的傳統 | 望著六月的滿月，| 北方天空最低的滿月：",
+    "召喚遠行的 | 月亮。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "射手座的月亮 | 並不要求你停下。",
+    "它請你留到散場之後。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "雨停了，| 滿月升起，| 低低地掛在河上，| 色如蜂蜜。",
+    "她依然遠行。| 可是那個碼頭亮著燈，| 當她說很快，| 就是真的。",
+    "希望，| 也需要一個家。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在射手座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ]
+}

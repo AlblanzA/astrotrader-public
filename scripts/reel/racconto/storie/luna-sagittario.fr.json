@@ -1,0 +1,266 @@
+{
+ "id": "luna-sagittario",
+ "lang": "fr",
+ "planet": "luna",
+ "sign": "sagittario",
+ "accent": [
+  255,
+  172,
+  58
+ ],
+ "title": [
+  "Lune",
+  "en Sagittaire"
+ ],
+ "labels": {
+  "place": "Sagittaire",
+  "placeKeys": "confiance · distance · ailleurs",
+  "planet": "Lune",
+  "planetKeys": "émotions · instinct · sécurité",
+  "t1": "Hellénistique",
+  "t1Text": "l'invitée de Jupiter",
+  "t2": "Jyotish",
+  "t2Text": "ne cède qu'à la douceur",
+  "psy": "Psychologique",
+  "psyText": "un cœur en chemin",
+  "eso": "Ésotérique",
+  "esoText": "une Lune qui appelle au voyage",
+  "cta1": "As-tu la Lune en Sagittaire ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.3,
+   "n": 2,
+   "gap": 1.2,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and joyful, like music on a river; the last sentence is quick and a little too light.",
+  "p2": "Here she is cheerful and fast, always leaving; then, about the child, she slows down and becomes tender.",
+  "p3": "Here she is low and serious, with rain all around; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: hushed as she sees the marks, then simple and firm as she ties the knot, then warm and quiet until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and full of wonder, then affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en Sagittaire ?",
+    "On t'a sans doute dit | que tu es un esprit libre.",
+    "Mais quand quelque chose fait mal, | tu restes, ou tu pars ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui vivait sur une barque peinte, | sur un grand fleuve dans la forêt. | À chaque village, elle chantait, | et tout le monde riait.",
+    "Mais dès que quelqu'un pleurait, | elle dénouait la corde. | Je reviens bientôt !"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Elle le disait à chaque ponton. | Bientôt ! Bientôt ! | Et après chaque méandre, | il y avait un lieu nouveau.",
+    "À un ponton, une petite fille | faisait une entaille dans le poteau | pour chaque promesse."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un soir, elle revint là. | Les pluies avaient commencé. | Le vent avait emporté | le toit de son amie.",
+    "Pas de chansons, cette nuit-là. | Son amie pleurait. | Et sa main | était déjà sur la corde."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Alors elle vit les entailles. | Quarante promesses. | Toutes les siennes.",
+    "Elle rattacha la corde. | Un nœud. Puis un autre. | Je reste, dit-elle.",
+    "Pendant des jours, elles portèrent des feuilles, | réparèrent le toit, | firent de la soupe. | Ce n'était pas une aventure. | Mais elle était là."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Sagittaire | est un signe de feu, | domicile de Jupiter.",
+    "La confiance, la distance, | la nostalgie de lieux jamais vus.",
+    "Et la Lune, c'est l'émotion, l'instinct, | le besoin d'être en sécurité."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | la Lune est l'invitée de Jupiter, | un hôte généreux. | L'âme est légère, | prompte à changer d'avis.",
+    "En Inde, les classiques disent : | éloquente, généreuse. | Elle ne cède jamais à la force, | seulement à la douceur."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit la confiance, l'humour, | une joie qui porte les autres.",
+    "Et une ombre : | fuir la douleur, | trop promettre.",
+    "La tradition ésotérique | regarde la pleine Lune de juin, | la plus basse du ciel du nord :",
+    "une Lune | qui appelle au voyage."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en Sagittaire | ne te demande pas de t'arrêter.",
+    "Elle te demande de rester après la fête."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Quand la pluie cessa, | la pleine lune se leva, | basse sur le fleuve, | couleur de miel.",
+    "Elle voyage encore. | Mais sur ce ponton, une lampe est allumée, | et quand elle dit bientôt, | c'est vrai.",
+    "L'espoir aussi | a besoin d'une maison."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en Sagittaire ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ]
+}

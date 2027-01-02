@@ -1,0 +1,266 @@
+{
+ "id": "luna-sagittario",
+ "lang": "it",
+ "planet": "luna",
+ "sign": "sagittario",
+ "accent": [
+  255,
+  172,
+  58
+ ],
+ "title": [
+  "Luna",
+  "in Sagittario"
+ ],
+ "labels": {
+  "place": "Sagittario",
+  "placeKeys": "fiducia · distanza · altrove",
+  "planet": "Luna",
+  "planetKeys": "emozioni · istinto · sicurezza",
+  "t1": "Ellenistica",
+  "t1Text": "ospite di Giove",
+  "t2": "Jyotish",
+  "t2Text": "cede solo alla gentilezza",
+  "psy": "Psicologica",
+  "psyText": "un cuore in cammino",
+  "eso": "Esoterica",
+  "esoText": "una Luna che chiama al viaggio",
+  "cta1": "Hai la Luna in Sagittario?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.3,
+   "n": 2,
+   "gap": 1.2,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and joyful, like music on a river; the last sentence is quick and a little too light.",
+  "p2": "Here she is cheerful and fast, always leaving; then, about the child, she slows down and becomes tender.",
+  "p3": "Here she is low and serious, with rain all around; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: hushed as she sees the marks, then simple and firm as she ties the knot, then warm and quiet until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and full of wonder, then affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in Sagittario?",
+    "Ti avranno detto | che sei uno spirito libero.",
+    "Ma quando qualcosa fa male, | resti, o te ne vai?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che viveva su una barca dipinta, | su un grande fiume nella foresta. | A ogni villaggio cantava, | e tutti ridevano.",
+    "Ma appena qualcuno piangeva, | lei scioglieva la fune. | Torno presto!"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Lo diceva a ogni molo. | Presto! Presto! | E dietro ogni ansa | c'era un posto nuovo.",
+    "A un molo, una bambina | incideva una tacca sul palo | per ogni promessa."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una sera tornò proprio lì. | Erano cominciate le piogge. | Il vento aveva portato via | il tetto della sua amica.",
+    "Niente canzoni, quella notte. | L'amica piangeva. | E la sua mano | era già sulla fune."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Poi vide le tacche. | Quaranta promesse. | Tutte sue.",
+    "Legò di nuovo la fune. | Un nodo. Poi un altro. | Resto, disse.",
+    "Per giorni portarono foglie, | ripararono il tetto, | fecero la zuppa. | Non era un'avventura. | Ma lei c'era."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia il Sagittario | è un segno di fuoco, | domicilio di Giove.",
+    "La fiducia, la distanza, | la nostalgia di luoghi mai visti.",
+    "E la Luna è emozione, istinto, | il bisogno di sentirsi al sicuro."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | la Luna è ospite di Giove, | un padrone di casa generoso. | L'anima è leggera, | pronta a cambiare idea.",
+    "In India i classici dicono: | eloquente, generosa. | Non cede mai alla forza, | solo alla gentilezza."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede fiducia, umorismo, | una gioia che solleva gli altri.",
+    "E un'ombra: | fuggire dal dolore, | promettere troppo.",
+    "La tradizione esoterica | guarda la Luna piena di giugno, | la più bassa nel cielo del nord:",
+    "una Luna | che chiama al viaggio."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in Sagittario | non ti chiede di fermarti.",
+    "Ti chiede di restare quando la festa è finita."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Quando la pioggia finì, | sorse la luna piena, | bassa sul fiume, | color del miele.",
+    "Lei viaggia ancora. | Ma su quel molo c'è un lume acceso, | e quando dice presto, | è vero.",
+    "Anche la speranza | ha bisogno di casa."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in Sagittario?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ]
+}

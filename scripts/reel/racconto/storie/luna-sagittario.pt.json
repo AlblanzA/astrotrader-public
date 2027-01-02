@@ -1,0 +1,266 @@
+{
+ "id": "luna-sagittario",
+ "lang": "pt",
+ "planet": "luna",
+ "sign": "sagittario",
+ "accent": [
+  255,
+  172,
+  58
+ ],
+ "title": [
+  "Lua",
+  "em Sagitário"
+ ],
+ "labels": {
+  "place": "Sagitário",
+  "placeKeys": "confiança · distância · horizonte",
+  "planet": "Lua",
+  "planetKeys": "emoções · instinto · segurança",
+  "t1": "Helenística",
+  "t1Text": "hóspede de Júpiter",
+  "t2": "Jyotish",
+  "t2Text": "cede só à gentileza",
+  "psy": "Psicológica",
+  "psyText": "um coração na estrada",
+  "eso": "Esotérica",
+  "esoText": "uma Lua que chama para a viagem",
+  "cta1": "Sua Lua está em Sagitário?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.3,
+   "n": 2,
+   "gap": 1.2,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and joyful, like music on a river; the last sentence is quick and a little too light.",
+  "p2": "Here she is cheerful and fast, always leaving; then, about the child, she slows down and becomes tender.",
+  "p3": "Here she is low and serious, with rain all around; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: hushed as she sees the marks, then simple and firm as she ties the knot, then warm and quiet until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and full of wonder, then affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua em Sagitário?",
+    "Devem ter lhe dito | que você é um espírito livre.",
+    "Mas quando alguma coisa dói, | você fica ou vai embora?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que morava num barco pintado, | num grande rio da floresta. | Em cada vilarejo ela cantava, | e todos riam.",
+    "Mas, assim que alguém chorava, | ela soltava a corda. | Volto logo!"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Dizia isso em cada cais. | Logo! Logo! | E depois de cada curva | havia um lugar novo.",
+    "Num cais, uma menina | fazia uma marca no poste | para cada promessa."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma noite ela voltou justo ali. | As chuvas tinham começado. | O vento tinha levado | o telhado da sua amiga.",
+    "Nada de canções naquela noite. | A amiga chorava. | E a mão dela | já estava na corda."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Então ela viu as marcas. | Quarenta promessas. | Todas dela.",
+    "Amarrou a corda de novo. | Um nó. Depois outro. | Eu fico, disse ela.",
+    "Por dias carregaram folhas, | consertaram o telhado, | fizeram sopa. | Não era uma aventura. | Mas ela estava ali."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Sagitário | é um signo de fogo, | domicílio de Júpiter.",
+    "A confiança, a distância, | a saudade de lugares nunca vistos.",
+    "E a Lua é emoção, instinto, | a necessidade de se sentir em segurança."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos, | a Lua é hóspede de Júpiter, | um anfitrião generoso. | A alma é leve, | pronta a mudar de ideia.",
+    "Na Índia os clássicos dizem: | eloquente, generosa. | Nunca cede à força, | só à gentileza."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê confiança, humor, | uma alegria que levanta os outros.",
+    "E uma sombra: | fugir da dor, | prometer demais.",
+    "A tradição esotérica | olha a Lua cheia de junho, | a mais baixa no céu do norte:",
+    "uma Lua | que chama para a viagem."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua em Sagitário | não pede que você pare.",
+    "Pede que você fique quando a festa acaba."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Quando a chuva acabou, | nasceu a lua cheia, | baixa sobre o rio, | cor de mel.",
+    "Ela ainda viaja. | Mas naquele cais há uma luz acesa, | e quando ela diz logo, | é verdade.",
+    "A esperança também | precisa de casa."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | em Sagitário?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ]
+}

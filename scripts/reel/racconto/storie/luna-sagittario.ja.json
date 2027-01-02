@@ -1,0 +1,266 @@
+{
+ "id": "luna-sagittario",
+ "lang": "ja",
+ "planet": "luna",
+ "sign": "sagittario",
+ "accent": [
+  255,
+  172,
+  58
+ ],
+ "title": [
+  "月",
+  "射手座"
+ ],
+ "labels": {
+  "place": "射手座",
+  "placeKeys": "信頼 · 距離 · 遠い地",
+  "planet": "月",
+  "planetKeys": "感情 · 直感 · 安心",
+  "t1": "ヘレニズム",
+  "t1Text": "木星の客",
+  "t2": "ジョーティシュ",
+  "t2Text": "優しさにだけ従う",
+  "psy": "心理",
+  "psyText": "旅する心",
+  "eso": "秘教",
+  "esoText": "旅へと誘う月",
+  "cta1": "あなたの月は射手座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.3,
+   "n": 2,
+   "gap": 1.2,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and joyful, like music on a river; the last sentence is quick and a little too light.",
+  "p2": "Here she is cheerful and fast, always leaving; then, about the child, she slows down and becomes tender.",
+  "p3": "Here she is low and serious, with rain all around; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: hushed as she sees the marks, then simple and firm as she ties the knot, then warm and quiet until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and full of wonder, then affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は射手座にありますか。",
+    "きっと言われたでしょう。| 自由な人だと。",
+    "でも、つらいことがあると、| 残りますか、去りますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、ひとりの女が、| 色を塗った舟で、| 森の大きな川に暮らしていました。| 村に着くたびに歌い、| みんなが笑いました。",
+    "でも、誰かが泣くと、| すぐに綱をほどきます。| すぐ戻るからね。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "どの桟橋でも、そう言いました。| すぐ、すぐにね。| 川を曲がるたびに、| 新しい場所がありました。",
+    "ある桟橋で、小さな女の子が、| 柱に印を刻みました。| 約束ひとつに、印ひとつ。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夕方、女はそこへ戻りました。| 雨の季節です。| 友の家の屋根は、| 風に飛ばされていました。",
+    "その夜、歌はありません。| 友は泣いていました。| 女の手は、| もう綱の上にありました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "そのとき、印が見えました。| 四十の約束。| どれも、自分のもの。",
+    "女は綱を結び直しました。| ひとつ。もうひとつ。| ここにいる、と言いました。",
+    "何日も、葉を運び、| 屋根を直し、| スープを作りました。| 冒険ではありません。| でも、女はそこにいました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で射手座は、| 火のサイン。| 木星のドミサイルです。",
+    "信頼、距離、| 見たことのない場所への郷愁。",
+    "そして月は、感情と直感、| 安心を求める心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、| 月は木星の客。| 気前のよい主人です。| 魂は軽やかで、| 考えを変えやすい。",
+    "インドの古典は言います。| 雄弁で、気前がよい。| 力には決して屈せず、| 優しさにだけ従うと。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、信頼とユーモア、| 人を元気にする喜びです。",
+    "そして影。| 痛みから逃げ、| 約束しすぎること。",
+    "秘教の伝統は、| 六月の満月を見つめます。| 北の空で、いちばん低い満月。",
+    "旅へと誘う、| 月です。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "射手座の月は、| 止まれとは言いません。",
+    "祭りのあとも、そこにいて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "雨がやむと、| 満月が昇りました。| 川の上に低く、| 蜂蜜の色で。",
+    "女は今も旅をします。| でも、あの桟橋には灯がともり、| すぐ戻る、と言えば、| 本当に戻ります。",
+    "希望にも、| 家がいるのです。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 射手座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ]
+}

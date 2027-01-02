@@ -1,0 +1,266 @@
+{
+ "id": "luna-sagittario",
+ "lang": "es",
+ "planet": "luna",
+ "sign": "sagittario",
+ "accent": [
+  255,
+  172,
+  58
+ ],
+ "title": [
+  "Luna",
+  "en Sagitario"
+ ],
+ "labels": {
+  "place": "Sagitario",
+  "placeKeys": "confianza · distancia · lejanía",
+  "planet": "Luna",
+  "planetKeys": "emociones · instinto · seguridad",
+  "t1": "Helenística",
+  "t1Text": "huésped de Júpiter",
+  "t2": "Jyotish",
+  "t2Text": "cede solo a la amabilidad",
+  "psy": "Psicológica",
+  "psyText": "un corazón en camino",
+  "eso": "Esotérica",
+  "esoText": "una Luna que llama al viaje",
+  "cta1": "¿Tienes la Luna en Sagitario?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.3,
+   "n": 2,
+   "gap": 1.2,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and joyful, like music on a river; the last sentence is quick and a little too light.",
+  "p2": "Here she is cheerful and fast, always leaving; then, about the child, she slows down and becomes tender.",
+  "p3": "Here she is low and serious, with rain all around; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: hushed as she sees the marks, then simple and firm as she ties the knot, then warm and quiet until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and full of wonder, then affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en Sagitario?",
+    "Te habrán dicho | que eres un espíritu libre.",
+    "Pero cuando algo duele, | ¿te quedas o te vas?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | que vivía en una barca pintada, | en un gran río de la selva. | En cada aldea cantaba, | y todos reían.",
+    "Pero en cuanto alguien lloraba, | ella soltaba la cuerda. | ¡Vuelvo pronto!"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Lo decía en cada muelle. | ¡Pronto! ¡Pronto! | Y tras cada recodo | había un lugar nuevo.",
+    "En un muelle, una niña | hacía una marca en el poste | por cada promesa."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una tarde volvió justo allí. | Habían empezado las lluvias. | El viento se había llevado | el techo de su amiga.",
+    "Esa noche no hubo canciones. | Su amiga lloraba. | Y su mano | ya estaba en la cuerda."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Entonces vio las marcas. | Cuarenta promesas. | Todas suyas.",
+    "Ató de nuevo la cuerda. | Un nudo. Luego otro. | Me quedo, dijo.",
+    "Durante días llevaron hojas, | repararon el techo, | hicieron sopa. | No era una aventura. | Pero ella estaba allí."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Sagitario | es un signo de fuego, | domicilio de Júpiter.",
+    "La confianza, la distancia, | la nostalgia de lugares nunca vistos.",
+    "Y la Luna es emoción, instinto, | la necesidad de sentirse a salvo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | la Luna es huésped de Júpiter, | un anfitrión generoso. | El alma es ligera, | dispuesta a cambiar de idea.",
+    "En la India los clásicos dicen: | elocuente, generosa. | Nunca cede a la fuerza, | solo a la amabilidad."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve confianza, humor, | una alegría que levanta a los demás.",
+    "Y una sombra: | huir del dolor, | prometer demasiado.",
+    "La tradición esotérica | mira la Luna llena de junio, | la más baja en el cielo del norte:",
+    "una Luna | que llama al viaje."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en Sagitario | no te pide detenerte.",
+    "Te pide quedarte cuando acaba la fiesta."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Cuando terminó la lluvia, | salió la luna llena, | baja sobre el río, | color de miel.",
+    "Ella sigue viajando. | Pero en ese muelle hay una luz encendida, | y cuando dice pronto, | es verdad.",
+    "También la esperanza | necesita casa."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en Sagitario?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ]
+}

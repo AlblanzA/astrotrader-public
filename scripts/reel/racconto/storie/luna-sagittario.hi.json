@@ -1,0 +1,266 @@
+{
+ "id": "luna-sagittario",
+ "lang": "hi",
+ "planet": "luna",
+ "sign": "sagittario",
+ "accent": [
+  255,
+  172,
+  58
+ ],
+ "title": [
+  "चंद्रमा",
+  "धनु में"
+ ],
+ "labels": {
+  "place": "धनु",
+  "placeKeys": "विश्वास · दूरी · क्षितिज",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · सहज-बोध · सुरक्षा",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "गुरु का अतिथि",
+  "t2": "ज्योतिष",
+  "t2Text": "केवल दया के आगे झुकता है",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "राह पर हृदय",
+  "eso": "गूढ़",
+  "esoText": "यात्रा पर बुलाता चंद्रमा",
+  "cta1": "क्या आपका चंद्रमा धनु में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.3,
+   "n": 2,
+   "gap": 1.2,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and joyful, like music on a river; the last sentence is quick and a little too light.",
+  "p2": "Here she is cheerful and fast, always leaving; then, about the child, she slows down and becomes tender.",
+  "p3": "Here she is low and serious, with rain all around; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: hushed as she sees the marks, then simple and firm as she ties the knot, then warm and quiet until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and full of wonder, then affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा धनु में है?",
+    "आपसे शायद कहा गया होगा | कि आप आज़ाद पंछी हैं।",
+    "पर जब कुछ दुखता है, | तो आप रुकते हैं या चले जाते हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक औरत थी | जो रंगी हुई नाव में रहती थी, | जंगल की एक बड़ी नदी पर। | हर गाँव में वह गाती, | और सब हँसते थे।",
+    "पर जैसे ही कोई रोता, | वह रस्सी खोल देती। | मैं जल्दी लौटूँगी!"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "वह हर घाट पर यही कहती। | जल्दी! जल्दी! | और हर मोड़ के पार | एक नई जगह होती।",
+    "एक घाट पर एक छोटी लड़की | खंभे पर निशान बनाती थी, | हर वादे के लिए एक।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक शाम वह वहीं लौटी। | बारिश शुरू हो चुकी थी। | हवा उड़ा ले गई थी | उसकी सहेली की छत।",
+    "उस रात कोई गीत नहीं था। | सहेली रो रही थी। | और उसका हाथ | रस्सी पर पहुँच चुका था।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "तभी उसने निशान देखे। | चालीस वादे। | सब उसी के।",
+    "उसने रस्सी फिर से बाँधी। | एक गाँठ। फिर दूसरी। | मैं रुकती हूँ, उसने कहा।",
+    "कई दिन उन्होंने पत्ते ढोए, | छत ठीक की, | शोरबा बनाया। | यह कोई रोमांच नहीं था। | पर वह साथ थी।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में धनु | अग्नि तत्व की राशि है, | गुरु की स्वराशि।",
+    "विश्वास, दूरी, | अनदेखी जगहों की याद।",
+    "और चंद्रमा है भावना, सहज-बोध, | और सुरक्षा की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | चंद्रमा यहाँ गुरु का अतिथि है, | एक उदार मेज़बान का। | आत्मा हल्की है, | मन बदलने को तैयार।",
+    "भारत में शास्त्र कहते हैं: | वाक्पटु, उदार। | वह बल के आगे नहीं झुकता, | केवल दयालुता के आगे।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान विश्वास और हास्य देखता है, | दूसरों को उठाने वाली ख़ुशी।",
+    "और एक छाया: | पीड़ा से भागना, | बहुत अधिक वादे करना।",
+    "गूढ़ परंपरा | जून की पूर्णिमा को देखती है, | उत्तरी आकाश में सबसे नीची:",
+    "वह चंद्रमा | जो यात्रा पर बुलाता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "धनु का चंद्रमा | थमने को नहीं कहता।",
+    "वह कहता है, उत्सव के बाद भी रुकिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "जब बारिश थमी, | पूरा चाँद निकला, | नदी पर नीचे झुका, | शहद के रंग का।",
+    "वह अब भी यात्रा करती है। | पर उस घाट पर एक दीया जलता है, | और जब वह कहती है जल्दी, | तो यह सच होता है।",
+    "आशा को भी | घर चाहिए।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | धनु में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ]
+}

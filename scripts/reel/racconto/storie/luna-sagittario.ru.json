@@ -1,0 +1,266 @@
+{
+ "id": "luna-sagittario",
+ "lang": "ru",
+ "planet": "luna",
+ "sign": "sagittario",
+ "accent": [
+  255,
+  172,
+  58
+ ],
+ "title": [
+  "Луна",
+  "в Стрельце"
+ ],
+ "labels": {
+  "place": "Стрелец",
+  "placeKeys": "доверие · простор · даль",
+  "planet": "Луна",
+  "planetKeys": "чувства · инстинкт · покой",
+  "t1": "Эллинистическая",
+  "t1Text": "гостья Юпитера",
+  "t2": "Джйотиш",
+  "t2Text": "уступает лишь доброте",
+  "psy": "Психологическая",
+  "psyText": "сердце в пути",
+  "eso": "Эзотерическая",
+  "esoText": "Луна, что зовёт в дорогу",
+  "cta1": "Ваша Луна в Стрельце?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.3,
+   "n": 2,
+   "gap": 1.2,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and joyful, like music on a river; the last sentence is quick and a little too light.",
+  "p2": "Here she is cheerful and fast, always leaving; then, about the child, she slows down and becomes tender.",
+  "p3": "Here she is low and serious, with rain all around; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: hushed as she sees the marks, then simple and firm as she ties the knot, then warm and quiet until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and full of wonder, then affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в Стрельце?",
+    "Вам наверняка говорили, | что у вас вольная душа.",
+    "Но когда становится больно, | вы остаётесь или уходите?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина | в расписной лодке | на большой реке среди леса. | В каждой деревне она пела, | и все смеялись.",
+    "Но стоило кому-то заплакать, | она отвязывала верёвку. | Я скоро вернусь!"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Так она говорила на каждом причале. | Скоро! Скоро! | А за каждым поворотом | было новое место.",
+    "На одном причале девочка | вырезала на столбе зарубку | за каждое обещание."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды вечером она вернулась туда. | Начались дожди. | Ветер унёс крышу | с дома её подруги.",
+    "В ту ночь не было песен. | Подруга плакала. | А её рука | уже лежала на верёвке."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "И тут она увидела зарубки. | Сорок обещаний. | И все — её.",
+    "Она снова привязала верёвку. | Один узел. Потом другой. | Я остаюсь, сказала она.",
+    "Много дней они носили листья, | чинили крышу, | варили суп. | Это не было приключением. | Но она была рядом."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Стрелец — | знак огня, | обитель Юпитера.",
+    "Доверие, простор, | тоска по местам, где вы не бывали.",
+    "А Луна — это чувства, инстинкт, | потребность в безопасности."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Луна — гостья Юпитера, | щедрого хозяина. | Душа легка | и готова передумать.",
+    "В Индии классики говорят: | красноречива, щедра. | Она уступает не силе, | а только доброте."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит доверие, юмор, | радость, которая поднимает других.",
+    "И тень: | бегство от боли, | слишком много обещаний.",
+    "Эзотерическая традиция | смотрит на июньское полнолуние, | самое низкое на северном небе:",
+    "Луна, | которая зовёт в дорогу."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в Стрельце | не просит остановиться.",
+    "Она просит остаться, когда праздник окончен."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Когда дождь кончился, | взошла полная луна, | низко над рекой, | медового цвета.",
+    "Она всё ещё странствует. | Но на том причале горит фонарь, | и когда она говорит «скоро», | это правда.",
+    "Надежде | тоже нужен дом."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в Стрельце?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ]
+}

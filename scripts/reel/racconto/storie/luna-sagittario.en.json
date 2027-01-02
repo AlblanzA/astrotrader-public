@@ -1,0 +1,266 @@
+{
+ "id": "luna-sagittario",
+ "lang": "en",
+ "planet": "luna",
+ "sign": "sagittario",
+ "accent": [
+  255,
+  172,
+  58
+ ],
+ "title": [
+  "The Moon",
+  "in Sagittarius"
+ ],
+ "labels": {
+  "place": "Sagittarius",
+  "placeKeys": "trust · distance · faraway",
+  "planet": "Moon",
+  "planetKeys": "feelings · instinct · safety",
+  "t1": "Hellenistic",
+  "t1Text": "a guest of Jupiter",
+  "t2": "Jyotish",
+  "t2Text": "yields only to kindness",
+  "psy": "Psychological",
+  "psyText": "a heart on the road",
+  "eso": "Esoteric",
+  "esoText": "a Moon that calls you to travel",
+  "cta1": "Is your Moon in Sagittarius?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 1.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.3,
+   "n": 2,
+   "gap": 1.2,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, bright and joyful, like music on a river; the last sentence is quick and a little too light.",
+  "p2": "Here she is cheerful and fast, always leaving; then, about the child, she slows down and becomes tender.",
+  "p3": "Here she is low and serious, with rain all around; the last sentence is almost a whisper.",
+  "p4": "Here she tells the most moving moment of the tale: hushed as she sees the marks, then simple and firm as she ties the knot, then warm and quiet until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is bright and full of wonder, then affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in Sagittarius?",
+    "You were probably told | that you are a free spirit.",
+    "But when something hurts, | do you stay, or do you leave?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who lived on a painted boat, | on a great river in the forest. | At every village she sang, | and everyone laughed.",
+    "But as soon as someone cried, | she untied the rope. | I'll be back soon!"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "She said it at every pier. | Soon! Soon! | And beyond every bend | there was somewhere new.",
+    "At one pier, a little girl | cut a mark in the post | for every promise."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One evening she came back there. | The rains had begun. | The wind had taken the roof | of her friend's house.",
+    "No songs that night. | Her friend was crying. | And her hand | was already on the rope."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Then she saw the marks. | Forty promises. | All of them hers.",
+    "She tied the rope again. | One knot. Then another. | I'm staying, she said.",
+    "For days they carried leaves, | they mended the roof, | they made soup. | It was no adventure. | But she was there."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Sagittarius | is a fire sign, | domicile of Jupiter.",
+    "Trust, distance, | longing for places never seen.",
+    "And the Moon is feeling, instinct, | the need to be safe."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | the Moon is a guest of Jupiter, | a generous host. | The soul is light, | ready to change its mind.",
+    "In India the classics say: | eloquent, generous. | It never yields to force, | only to kindness."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees trust, humor, | a joy that lifts others.",
+    "And a shadow: | running from pain, | promising too much.",
+    "The esoteric tradition | watches the full Moon of June, | the lowest in the northern sky:",
+    "a Moon that calls you | to travel."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in Sagittarius | does not ask you to stop.",
+    "It asks you to stay when the party is over."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "When the rain ended, | the full moon rose, | low on the river, | the color of honey.",
+    "She still travels. | But on that pier a lamp is lit, | and when she says soon, | it is true.",
+    "Hope | needs a home."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in Sagittarius?",
+    "Write its house in the comments."
+   ]
+  }
+ ]
+}
