@@ -1,0 +1,261 @@
+{
+ "id": "sole-gemelli",
+ "lang": "hi",
+ "planet": "sole",
+ "sign": "gemelli",
+ "accent": [
+  240,
+  232,
+  76
+ ],
+ "title": [
+  "सूर्य",
+  "मिथुन राशि में"
+ ],
+ "labels": {
+  "place": "मिथुन",
+  "placeKeys": "शब्द · जिज्ञासा · जुड़ाव",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "राजा ने सचिव रखा",
+  "t2": "ज्योतिष",
+  "t2Text": "प्रकाश भाषा बनता है",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "संवाद में पहचान",
+  "eso": "गूढ़",
+  "esoText": "एक राशि में दो ऋतुएँ",
+  "cta1": "क्या आपका सूर्य मिथुन में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "n": 3,
+   "gap": 1.1,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.2,
+   "g": 0.5
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.6,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a city tale at night, playful and sparkling, amused by all those voices.",
+  "p2": "Here she is quick, almost breathless with questions, then she slows down; the girl's question is simple and clear.",
+  "p3": "Here the play goes out of the voice; the last question is low, lost, almost a whisper.",
+  "p4": "Here she tells the heart of the tale: she barely breathes, leaves room around every sentence, then lights up with wonder at the end.",
+  "p5": "Here she is tender and awake, like a dawn after a night of talking; the last sentence is soft and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य मिथुन में है?",
+    "आपसे शायद कहा गया होगा | कि आप हर बार | कोई और ही लगते हैं।",
+    "पर जब आप कुछ पूछते हैं, | तो क्या जवाब का इंतज़ार करते हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "शहर के ऊपर, एक छत पर, | एक छोटा-सा रेडियो था। | हर रात एक ही आदमी | सारी आवाज़ें निकालता था।",
+    "वही राजा था, वही नाविक, | और वही तोते वाली दादी। | और हर रसोई में | लोग हँसते थे।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "वह हज़ार सवाल पूछता, | और जवाब के लिए कभी न रुकता। | वह तो पहले ही | अगले सवाल पर होता।",
+    "एक शाम एक लड़की | स्टूडियो तक चढ़ आई। | इनमें से तुम्हारी आवाज़, उसने पूछा, | कौन-सी है?"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "उसने सारी आवाज़ें आज़माईं। | राजा, नाविक, | यहाँ तक कि तोता भी। | कोई भी उसकी अपनी नहीं थी।",
+    "मैं इतने सारे हूँ, उसने सोचा। | कहीं मैं कोई भी नहीं तो?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "उस रात लाल बत्ती जली, | और उसने कुछ नहीं कहा। | सारे शहर ने | साँस रोक ली।",
+    "फिर एक अनजानी आवाज़ ने | धीरे से पूछा: | क्या कोई जाग रहा है?",
+    "और इस बार उसने इंतज़ार किया। | उसने ख़ामोशी को भरा नहीं। | तभी, मेज़ पर, | टेलीफ़ोन बज उठा।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में मिथुन | तीसरी राशि है: | वायु तत्व, बुध की स्वराशि।",
+    "शब्द, जिज्ञासा, | चीज़ों के बीच का जुड़ाव।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम लिए चलते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | सूर्य यहाँ बुध के घर में है: | उसका प्रकाश शब्दों से गुज़रता है। | यहाँ कवि जन्म लेते हैं, | और दुभाषिए भी।",
+    "भारत में बुध | सूर्य के प्रति सम है। | शास्त्र व्याकरण की बात करते हैं, | और तारों के ज्ञान की।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान यहाँ देखता है | संवाद में बनती पहचान: | जिज्ञासा, | और समझाने का गुण।",
+    "छाया: कई बन जाना, | और कोई न रह जाना।",
+    "गूढ़ परंपरा | आकाश को देखती है। | वसंत जा रहा है, | गर्मी हवा में आ चुकी है:",
+    "एक राशि में | दो ऋतुएँ।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "मिथुन का सूर्य | कम पूछने को नहीं कहता।",
+    "वह कहता है: जवाब के लिए रुकिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वे भोर तक बातें करते रहे, | बस उसी एक सवाल पर। | और एक के बाद एक खिड़की, | शहर जगमगा उठा।",
+    "वह आज भी राजा बनता है, और नाविक भी। | पर शुभ रात्रि वह कहता है | अपनी ही आवाज़ में। | और फिर सुनता है।",
+    "दो स्वर, | एक व्यक्ति।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | मिथुन में है?",
+    "टिप्पणी में उसका भाव लिखिए।"
+   ]
+  }
+ ]
+}

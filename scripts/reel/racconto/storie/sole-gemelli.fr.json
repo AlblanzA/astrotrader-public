@@ -1,0 +1,261 @@
+{
+ "id": "sole-gemelli",
+ "lang": "fr",
+ "planet": "sole",
+ "sign": "gemelli",
+ "accent": [
+  240,
+  232,
+  76
+ ],
+ "title": [
+  "Soleil",
+  "en Gémeaux"
+ ],
+ "labels": {
+  "place": "Gémeaux",
+  "placeKeys": "parole · curiosité · liens",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "le roi prend un secrétaire",
+  "t2": "Jyotish",
+  "t2Text": "la lumière devient langage",
+  "psy": "Psychologique",
+  "psyText": "l'identité comme dialogue",
+  "eso": "Ésotérique",
+  "esoText": "deux saisons dans un signe",
+  "cta1": "As-tu le Soleil en Gémeaux ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "n": 3,
+   "gap": 1.1,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.2,
+   "g": 0.5
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.6,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a city tale at night, playful and sparkling, amused by all those voices.",
+  "p2": "Here she is quick, almost breathless with questions, then she slows down; the girl's question is simple and clear.",
+  "p3": "Here the play goes out of the voice; the last question is low, lost, almost a whisper.",
+  "p4": "Here she tells the heart of the tale: she barely breathes, leaves room around every sentence, then lights up with wonder at the end.",
+  "p5": "Here she is tender and awake, like a dawn after a night of talking; the last sentence is soft and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en Gémeaux ?",
+    "On t'a sans doute dit | que tu n'es jamais deux fois | la même personne.",
+    "Mais quand tu poses une question, | attends-tu la réponse ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Sur un toit, au-dessus de la ville, | il y avait une petite radio. | Chaque nuit, un homme seul | faisait toutes les voix.",
+    "Il était le roi, et le marin, | et la vieille dame au perroquet. | Et dans chaque cuisine, | les gens riaient."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Il posait mille questions, | et n'attendait jamais la réponse. | Il était déjà | à la question suivante.",
+    "Un soir, une petite fille | monta jusqu'au studio. | Et ta voix à toi, dit-elle, | c'est laquelle ?"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Il les essaya toutes. | Le roi, le marin, | et même le perroquet. | Aucune n'était la sienne.",
+    "Je suis si nombreux, pensa-t-il. | Et si je n'étais personne ?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Cette nuit-là, la lampe rouge s'alluma, | et il ne dit rien. | Toute la ville | retint son souffle.",
+    "Puis une voix que nul ne connaissait | demanda, tout bas : | Quelqu'un est réveillé ?",
+    "Et cette fois, il attendit. | Il laissa durer le silence. | Puis, sur la table, | le téléphone sonna."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, les Gémeaux | sont le troisième signe : | air, domicile de Mercure.",
+    "La parole, la curiosité, | les liens entre les choses.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | le Soleil est chez Mercure : | sa lumière passe par la parole. | Ici naissent des poètes, | et des interprètes.",
+    "En Inde, Mercure est neutre | envers le Soleil. | Les classiques parlent de grammaire, | et de la connaissance des astres."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit | l'identité comme un dialogue : | la curiosité, | le don d'expliquer.",
+    "L'ombre : être plusieurs, | et personne.",
+    "La tradition ésotérique | regarde le ciel. | Le printemps finit, | l'été est déjà dans l'air :",
+    "deux saisons | dans un signe."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en Gémeaux | ne te demande pas de te taire.",
+    "Il t'invite à rester pour la réponse."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ils parlèrent jusqu'à l'aube, | de cette seule question. | Et fenêtre après fenêtre, | la ville s'alluma.",
+    "Il fait encore le roi, et le marin. | Mais il dit bonne nuit | avec sa propre voix. | Et puis il écoute.",
+    "Deux voix, | une personne."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en Gémeaux ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "id": "sole-gemelli",
+ "lang": "it",
+ "planet": "sole",
+ "sign": "gemelli",
+ "accent": [
+  240,
+  232,
+  76
+ ],
+ "title": [
+  "Sole",
+  "in Gemelli"
+ ],
+ "labels": {
+  "place": "Gemelli",
+  "placeKeys": "parola · curiosità · legami",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "il re prende un segretario",
+  "t2": "Jyotish",
+  "t2Text": "la luce diventa linguaggio",
+  "psy": "Psicologica",
+  "psyText": "l'identità come dialogo",
+  "eso": "Esoterica",
+  "esoText": "due stagioni in un segno",
+  "cta1": "Hai il Sole in Gemelli?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "n": 3,
+   "gap": 1.1,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.2,
+   "g": 0.5
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.6,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a city tale at night, playful and sparkling, amused by all those voices.",
+  "p2": "Here she is quick, almost breathless with questions, then she slows down; the girl's question is simple and clear.",
+  "p3": "Here the play goes out of the voice; the last question is low, lost, almost a whisper.",
+  "p4": "Here she tells the heart of the tale: she barely breathes, leaves room around every sentence, then lights up with wonder at the end.",
+  "p5": "Here she is tender and awake, like a dawn after a night of talking; the last sentence is soft and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in Gemelli?",
+    "Ti avranno detto | che non sei mai la stessa persona | due volte.",
+    "Ma quando fai una domanda, | aspetti la risposta?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Su un tetto, sopra la città, | c'era una piccola radio. | Ogni notte un uomo solo | faceva tutte le voci.",
+    "Era il re, era il marinaio, | era la vecchia con il pappagallo. | E in ogni cucina | la gente rideva."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Faceva mille domande, | e non aspettava mai la risposta. | Era già | alla domanda dopo.",
+    "Una sera una bambina | salì fino allo studio. | E la tua voce, gli chiese, | qual è?"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Le provò tutte. | Il re, il marinaio, | perfino il pappagallo. | Nessuna era la sua.",
+    "Sono così tanti, pensò. | E se non fossi nessuno?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Quella notte si accese la luce rossa, | e lui non disse niente. | Tutta la città | trattenne il respiro.",
+    "Poi una voce che nessuno conosceva | chiese, piano: | C'è qualcuno sveglio?",
+    "E questa volta aspettò. | Non riempì il silenzio. | Poi, sul tavolo, | squillò il telefono."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia i Gemelli | sono il terzo segno: | aria, domicilio di Mercurio.",
+    "La parola, la curiosità, | i legami fra le cose.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | il Sole è in casa di Mercurio: | la sua luce passa per la parola. | Qui nascono poeti, | e interpreti.",
+    "In India Mercurio è neutrale | verso il Sole. | I classici parlano di grammatica, | e di conoscenza delle stelle."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede | l'identità come un dialogo: | curiosità, | il dono di spiegare.",
+    "L'ombra: essere tanti, | e nessuno.",
+    "La tradizione esoterica | guarda il cielo. | La primavera finisce, | l'estate è già nell'aria:",
+    "due stagioni | in un segno."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in Gemelli | non ti chiede meno domande.",
+    "Ti chiede di restare per la risposta."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Parlarono fino all'alba, | di quell'unica domanda. | E una finestra dopo l'altra, | la città si accese.",
+    "Fa ancora il re, e il marinaio. | Ma la buonanotte la dà | con la sua voce. | E poi ascolta.",
+    "Due voci, | una persona."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in Gemelli?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ]
+}

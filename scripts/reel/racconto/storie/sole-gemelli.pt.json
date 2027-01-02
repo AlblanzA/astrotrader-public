@@ -1,0 +1,261 @@
+{
+ "id": "sole-gemelli",
+ "lang": "pt",
+ "planet": "sole",
+ "sign": "gemelli",
+ "accent": [
+  240,
+  232,
+  76
+ ],
+ "title": [
+  "Sol",
+  "em Gêmeos"
+ ],
+ "labels": {
+  "place": "Gêmeos",
+  "placeKeys": "palavra · curiosidade · laços",
+  "planet": "Sol",
+  "planetKeys": "identidade · vontade · luz",
+  "t1": "Helenística",
+  "t1Text": "o rei ganha um secretário",
+  "t2": "Jyotish",
+  "t2Text": "a luz vira linguagem",
+  "psy": "Psicológica",
+  "psyText": "a identidade como diálogo",
+  "eso": "Esotérica",
+  "esoText": "duas estações em um signo",
+  "cta1": "Tem o Sol em Gêmeos?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "n": 3,
+   "gap": 1.1,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.2,
+   "g": 0.5
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.6,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a city tale at night, playful and sparkling, amused by all those voices.",
+  "p2": "Here she is quick, almost breathless with questions, then she slows down; the girl's question is simple and clear.",
+  "p3": "Here the play goes out of the voice; the last question is low, lost, almost a whisper.",
+  "p4": "Here she tells the heart of the tale: she barely breathes, leaves room around every sentence, then lights up with wonder at the end.",
+  "p5": "Here she is tender and awake, like a dawn after a night of talking; the last sentence is soft and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem o Sol em Gêmeos?",
+    "Devem ter lhe dito | que você nunca é a mesma pessoa | duas vezes.",
+    "Mas quando faz uma pergunta, | você espera a resposta?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Em um telhado, acima da cidade, | havia uma pequena rádio. | Toda noite, um homem só | fazia todas as vozes.",
+    "Era o rei, era o marinheiro, | era a velhinha do papagaio. | E em cada cozinha | as pessoas riam."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ele fazia mil perguntas, | e nunca esperava a resposta. | Já estava | na pergunta seguinte.",
+    "Uma noite, uma menina | subiu até o estúdio. | E qual é a sua voz?, | ela perguntou."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Ele experimentou todas. | O rei, o marinheiro, | até o papagaio. | Nenhuma era a dele.",
+    "Sou tantos, pensou. | E se eu não for ninguém?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Naquela noite a luz vermelha acendeu, | e ele não disse nada. | A cidade inteira | prendeu a respiração.",
+    "Então uma voz que ninguém conhecia | perguntou, baixinho: | Tem alguém acordado?",
+    "E desta vez ele esperou. | Não preencheu o silêncio. | E então, na mesa, | o telefone tocou."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Gêmeos | é o terceiro signo: | ar, domicílio de Mercúrio.",
+    "A palavra, a curiosidade, | os laços entre as coisas.",
+    "E o Sol é identidade, vontade, | a luz que levamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos | o Sol está na casa de Mercúrio: | a sua luz passa pela palavra. | Aqui nascem poetas, | e intérpretes.",
+    "Na Índia, Mercúrio é neutro | com o Sol. | Os clássicos falam de gramática, | e do conhecimento dos astros."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê | a identidade como um diálogo: | curiosidade, | o dom de explicar.",
+    "A sombra: ser muitos, | e nenhum.",
+    "A tradição esotérica | olha o céu. | A primavera termina, | o verão já está no ar:",
+    "duas estações | em um signo."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "O Sol em Gêmeos | não pede menos perguntas.",
+    "Pede que você espere a resposta."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Conversaram até o amanhecer, | sobre aquela única pergunta. | E janela após janela, | a cidade se acendeu.",
+    "Ele ainda faz o rei, e o marinheiro. | Mas dá boa-noite | com a própria voz. | E depois escuta.",
+    "Duas vozes, | uma pessoa."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem o Sol | em Gêmeos?",
+    "Escreva a casa dele nos comentários."
+   ]
+  }
+ ]
+}

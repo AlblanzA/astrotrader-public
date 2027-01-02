@@ -1,0 +1,261 @@
+{
+ "id": "sole-gemelli",
+ "lang": "es",
+ "planet": "sole",
+ "sign": "gemelli",
+ "accent": [
+  240,
+  232,
+  76
+ ],
+ "title": [
+  "Sol",
+  "en Géminis"
+ ],
+ "labels": {
+  "place": "Géminis",
+  "placeKeys": "palabra · curiosidad · vínculos",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "el rey toma un secretario",
+  "t2": "Jyotish",
+  "t2Text": "la luz se vuelve lenguaje",
+  "psy": "Psicológica",
+  "psyText": "la identidad como diálogo",
+  "eso": "Esotérica",
+  "esoText": "dos estaciones en un signo",
+  "cta1": "¿Tienes el Sol en Géminis?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "n": 3,
+   "gap": 1.1,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.2,
+   "g": 0.5
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.6,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a city tale at night, playful and sparkling, amused by all those voices.",
+  "p2": "Here she is quick, almost breathless with questions, then she slows down; the girl's question is simple and clear.",
+  "p3": "Here the play goes out of the voice; the last question is low, lost, almost a whisper.",
+  "p4": "Here she tells the heart of the tale: she barely breathes, leaves room around every sentence, then lights up with wonder at the end.",
+  "p5": "Here she is tender and awake, like a dawn after a night of talking; the last sentence is soft and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en Géminis?",
+    "Te habrán dicho | que nunca eres la misma persona | dos veces.",
+    "Pero cuando haces una pregunta, | ¿esperas la respuesta?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "En una azotea, sobre la ciudad, | había una pequeña radio. | Cada noche, un solo hombre | hacía todas las voces.",
+    "Era el rey, era el marinero, | era la anciana del loro. | Y en cada cocina | la gente reía."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Hacía mil preguntas, | y nunca esperaba la respuesta. | Ya estaba | en la pregunta siguiente.",
+    "Una tarde, una niña | subió hasta el estudio. | ¿Y cuál es tu voz?, | le preguntó."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Las probó todas. | El rey, el marinero, | incluso el loro. | Ninguna era la suya.",
+    "Soy tantos, pensó. | ¿Y si no soy nadie?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Esa noche se encendió la luz roja, | y él no dijo nada. | Toda la ciudad | contuvo el aliento.",
+    "Entonces una voz que nadie conocía | preguntó, bajito: | ¿Hay alguien despierto?",
+    "Y esta vez esperó. | No llenó el silencio. | Y entonces, en la mesa, | sonó el teléfono."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Géminis | es el tercer signo: | aire, domicilio de Mercurio.",
+    "La palabra, la curiosidad, | los vínculos entre las cosas.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | el Sol está en casa de Mercurio: | su luz pasa por la palabra. | Aquí nacen poetas, | e intérpretes.",
+    "En la India, Mercurio es neutral | con el Sol. | Los clásicos hablan de gramática, | y de conocimiento de los astros."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve | la identidad como un diálogo: | curiosidad, | el don de explicar.",
+    "La sombra: ser muchos, | y ninguno.",
+    "La tradición esotérica | mira el cielo. | La primavera termina, | el verano ya está en el aire:",
+    "dos estaciones | en un signo."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en Géminis | no te pide menos preguntas.",
+    "Te pide esperar la respuesta."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Hablaron hasta el amanecer, | de aquella única pregunta. | Y ventana tras ventana, | la ciudad se encendió.",
+    "Todavía hace de rey, y de marinero. | Pero da las buenas noches | con su propia voz. | Y después escucha.",
+    "Dos voces, | una persona."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en Géminis?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ]
+}

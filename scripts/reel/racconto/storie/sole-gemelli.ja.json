@@ -1,0 +1,261 @@
+{
+ "id": "sole-gemelli",
+ "lang": "ja",
+ "planet": "sole",
+ "sign": "gemelli",
+ "accent": [
+  240,
+  232,
+  76
+ ],
+ "title": [
+  "太陽",
+  "双子座"
+ ],
+ "labels": {
+  "place": "双子座",
+  "placeKeys": "言葉 · 好奇心 · つながり",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "王が書記を雇う",
+  "t2": "ジョーティシュ",
+  "t2Text": "光が言語になる",
+  "psy": "心理",
+  "psyText": "対話としての自分",
+  "eso": "秘教",
+  "esoText": "一つのサインに二つの季節",
+  "cta1": "あなたの太陽は双子座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "n": 3,
+   "gap": 1.1,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.2,
+   "g": 0.5
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.6,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a city tale at night, playful and sparkling, amused by all those voices.",
+  "p2": "Here she is quick, almost breathless with questions, then she slows down; the girl's question is simple and clear.",
+  "p3": "Here the play goes out of the voice; the last question is low, lost, almost a whisper.",
+  "p4": "Here she tells the heart of the tale: she barely breathes, leaves room around every sentence, then lights up with wonder at the end.",
+  "p5": "Here she is tender and awake, like a dawn after a night of talking; the last sentence is soft and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は双子座にありますか。",
+    "きっと言われたでしょう。 | 会うたびに、 | 別の人みたいだと。",
+    "でも、何かをたずねたとき、 | 答えを待っていますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "街の屋根の上に、 | 小さなラジオ局がありました。 | 毎晩、ひとりの男が、 | 全部の声を演じます。",
+    "王様にも、船乗りにも、 | オウムのおばあさんにも。 | どの台所でも、 | みんなが笑いました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "彼は千の質問をして、 | 答えを待ちませんでした。 | もう次の質問へ、 | 走っていきます。",
+    "ある夕方、女の子が、 | 登ってきました。 | あなたの声は、 | どれなの？"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "彼は全部試しました。 | 王様も、船乗りも、 | オウムの声まで。 | どれも自分の声ではない。",
+    "僕はこんなに大勢いる。 | でも、本当は誰なんだろう。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "その夜、赤いランプがつきました。 | 彼は何も言いません。 | 街じゅうが、 | 息をひそめました。",
+    "すると、誰も知らない声が、 | そっとたずねました。 | 誰か、起きていますか。",
+    "今度は、待ちました。 | 静けさを、埋めません。 | すると、机の上で、 | 電話が鳴りました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で双子座は、 | 三番目のサイン。 | 風のサインで、水星のドミサイルです。",
+    "言葉、好奇心、 | 物事のつながり。",
+    "そして太陽は、自分らしさと意志、 | 私たちの光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、 | 太陽は水星の家にいます。 | 光は、言葉を通ります。 | 生まれるのは、 | 詩人や通訳。",
+    "インドでは、水星は、 | 太陽に対して中立です。 | 古典が語るのは、文法と、 | 星についての知識。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、 | 対話としての自分。 | 好奇心と、 | 説明する才能。",
+    "影は、大勢になって、 | 誰でもなくなること。",
+    "秘教の伝統は、 | 空を見つめます。 | 春が終わり、 | もう夏の気配がする。",
+    "一つのサインに、 | 二つの季節。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "双子座の太陽は、 | 問うなとは言いません。",
+    "答えを、待ってみて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "ふたりは夜明けまで話しました。 | ひとつの質問のことを。 | 窓がひとつ、またひとつ、 | 明るくなりました。",
+    "今でも王様や船乗りになります。 | でも、おやすみなさいは、 | 自分の声で。 | それから、耳をすまします。",
+    "二つの声、 | 一人の人。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 双子座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ]
+}

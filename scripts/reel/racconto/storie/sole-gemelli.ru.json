@@ -1,0 +1,261 @@
+{
+ "id": "sole-gemelli",
+ "lang": "ru",
+ "planet": "sole",
+ "sign": "gemelli",
+ "accent": [
+  240,
+  232,
+  76
+ ],
+ "title": [
+  "Солнце",
+  "в Близнецах"
+ ],
+ "labels": {
+  "place": "Близнецы",
+  "placeKeys": "слово · любопытство · связи",
+  "planet": "Солнце",
+  "planetKeys": "личность · воля · свет",
+  "t1": "Эллинистическая",
+  "t1Text": "царь берёт секретаря",
+  "t2": "Джйотиш",
+  "t2Text": "свет становится языком",
+  "psy": "Психологическая",
+  "psyText": "личность как диалог",
+  "eso": "Эзотерическая",
+  "esoText": "два сезона в одном знаке",
+  "cta1": "Ваше Солнце в Близнецах?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "n": 3,
+   "gap": 1.1,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.2,
+   "g": 0.5
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.6,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a city tale at night, playful and sparkling, amused by all those voices.",
+  "p2": "Here she is quick, almost breathless with questions, then she slows down; the girl's question is simple and clear.",
+  "p3": "Here the play goes out of the voice; the last question is low, lost, almost a whisper.",
+  "p4": "Here she tells the heart of the tale: she barely breathes, leaves room around every sentence, then lights up with wonder at the end.",
+  "p5": "Here she is tender and awake, like a dawn after a night of talking; the last sentence is soft and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Солнце в Близнецах?",
+    "Вам наверняка говорили, | что вы никогда не бываете | одинаковым дважды.",
+    "Но когда вы задаёте вопрос, | вы ждёте ответа?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "На крыше, над большим городом, | было маленькое радио. | Каждую ночь один человек | говорил на все голоса.",
+    "Он был королём, и моряком, | и старушкой с попугаем. | И на каждой кухне | люди смеялись."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Он задавал тысячу вопросов | и никогда не ждал ответа. | Он уже спешил | к следующему.",
+    "Однажды вечером девочка | поднялась к нему в студию. | А какой голос, спросила она, | твой?"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Он попробовал все. | Король, моряк | и даже попугай. | Ни один не был его голосом.",
+    "Меня так много, подумал он. | А вдруг я никто?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "В ту ночь загорелась красная лампа, | а он ничего не сказал. | Весь город | затаил дыхание.",
+    "Потом голос, которого никто не знал, | тихо спросил: | Кто-нибудь не спит?",
+    "И на этот раз он стал ждать. | Он не заполнил тишину. | И тогда на столе | зазвонил телефон."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Близнецы — | третий знак: | воздух, обитель Меркурия.",
+    "Слово, любопытство, | связи между вещами.",
+    "А Солнце — это личность, воля, | свет, который мы несём."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Солнце здесь в доме Меркурия: | его свет проходит через слово. | Здесь рождаются поэты | и переводчики.",
+    "В Индии Меркурий | нейтрален к Солнцу. | Классики говорят о грамматике | и о знании звёзд."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит | личность как диалог: | любопытство, | дар объяснять.",
+    "Тень: быть многими | и никем.",
+    "Эзотерическая традиция | смотрит на небо. | Весна кончается, | лето уже в воздухе:",
+    "два сезона | в одном знаке."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Солнце в Близнецах | не просит меньше вопросов.",
+    "Оно просит дождаться ответа."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Они говорили до рассвета | об одном этом вопросе. | И окно за окном | город загорался.",
+    "Он всё ещё король, и моряк. | Но доброй ночи он желает | своим голосом. | А потом слушает.",
+    "Два голоса, | один человек."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваше Солнце | в Близнецах?",
+    "Напишите его дом в комментариях."
+   ]
+  }
+ ]
+}

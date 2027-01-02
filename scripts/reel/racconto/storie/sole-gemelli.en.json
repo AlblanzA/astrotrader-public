@@ -1,0 +1,261 @@
+{
+ "id": "sole-gemelli",
+ "lang": "en",
+ "planet": "sole",
+ "sign": "gemelli",
+ "accent": [
+  240,
+  232,
+  76
+ ],
+ "title": [
+  "The Sun",
+  "in Gemini"
+ ],
+ "labels": {
+  "place": "Gemini",
+  "placeKeys": "words · curiosity · links",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "the king takes a secretary",
+  "t2": "Jyotish",
+  "t2Text": "light becomes language",
+  "psy": "Psychological",
+  "psyText": "identity as dialogue",
+  "eso": "Esoteric",
+  "esoText": "two seasons in one sign",
+  "cta1": "Is your Sun in Gemini?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "n": 3,
+   "gap": 1.1,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.2,
+   "g": 0.5
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.6,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a city tale at night, playful and sparkling, amused by all those voices.",
+  "p2": "Here she is quick, almost breathless with questions, then she slows down; the girl's question is simple and clear.",
+  "p3": "Here the play goes out of the voice; the last question is low, lost, almost a whisper.",
+  "p4": "Here she tells the heart of the tale: she barely breathes, leaves room around every sentence, then lights up with wonder at the end.",
+  "p5": "Here she is tender and awake, like a dawn after a night of talking; the last sentence is soft and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in Gemini?",
+    "You were probably told | that you are never the same person | twice.",
+    "But when you ask a question, | do you wait for the answer?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "On a roof above the city | there was a little radio. | Every night, one man | did all the voices.",
+    "He was the king, and the sailor, | and the old lady with the parrot. | And in every kitchen | people laughed."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "He asked a thousand questions, | and never waited for the answer. | He was already | on to the next one.",
+    "One evening a girl | climbed up to the studio. | Which voice, she asked, | is yours?"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "He tried them all. | The king, the sailor, | even the parrot. | None of them was his.",
+    "I am so many, he thought. | What if I am no one?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "That night the red light came on, | and he said nothing. | The whole city | held its breath.",
+    "Then a voice no one knew | asked softly: | Is anyone awake?",
+    "And this time he waited. | He did not fill the silence. | Then, on the table, | the telephone rang."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Gemini | is the third sign: | air, the domicile of Mercury.",
+    "Words, curiosity, | links between things.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | the Sun is in Mercury's house: | its light passes through words. | Poets are born here, | and interpreters.",
+    "In India, Mercury is neutral | towards the Sun. | The classics speak of grammar, | and knowledge of the stars."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees | identity as a dialogue: | curiosity, | the gift of explaining.",
+    "The shadow: being many people, | and no one.",
+    "The esoteric tradition | watches the sky. | Spring is ending, | summer is already in the air:",
+    "two seasons | in one sign."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in Gemini | does not ask for fewer questions.",
+    "It asks you to stay for the answer."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "They talked until dawn, | about that one question. | And window after window, | the city lit up.",
+    "He still plays the king, and the sailor. | But he says good night | in his own voice. | And then he listens.",
+    "Two voices, | one person."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in Gemini?",
+    "Write its house in the comments."
+   ]
+  }
+ ]
+}

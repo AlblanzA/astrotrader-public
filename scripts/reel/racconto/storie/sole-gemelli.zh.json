@@ -1,0 +1,261 @@
+{
+ "id": "sole-gemelli",
+ "lang": "zh",
+ "planet": "sole",
+ "sign": "gemelli",
+ "accent": [
+  240,
+  232,
+  76
+ ],
+ "title": [
+  "太陽",
+  "在雙子座"
+ ],
+ "labels": {
+  "place": "雙子座",
+  "placeKeys": "語言 · 好奇 · 連結",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "國王請了一位書記",
+  "t2": "吠陀占星",
+  "t2Text": "光化為語言",
+  "psy": "心理",
+  "psyText": "在對話中成為自己",
+  "eso": "秘傳",
+  "esoText": "一個星座，兩個季節",
+  "cta1": "你的太陽在雙子座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.5
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.6,
+   "n": 3,
+   "gap": 1.1,
+   "g": 0.2
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.2
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.2,
+   "g": 0.5
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.6,
+   "g": 0.5
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.45
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a city tale at night, playful and sparkling, amused by all those voices.",
+  "p2": "Here she is quick, almost breathless with questions, then she slows down; the girl's question is simple and clear.",
+  "p3": "Here the play goes out of the voice; the last question is low, lost, almost a whisper.",
+  "p4": "Here she tells the heart of the tale: she barely breathes, leaves room around every sentence, then lights up with wonder at the end.",
+  "p5": "Here she is tender and awake, like a dawn after a night of talking; the last sentence is soft and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在雙子座嗎？",
+    "人們常說， | 你每一次 | 都像另一個人。",
+    "可是，當你提出問題， | 你會等待回答嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "城市的屋頂上， | 有一個小電台。 | 每天夜裡，一個男人 | 扮演所有的聲音。",
+    "他是國王，是水手， | 是帶著鸚鵡的老太太。 | 每一間廚房裡， | 人們都在笑。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "他問了一千個問題， | 卻從不等回答。 | 他早就 | 去問下一個了。",
+    "一天傍晚，一個小女孩 | 爬上了播音室。 | 哪一個聲音， | 是你自己的？她問。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "他全都試了。 | 國王、水手， | 連鸚鵡也試了。 | 沒有一個是他自己的。",
+    "我有這麼多個，他想。 | 會不會我誰也不是？"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "那天夜裡，紅燈亮了， | 他什麼也沒說。 | 整座城市 | 都屏住了呼吸。",
+    "一個沒人聽過的聲音， | 輕輕地問： | 還有人醒著嗎？",
+    "這一次，他等著。 | 他沒有填滿那片安靜。 | 這時，桌子上， | 電話響了。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，雙子座 | 是第三個星座： | 屬風，是水星的廟。",
+    "語言、好奇心、 | 事物之間的連結。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中， | 太陽住在水星的家： | 它的光經由語言而出。 | 這裡誕生詩人， | 也誕生譯者。",
+    "在印度，水星 | 對太陽保持中立。 | 經典說到語法， | 也說到對星辰的認識。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是 | 在對話中成為自己： | 好奇心， | 和講解的天賦。",
+    "陰影面：像很多人， | 又誰都不是。",
+    "秘傳的傳統 | 注視著天空。 | 春天將盡， | 夏天已在空氣裡：",
+    "一個星座， | 兩個季節。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "雙子座的太陽 | 並不要你少問問題。",
+    "它請你留下，聽完回答。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "他們聊到天亮， | 只聊那一個問題。 | 一扇窗，又一扇窗， | 城市亮了起來。",
+    "他還是會扮國王，扮水手。 | 可是道晚安， | 他用自己的聲音。 | 然後，他聽著。",
+    "兩種聲音， | 一個人。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在雙子座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ]
+}
