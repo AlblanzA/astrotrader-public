@@ -35,6 +35,9 @@ for GIRO in 1 2; do
   ATP_GIRO=$GIRO catena
   "$PY" "$HERE/voce.py" "$STORY" "$W"
 done
+# appena oltre la durata massima: la voce si accelera di poco; se non basta ci si ferma qui, senza render
+STR=0; "$PY" "$HERE/stringi.py" "$W" || STR=$?
+if [ "$STR" = 3 ]; then "$PY" "$HERE/voce.py" "$STORY" "$W"; elif [ "$STR" != 0 ]; then exit 1; fi
 "$PY" "$HERE/musica.py" "$STORY" "$W"
 ffmpeg -v error -y -i "$W/mix_raw.wav" -af "loudnorm=I=-15:TP=-1.5:LRA=11" -ar 48000 "$W/mix.wav"
 "$PY" "$HERE/costruisci.py" "$STORY" "$W" "$PRJ"

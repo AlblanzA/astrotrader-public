@@ -2,7 +2,7 @@
 Rilegge il testo nella lingua della storia prendendo voce, tono e ritmo da un riferimento:
 outdir/scene_guida/<scena>.wav (la guida recitata già portata sul timbro madrelingua) oppure, se manca, il timbro della lingua.
 uso (ambiente con chatterbox-tts): pronuncia.py storia.json outdir timbro.wav"""
-import sys, os, json, time, warnings, torch, torchaudio as ta
+import sys, os, json, math, time, warnings, torch, torchaudio as ta
 warnings.simplefilter('ignore')
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
 torch.set_num_threads(os.cpu_count() or 2)
@@ -28,11 +28,16 @@ for sc in story['scenes']:
     p = {**dict(ex=0.6, cfg=0.3, temp=0.8), **P.get('tutte', {}), **P.get(sc['id'], {})}
     seme = story.get('semi', {}).get(sc['id'], story.get('seed', 7)) + 101 * int(os.environ.get('ATP_GIRO', '0')); t0 = time.time()   # ATP_GIRO: rilettura di una scena riuscita male
     attesa = ta.info(guida).num_frames / ta.info(guida).sample_rate if ref == guida else None   # la guida dice quanto deve durare la scena
+    alto = 1.7 if attesa is None or attesa < 8 else 1.35   # oltre: il lettore ha aggiunto una coda inventata o si è incantato (il massimo del modello è 40 s)
+    scelta = None
     for giro in range(4):   # una lettura troncata o che non finisce più si riconosce dalla durata: si riprova con un altro seme
         torch.manual_seed(seme + 17 * giro)
         w = m.generate(text, language_id=story['lang'], audio_prompt_path=ref, exaggeration=p['ex'], cfg_weight=p['cfg'], temperature=p['temp'])
         d = w.shape[-1] / m.sr
-        if attesa is None or 0.55 * attesa <= d <= 1.7 * attesa: break
+        if attesa is None or 0.55 * attesa <= d <= alto * attesa: scelta = (0, w); break
+        scarto = abs(math.log(max(d, 0.1) / attesa))
+        if scelta is None or scarto < scelta[0]: scelta = (scarto, w)   # se non riesce mai si tiene la lettura più vicina alla guida, non l'ultima
         print('pronuncia', sc['id'], f'durata {d:.1f} fuori misura (guida {attesa:.1f}): riprovo', flush=True)
+    w = scelta[1]
     ta.save(out + '.tmp.wav', w, m.sr); os.replace(out + '.tmp.wav', out)
     print('pronuncia', sc['id'], 'durata', round(w.shape[-1] / m.sr, 1), 'calcolo', round(time.time() - t0), 'guida' if ref == guida else 'timbro', flush=True)

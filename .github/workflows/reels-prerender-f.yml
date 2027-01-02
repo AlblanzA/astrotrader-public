@@ -40,6 +40,8 @@ jobs:
           TEMI: ${{ inputs.temi }}
           LINGUE: ${{ inputs.lingue }}
           RIFAI: ${{ inputs.rifai && '1' || '' }}
+          PRIMA: ${{ github.event.before }}
+          DOPO: ${{ github.event.before && github.sha || '' }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/reel/racconto/elenco.py | tee -a "$GITHUB_OUTPUT"
   modelli:
@@ -101,6 +103,10 @@ jobs:
         if: steps.g.outputs.fatto != 'si'
         run: |
           sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup
+          # apt, pip e PyTorch a volte rispondono male per un attimo: si riprova fino a tre volte
+          cat > /tmp/dipendenze.sh <<'FINE'
+          set -euo pipefail
+          rm -rf ~/venv-p ~/venv-q ~/venv-c
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-noto-core fonts-freefont-ttf
           pipx install uv
@@ -112,6 +118,8 @@ jobs:
           uv venv -q --python 3.11 ~/venv-c
           uv pip install -q --python ~/venv-c/bin/python torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           uv pip install -q --python ~/venv-c/bin/python chatterbox-tts==0.1.7 transformers==5.2.0 numpy==1.26.4 'setuptools<81'
+          FINE
+          OK=''; for G in 1 2 3; do if bash /tmp/dipendenze.sh; then OK=si; break; fi; echo "dipendenze: tentativo $G non riuscito"; sleep $((G*30)); done; [ -n "$OK" ]
           nproc; free -g | sed -n 2p; df -h / | tail -1
           lscpu | grep -E 'Model name' || true; echo "bf16 nel processore: $(grep -c -m1 -E 'avx512_bf16|amx_bf16' /proc/cpuinfo || true)"
       - name: Fabbrica ${{ matrix.lavoro.id }} ${{ matrix.lavoro.lingua }}
