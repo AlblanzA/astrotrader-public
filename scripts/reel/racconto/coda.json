@@ -1010,13 +1010,37 @@
   {
    "id": "sole-casa8",
    "stato": {
-    "in_lavorazione": "2027-01-02 09:47 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-02"
    }
   },
   {
    "id": "sole-casa9",
    "stato": {
-    "in_lavorazione": "2027-01-02 09:47 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-02"
    }
   },
   {
