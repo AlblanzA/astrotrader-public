@@ -1,0 +1,255 @@
+{
+ "id": "luna-scorpione",
+ "lang": "fr",
+ "planet": "luna",
+ "sign": "scorpione",
+ "accent": [
+  190,
+  92,
+  255
+ ],
+ "title": [
+  "Lune",
+  "en Scorpion"
+ ],
+ "labels": {
+  "place": "Scorpion",
+  "placeKeys": "profondeur · loyauté · secrets",
+  "planet": "Lune",
+  "planetKeys": "émotions · instinct · sécurité",
+  "t1": "Hellénistique",
+  "t1Text": "en chute, mais soutenue",
+  "t2": "Jyotish",
+  "t2Text": "bas ne veut pas dire perdu",
+  "psy": "Psychologique",
+  "psyText": "sentir jusqu'au fond",
+  "eso": "Ésotérique",
+  "esoText": "un signe bas, une nuit haute",
+  "cta1": "As-tu la Lune en Scorpion ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.9,
+   "n": 3,
+   "gap": 0.5,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "gap": 0.75,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.0,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.8
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "gap": 0.6,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like sharing a secret; the last sentence is lower.",
+  "p2": "Here she is precise and tense, like keys turning one after another; then the friend's question is simple and hurt, and the silence is heavy.",
+  "p3": "Here she is alarmed and low, the water rising; the last sentence breaks off suddenly.",
+  "p4": "Here she tells the most moving moment of the tale: close and steady at first, then slow as the hand opens, then a great relief that flows until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en Scorpion ?",
+    "On t'a sans doute dit | que tu es difficile à lire.",
+    "Mais qu'est-ce | que tu ne dis à personne ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme qui faisait des clés, | dans une ville aux portes bleues. | Les gens lui confiaient leurs secrets, | et elle n'en répéta jamais un seul.",
+    "Mais sa propre porte | avait sept serrures."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Chaque nuit, elle les fermait, | une par une. | Puis elle revenait à la première, | et les vérifiait toutes.",
+    "Tu ne me fais pas confiance ? | demanda son amie, dehors. | Elle ne répondit pas. | Pas un mot pendant neuf jours."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Une nuit, | la source sous la maison | s'éveilla. | L'eau monta par le sol.",
+    "Elle ouvrit une serrure, puis une autre, | six en tout. | La septième était coincée."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Donne-moi la clé, | dit une voix dehors. | C'était son amie. | Elle n'avait jamais cessé de venir.",
+    "Elle serra la clé. | Personne ne l'avait jamais touchée. | Puis elle ouvrit la main, | et la passa par le guichet.",
+    "La serrure tourna. | La porte s'ouvrit en grand, | et toute cette eau | descendit les marches, pleine de lune."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Scorpion | est un signe d'eau, | domicile de Mars.",
+    "La profondeur, la loyauté, | ce qui ne reste pas en surface.",
+    "Et la Lune, c'est l'émotion, l'instinct, | le besoin d'être en sécurité."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | la Lune est ici en chute. | Mais elle prend part au gouvernement | des signes d'eau : | elle a un appui.",
+    "En Inde aussi, | c'est son point le plus bas. | Mais certaines conditions | annulent la faiblesse."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit la profondeur, | la loyauté, la force dans les crises.",
+    "Et une ombre : | la jalousie, la peur de la trahison, | le silence comme une arme.",
+    "La tradition ésotérique | regarde la pleine Lune en Scorpion, | sacrée dans une grande part de l'Asie :",
+    "un signe bas, | une nuit haute."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en Scorpion | ne te demande pas de tout dire.",
+    "Elle te demande de confier la clé à quelqu'un."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Maintenant, la porte n'a qu'une serrure, | et la clé a une jumelle. | C'est son amie qui la garde.",
+    "Elle sent toujours tout, | jusqu'au fond. | Mais la nuit, elle dort.",
+    "Ce qu'on sent à fond | peut guérir à fond."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en Scorpion ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ]
+}

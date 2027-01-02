@@ -1,0 +1,255 @@
+{
+ "id": "luna-scorpione",
+ "lang": "es",
+ "planet": "luna",
+ "sign": "scorpione",
+ "accent": [
+  190,
+  92,
+  255
+ ],
+ "title": [
+  "Luna",
+  "en Escorpio"
+ ],
+ "labels": {
+  "place": "Escorpio",
+  "placeKeys": "profundidad · lealtad · secretos",
+  "planet": "Luna",
+  "planetKeys": "emociones · instinto · seguridad",
+  "t1": "Helenística",
+  "t1Text": "en caída, pero con apoyo",
+  "t2": "Jyotish",
+  "t2Text": "bajo no quiere decir perdido",
+  "psy": "Psicológica",
+  "psyText": "sentir hasta el fondo",
+  "eso": "Esotérica",
+  "esoText": "un signo bajo, una noche alta",
+  "cta1": "¿Tienes la Luna en Escorpio?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.9,
+   "n": 3,
+   "gap": 0.5,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "gap": 0.75,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.0,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.8
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "gap": 0.6,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like sharing a secret; the last sentence is lower.",
+  "p2": "Here she is precise and tense, like keys turning one after another; then the friend's question is simple and hurt, and the silence is heavy.",
+  "p3": "Here she is alarmed and low, the water rising; the last sentence breaks off suddenly.",
+  "p4": "Here she tells the most moving moment of the tale: close and steady at first, then slow as the hand opens, then a great relief that flows until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en Escorpio?",
+    "Te habrán dicho | que eres difícil de leer.",
+    "Pero ¿qué es eso | que no le cuentas a nadie?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer que hacía llaves, | en una ciudad de puertas azules. | La gente le confiaba sus secretos, | y ella nunca contó ninguno.",
+    "Pero su propia puerta | tenía siete cerraduras."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Cada noche las cerraba, | una por una. | Luego volvía a la primera, | y las revisaba todas.",
+    "¿No confías en mí? | preguntó su amiga, desde fuera. | Ella no respondió. | No respondió en nueve días."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una noche | el manantial bajo la casa | despertó. | El agua subió por el suelo.",
+    "Abrió una cerradura, luego otra, | seis en total. | La séptima estaba atascada."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Dame la llave, | dijo una voz desde fuera. | Era su amiga. | Nunca había dejado de venir.",
+    "Ella apretó la llave. | Nadie la había tocado jamás. | Luego abrió la mano, | y la pasó por la ventanilla.",
+    "La cerradura giró. | La puerta se abrió de par en par, | y toda aquella agua | bajó los escalones, llena de luna."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Escorpio | es un signo de agua, | domicilio de Marte.",
+    "La profundidad, la lealtad, | lo que no se queda en la superficie.",
+    "Y la Luna es emoción, instinto, | la necesidad de sentirse a salvo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | aquí la Luna está en caída. | Pero participa en el gobierno | de los signos de agua: | tiene apoyo.",
+    "También en la India | es su punto más bajo. | Pero ciertas condiciones | anulan la debilidad."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve profundidad, lealtad, | fuerza en las crisis.",
+    "Y una sombra: | los celos, el miedo a la traición, | el silencio usado como arma.",
+    "La tradición esotérica | mira la Luna llena en Escorpio, | sagrada en gran parte de Asia:",
+    "un signo bajo, | una noche alta."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en Escorpio | no te pide contarlo todo.",
+    "Te pide confiarle a alguien la llave."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ahora la puerta tiene una sola cerradura, | y la llave tiene una gemela. | La guarda su amiga.",
+    "Ella sigue sintiéndolo todo, | hasta el fondo. | Pero de noche, duerme.",
+    "Lo que se siente a fondo | puede sanar a fondo."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en Escorpio?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ]
+}

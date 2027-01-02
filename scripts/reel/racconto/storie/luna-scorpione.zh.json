@@ -1,0 +1,255 @@
+{
+ "id": "luna-scorpione",
+ "lang": "zh",
+ "planet": "luna",
+ "sign": "scorpione",
+ "accent": [
+  190,
+  92,
+  255
+ ],
+ "title": [
+  "月亮",
+  "在天蠍座"
+ ],
+ "labels": {
+  "place": "天蠍座",
+  "placeKeys": "深度 · 忠誠 · 秘密",
+  "planet": "月亮",
+  "planetKeys": "情感 · 直覺 · 安全感",
+  "t1": "希臘化",
+  "t1Text": "入弱，但有依靠",
+  "t2": "吠陀占星",
+  "t2Text": "低，並不等於失去",
+  "psy": "心理",
+  "psyText": "感受到底",
+  "eso": "秘傳",
+  "esoText": "低處的星座，崇高的夜",
+  "cta1": "你的月亮在天蠍座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.9,
+   "n": 3,
+   "gap": 0.5,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "gap": 0.75,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.0,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.8
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "gap": 0.6,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like sharing a secret; the last sentence is lower.",
+  "p2": "Here she is precise and tense, like keys turning one after another; then the friend's question is simple and hurt, and the silence is heavy.",
+  "p3": "Here she is alarmed and low, the water rising; the last sentence breaks off suddenly.",
+  "p4": "Here she tells the most moving moment of the tale: close and steady at first, then slow as the hand opens, then a great relief that flows until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在天蠍座嗎？",
+    "人們常說，| 你很難看透。",
+    "可是有什麼，| 你從不告訴別人？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個做鑰匙的女人，| 住在藍色大門的城裡。| 人們把秘密交給她，| 她從沒說出去一個。",
+    "可是她自己的門，| 有七把鎖。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "每天夜裡，| 她一把一把鎖上。| 然後回到第一把，| 再全部檢查一遍。",
+    "你不信任我嗎？| 朋友在門外問。| 她沒有回答。| 九天都沒有回答。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "有一夜，| 屋子底下的泉水 | 醒了。| 水從地板湧上來。",
+    "她打開一把，又一把，| 一共六把。| 第七把卡住了。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "把鑰匙給我，| 門外有人說。| 是她的朋友。| 她一直都在來。",
+    "她握緊鑰匙。| 從來沒有人碰過它。| 然後她張開手，| 從小窗遞了出去。",
+    "鎖轉動了。| 門敞開了，| 所有的水 | 流下台階，滿是月光。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，天蠍座 | 是水象星座，| 是火星的廟。",
+    "深度、忠誠、| 不停留在表面的一切。",
+    "而月亮是情感，是直覺，| 是對安全感的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中，| 月亮在這裡入弱。| 但它參與主管水象，| 並非沒有依靠。",
+    "在印度，| 這也是它的最低點。| 但某些條件 | 可以化解弱勢。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到深度、忠誠，| 危機中的力量。",
+    "也有陰影：| 嫉妒，害怕背叛，| 以沉默為武器。",
+    "秘傳的傳統 | 望著天蠍座的滿月，| 亞洲許多地方視它為神聖：",
+    "低處的星座，| 崇高的夜。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "天蠍座的月亮 | 並不要求你全說出來。",
+    "它請你把鑰匙交給一個人。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "現在門上只有一把鎖，| 鑰匙配成了一對，| 另一把由朋友保管。",
+    "她依然感受一切，| 一直到底。| 但是夜裡，她睡得著了。",
+    "深深感受過的，| 也能深深療愈。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在天蠍座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ]
+}

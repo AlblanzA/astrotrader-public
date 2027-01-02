@@ -1,0 +1,255 @@
+{
+ "id": "luna-scorpione",
+ "lang": "it",
+ "planet": "luna",
+ "sign": "scorpione",
+ "accent": [
+  190,
+  92,
+  255
+ ],
+ "title": [
+  "Luna",
+  "in Scorpione"
+ ],
+ "labels": {
+  "place": "Scorpione",
+  "placeKeys": "profondità · lealtà · segreti",
+  "planet": "Luna",
+  "planetKeys": "emozioni · istinto · sicurezza",
+  "t1": "Ellenistica",
+  "t1Text": "in caduta, ma con un sostegno",
+  "t2": "Jyotish",
+  "t2Text": "basso non vuol dire perso",
+  "psy": "Psicologica",
+  "psyText": "sentire fino in fondo",
+  "eso": "Esoterica",
+  "esoText": "un segno basso, una notte alta",
+  "cta1": "Hai la Luna in Scorpione?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.9,
+   "n": 3,
+   "gap": 0.5,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "gap": 0.75,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.0,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.8
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "gap": 0.6,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like sharing a secret; the last sentence is lower.",
+  "p2": "Here she is precise and tense, like keys turning one after another; then the friend's question is simple and hurt, and the silence is heavy.",
+  "p3": "Here she is alarmed and low, the water rising; the last sentence breaks off suddenly.",
+  "p4": "Here she tells the most moving moment of the tale: close and steady at first, then slow as the hand opens, then a great relief that flows until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in Scorpione?",
+    "Ti avranno detto | che sei difficile da leggere.",
+    "Ma che cos'è | che non dici a nessuno?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna che faceva chiavi, | in una città di porte blu. | La gente le affidava i suoi segreti, | e lei non ne disse mai uno.",
+    "Ma la sua porta | aveva sette serrature."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ogni notte le chiudeva, | una per una. | Poi tornava alla prima, | e le ricontrollava tutte.",
+    "Non ti fidi di me? | chiese l'amica, da fuori. | Lei non rispose. | Non rispose per nove giorni."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una notte | la sorgente sotto la casa | si svegliò. | L'acqua salì dal pavimento.",
+    "Aprì una serratura, poi un'altra, | sei in tutto. | La settima era bloccata."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Dammi la chiave, | disse una voce da fuori. | Era l'amica. | Non aveva mai smesso di venire.",
+    "Lei strinse la chiave. | Nessuno l'aveva mai toccata. | Poi aprì la mano, | e la passò dallo spioncino.",
+    "La serratura girò. | La porta si spalancò, | e tutta quell'acqua | scese i gradini, piena di luna."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia lo Scorpione | è un segno d'acqua, | domicilio di Marte.",
+    "La profondità, la lealtà, | ciò che non resta in superficie.",
+    "E la Luna è emozione, istinto, | il bisogno di sentirsi al sicuro."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | qui la Luna è in caduta. | Ma partecipa al governo | dei segni d'acqua: | ha un sostegno.",
+    "Anche in India | è il suo punto più basso. | Ma alcune condizioni | annullano la debolezza."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede profondità, lealtà, | forza nelle crisi.",
+    "E un'ombra: | la gelosia, la paura del tradimento, | il silenzio usato come arma.",
+    "La tradizione esoterica | guarda la Luna piena in Scorpione, | sacra a gran parte dell'Asia:",
+    "un segno basso, | una notte alta."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in Scorpione | non ti chiede di dire tutto.",
+    "Ti chiede di dare la chiave a qualcuno."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ora la porta ha una serratura sola, | e la chiave ha una gemella. | La tiene l'amica.",
+    "Lei sente ancora tutto, | fino in fondo. | Ma la notte, dorme.",
+    "Ciò che si sente a fondo | può guarire a fondo."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in Scorpione?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ]
+}

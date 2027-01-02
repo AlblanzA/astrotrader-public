@@ -1,0 +1,255 @@
+{
+ "id": "luna-scorpione",
+ "lang": "ru",
+ "planet": "luna",
+ "sign": "scorpione",
+ "accent": [
+  190,
+  92,
+  255
+ ],
+ "title": [
+  "Луна",
+  "в Скорпионе"
+ ],
+ "labels": {
+  "place": "Скорпион",
+  "placeKeys": "глубина · верность · тайны",
+  "planet": "Луна",
+  "planetKeys": "чувства · инстинкт · покой",
+  "t1": "Эллинистическая",
+  "t1Text": "в падении, но с опорой",
+  "t2": "Джйотиш",
+  "t2Text": "низко — не потеряно",
+  "psy": "Психологическая",
+  "psyText": "чувствовать до дна",
+  "eso": "Эзотерическая",
+  "esoText": "низкий знак, высокая ночь",
+  "cta1": "Ваша Луна в Скорпионе?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.9,
+   "n": 3,
+   "gap": 0.5,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "gap": 0.75,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.0,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.8
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "gap": 0.6,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like sharing a secret; the last sentence is lower.",
+  "p2": "Here she is precise and tense, like keys turning one after another; then the friend's question is simple and hurt, and the silence is heavy.",
+  "p3": "Here she is alarmed and low, the water rising; the last sentence breaks off suddenly.",
+  "p4": "Here she tells the most moving moment of the tale: close and steady at first, then slow as the hand opens, then a great relief that flows until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в Скорпионе?",
+    "Вам наверняка говорили, | что вас трудно прочесть.",
+    "Но что же это такое, | о чём вы никому не говорите?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была мастерица, делала ключи | в городе синих дверей. | Люди доверяли ей свои тайны, | и ни одной она не выдала.",
+    "Но на её собственной двери | было семь замков."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Каждую ночь она запирала их | один за другим. | Потом возвращалась к первому | и проверяла все заново.",
+    "Ты мне не веришь? | спросила подруга за дверью. | Она не ответила. | Не отвечала девять дней."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды ночью | родник под домом | проснулся. | Вода поднялась из-под пола.",
+    "Она открыла один замок, потом другой, | всего шесть. | Седьмой заклинило."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Дай мне ключ, | сказал голос снаружи. | Это была подруга. | Она приходила каждый день.",
+    "Она сжала ключ в руке. | Никто никогда его не касался. | Потом раскрыла ладонь | и передала его через окошко.",
+    "Замок повернулся. | Дверь распахнулась, | и вся эта вода | побежала по ступеням, полная луны."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Скорпион — | знак воды, | обитель Марса.",
+    "Глубина, верность, | то, что не остаётся на поверхности.",
+    "А Луна — это чувства, инстинкт, | потребность в безопасности."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Луна здесь в падении. | Но она участвует в управлении | знаками воды: | опора у неё есть.",
+    "И в Индии | это её самая низкая точка. | Но некоторые условия | отменяют слабость."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит глубину, верность, | силу в кризисах.",
+    "И тень: | ревность, страх предательства, | молчание как оружие.",
+    "Эзотерическая традиция | смотрит на полнолуние в Скорпионе, | священное для многих стран Азии:",
+    "низкий знак, | высокая ночь."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в Скорпионе | не просит рассказать всё.",
+    "Она просит доверить кому-то ключ."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Теперь на двери один замок, | а у ключа есть близнец. | Он хранится у подруги.",
+    "Она по-прежнему чувствует всё, | до самого дна. | Но по ночам она спит.",
+    "Что прожито глубоко, | глубоко и исцеляет."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в Скорпионе?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "luna-scorpione",
+ "lang": "hi",
+ "planet": "luna",
+ "sign": "scorpione",
+ "accent": [
+  190,
+  92,
+  255
+ ],
+ "title": [
+  "चंद्रमा",
+  "वृश्चिक में"
+ ],
+ "labels": {
+  "place": "वृश्चिक",
+  "placeKeys": "गहराई · निष्ठा · रहस्य",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · सहज-बोध · सुरक्षा",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "नीच, पर बेसहारा नहीं",
+  "t2": "ज्योतिष",
+  "t2Text": "नीचा होना खोना नहीं",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "तह तक महसूस करना",
+  "eso": "गूढ़",
+  "esoText": "नीची राशि, ऊँची रात",
+  "cta1": "क्या आपका चंद्रमा वृश्चिक में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.9,
+   "n": 3,
+   "gap": 0.5,
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "gap": 0.75,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.0,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.8
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "gap": 0.6,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.2
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "p1": "Here she begins a tale, warm and mysterious, like sharing a secret; the last sentence is lower.",
+  "p2": "Here she is precise and tense, like keys turning one after another; then the friend's question is simple and hurt, and the silence is heavy.",
+  "p3": "Here she is alarmed and low, the water rising; the last sentence breaks off suddenly.",
+  "p4": "Here she tells the most moving moment of the tale: close and steady at first, then slow as the hand opens, then a great relief that flows until the last word.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा वृश्चिक में है?",
+    "आपसे शायद कहा गया होगा | कि आपको समझना कठिन है।",
+    "पर वह क्या है | जो आप किसी से नहीं कहते?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक औरत थी जो चाबियाँ बनाती थी, | नीले दरवाज़ों वाले शहर में। | लोग उसे अपने राज़ सौंपते थे, | और उसने कभी एक भी नहीं खोला।",
+    "पर उसके अपने दरवाज़े पर | सात ताले थे।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "हर रात वह उन्हें बंद करती, | एक-एक करके। | फिर पहले ताले पर लौटती, | और सबको दोबारा जाँचती।",
+    "क्या तुम्हें मुझ पर भरोसा नहीं? | बाहर से सहेली ने पूछा। | उसने जवाब नहीं दिया। | नौ दिन तक जवाब नहीं दिया।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक रात | घर के नीचे का सोता | जाग उठा। | फ़र्श से पानी चढ़ने लगा।",
+    "उसने एक ताला खोला, फिर दूसरा, | कुल छह। | सातवाँ अटक गया।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "चाबी मुझे दो, | बाहर से एक आवाज़ आई। | वही सहेली थी। | उसने आना कभी नहीं छोड़ा था।",
+    "उसने चाबी कसकर पकड़ ली। | उसे कभी किसी ने नहीं छुआ था। | फिर उसने हथेली खोली, | और छोटी खिड़की से चाबी दे दी।",
+    "ताला घूमा। | दरवाज़ा पूरा खुल गया, | और वह सारा पानी | चाँदनी लिए सीढ़ियों से उतर गया।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में वृश्चिक | जल तत्व की राशि है, | मंगल की स्वराशि।",
+    "गहराई, निष्ठा, | जो सतह पर नहीं रुकता।",
+    "और चंद्रमा है भावना, सहज-बोध, | और सुरक्षा की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | चंद्रमा यहाँ नीच का है। | पर जल राशियों के शासन में | वह भागीदार है: | वह बेसहारा नहीं।",
+    "भारत में भी | यह उसका सबसे निचला बिंदु है। | पर कुछ स्थितियाँ | दुर्बलता मिटा देती हैं।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान गहराई और निष्ठा देखता है, | संकट में शक्ति।",
+    "और एक छाया: | ईर्ष्या, विश्वासघात का डर, | मौन को हथियार बनाना।",
+    "गूढ़ परंपरा | वृश्चिक की पूर्णिमा को देखती है, | जो एशिया के बड़े भाग में पवित्र है:",
+    "नीची राशि, | ऊँची रात।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "वृश्चिक का चंद्रमा | सब कुछ बताने को नहीं कहता।",
+    "वह कहता है, चाबी किसी को सौंपिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "अब दरवाज़े पर एक ही ताला है, | और चाबी की एक जुड़वाँ है। | वह सहेली के पास रहती है।",
+    "वह अब भी सब महसूस करती है, | तह तक। | पर रात को, वह सो जाती है।",
+    "जो गहराई से महसूस हो, | वह गहराई से भरता भी है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | वृश्चिक में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ]
+}
