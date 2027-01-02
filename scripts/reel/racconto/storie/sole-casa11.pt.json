@@ -1,0 +1,250 @@
+{
+ "id": "sole-casa11",
+ "lang": "pt",
+ "planet": "sole",
+ "house": 11,
+ "accent": [
+  255,
+  140,
+  110
+ ],
+ "title": [
+  "Sol",
+  "na casa 11"
+ ],
+ "labels": {
+  "place": "Casa 11",
+  "placeKeys": "amigos · grupos · esperanças",
+  "planet": "Sol",
+  "planetKeys": "identidade · vontade · luz",
+  "t1": "Helenística",
+  "t1Text": "honras que crescem com a idade",
+  "t2": "Jyotish",
+  "t2Text": "quem dá luz a recebe",
+  "psy": "Psicológica",
+  "psyText": "brilhar juntos",
+  "eso": "Esotérica",
+  "esoText": "o Sol ainda está subindo",
+  "cta1": "Você tem o Sol na casa 11?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 7,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of a summer feast, bright and lively, with wonder growing as the tower rises.",
+  "p2": "Here she is fond and a little amused; the old woman's words are plain and kind, the young man's answer is hurt and proud.",
+  "p3": "Here the voice grows still and worried, as if watching something about to fall; the last words are almost held back.",
+  "p4": "Here she tells the most intense moment of the tale: quick and breathless at first, then very low and close, amazed, and at the end a smile of light.",
+  "p5": "Here she is warm and moved, like someone who has understood something simple; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem o Sol na casa onze?",
+    "Devem ter lhe dito | que você ilumina | qualquer grupo.",
+    "Mas há quanto tempo | você não sustenta alguém?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma vila | que todo verão erguia uma torre. | Uma torre de pessoas.",
+    "Bem no alto, | um menino levantava a mão, | e todos gritavam o seu nome."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Os anos passaram. | O menino ficou alto | e forte.",
+    "Agora você vai para a base, | disse a velha da torre. | Para a base? | Lá ninguém vai me ver."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Então ele ficou na sombra, | de braços cruzados.",
+    "A torre subiu sem ele. | Depois começou a tremer.",
+    "Lá em cima, quase no topo, | uma menina | olhava para baixo."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ele correu. | Entrou no meio dos outros | e pôs os ombros | debaixo dos pés de alguém.",
+    "Não via nada, | só costas e braços. | Mas sentia cada coração | batendo acima dele.",
+    "O tremor parou. | E bem no alto | uma mão pequena se ergueu."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa onze | é o céu do leste, | subindo para o ponto mais alto.",
+    "Amigos, grupos, | apoios, esperanças.",
+    "E o Sol é identidade, vontade, | a luz que levamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os antigos, | aqui Júpiter tem o seu júbilo: | amigos, e honras | que crescem com os anos.",
+    "Na Índia é a casa | do que volta para nós: | amigos, irmãos mais velhos. | Quem dá luz a recebe."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia diz: | a identidade se acha em um grupo, | em uma causa, | em um projeto comum.",
+    "O desafio: distinguir-se | sem se pôr acima.",
+    "A tradição esotérica | lembra a hora. | Com o Sol aqui, | nasce-se | no meio da manhã,",
+    "enquanto a luz ainda sobe."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "O Sol na casa onze | não pede que você fique no topo.",
+    "Ele pede que você suba junto."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Só então ele entendeu. | Em todos aqueles verões | alguém o havia sustentado.",
+    "Agora ele é o primeiro a chegar | e o último a soltar.",
+    "Ninguém | sobe sozinho."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem o Sol | na casa onze?",
+    "Escreva o signo dele nos comentários."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "id": "sole-casa11",
+ "lang": "es",
+ "planet": "sole",
+ "house": 11,
+ "accent": [
+  255,
+  140,
+  110
+ ],
+ "title": [
+  "Sol",
+  "en casa 11"
+ ],
+ "labels": {
+  "place": "Casa 11",
+  "placeKeys": "amigos · grupos · esperanzas",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "honores que crecen con la edad",
+  "t2": "Jyotish",
+  "t2Text": "quien da luz la recibe",
+  "psy": "Psicológica",
+  "psyText": "brillar juntos",
+  "eso": "Esotérica",
+  "esoText": "el Sol aún está subiendo",
+  "cta1": "¿Tienes el Sol en casa 11?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 7,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of a summer feast, bright and lively, with wonder growing as the tower rises.",
+  "p2": "Here she is fond and a little amused; the old woman's words are plain and kind, the young man's answer is hurt and proud.",
+  "p3": "Here the voice grows still and worried, as if watching something about to fall; the last words are almost held back.",
+  "p4": "Here she tells the most intense moment of the tale: quick and breathless at first, then very low and close, amazed, and at the end a smile of light.",
+  "p5": "Here she is warm and moved, like someone who has understood something simple; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en la casa once?",
+    "Te habrán dicho | que enciendes | cualquier grupo.",
+    "Pero ¿cuánto hace | que no sostienes a alguien?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez un pueblo | que cada verano levantaba una torre. | Una torre de personas.",
+    "En lo más alto, | un niño alzaba la mano, | y todos gritaban su nombre."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Pasaron los años. | El niño se hizo alto | y fuerte.",
+    "Ahora te toca la base, | dijo la anciana de la torre. | ¿La base? | Ahí no me verá nadie."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Así que se quedó a la sombra, | de brazos cruzados.",
+    "La torre subió sin él. | Entonces empezó a temblar.",
+    "Allá arriba, casi en la cima, | una niña | miraba hacia abajo."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Él corrió. | Se metió entre los demás | y puso los hombros | bajo los pies de alguien.",
+    "No veía nada, | solo espaldas y brazos. | Pero sentía cada corazón | latiendo sobre él.",
+    "El temblor se detuvo. | Y en lo más alto | se alzó una mano pequeña."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa once | es el cielo del este, | subiendo hacia la cima.",
+    "Amigos, grupos, | apoyos, esperanzas.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los antiguos, | aquí Júpiter tiene su gozo: | amigos, y honores | que crecen con los años.",
+    "En la India es la casa | de lo que vuelve a nosotros: | amigos, hermanos mayores. | Quien da luz la recibe."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología dice: | la identidad se halla en un grupo, | en una causa, | en un proyecto común.",
+    "El reto: distinguirse | sin ponerse por encima.",
+    "La tradición esotérica | recuerda la hora. | Con el Sol aquí | se nace | a media mañana,",
+    "mientras la luz aún sube."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en la casa once | no te pide estar en la cima.",
+    "Te pide subir con los demás."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Solo entonces comprendió. | Todos aquellos veranos | alguien lo había sostenido.",
+    "Ahora es el primero en llegar | y el último en soltar.",
+    "Nadie | sube solo."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en la casa once?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ]
+}

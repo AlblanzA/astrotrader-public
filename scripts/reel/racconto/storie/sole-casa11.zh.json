@@ -1,0 +1,250 @@
+{
+ "id": "sole-casa11",
+ "lang": "zh",
+ "planet": "sole",
+ "house": 11,
+ "accent": [
+  255,
+  140,
+  110
+ ],
+ "title": [
+  "太陽",
+  "在第11宮"
+ ],
+ "labels": {
+  "place": "第11宮",
+  "placeKeys": "朋友 · 群體 · 希望",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "隨年歲增長的榮譽",
+  "t2": "吠陀占星",
+  "t2Text": "給予光的人也收到光",
+  "psy": "心理",
+  "psyText": "一同發光",
+  "eso": "秘傳",
+  "esoText": "太陽仍在上升",
+  "cta1": "你的太陽在第11宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 7,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of a summer feast, bright and lively, with wonder growing as the tower rises.",
+  "p2": "Here she is fond and a little amused; the old woman's words are plain and kind, the young man's answer is hurt and proud.",
+  "p3": "Here the voice grows still and worried, as if watching something about to fall; the last words are almost held back.",
+  "p4": "Here she tells the most intense moment of the tale: quick and breathless at first, then very low and close, amazed, and at the end a smile of light.",
+  "p5": "Here she is warm and moved, like someone who has understood something simple; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在第十一宮嗎？",
+    "人們常說， | 你能點亮 | 每一群人。",
+    "可是，你有多久 | 沒有托起別人了？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個村子， | 每年夏天都要搭一座塔。 | 一座用人搭成的塔。",
+    "在最高的地方， | 一個男孩舉起手來， | 大家都喊著他的名字。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "一年一年過去了。 | 男孩長高了， | 也長壯了。",
+    "現在，你到最底下去， | 管塔的老婆婆說。 | 最底下？ | 那裡誰也看不見我。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "於是他留在陰影裡， | 抱著雙臂。",
+    "沒有他，塔也升起來了。 | 後來，塔開始搖晃。",
+    "快到塔頂的地方， | 一個小女孩 | 正往下看。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "他跑了過去。 | 他擠進人群當中， | 用自己的肩膀， | 托住了別人的雙腳。",
+    "他什麼也看不見， | 只有後背和手臂。 | 但他感覺到每一顆心， | 都在他上方跳動。",
+    "塔不再搖晃了。 | 在最高的地方， | 一隻小手舉了起來。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第十一宮 | 是東方的天空， | 正向頂點攀升。",
+    "朋友、群體、 | 支援、希望。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "對古人來說， | 木星在這裡最喜樂： | 有朋友，也有榮譽， | 隨著歲月增長。",
+    "在印度，這是 | 有所回報的宮位： | 朋友、哥哥和姐姐。 | 給予光的人，也會收到光。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學說： | 自我在群體中找到自己， | 在共同的事業裡， | 在共同的計劃裡。",
+    "挑戰在於：出眾， | 卻不凌駕於人。",
+    "秘傳的傳統 | 記得那個時辰。 | 太陽在此的人， | 出生在 | 上午過半的時候，",
+    "那時，光還在上升。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十一宮的太陽 | 並不要你站在頂端。",
+    "它請你一起攀登。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "直到那時他才明白。 | 那些年的每個夏天， | 都有人在下面托著他。",
+    "現在，他總是第一個到， | 最後一個鬆手。",
+    "沒有人 | 獨自攀登。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在第十一宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ]
+}

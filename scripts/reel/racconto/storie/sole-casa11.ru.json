@@ -1,0 +1,250 @@
+{
+ "id": "sole-casa11",
+ "lang": "ru",
+ "planet": "sole",
+ "house": 11,
+ "accent": [
+  255,
+  140,
+  110
+ ],
+ "title": [
+  "Солнце",
+  "в 11-м доме"
+ ],
+ "labels": {
+  "place": "11-й дом",
+  "placeKeys": "друзья · круг · надежды",
+  "planet": "Солнце",
+  "planetKeys": "личность · воля · свет",
+  "t1": "Эллинистическая",
+  "t1Text": "почёт, растущий с годами",
+  "t2": "Джйотиш",
+  "t2Text": "кто даёт свет, получает",
+  "psy": "Психологическая",
+  "psyText": "сиять вместе",
+  "eso": "Эзотерическая",
+  "esoText": "Солнце всё ещё поднимается",
+  "cta1": "Ваше Солнце в 11-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 7,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of a summer feast, bright and lively, with wonder growing as the tower rises.",
+  "p2": "Here she is fond and a little amused; the old woman's words are plain and kind, the young man's answer is hurt and proud.",
+  "p3": "Here the voice grows still and worried, as if watching something about to fall; the last words are almost held back.",
+  "p4": "Here she tells the most intense moment of the tale: quick and breathless at first, then very low and close, amazed, and at the end a smile of light.",
+  "p5": "Here she is warm and moved, like someone who has understood something simple; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Солнце в одиннадцатом доме?",
+    "Вам наверняка говорили, | что вы зажигаете | любую компанию.",
+    "Но когда вы в последний раз | были кому-то опорой?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была деревня, | где каждое лето строили башню. | Башню из людей.",
+    "На самом верху | мальчик поднимал руку, | и все выкрикивали его имя."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Шли годы. | Мальчик стал высоким | и сильным.",
+    "Теперь твоё место внизу, | сказала старая хозяйка башни. | Внизу? | Там меня никто не увидит."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "И он остался в тени, | скрестив руки.",
+    "Башня поднялась без него. | А потом задрожала.",
+    "Высоко, почти на вершине, | маленькая девочка | смотрела вниз."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Он побежал. | Протиснулся между людьми | и подставил плечи | под чьи-то ноги.",
+    "Он ничего не видел, | только спины и руки. | Но чувствовал, как над ним | бьётся каждое сердце.",
+    "Дрожь утихла. | И на самом верху | поднялась маленькая рука."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии одиннадцатый дом — | это восточное небо, | идущее к вершине.",
+    "Друзья, сообщества, | поддержка, надежды.",
+    "А Солнце — это личность, воля, | свет, который мы несём."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних | здесь радуется Юпитер: | друзья и почёт, | растущий с годами.",
+    "В Индии это дом того, | что к нам возвращается: | друзья, старшие братья и сёстры. | Кто даёт свет, получает его."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология говорит: | личность находит себя в группе, | в общем деле, | в общем замысле.",
+    "Задача: выделяться, | не ставя себя выше.",
+    "Эзотерическая традиция | помнит час. | С Солнцем здесь | рождаются | в середине утра,",
+    "когда свет ещё поднимается."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Солнце | в одиннадцатом доме | не просит вершины.",
+    "Оно просит расти вместе."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Только тогда он понял. | Все те годы, каждое лето, | кто-то держал его.",
+    "Теперь он приходит первым | и отпускает последним.",
+    "Никто не поднимается | в одиночку."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваше Солнце | в одиннадцатом доме?",
+    "Напишите его знак в комментариях."
+   ]
+  }
+ ]
+}

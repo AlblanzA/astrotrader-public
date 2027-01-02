@@ -1,0 +1,250 @@
+{
+ "id": "sole-casa11",
+ "lang": "hi",
+ "planet": "sole",
+ "house": 11,
+ "accent": [
+  255,
+  140,
+  110
+ ],
+ "title": [
+  "सूर्य",
+  "एकादश भाव में"
+ ],
+ "labels": {
+  "place": "ग्यारहवाँ भाव",
+  "placeKeys": "मित्र · समूह · आशाएँ",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "आयु के साथ बढ़ता सम्मान",
+  "t2": "ज्योतिष",
+  "t2Text": "जो प्रकाश दे, वह पाए",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "साथ मिलकर चमकना",
+  "eso": "गूढ़",
+  "esoText": "सूर्य अभी चढ़ रहा है",
+  "cta1": "क्या आपका सूर्य ग्यारहवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 7,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of a summer feast, bright and lively, with wonder growing as the tower rises.",
+  "p2": "Here she is fond and a little amused; the old woman's words are plain and kind, the young man's answer is hurt and proud.",
+  "p3": "Here the voice grows still and worried, as if watching something about to fall; the last words are almost held back.",
+  "p4": "Here she tells the most intense moment of the tale: quick and breathless at first, then very low and close, amazed, and at the end a smile of light.",
+  "p5": "Here she is warm and moved, like someone who has understood something simple; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य ग्यारहवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आपके आने से | हर महफ़िल चमक उठती है।",
+    "पर आख़िरी बार आपने | किसी को सहारा कब दिया था?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक गाँव था, जहाँ हर गर्मी में | एक मीनार बनाई जाती थी। | इंसानों की मीनार।",
+    "सबसे ऊपर | एक लड़का हाथ उठाता, | और सब उसका नाम पुकारते।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "साल बीतते गए। | लड़का लंबा हो गया, | और मज़बूत भी।",
+    "अब तुम सबसे नीचे जाओ, | मीनार वाली दादी ने कहा। | सबसे नीचे? | वहाँ मुझे कोई नहीं देखेगा।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "तो वह छाया में बैठा रहा, | हाथ बाँधे हुए।",
+    "मीनार उसके बिना ही उठी। | फिर वह काँपने लगी।",
+    "ऊपर, लगभग चोटी पर, | एक छोटी लड़की | नीचे देख रही थी।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "वह दौड़ा। | लोगों के बीच घुस गया | और अपने कंधे लगा दिए | किसी के पैरों के नीचे।",
+    "उसे कुछ नहीं दिखता था, | बस पीठें और बाँहें। | पर वह हर दिल को | अपने ऊपर धड़कता सुन रहा था।",
+    "काँपना थम गया। | और सबसे ऊपर | एक नन्हा हाथ उठा।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में ग्यारहवाँ भाव | पूर्व का वह आकाश है | जो शिखर की ओर चढ़ता है।",
+    "मित्र, समूह, | सहयोग, आशाएँ।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम साथ लाते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन लोगों के लिए | यहाँ बृहस्पति हर्षित होता है: | मित्र, और वह सम्मान | जो वर्षों के साथ बढ़ता है।",
+    "भारत में यह उसका घर है | जो हमारे पास लौटकर आता है: | मित्र, बड़े भाई-बहन। | जो प्रकाश देता है, वह पाता भी है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान कहता है: | पहचान मिलती है समूह में, | किसी उद्देश्य में, | किसी साझा योजना में।",
+    "चुनौती: अलग दिखना, | पर ऊपर न बैठना।",
+    "गूढ़ परंपरा | उस घड़ी को याद रखती है। | सूर्य यहाँ हो | तो जन्म होता है | सुबह और दोपहर के बीच,",
+    "जब रोशनी अभी चढ़ रही होती है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "ग्यारहवें भाव का सूर्य | चोटी पर रहने को नहीं कहता।",
+    "वह कहता है: साथ मिलकर चढ़िए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "तब जाकर वह समझा। | उन सारी गर्मियों में | कोई उसे थामे हुए था।",
+    "अब वह सबसे पहले आता है | और सबसे आख़िर में छोड़ता है।",
+    "कोई | अकेले नहीं चढ़ता।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | ग्यारहवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ]
+}

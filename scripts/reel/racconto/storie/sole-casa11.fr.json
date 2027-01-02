@@ -1,0 +1,250 @@
+{
+ "id": "sole-casa11",
+ "lang": "fr",
+ "planet": "sole",
+ "house": 11,
+ "accent": [
+  255,
+  140,
+  110
+ ],
+ "title": [
+  "Soleil",
+  "en maison 11"
+ ],
+ "labels": {
+  "place": "Maison 11",
+  "placeKeys": "amis · groupes · espoirs",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "l'honneur croît avec l'âge",
+  "t2": "Jyotish",
+  "t2Text": "qui donne la lumière en reçoit",
+  "psy": "Psychologique",
+  "psyText": "briller ensemble",
+  "eso": "Ésotérique",
+  "esoText": "le Soleil monte encore",
+  "cta1": "As-tu le Soleil en maison 11 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 7,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of a summer feast, bright and lively, with wonder growing as the tower rises.",
+  "p2": "Here she is fond and a little amused; the old woman's words are plain and kind, the young man's answer is hurt and proud.",
+  "p3": "Here the voice grows still and worried, as if watching something about to fall; the last words are almost held back.",
+  "p4": "Here she tells the most intense moment of the tale: quick and breathless at first, then very low and close, amazed, and at the end a smile of light.",
+  "p5": "Here she is warm and moved, like someone who has understood something simple; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en maison onze ?",
+    "On t'a sans doute dit | que tu illumines | chaque groupe.",
+    "Mais depuis quand | n'as-tu pas soutenu quelqu'un ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois un village | qui bâtissait une tour chaque été. | Une tour de gens.",
+    "Tout en haut, | un garçon levait la main, | et tous criaient son nom."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Les années passèrent. | Le garçon devint grand | et fort.",
+    "Maintenant, ta place est en bas, | dit la vieille de la tour. | En bas ? | Personne ne me verra."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Alors il resta à l'ombre, | les bras croisés.",
+    "La tour monta sans lui. | Puis elle se mit à trembler.",
+    "Là-haut, presque au sommet, | une petite fille | regardait en bas."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Il courut. | Il se glissa parmi les autres | et mit ses épaules | sous les pieds de quelqu'un.",
+    "Il ne voyait rien, | que des dos et des bras. | Mais il sentait chaque cœur | battre au-dessus de lui.",
+    "La tour cessa de trembler. | Et tout en haut, | une petite main se leva."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison onze, | c'est le ciel de l'est, | qui monte vers le sommet.",
+    "Amis, groupes, | soutiens, espoirs.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les anciens, | ici, Jupiter a sa joie : | des amis, et des honneurs | qui grandissent avec les années.",
+    "En Inde, c'est la maison | de ce qui nous revient : | amis, frères et sœurs aînés. | Qui donne la lumière en reçoit."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie dit : | on se trouve dans un groupe, | dans une cause, | dans un projet commun.",
+    "Le défi : se distinguer | sans se placer au-dessus.",
+    "La tradition ésotérique | se souvient de l'heure. | Avec le Soleil ici, | on naît | au milieu de la matinée,",
+    "quand la lumière monte encore."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en maison onze | ne te demande pas le sommet.",
+    "Il te demande de monter ensemble."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Alors seulement, il comprit. | Tous ces étés, | quelqu'un l'avait porté.",
+    "Maintenant il arrive le premier | et lâche le dernier.",
+    "Personne | ne monte seul."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en maison onze ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ]
+}

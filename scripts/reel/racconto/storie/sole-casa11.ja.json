@@ -1,0 +1,250 @@
+{
+ "id": "sole-casa11",
+ "lang": "ja",
+ "planet": "sole",
+ "house": 11,
+ "accent": [
+  255,
+  140,
+  110
+ ],
+ "title": [
+  "太陽",
+  "第11ハウス"
+ ],
+ "labels": {
+  "place": "第11ハウス",
+  "placeKeys": "友 · 仲間 · 希望",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "年とともに増す名誉",
+  "t2": "ジョーティシュ",
+  "t2Text": "光を与え、光を受ける",
+  "psy": "心理",
+  "psyText": "ともに輝く",
+  "eso": "秘教",
+  "esoText": "太陽はまだ昇っている",
+  "cta1": "あなたの太陽は第11ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 7,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of a summer feast, bright and lively, with wonder growing as the tower rises.",
+  "p2": "Here she is fond and a little amused; the old woman's words are plain and kind, the young man's answer is hurt and proud.",
+  "p3": "Here the voice grows still and worried, as if watching something about to fall; the last words are almost held back.",
+  "p4": "Here she tells the most intense moment of the tale: quick and breathless at first, then very low and close, amazed, and at the end a smile of light.",
+  "p5": "Here she is warm and moved, like someone who has understood something simple; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は第十一ハウスにありますか。",
+    "きっと言われたでしょう。 | あなたがいると、 | 場が明るくなる、と。",
+    "でも、最後に誰かを支えたのは、 | いつですか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、夏が来るたびに、 | 塔を建てる村がありました。 | 人でできた塔です。",
+    "そのてっぺんで、 | ひとりの少年が手を上げると、 | みんなが名前を呼びました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "年月が過ぎました。 | 少年は背が伸びて、 | 強くなりました。",
+    "今度は、いちばん下だよ、 | と塔のおばあさんが言いました。 | いちばん下？ | 誰にも見えないじゃないか。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "彼は日陰に残って、 | 腕を組んでいました。",
+    "塔は、彼なしで伸びていきます。 | やがて、揺れはじめました。",
+    "てっぺんの近くで、 | 小さな女の子が、 | 下を見ていました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "彼は走りました。 | みんなの中に入りこみ、 | 自分の肩で、 | 誰かの足を支えました。",
+    "何も見えません。 | 背中と、腕だけ。 | でも、自分の上で、 | みんなの心臓が打っていました。",
+    "揺れが止まりました。 | そして、てっぺんで、 | 小さな手が上がりました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第十一ハウスは、 | 頂へ昇っていく、 | 東の空です。",
+    "友人、仲間、 | 支え、希望。",
+    "そして太陽は、自分らしさと意志、 | 私たちの光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の人にとって、 | ここは木星の喜びの場所。 | 友がいて、名誉は | 年とともに増していく。",
+    "インドでは、 | 返ってくるもののハウス。 | 友人、そして兄や姉。 | 光を与える人は、光を受けとる。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学は言います。 | 人は、仲間の中で、 | 同じ願いや計画の中で、 | 自分を見つける。",
+    "課題は、上に立たずに、 | 際立つこと。",
+    "秘教の伝統は、 | 時刻を覚えています。 | ここに太陽がある人は、 | 午前の半ばに | 生まれます。",
+    "光が、 | まだ昇っている時刻。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第十一ハウスの太陽は、 | 頂上を求めません。",
+    "みんなと、登って。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "その時、やっと分かりました。 | あの夏も、あの夏も、 | 誰かが支えてくれていた。",
+    "今は、誰よりも早く来て、 | 最後まで手を離しません。",
+    "ひとりで | 登る人はいません。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 第十一ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ]
+}

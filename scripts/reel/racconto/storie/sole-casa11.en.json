@@ -1,0 +1,250 @@
+{
+ "id": "sole-casa11",
+ "lang": "en",
+ "planet": "sole",
+ "house": 11,
+ "accent": [
+  255,
+  140,
+  110
+ ],
+ "title": [
+  "The Sun",
+  "in the 11th house"
+ ],
+ "labels": {
+  "place": "11th house",
+  "placeKeys": "friends · groups · hopes",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "honours that grow with age",
+  "t2": "Jyotish",
+  "t2Text": "give light, receive light",
+  "psy": "Psychological",
+  "psyText": "shining together",
+  "eso": "Esoteric",
+  "esoText": "the Sun is still climbing",
+  "cta1": "Is your Sun in the 11th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.2,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.45
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.8,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.1,
+   "n": 7,
+   "g": 0.6
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 3.4,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.4,
+   "g": 0.4
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of a summer feast, bright and lively, with wonder growing as the tower rises.",
+  "p2": "Here she is fond and a little amused; the old woman's words are plain and kind, the young man's answer is hurt and proud.",
+  "p3": "Here the voice grows still and worried, as if watching something about to fall; the last words are almost held back.",
+  "p4": "Here she tells the most intense moment of the tale: quick and breathless at first, then very low and close, amazed, and at the end a smile of light.",
+  "p5": "Here she is warm and moved, like someone who has understood something simple; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in the eleventh house?",
+    "You were probably told | that you light up | every group.",
+    "But when did you last | hold someone up?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a village | that built a tower every summer. | A tower of people.",
+    "At the very top | a boy raised his hand, | and everyone called his name."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "The years went by. | The boy grew tall, | and strong.",
+    "Now you go to the bottom, | said the old woman of the tower. | To the bottom? | No one will see me there."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "So he stayed in the shade, | with his arms folded.",
+    "The tower rose without him. | Then it began to tremble.",
+    "Near the top | a little girl | was looking down."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "He ran. | He pushed in among the others | and put his shoulders | under someone's feet.",
+    "He could see nothing, | only backs and arms. | But he felt every heart | beating above him.",
+    "The trembling stopped. | And at the very top | a small hand went up."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, the eleventh house | is the eastern sky, | climbing towards the top.",
+    "Friends, groups, | support, hopes.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancients, | this is where Jupiter rejoices: | friends, and honours | that grow with the years.",
+    "In India it is the house | of what comes back to us: | friends, elder brothers and sisters. | Those who give light receive it."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology says: | identity finds itself in a group, | in a cause, | in a shared project.",
+    "The challenge: to stand out | without standing above.",
+    "The esoteric tradition | remembers the hour. | With the Sun here | you are born | in the middle of the morning,",
+    "while the light is still climbing."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in the eleventh house | does not ask you to be on top.",
+    "It asks you to climb together."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Only then did he understand. | All those summers | someone had been holding him up.",
+    "Now he is the first to arrive | and the last to let go.",
+    "No one | climbs alone."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in the eleventh house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ]
+}
