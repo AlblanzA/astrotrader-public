@@ -722,13 +722,37 @@
   {
    "id": "luna-cancro",
    "stato": {
-    "in_lavorazione": "2027-01-02 00:47 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-02"
    }
   },
   {
    "id": "luna-leone",
    "stato": {
-    "in_lavorazione": "2027-01-02 00:47 UTC"
+    "parabola": "fatta",
+    "copioni": [
+     "en",
+     "it",
+     "es",
+     "pt",
+     "fr",
+     "ru",
+     "zh",
+     "ja",
+     "hi"
+    ],
+    "scritto": "2027-01-02"
    }
   },
   {
