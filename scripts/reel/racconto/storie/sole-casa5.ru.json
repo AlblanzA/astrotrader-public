@@ -1,0 +1,263 @@
+{
+ "id": "sole-casa5",
+ "lang": "ru",
+ "planet": "sole",
+ "house": 5,
+ "accent": [
+  255,
+  98,
+  138
+ ],
+ "title": [
+  "Солнце",
+  "в 5-м доме"
+ ],
+ "labels": {
+  "place": "5-й дом",
+  "placeKeys": "дети · любовь · игра",
+  "planet": "Солнце",
+  "planetKeys": "личность · воля · свет",
+  "t1": "Эллинистическая",
+  "t1Text": "любимые и уважаемые",
+  "t2": "Джйотиш",
+  "t2Text": "избыток света тоже жжёт",
+  "psy": "Психологическая",
+  "psyText": "ради радости или оваций?",
+  "eso": "Эзотерическая",
+  "esoText": "там, где радуется Венера",
+  "cta1": "Ваше Солнце в 5-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.2,
+   "n": 9,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p5",
+    0
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, quiet and grey at first, then delighted by the colours; the last question is a little anxious.",
+  "p2": "Here she is quick and amused, then tired of it; the little girl's voice is bright, the man's answer brief and dry.",
+  "p3": "Here she is amazed, then the rain comes: slower, softer, watching everything dissolve.",
+  "p4": "Here she tells the most intense moment of the tale: very low and lonely, then surprised by laughter, then warm and free, almost laughing.",
+  "p5": "Here she is luminous and light, like a street after the rain; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Солнце в пятом доме?",
+    "Вам наверняка говорили, | что вы любите аплодисменты.",
+    "А вы играли бы дальше, | если бы никто не смотрел?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "В одном сером городе | человек рисовал мелом | на мостовой. | Китов, леса, золотое солнце.",
+    "Вокруг собирались люди. | А он прислушивался: | громко ли | сегодня хлопают?"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Если громко, он был счастлив. | Если тихо, | он всё стирал | и начинал заново.",
+    "Поиграем? | спросила его девочка. | Я работаю, | ответил он."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды он нарисовал | самое прекрасное в своей жизни. | И тут пошёл дождь.",
+    "Раскрылись зонты. | Все разошлись. | А краски | потекли."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Он остался один. | Никто не хлопал.",
+    "И вдруг он услышал смех. | Девочка прыгала | по лужам, | и каждый всплеск был цветным.",
+    "Она протянула ему мелок. | Он встал на колени | и играл | до темноты."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии пятый дом | лежит под горизонтом, | со стороны заката.",
+    "Дети, любовь, игра, | всё, что мы создаём.",
+    "А Солнце — это личность, воля, | свет, который мы несём."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние астрологи видели здесь | людей любимых и уважаемых, | которым помогают | друзья.",
+    "Индийские классики осторожны: | Солнце горячее, | и в нежном доме | оно тяготит."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология говорит: | здесь Солнцу легко, | в игре, в любви, | на сцене.",
+    "И спрашивает: | вы творите, чтобы выразить себя, | или ради аплодисментов?",
+    "Эзотерическая традиция | помнит час. | С Солнцем здесь | рождаются | в середине вечера:",
+    "Солнце в гостях там, | где радуется Венера."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Солнце в пятом доме | не просит аплодисментов.",
+    "Оно просит играть."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Утром вышло солнце. | Цветные ручьи | бежали по улицам.",
+    "А на каждой двери | кто-то нарисовал | маленькое солнце.",
+    "Радость | оставляет след."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваше Солнце | в пятом доме?",
+    "Напишите его знак в комментариях."
+   ]
+  }
+ ]
+}

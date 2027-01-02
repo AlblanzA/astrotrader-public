@@ -1,0 +1,263 @@
+{
+ "id": "sole-casa5",
+ "lang": "pt",
+ "planet": "sole",
+ "house": 5,
+ "accent": [
+  255,
+  98,
+  138
+ ],
+ "title": [
+  "Sol",
+  "na casa 5"
+ ],
+ "labels": {
+  "place": "Casa 5",
+  "placeKeys": "filhos · amores · jogo",
+  "planet": "Sol",
+  "planetKeys": "identidade · vontade · luz",
+  "t1": "Helenística",
+  "t1Text": "amados e honrados",
+  "t2": "Jyotish",
+  "t2Text": "luz demais também queima",
+  "psy": "Psicológica",
+  "psyText": "por alegria ou pelo aplauso?",
+  "eso": "Esotérica",
+  "esoText": "onde Vênus tem o seu júbilo",
+  "cta1": "Você tem o Sol na casa 5?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.2,
+   "n": 9,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p5",
+    0
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, quiet and grey at first, then delighted by the colours; the last question is a little anxious.",
+  "p2": "Here she is quick and amused, then tired of it; the little girl's voice is bright, the man's answer brief and dry.",
+  "p3": "Here she is amazed, then the rain comes: slower, softer, watching everything dissolve.",
+  "p4": "Here she tells the most intense moment of the tale: very low and lonely, then surprised by laughter, then warm and free, almost laughing.",
+  "p5": "Here she is luminous and light, like a street after the rain; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem o Sol na casa cinco?",
+    "Devem ter lhe dito | que você gosta de aplausos.",
+    "Mas você ainda brincaria | se ninguém estivesse olhando?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Numa cidade cinzenta, | um homem desenhava com giz | na calçada. | Baleias, florestas, um sol dourado.",
+    "As pessoas faziam uma roda. | E ele escutava: | qual é a força | do aplauso hoje?"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Se era forte, ele ficava feliz. | Se era fraco, | ele apagava tudo | e começava de novo.",
+    "Vamos brincar? | perguntou uma menina. | Estou trabalhando, | disse ele."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Um dia ele desenhou | a coisa mais bonita da sua vida. | Então começou a chover.",
+    "Os guarda-chuvas se abriram. | Todos foram embora. | E as cores | começaram a escorrer."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Ele ficou ali, sozinho. | Ninguém aplaudia.",
+    "Então ouviu risadas. | A menina pulava | nas poças, | e cada respingo era uma cor.",
+    "Ela lhe estendeu um giz. | Ele se ajoelhou, | e brincou | até escurecer."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa cinco | fica abaixo do horizonte, | do lado do poente.",
+    "Filhos, amores, jogo, | tudo o que criamos.",
+    "E o Sol é identidade, vontade, | a luz que levamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos viam | pessoas amadas e honradas, | ajudadas | pelos amigos.",
+    "Os clássicos da Índia são cautelosos: | o Sol é quente, | e numa casa delicada | ele pesa."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia diz: | aqui o Sol está à vontade, | no jogo, no amor, | no palco.",
+    "E pergunta: | você cria para se expressar, | ou pelo aplauso?",
+    "A tradição esotérica | lembra a hora. | Com o Sol aqui, | nasce-se | nas primeiras horas da noite:",
+    "o Sol é hóspede | onde Vênus tem o seu júbilo."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "O Sol na casa cinco | não pede aplauso.",
+    "Ele pede que você brinque."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "De manhã o sol saiu. | Riachos de cor | corriam pelas ruas.",
+    "E em cada porta | alguém tinha desenhado | um pequeno sol.",
+    "A alegria | deixa um rastro."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem o Sol | na casa cinco?",
+    "Escreva o signo dele nos comentários."
+   ]
+  }
+ ]
+}

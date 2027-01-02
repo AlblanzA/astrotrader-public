@@ -1,0 +1,263 @@
+{
+ "id": "sole-casa5",
+ "lang": "en",
+ "planet": "sole",
+ "house": 5,
+ "accent": [
+  255,
+  98,
+  138
+ ],
+ "title": [
+  "The Sun",
+  "in the 5th house"
+ ],
+ "labels": {
+  "place": "5th house",
+  "placeKeys": "children · love · play",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "loved and honoured",
+  "t2": "Jyotish",
+  "t2Text": "too much light also burns",
+  "psy": "Psychological",
+  "psyText": "for joy, or for applause?",
+  "eso": "Esoteric",
+  "esoText": "where Venus has her joy",
+  "cta1": "Is your Sun in the 5th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.2,
+   "n": 9,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p5",
+    0
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, quiet and grey at first, then delighted by the colours; the last question is a little anxious.",
+  "p2": "Here she is quick and amused, then tired of it; the little girl's voice is bright, the man's answer brief and dry.",
+  "p3": "Here she is amazed, then the rain comes: slower, softer, watching everything dissolve.",
+  "p4": "Here she tells the most intense moment of the tale: very low and lonely, then surprised by laughter, then warm and free, almost laughing.",
+  "p5": "Here she is luminous and light, like a street after the rain; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in the fifth house?",
+    "You were probably told | that you love applause.",
+    "But would you still play, | if no one were watching?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "In a grey city, | a man drew with chalk | on the pavement. | Whales, forests, a golden sun.",
+    "A circle of people gathered. | And he listened: | how loud | is the applause today?"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "If it was loud, he was happy. | If it was soft, | he rubbed everything out | and began again.",
+    "Shall we play? | a little girl asked him. | I'm working, | he said."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One day he drew | the most beautiful thing of his life. | Then it began to rain.",
+    "The umbrellas opened. | Everyone went away. | And the colours | began to run."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "He stood there, alone. | No one was clapping.",
+    "Then he heard laughter. | The little girl was jumping | in the puddles, | and every splash was a colour.",
+    "She held out a piece of chalk. | He knelt down, | and played | until dark."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, the fifth house | lies below the horizon, | on the side of the sunset.",
+    "Children, love, play, | everything we create.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers saw | people loved and honoured, | helped along | by their friends.",
+    "The Indian classics are cautious: | the Sun is hot, | and in a delicate house | it weighs."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology says: | here the Sun is at ease, | in play, in love, | on the stage.",
+    "And it asks: | do you create to express yourself, | or for the applause?",
+    "The esoteric tradition | remembers the hour. | With the Sun here | you are born | in the middle of the evening:",
+    "the Sun is a guest | where Venus has her joy."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in the fifth house | does not ask you for applause.",
+    "It asks you to play."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "In the morning the sun came out. | Streams of colour | ran through the streets.",
+    "And on every door | someone had drawn | a small sun.",
+    "Joy | leaves a trace."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in the fifth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ]
+}

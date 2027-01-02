@@ -1,0 +1,263 @@
+{
+ "id": "sole-casa5",
+ "lang": "zh",
+ "planet": "sole",
+ "house": 5,
+ "accent": [
+  255,
+  98,
+  138
+ ],
+ "title": [
+  "太陽",
+  "在第5宮"
+ ],
+ "labels": {
+  "place": "第5宮",
+  "placeKeys": "子女 · 戀愛 · 遊戲",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "受人愛戴與敬重",
+  "t2": "吠陀占星",
+  "t2Text": "過多的光也會灼人",
+  "psy": "心理",
+  "psyText": "為喜悅，還是為掌聲？",
+  "eso": "秘傳",
+  "esoText": "金星喜樂之處",
+  "cta1": "你的太陽在第5宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.2,
+   "n": 9,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p5",
+    0
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, quiet and grey at first, then delighted by the colours; the last question is a little anxious.",
+  "p2": "Here she is quick and amused, then tired of it; the little girl's voice is bright, the man's answer brief and dry.",
+  "p3": "Here she is amazed, then the rain comes: slower, softer, watching everything dissolve.",
+  "p4": "Here she tells the most intense moment of the tale: very low and lonely, then surprised by laughter, then warm and free, almost laughing.",
+  "p5": "Here she is luminous and light, like a street after the rain; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在第五宮嗎？",
+    "人們常說， | 你喜歡掌聲。",
+    "可是，如果沒有人看， | 你還會玩嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "在一座灰色的城市裡， | 有個男人用粉筆 | 在地上畫畫。 | 鯨魚、森林、金色的太陽。",
+    "人們圍成一圈。 | 而他在聽： | 今天的掌聲， | 有多響？"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "掌聲響，他就開心。 | 掌聲小， | 他就全部擦掉， | 重新開始。",
+    "我們來玩好嗎？ | 一個小女孩問他。 | 我在工作， | 他說。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "有一天，他畫出了 | 一生中最美的作品。 | 這時，下起了雨。",
+    "雨傘打開了。 | 大家都走了。 | 那些顏色 | 開始流淌。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "他一個人站在那裡。 | 沒有人鼓掌。",
+    "忽然，他聽見了笑聲。 | 那個小女孩 | 正在水窪裡跳， | 濺起的水花都是彩色的。",
+    "她遞給他一支粉筆。 | 他跪了下來， | 一直玩到 | 天黑。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第五宮 | 在地平線之下， | 日落的那一側。",
+    "子女、戀愛、遊戲， | 我們創造的一切。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代占星師看到的是 | 受人愛戴和敬重的人， | 身邊有 | 朋友相助。",
+    "印度的經典比較謹慎： | 太陽是熱的， | 落在柔嫩的宮位， | 便顯得沉重。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學說： | 太陽在這裡很自在， | 在遊戲裡，在愛情裡， | 在舞臺上。",
+    "它也問你： | 你創造，是為了表達自己， | 還是為了掌聲？",
+    "秘傳的傳統 | 記得那個時辰。 | 太陽在此的人， | 出生在 | 入夜之後：",
+    "太陽來做客， | 這裡是金星喜樂的地方。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第五宮的太陽 | 並不向你要掌聲。",
+    "它請你盡情地玩。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "早晨，太陽出來了。 | 彩色的小溪 | 流過一條條街道。",
+    "每一扇門上， | 都有人畫了 | 一個小小的太陽。",
+    "喜悅， | 會留下痕跡。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在第五宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ]
+}

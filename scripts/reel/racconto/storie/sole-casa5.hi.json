@@ -1,0 +1,263 @@
+{
+ "id": "sole-casa5",
+ "lang": "hi",
+ "planet": "sole",
+ "house": 5,
+ "accent": [
+  255,
+  98,
+  138
+ ],
+ "title": [
+  "सूर्य",
+  "पंचम भाव में"
+ ],
+ "labels": {
+  "place": "पाँचवाँ भाव",
+  "placeKeys": "संतान · प्रेम · खेल",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "प्रिय और सम्मानित",
+  "t2": "ज्योतिष",
+  "t2Text": "अधिक प्रकाश भी जलाता है",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "आनंद के लिए या तालियों के लिए?",
+  "eso": "गूढ़",
+  "esoText": "जहाँ शुक्र हर्षित होता है",
+  "cta1": "क्या आपका सूर्य पाँचवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.2,
+   "n": 9,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p5",
+    0
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, quiet and grey at first, then delighted by the colours; the last question is a little anxious.",
+  "p2": "Here she is quick and amused, then tired of it; the little girl's voice is bright, the man's answer brief and dry.",
+  "p3": "Here she is amazed, then the rain comes: slower, softer, watching everything dissolve.",
+  "p4": "Here she tells the most intense moment of the tale: very low and lonely, then surprised by laughter, then warm and free, almost laughing.",
+  "p5": "Here she is luminous and light, like a street after the rain; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य पाँचवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आपको तालियाँ पसंद हैं।",
+    "पर क्या आप तब भी खेलेंगे | जब कोई न देख रहा हो?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक धूसर शहर में | एक आदमी चॉक से चित्र बनाता था | सड़क पर। | व्हेल, जंगल, एक सुनहरा सूरज।",
+    "लोग घेरा बनाकर खड़े हो जाते थे। | और वह सुनता था: | आज तालियाँ | कितनी तेज़ हैं?"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "तेज़ हों, तो वह खुश होता था। | धीमी हों, | तो वह सब मिटा देता था | और फिर से शुरू करता था।",
+    "खेलेंगे? | एक छोटी लड़की ने उससे पूछा। | मैं काम कर रहा हूँ, | उसने कहा।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक दिन उसने बनाया | अपने जीवन का सबसे सुंदर चित्र। | तभी बारिश होने लगी।",
+    "छाते खुल गए। | सब लोग चले गए। | और रंग | बहने लगे।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "वह वहाँ अकेला खड़ा रहा। | कोई ताली नहीं बजा रहा था।",
+    "तभी उसे हँसी सुनाई दी। | वह छोटी लड़की कूद रही थी | पानी के गड्ढों में, | और हर छींटा एक रंग था।",
+    "उसने एक चॉक आगे बढ़ाया। | वह घुटनों के बल बैठ गया, | और खेलता रहा | अँधेरा होने तक।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में पाँचवाँ भाव | क्षितिज के नीचे है, | सूर्यास्त की ओर।",
+    "संतान, प्रेम, खेल, | और हमारी हर रचना।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम साथ लाते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों ने देखे | प्रिय और सम्मानित लोग, | जिनकी मदद करते हैं | उनके मित्र।",
+    "भारत के शास्त्र सावधान हैं: | सूर्य उष्ण है, | और कोमल भाव में | वह भारी पड़ता है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान कहता है: | यहाँ सूर्य सहज है, | खेल में, प्रेम में, | मंच पर।",
+    "और वह पूछता है: | आप अपनी बात कहने के लिए रचते हैं, | या तालियों के लिए?",
+    "गूढ़ परंपरा | उस घड़ी को याद रखती है। | सूर्य यहाँ हो | तो जन्म होता है | रात के पहले पहर में:",
+    "सूर्य वहाँ अतिथि है | जहाँ शुक्र हर्षित होता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "पाँचवें भाव का सूर्य | तालियाँ नहीं माँगता।",
+    "वह कहता है: खेलिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "सुबह धूप निकली। | रंगों की धाराएँ | गलियों में बह रही थीं।",
+    "और हर दरवाज़े पर | किसी ने बनाया था | एक छोटा सा सूरज।",
+    "आनंद | अपनी छाप छोड़ता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | पाँचवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ]
+}

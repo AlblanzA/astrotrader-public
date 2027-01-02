@@ -1,0 +1,263 @@
+{
+ "id": "sole-casa5",
+ "lang": "fr",
+ "planet": "sole",
+ "house": 5,
+ "accent": [
+  255,
+  98,
+  138
+ ],
+ "title": [
+  "Soleil",
+  "en maison 5"
+ ],
+ "labels": {
+  "place": "Maison 5",
+  "placeKeys": "enfants · amours · jeu",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "aimés et honorés",
+  "t2": "Jyotish",
+  "t2Text": "trop de lumière brûle aussi",
+  "psy": "Psychologique",
+  "psyText": "la joie ou l'applaudissement ?",
+  "eso": "Ésotérique",
+  "esoText": "là où Vénus a sa joie",
+  "cta1": "As-tu le Soleil en maison 5 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.2,
+   "n": 9,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p5",
+    0
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, quiet and grey at first, then delighted by the colours; the last question is a little anxious.",
+  "p2": "Here she is quick and amused, then tired of it; the little girl's voice is bright, the man's answer brief and dry.",
+  "p3": "Here she is amazed, then the rain comes: slower, softer, watching everything dissolve.",
+  "p4": "Here she tells the most intense moment of the tale: very low and lonely, then surprised by laughter, then warm and free, almost laughing.",
+  "p5": "Here she is luminous and light, like a street after the rain; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en maison cinq ?",
+    "On t'a sans doute dit | que tu aimes les applaudissements.",
+    "Mais jouerais-tu encore, | si personne ne regardait ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Dans une ville grise, | un homme dessinait à la craie | sur les pavés. | Des baleines, des forêts, un soleil d'or.",
+    "Les gens formaient un cercle. | Et lui, il écoutait : | applaudissent-ils fort, | aujourd'hui ?"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Si c'était fort, il était heureux. | Si c'était faible, | il effaçait tout | et recommençait.",
+    "On joue ? | lui demanda une petite fille. | Je travaille, | dit-il."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un jour, il dessina | la plus belle chose de sa vie. | Puis il se mit à pleuvoir.",
+    "Les parapluies s'ouvrirent. | Tout le monde partit. | Et les couleurs | se mirent à couler."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Il resta là, seul. | Personne n'applaudissait.",
+    "Puis il entendit rire. | La petite fille sautait | dans les flaques, | et chaque éclat était une couleur.",
+    "Elle lui tendit une craie. | Il s'agenouilla | et joua | jusqu'à la nuit."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison cinq | est sous l'horizon, | du côté du couchant.",
+    "Les enfants, les amours, le jeu, | tout ce que nous créons.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens voyaient | des gens aimés et honorés, | aidés | par leurs amis.",
+    "Les classiques indiens sont prudents : | le Soleil est chaud, | et dans une maison délicate | il pèse."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie dit : | ici, le Soleil est à l'aise, | dans le jeu, dans l'amour, | sur la scène.",
+    "Et elle demande : | crées-tu pour t'exprimer, | ou pour être applaudi ?",
+    "La tradition ésotérique | se souvient de l'heure. | Avec le Soleil ici, | on naît | en milieu de soirée :",
+    "le Soleil est l'hôte | du lieu où Vénus a sa joie."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en maison cinq | ne te demande pas de plaire.",
+    "Il te demande de jouer."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Au matin, le soleil revint. | Des ruisseaux de couleur | couraient dans les rues.",
+    "Et sur chaque porte, | quelqu'un avait dessiné | un petit soleil.",
+    "La joie | laisse une trace."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en maison cinq ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "id": "sole-casa5",
+ "lang": "ja",
+ "planet": "sole",
+ "house": 5,
+ "accent": [
+  255,
+  98,
+  138
+ ],
+ "title": [
+  "太陽",
+  "第5ハウス"
+ ],
+ "labels": {
+  "place": "第5ハウス",
+  "placeKeys": "子ども · 恋 · 遊び",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "愛され、敬われる人",
+  "t2": "ジョーティシュ",
+  "t2Text": "光も多すぎれば焼く",
+  "psy": "心理",
+  "psyText": "喜びのため？拍手のため？",
+  "eso": "秘教",
+  "esoText": "金星が喜ぶ場所",
+  "cta1": "あなたの太陽は第5ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.2,
+   "n": 9,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p5",
+    0
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, quiet and grey at first, then delighted by the colours; the last question is a little anxious.",
+  "p2": "Here she is quick and amused, then tired of it; the little girl's voice is bright, the man's answer brief and dry.",
+  "p3": "Here she is amazed, then the rain comes: slower, softer, watching everything dissolve.",
+  "p4": "Here she tells the most intense moment of the tale: very low and lonely, then surprised by laughter, then warm and free, almost laughing.",
+  "p5": "Here she is luminous and light, like a street after the rain; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は第五ハウスにありますか。",
+    "きっと言われたでしょう。 | 拍手が好きな人だ、と。",
+    "でも、誰も見ていなくても、 | あなたは遊びますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "灰色の町で、 | ひとりの男がチョークで | 道に絵を描いていました。 | くじら、森、金色の太陽。",
+    "人々が輪になりました。 | 男は耳をすませます。 | 今日の拍手は、 | どれくらい大きいだろう。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "大きければ、うれしい。 | 小さければ、 | 全部消して、 | また描き直しました。",
+    "一緒に遊ぼう？ | 小さな女の子が言いました。 | 仕事中なんだ、 | と男は答えました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある日、男は描きました。 | 人生で一番美しい絵を。 | そのとき、雨が降りだしました。",
+    "傘が開きました。 | みんな、帰っていきました。 | そして色が、 | 流れはじめました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "男はひとり、立っていました。 | 拍手は、もうありません。",
+    "すると、笑い声が聞こえました。 | あの女の子が、 | 水たまりで跳ねています。 | しぶきは、みんな色つきでした。",
+    "女の子がチョークを差し出しました。 | 男は、ひざをつきました。 | そして遊びました。 | 暗くなるまで。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第五ハウスは、 | 地平線の下、 | 日が沈む側にあります。",
+    "子ども、恋、遊び、 | 私たちが生み出すすべて。",
+    "そして太陽は、自分らしさと意志、 | 私たちが持つ光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師が見たのは、 | 愛され、敬われる人。 | 友だちに、 | 助けられる人です。",
+    "インドの古典は慎重です。 | 太陽は熱い。 | 繊細なハウスでは、 | 重くなるのだと。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学は言います。 | 太陽はここで、のびのびする。 | 遊びの中で、恋の中で、 | 舞台の上で。",
+    "そして、たずねます。 | 創るのは、表現のためですか。 | それとも、拍手のためですか。",
+    "秘教の伝統は、 | その時刻を覚えています。 | ここに太陽がある人は、 | 夜の早い時間に | 生まれています。",
+    "太陽が、客として来る。 | 金星が喜ぶ、その場所に。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第五ハウスの太陽は、 | 拍手を求めません。",
+    "ただ、遊んで。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "朝、日が出ました。 | 色とりどりの小川が、 | 町じゅうを流れていました。",
+    "そして、どのドアにも、 | 誰かが描いていました。 | 小さな太陽を。",
+    "喜びは、 | 跡を残す。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 第五ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ]
+}

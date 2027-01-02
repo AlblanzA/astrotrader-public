@@ -1,0 +1,263 @@
+{
+ "id": "sole-casa5",
+ "lang": "it",
+ "planet": "sole",
+ "house": 5,
+ "accent": [
+  255,
+  98,
+  138
+ ],
+ "title": [
+  "Sole",
+  "in casa 5"
+ ],
+ "labels": {
+  "place": "Casa 5",
+  "placeKeys": "figli · amori · gioco",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "amati e stimati",
+  "t2": "Jyotish",
+  "t2Text": "anche troppa luce brucia",
+  "psy": "Psicologica",
+  "psyText": "per gioia o per l'applauso?",
+  "eso": "Esoterica",
+  "esoText": "dove gioisce Venere",
+  "cta1": "Hai il Sole in casa 5?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.2,
+   "n": 9,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p5",
+    0
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, quiet and grey at first, then delighted by the colours; the last question is a little anxious.",
+  "p2": "Here she is quick and amused, then tired of it; the little girl's voice is bright, the man's answer brief and dry.",
+  "p3": "Here she is amazed, then the rain comes: slower, softer, watching everything dissolve.",
+  "p4": "Here she tells the most intense moment of the tale: very low and lonely, then surprised by laughter, then warm and free, almost laughing.",
+  "p5": "Here she is luminous and light, like a street after the rain; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in casa cinque?",
+    "Ti avranno detto | che ami gli applausi.",
+    "Ma giocheresti ancora, | se nessuno ti guardasse?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "In una città grigia, | un uomo disegnava con i gessi | sul selciato. | Balene, foreste, un sole d'oro.",
+    "La gente si metteva in cerchio. | E lui ascoltava: | quanto è forte | l'applauso, oggi?"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Se era forte, era felice. | Se era debole, | cancellava tutto | e ricominciava.",
+    "Giochiamo? | gli chiese una bambina. | Sto lavorando, | disse lui."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un giorno disegnò | la cosa più bella della sua vita. | Poi cominciò a piovere.",
+    "Si aprirono gli ombrelli. | Se ne andarono tutti. | E i colori | cominciarono a colare."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Rimase lì, da solo. | Nessuno applaudiva.",
+    "Poi sentì ridere. | La bambina saltava | nelle pozzanghere, | e ogni schizzo era un colore.",
+    "Lei gli tese un gessetto. | Lui si inginocchiò, | e giocò | fino a sera."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa cinque | sta sotto l'orizzonte, | dalla parte del tramonto.",
+    "Figli, amori, gioco, | tutto ciò che creiamo.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi vedevano | persone amate e stimate, | aiutate | dai loro amici.",
+    "I classici indiani sono cauti: | il Sole è caldo, | e in una casa delicata | pesa."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia dice: | qui il Sole è a suo agio, | nel gioco, nell'amore, | sulla scena.",
+    "E chiede: | crei per esprimerti, | o per l'applauso?",
+    "La tradizione esoterica | ricorda l'ora. | Con il Sole qui | si nasce | in piena serata:",
+    "il Sole è ospite | dove Venere ha la sua gioia."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in casa cinque | non ti chiede l'applauso.",
+    "Ti chiede di giocare."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Al mattino uscì il sole. | Ruscelli di colore | correvano per le strade.",
+    "E su ogni porta | qualcuno aveva disegnato | un piccolo sole.",
+    "La gioia | lascia una traccia."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in casa cinque?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ]
+}

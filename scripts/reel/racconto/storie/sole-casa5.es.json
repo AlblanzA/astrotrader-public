@@ -1,0 +1,263 @@
+{
+ "id": "sole-casa5",
+ "lang": "es",
+ "planet": "sole",
+ "house": 5,
+ "accent": [
+  255,
+  98,
+  138
+ ],
+ "title": [
+  "Sol",
+  "en casa 5"
+ ],
+ "labels": {
+  "place": "Casa 5",
+  "placeKeys": "hijos · amores · juego",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "amados y respetados",
+  "t2": "Jyotish",
+  "t2Text": "el exceso de luz también quema",
+  "psy": "Psicológica",
+  "psyText": "¿por alegría o por el aplauso?",
+  "eso": "Esotérica",
+  "esoText": "donde Venus tiene su gozo",
+  "cta1": "¿Tienes el Sol en casa 5?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.5,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 1.2,
+   "n": 9,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p5",
+    0
+   ],
+   "g": 0.6
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.0,
+   "n": 6,
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 2.2,
+   "g": 0.7
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.5
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, quiet and grey at first, then delighted by the colours; the last question is a little anxious.",
+  "p2": "Here she is quick and amused, then tired of it; the little girl's voice is bright, the man's answer brief and dry.",
+  "p3": "Here she is amazed, then the rain comes: slower, softer, watching everything dissolve.",
+  "p4": "Here she tells the most intense moment of the tale: very low and lonely, then surprised by laughter, then warm and free, almost laughing.",
+  "p5": "Here she is luminous and light, like a street after the rain; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en la casa cinco?",
+    "Te habrán dicho | que te gustan los aplausos.",
+    "Pero ¿seguirías jugando | si nadie te mirara?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "En una ciudad gris, | un hombre dibujaba con tizas | en el suelo. | Ballenas, bosques, un sol de oro.",
+    "La gente hacía un círculo. | Y él escuchaba: | ¿qué tan fuerte es | el aplauso hoy?"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Si era fuerte, era feliz. | Si era débil, | lo borraba todo | y volvía a empezar.",
+    "¿Jugamos? | le preguntó una niña. | Estoy trabajando, | dijo él."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un día dibujó | lo más hermoso de su vida. | Entonces empezó a llover.",
+    "Se abrieron los paraguas. | Todos se fueron. | Y los colores | empezaron a correr."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Se quedó allí, solo. | Nadie aplaudía.",
+    "Entonces oyó risas. | La niña saltaba | en los charcos, | y cada salpicadura era un color.",
+    "Ella le tendió una tiza. | Él se arrodilló, | y jugó | hasta el anochecer."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa cinco | está bajo el horizonte, | del lado del ocaso.",
+    "Hijos, amores, juego, | todo lo que creamos.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos veían | personas amadas y respetadas, | ayudadas | por sus amigos.",
+    "Los clásicos de la India son cautos: | el Sol es cálido, | y en una casa delicada | pesa."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología dice: | aquí el Sol está a gusto, | en el juego, en el amor, | en escena.",
+    "Y pregunta: | ¿creas para expresarte, | o por el aplauso?",
+    "La tradición esotérica | recuerda la hora. | Con el Sol aquí | se nace | en las primeras horas de la noche:",
+    "el Sol es huésped | donde Venus tiene su gozo."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en la casa cinco | no te pide el aplauso.",
+    "Te pide jugar."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Por la mañana salió el sol. | Arroyos de color | corrían por las calles.",
+    "Y en cada puerta | alguien había dibujado | un pequeño sol.",
+    "La alegría | deja huella."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en la casa cinco?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ]
+}
