@@ -1,0 +1,270 @@
+{
+ "id": "sole-bilancia",
+ "lang": "fr",
+ "planet": "sole",
+ "sign": "bilancia",
+ "accent": [
+  255,
+  176,
+  84
+ ],
+ "title": [
+  "Soleil",
+  "en Balance"
+ ],
+ "labels": {
+  "place": "Balance",
+  "placeKeys": "équilibre · mesure · lien",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "un roi qui doit écouter",
+  "t2": "Jyotish",
+  "t2Text": "Soleil bas, lampes allumées",
+  "psy": "Psychologique",
+  "psyText": "dire je sans briser le nous",
+  "eso": "Ésotérique",
+  "esoText": "ici, la lumière se partage",
+  "cta1": "As-tu le Soleil en Balance ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.6,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.6,
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 2.0,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.8,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.6,
+   "n": 1,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 2.4,
+   "n": 8,
+   "g": 0.25
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins an island tale, golden and dreamy, letting the evening come in; she is fond of this quiet man.",
+  "p2": "Here she is soft, each phrase a little quieter than the one before; the girl's question is clear and kind.",
+  "p3": "Here she starts festive and bright, then something is missing and the voice slows down, puzzled, until it almost stops.",
+  "p4": "Here she tells the heart of the tale: hushed and full of respect; the girl's words are simple; the last two words are firm and luminous.",
+  "p5": "Here she is joyful and wide, like lamps lighting one after another; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en Balance ?",
+    "On t'a sans doute dit | que tu réponds toujours : | comme tu veux.",
+    "Mais si ta voix se taisait, | manquerait-il quelque chose ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Sur une île verte, | tout le village jouait ensemble, | chaque soir, | trente instruments de bronze.",
+    "Lui, il avait le grand gong, | juste au milieu. | Et il écoutait | tout le monde."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Si les autres jouaient doucement, | il jouait plus doucement encore. | Comme vous voulez, disait-il, | et il souriait.",
+    "Pourquoi on ne t'entend jamais ? | demanda une petite danseuse. | Je ne veux pas déranger, | dit-il."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Puis vint la fête des lampes. | La musique commença, | les danseuses entrèrent, | et il ne frappa pas.",
+    "Les danseuses ralentirent, | puis s'arrêtèrent. | Personne ne savait plus | où commençait le cercle."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Le Soleil était bas, | juste derrière le gong. | Et tous, en silence, | se tournèrent vers lui.",
+    "Sans ta note, | dit la petite danseuse, | on ne sait pas où on est.",
+    "Il leva la mailloche. | Sa main tremblait. | Un coup, un seul : | le sien."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la Balance | est le septième signe : | air, domicile de Vénus.",
+    "L'équilibre, la mesure, | le lien avec l'autre.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | le Soleil est ici en chute : | sa course commence à descendre. | Vénus l'accueille, | et le roi doit écouter.",
+    "En Inde aussi, il est au plus bas. | Mais dans ces semaines | vient Diwali, | la fête des lampes."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit | le sens de la justice, le tact, | l'art de l'accord.",
+    "L'ombre : plaire à tous, | et perdre son centre.",
+    "La tradition ésotérique | regarde l'équinoxe. | Le jour et la nuit sont égaux, | juste un instant :",
+    "ici, la lumière | se partage."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en Balance | ne te dit pas de moins écouter.",
+    "Il te demande d'ajouter ta note."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Et chaque chose | retrouva sa place : | les mains, les pieds, | et les lampes s'allumèrent.",
+    "Il écoute encore tout le monde. | Mais quand vient son moment, | il lève la main.",
+    "La chute n'est pas une faiblesse : | c'est l'écoute."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en Balance ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ]
+}

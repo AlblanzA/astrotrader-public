@@ -1,0 +1,270 @@
+{
+ "id": "sole-bilancia",
+ "lang": "pt",
+ "planet": "sole",
+ "sign": "bilancia",
+ "accent": [
+  255,
+  176,
+  84
+ ],
+ "title": [
+  "Sol",
+  "em Libra"
+ ],
+ "labels": {
+  "place": "Libra",
+  "placeKeys": "equilíbrio · medida · vínculo",
+  "planet": "Sol",
+  "planetKeys": "identidade · vontade · luz",
+  "t1": "Helenística",
+  "t1Text": "um rei que precisa ouvir",
+  "t2": "Jyotish",
+  "t2Text": "Sol baixo, lamparinas acesas",
+  "psy": "Psicológica",
+  "psyText": "dizer eu sem quebrar o nós",
+  "eso": "Esotérica",
+  "esoText": "aqui a luz se partilha",
+  "cta1": "Você tem o Sol em Libra?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.6,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.6,
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 2.0,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.8,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.6,
+   "n": 1,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 2.4,
+   "n": 8,
+   "g": 0.25
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins an island tale, golden and dreamy, letting the evening come in; she is fond of this quiet man.",
+  "p2": "Here she is soft, each phrase a little quieter than the one before; the girl's question is clear and kind.",
+  "p3": "Here she starts festive and bright, then something is missing and the voice slows down, puzzled, until it almost stops.",
+  "p4": "Here she tells the heart of the tale: hushed and full of respect; the girl's words are simple; the last two words are firm and luminous.",
+  "p5": "Here she is joyful and wide, like lamps lighting one after another; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem o Sol em Libra?",
+    "Devem ter lhe dito | que você sempre responde: | como você quiser.",
+    "Mas se a sua voz se calasse, | faltaria alguma coisa?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Em uma ilha verde, | a aldeia inteira tocava junta, | todo fim de tarde, | trinta instrumentos de bronze.",
+    "Ele tinha o grande gongo, | bem no meio. | E escutava | todo mundo."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Se os outros tocavam baixinho, | ele tocava mais baixinho ainda. | Como vocês quiserem, dizia, | e sorria.",
+    "Por que nunca ouvimos você? | perguntou uma pequena dançarina. | Não quero incomodar, | disse ele."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Veio a festa das lamparinas. | A música começou, | as dançarinas entraram, | e ele não tocou.",
+    "As dançarinas foram mais devagar, | e depois pararam. | Ninguém mais sabia | onde começava o círculo."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "O Sol estava baixo, | bem atrás do gongo. | E todos, em silêncio, | se voltaram para ele.",
+    "Sem a sua nota, | disse a pequena dançarina, | não sabemos onde estamos.",
+    "Ele ergueu a baqueta. | A mão tremia. | Um toque, um só: | o dele."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Libra | é o sétimo signo: | ar, domicílio de Vênus.",
+    "O equilíbrio, a medida, | o vínculo com o outro.",
+    "E o Sol é identidade, vontade, | a luz que levamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos | o Sol aqui está em queda: | o seu caminho começa a descer. | Vênus o hospeda, | e o rei precisa ouvir.",
+    "Também na Índia está no seu mínimo. | Mas nestas semanas | chega Diwali, | a festa das lamparinas."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê | senso de justiça, tato, | a arte do acordo.",
+    "A sombra: agradar a todos, | e perder o próprio centro.",
+    "A tradição esotérica | olha o equinócio. | O dia e a noite são iguais, | só por um momento:",
+    "aqui a luz | se partilha."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "O Sol em Libra | não pede que você ouça menos.",
+    "Pede que você some a sua nota."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "E tudo | voltou a encontrar o seu lugar: | as mãos, os pés, | e as lamparinas se acenderam.",
+    "Ele ainda escuta todo mundo. | Mas quando chega o seu momento, | ergue a mão.",
+    "A queda não é fraqueza: | é escuta."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem o Sol | em Libra?",
+    "Escreva a casa dele nos comentários."
+   ]
+  }
+ ]
+}

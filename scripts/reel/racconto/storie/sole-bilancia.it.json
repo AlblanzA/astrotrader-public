@@ -1,0 +1,270 @@
+{
+ "id": "sole-bilancia",
+ "lang": "it",
+ "planet": "sole",
+ "sign": "bilancia",
+ "accent": [
+  255,
+  176,
+  84
+ ],
+ "title": [
+  "Sole",
+  "in Bilancia"
+ ],
+ "labels": {
+  "place": "Bilancia",
+  "placeKeys": "equilibrio · misura · legame",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "un re che deve ascoltare",
+  "t2": "Jyotish",
+  "t2Text": "Sole basso, lampade accese",
+  "psy": "Psicologica",
+  "psyText": "dire io senza rompere il noi",
+  "eso": "Esoterica",
+  "esoText": "qui la luce si condivide",
+  "cta1": "Hai il Sole in Bilancia?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.6,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.6,
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 2.0,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.8,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.6,
+   "n": 1,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 2.4,
+   "n": 8,
+   "g": 0.25
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins an island tale, golden and dreamy, letting the evening come in; she is fond of this quiet man.",
+  "p2": "Here she is soft, each phrase a little quieter than the one before; the girl's question is clear and kind.",
+  "p3": "Here she starts festive and bright, then something is missing and the voice slows down, puzzled, until it almost stops.",
+  "p4": "Here she tells the heart of the tale: hushed and full of respect; the girl's words are simple; the last two words are firm and luminous.",
+  "p5": "Here she is joyful and wide, like lamps lighting one after another; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in Bilancia?",
+    "Ti avranno detto | che rispondi sempre: | come vuoi tu.",
+    "Ma se la tua voce tacesse, | mancherebbe qualcosa?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Su un'isola verde | tutto il paese suonava insieme, | ogni sera, | trenta strumenti di bronzo.",
+    "Lui aveva il grande gong, | proprio nel mezzo. | E ascoltava | tutti quanti."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Se gli altri suonavano piano, | lui suonava ancora più piano. | Come volete voi, diceva, | e sorrideva.",
+    "Perché non ti sentiamo mai? | chiese una piccola danzatrice. | Non voglio disturbare, | disse lui."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Poi venne la festa delle lampade. | La musica cominciò, | le danzatrici entrarono, | e lui non suonò.",
+    "Le danzatrici rallentarono, | poi si fermarono. | Nessuno sapeva più | dove cominciasse il cerchio."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Il Sole era basso, | proprio dietro il gong. | E tutti, in silenzio, | si voltarono verso di lui.",
+    "Senza la tua nota, | disse la piccola danzatrice, | non sappiamo dove siamo.",
+    "Lui alzò il mazzuolo. | Gli tremava la mano. | Un colpo, uno solo: | il suo."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la Bilancia | è il settimo segno: | aria, domicilio di Venere.",
+    "L'equilibrio, la misura, | il legame con l'altro.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | qui il Sole è in caduta: | il suo cammino comincia a scendere. | Lo ospita Venere, | e il re deve ascoltare.",
+    "Anche in India qui è al suo minimo. | Ma in queste settimane | arriva Diwali, | la festa delle lampade."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede | senso di giustizia, tatto, | l'arte dell'accordo.",
+    "L'ombra: piacere a tutti, | e perdere il proprio centro.",
+    "La tradizione esoterica | guarda l'equinozio. | Giorno e notte sono uguali, | solo per un momento:",
+    "qui la luce | si condivide."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in Bilancia | non ti chiede di ascoltare meno.",
+    "Ti chiede di unire la tua nota."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "E ogni cosa | ritrovò il suo posto: | le mani, i piedi, | e si accesero le lampade.",
+    "Ascolta ancora tutti. | Ma quando viene il suo momento, | alza la mano.",
+    "La caduta non è debolezza: | è ascolto."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in Bilancia?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ]
+}

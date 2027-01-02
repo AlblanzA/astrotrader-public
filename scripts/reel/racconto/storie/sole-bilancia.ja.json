@@ -1,0 +1,270 @@
+{
+ "id": "sole-bilancia",
+ "lang": "ja",
+ "planet": "sole",
+ "sign": "bilancia",
+ "accent": [
+  255,
+  176,
+  84
+ ],
+ "title": [
+  "太陽",
+  "天秤座"
+ ],
+ "labels": {
+  "place": "天秤座",
+  "placeKeys": "均衡 · 節度 · 絆",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "耳を傾けるべき王",
+  "t2": "ジョーティシュ",
+  "t2Text": "低い太陽、ともる灯",
+  "psy": "心理",
+  "psyText": "私たちの中で私と言う",
+  "eso": "秘教",
+  "esoText": "光は分かち合われる",
+  "cta1": "あなたの太陽は天秤座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.6,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.6,
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 2.0,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.8,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.6,
+   "n": 1,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 2.4,
+   "n": 8,
+   "g": 0.25
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins an island tale, golden and dreamy, letting the evening come in; she is fond of this quiet man.",
+  "p2": "Here she is soft, each phrase a little quieter than the one before; the girl's question is clear and kind.",
+  "p3": "Here she starts festive and bright, then something is missing and the voice slows down, puzzled, until it almost stops.",
+  "p4": "Here she tells the heart of the tale: hushed and full of respect; the girl's words are simple; the last two words are firm and luminous.",
+  "p5": "Here she is joyful and wide, like lamps lighting one after another; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は天秤座にありますか。",
+    "きっと言われたでしょう。 | いつも、お好きなようにと | 答える人だと。",
+    "でも、あなたの声が消えたら、 | 何か欠けるでしょうか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "緑の島で、 | 村じゅうが奏でました。 | 夕暮れのたびに、 | 三十の青銅の楽器を。",
+    "彼の楽器は、大きな銅鑼。 | ちょうど真ん中です。 | 彼は聴いていました。 | みんなの音を。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "みんなが静かなら、 | 彼はもっと静かに打ちます。 | お好きなように、と | ほほえんで。",
+    "どうして、音が聞こえないの？ | と、小さな踊り子が聞きました。 | 邪魔をしたくないんだ、 | と彼は言います。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "灯火の祭りが来ました。 | 音楽が始まり、 | 踊り子たちが入ります。 | でも、彼は打ちません。",
+    "踊り子たちは遅くなり、 | 止まりました。 | もう誰も知りません。 | 輪がどこから始まるのか。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "太陽は低く、 | 銅鑼のちょうどうしろに。 | みんなが静かに、 | 彼を見ました。",
+    "あなたの音がないと、 | と、踊り子が言いました。 | どこにいるか、わからないの。",
+    "彼はばちを上げました。 | 手がふるえます。 | 一度だけ、打ちました。 | 自分の音を。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で天秤座は、 | 七番目のサイン。 | 風のサインで、金星のドミサイルです。",
+    "均衡と節度、 | 人との絆。",
+    "そして太陽は、自分らしさと意志、 | 私たちの光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、 | 太陽はここでフォール。 | 道が下りはじめます。 | もてなすのは金星。 | 王は耳を傾けます。",
+    "インドでも、ここが最も低い。 | でも、この時期に来るのが、 | ディワーリー、 | 灯火の祭りです。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、 | 正義感と、気づかい、 | 合意の技。",
+    "影は、皆に好かれようとして、 | 自分の中心を失うこと。",
+    "秘教の伝統は、 | 秋分を見つめます。 | 昼と夜が等しくなる、 | ほんの一瞬。",
+    "ここで光は、 | 分かち合われます。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "天秤座の太陽は、 | 聴くなとは言いません。",
+    "あなたの音も、重ねてみて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "すると、すべてが | 元の場所に戻りました。 | 手も、足も。 | そして、灯がともりました。",
+    "今も、みんなの音を聴きます。 | でも、自分の番が来たら、 | 手を上げます。",
+    "フォールは弱さではなく、 | 聴くことです。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 天秤座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ]
+}

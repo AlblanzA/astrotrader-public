@@ -1,0 +1,270 @@
+{
+ "id": "sole-bilancia",
+ "lang": "hi",
+ "planet": "sole",
+ "sign": "bilancia",
+ "accent": [
+  255,
+  176,
+  84
+ ],
+ "title": [
+  "सूर्य",
+  "तुला राशि में"
+ ],
+ "labels": {
+  "place": "तुला",
+  "placeKeys": "संतुलन · मर्यादा · संबंध",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "राजा, जिसे सुनना होगा",
+  "t2": "ज्योतिष",
+  "t2Text": "सूर्य नीचा, दीप जलते हैं",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "हम के भीतर मैं कहना",
+  "eso": "गूढ़",
+  "esoText": "यहाँ प्रकाश बाँटा जाता है",
+  "cta1": "क्या आपका सूर्य तुला में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.6,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 3.6,
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 2.0,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.8,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 4.6,
+   "n": 1,
+   "g": 0.9
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.0,
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 2.4,
+   "n": 8,
+   "g": 0.25
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins an island tale, golden and dreamy, letting the evening come in; she is fond of this quiet man.",
+  "p2": "Here she is soft, each phrase a little quieter than the one before; the girl's question is clear and kind.",
+  "p3": "Here she starts festive and bright, then something is missing and the voice slows down, puzzled, until it almost stops.",
+  "p4": "Here she tells the heart of the tale: hushed and full of respect; the girl's words are simple; the last two words are firm and luminous.",
+  "p5": "Here she is joyful and wide, like lamps lighting one after another; the last sentence is slow, soft and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य तुला में है?",
+    "आपसे शायद कहा गया होगा | कि आप हमेशा कहते हैं: | जैसा आप चाहें।",
+    "पर अगर आपकी आवाज़ चुप हो जाए, | तो क्या कुछ कम होगा?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक हरे द्वीप पर | पूरा गाँव साथ मिलकर बजाता था, | हर शाम, | काँसे के तीस वाद्य।",
+    "उसके पास बड़ा घंटा था, | ठीक बीच में। | और वह सुनता रहता | सबको।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "अगर सब धीमे बजाते, | तो वह और भी धीमे बजाता। | जैसा आप चाहें, वह कहता, | और मुस्कुरा देता।",
+    "हमें तुम्हारी आवाज़ क्यों नहीं आती? | एक नन्ही नर्तकी ने पूछा। | मैं किसी को टोकना नहीं चाहता, | उसने कहा।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "फिर दीपों का उत्सव आया। | संगीत शुरू हुआ, | नर्तकियाँ आईं, | और उसने घंटा नहीं बजाया।",
+    "नर्तकियाँ धीमी पड़ीं, | और फिर रुक गईं। | अब किसी को पता नहीं था | कि घेरा कहाँ से शुरू होता है।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "सूर्य नीचा था, | ठीक घंटे के पीछे। | और सब चुपचाप | उसकी ओर मुड़ गए।",
+    "तुम्हारे सुर के बिना, | नन्ही नर्तकी ने कहा, | हमें पता नहीं कि हम कहाँ हैं।",
+    "उसने हथौड़ी उठाई। | उसका हाथ काँप रहा था। | एक चोट, बस एक, | उसकी अपनी।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में तुला | सातवीं राशि है: | वायु तत्व, शुक्र की स्वराशि।",
+    "संतुलन, मर्यादा, | और दूसरे से संबंध।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम लिए चलते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | सूर्य यहाँ नीच का है: | उसका पथ नीचे उतरने लगता है। | शुक्र उसे ठहराता है, | और राजा को सुनना होता है।",
+    "भारत में भी वह यहाँ सबसे नीचे है। | पर इन्हीं हफ़्तों में | दीपावली आती है, | दीपों का त्योहार।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान यहाँ देखता है | न्याय-बोध, शिष्टता, | और सहमति की कला।",
+    "छाया: सबको ख़ुश करना, | और अपना केंद्र खो देना।",
+    "गूढ़ परंपरा | विषुव को देखती है। | दिन और रात बराबर हैं, | बस एक क्षण के लिए:",
+    "यहाँ प्रकाश | बाँटा जाता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "तुला का सूर्य | कम सुनने को नहीं कहता।",
+    "वह कहता है: अपना सुर भी जोड़िए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "और सब कुछ | फिर अपनी जगह पर आ गया: | हाथ भी, पैर भी, | और दीप जल उठे।",
+    "वह आज भी सबको सुनता है। | पर जब उसका समय आता है, | वह हाथ उठाता है।",
+    "नीच होना कमज़ोरी नहीं: | यह सुनना है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | तुला में है?",
+    "टिप्पणी में उसका भाव लिखिए।"
+   ]
+  }
+ ]
+}
