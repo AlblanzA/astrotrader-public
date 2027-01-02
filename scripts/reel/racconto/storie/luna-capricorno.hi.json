@@ -1,0 +1,272 @@
+{
+ "id": "luna-capricorno",
+ "lang": "hi",
+ "planet": "luna",
+ "sign": "capricorno",
+ "accent": [
+  150,
+  196,
+  255
+ ],
+ "title": [
+  "चंद्रमा",
+  "मकर में"
+ ],
+ "labels": {
+  "place": "मकर",
+  "placeKeys": "धैर्य · कर्तव्य · समय",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · सहज-बोध · सुरक्षा",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "घर से दूर, बेआवाज़ नहीं",
+  "t2": "ज्योतिष",
+  "t2Text": "सबका प्रिय, ठंड से डरे",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "भावनाएँ जो थामती हैं",
+  "eso": "गूढ़",
+  "esoText": "चट्टान के नीचे, पानी",
+  "cta1": "क्या आपका चंद्रमा मकर में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.1,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 2.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0,
+   "n": 2,
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.9
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder; the last sentence is light and proud, as if it were nothing.",
+  "p2": "Here she tells lightly, with energy, climbing; then the boy's question is simple, her answer is too quick, and the last sentence is lower.",
+  "p3": "Here she is quiet and worried, in the snow; the last sentence is slow and sad.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper when the woman speaks, then a wonder that grows as the lanterns appear, warm until the last word.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा मकर में है?",
+    "आपसे शायद कहा गया होगा | कि आप बहुत मज़बूत हैं।",
+    "पर जब आप थक जाते हैं, | तो कौन देखता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक औरत थी | जो पीठ पर टोकरी लेकर | हज़ार सीढ़ियों वाला पहाड़ चढ़ती थी। | चोटी पर, बादलों के ऊपर, | एक गाँव था।",
+    "हर दरवाज़े से कोई पुकारता। | यह भी ले जाओगी? | ज़रूर, वह कहती। | भारी नहीं है।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "आटा, तेल, एक चिट्ठी, एक घंटा। | टोकरी भरती गई, | और वह कभी रुककर सुस्ताई नहीं।",
+    "थक गई हो? एक लड़के ने पूछा। | भारी नहीं है, उसने कहा। | और वह तेज़ चढ़ने लगी, | ताकि लड़का उसका चेहरा न देखे।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "फिर बर्फ़ की एक रात आई। | नौ सौवीं सीढ़ी पर | उसके घुटने जवाब दे गए। | वह बैठ गई, | और उठ न सकी।",
+    "गाँव सामने ही था, | बस थोड़ा ऊपर। | केवल पुकारना था। | और उसे पुकारना नहीं आता था।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "बर्फ़ उसके हाथ ढक रही थी। | तब, बहुत धीरे से, | उसने कह दिया। | भारी है।",
+    "एक दरवाज़ा खुला। फिर दूसरा। | सीढ़ियों से एक लालटेन उतरी, | फिर दस, फिर सौ।",
+    "सबने कुछ न कुछ उठा लिया: | आटा, तेल, घंटा। | और उस लड़के ने | उसका हाथ थाम लिया।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में मकर | पृथ्वी तत्व की राशि है, | शनि की स्वराशि।",
+    "धैर्य, कर्तव्य, | जो समय के साथ टिकता है।",
+    "और चंद्रमा है भावना, सहज-बोध, | और सुरक्षा की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "पुराने ज्योतिषी इसे निर्वासन कहते हैं: | चंद्रमा घर से दूर है। | फिर भी रात में | वह पृथ्वी की राशियों का स्वामी है।",
+    "भारत में शास्त्र कहते हैं: | अपनों के प्रति समर्पित, | सबका प्रिय, | ठंड न सहने वाला।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान संयम देखता है, | समय में परखा हुआ स्नेह।",
+    "और एक छाया: | अपनी ज़रूरत छिपाना, | प्रेम को कर्तव्य समझ लेना।",
+    "गूढ़ परंपरा उस पूर्णिमा को देखती है | जो जून के अयनांत के बाद आती है, | भारत में गुरुओं की पूर्णिमा:",
+    "चट्टान के नीचे, | पानी।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "मकर का चंद्रमा | और मज़बूत होने को नहीं कहता।",
+    "वह कहता है, गिरने से पहले पुकारिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह अब भी रोज़ चढ़ती है। | पर आधे रास्ते में एक बेंच है, | और वहाँ कोई न कोई राह देखता है।",
+    "और जब उससे पूछते हैं: | भारी है? | तो किसी दिन वह कहती है, हाँ।",
+    "कोमलता | कमज़ोरी नहीं है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | मकर में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ]
+}

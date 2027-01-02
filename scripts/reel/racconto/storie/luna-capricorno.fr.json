@@ -1,0 +1,272 @@
+{
+ "id": "luna-capricorno",
+ "lang": "fr",
+ "planet": "luna",
+ "sign": "capricorno",
+ "accent": [
+  150,
+  196,
+  255
+ ],
+ "title": [
+  "Lune",
+  "en Capricorne"
+ ],
+ "labels": {
+  "place": "Capricorne",
+  "placeKeys": "patience · devoir · temps",
+  "planet": "Lune",
+  "planetKeys": "émotions · instinct · sécurité",
+  "t1": "Hellénistique",
+  "t1Text": "loin du foyer, non sans voix",
+  "t2": "Jyotish",
+  "t2Text": "aimée de tous, craint le froid",
+  "psy": "Psychologique",
+  "psyText": "des sentiments qui tiennent",
+  "eso": "Ésotérique",
+  "esoText": "sous la roche, l'eau",
+  "cta1": "As-tu la Lune en Capricorne ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.1,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 2.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0,
+   "n": 2,
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.9
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder; the last sentence is light and proud, as if it were nothing.",
+  "p2": "Here she tells lightly, with energy, climbing; then the boy's question is simple, her answer is too quick, and the last sentence is lower.",
+  "p3": "Here she is quiet and worried, in the snow; the last sentence is slow and sad.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper when the woman speaks, then a wonder that grows as the lanterns appear, warm until the last word.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en Capricorne ?",
+    "On t'a sans doute dit | que tu es solide.",
+    "Mais qui te voit | quand tu n'en peux plus ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui portait des hottes | sur une montagne de mille marches. | Tout en haut, au-dessus des nuages, | il y avait un village.",
+    "À chaque porte, on l'appelait. | Tu peux prendre ça aussi ? | Bien sûr, disait-elle. | Ce n'est pas lourd."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Farine, huile, une lettre, une cloche. | La hotte grandissait, | et elle ne s'arrêtait jamais.",
+    "Tu es fatiguée ? demanda un enfant. | Ce n'est pas lourd, dit-elle. | Et elle monta plus vite, | pour qu'il ne voie pas son visage."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Puis vint une nuit de neige. | À la neuf centième marche, | ses genoux cédèrent. | Elle s'assit, | et ne put se relever.",
+    "Le village était là, | juste au-dessus d'elle. | Il suffisait d'appeler. | Et elle ne savait pas comment."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "La neige couvrait ses mains. | Alors, tout bas, | elle le dit. | C'est lourd.",
+    "Une porte s'ouvrit. Puis une autre. | Une lanterne descendit les marches, | puis dix, puis cent.",
+    "Chacun prit quelque chose : | la farine, l'huile, la cloche. | Et l'enfant | lui prit la main."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Capricorne | est un signe de terre, | domicile de Saturne.",
+    "La patience, le devoir, | ce qui tient dans le temps.",
+    "Et la Lune, c'est l'émotion, l'instinct, | le besoin d'être en sécurité."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les vieux astrologues parlent d'exil : | la Lune est loin de chez elle. | Pourtant, la nuit, | elle gouverne les signes de terre.",
+    "En Inde, les classiques disent : | dévouée aux siens, | aimée de tous, | sensible au froid."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit la retenue, | une affection éprouvée par le temps.",
+    "Et une ombre : | cacher ses besoins, | prendre l'amour pour un devoir.",
+    "La tradition ésotérique | regarde la pleine Lune | qui suit le solstice de juin, | en Inde, celle des maîtres :",
+    "sous la roche, | l'eau."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en Capricorne | ne te demande pas plus de force.",
+    "Elle te demande d'appeler à temps."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Elle monte encore chaque jour. | Mais à mi-chemin, il y a un banc, | et quelqu'un l'y attend toujours.",
+    "Et quand on lui demande : | c'est lourd ? | certains jours, elle dit oui.",
+    "La tendresse | n'est pas une faiblesse."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en Capricorne ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ]
+}

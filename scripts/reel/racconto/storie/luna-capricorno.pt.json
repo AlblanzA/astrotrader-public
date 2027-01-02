@@ -1,0 +1,272 @@
+{
+ "id": "luna-capricorno",
+ "lang": "pt",
+ "planet": "luna",
+ "sign": "capricorno",
+ "accent": [
+  150,
+  196,
+  255
+ ],
+ "title": [
+  "Lua",
+  "em Capricórnio"
+ ],
+ "labels": {
+  "place": "Capricórnio",
+  "placeKeys": "paciência · dever · tempo",
+  "planet": "Lua",
+  "planetKeys": "emoções · instinto · segurança",
+  "t1": "Helenística",
+  "t1Text": "fora de casa, não sem voz",
+  "t2": "Jyotish",
+  "t2Text": "querida por todos, sente frio",
+  "psy": "Psicológica",
+  "psyText": "sentimentos que sustentam",
+  "eso": "Esotérica",
+  "esoText": "debaixo da rocha, a água",
+  "cta1": "Sua Lua está em Capricórnio?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.1,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 2.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0,
+   "n": 2,
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.9
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder; the last sentence is light and proud, as if it were nothing.",
+  "p2": "Here she tells lightly, with energy, climbing; then the boy's question is simple, her answer is too quick, and the last sentence is lower.",
+  "p3": "Here she is quiet and worried, in the snow; the last sentence is slow and sad.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper when the woman speaks, then a wonder that grows as the lanterns appear, warm until the last word.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua em Capricórnio?",
+    "Devem ter lhe dito | que você é muito forte.",
+    "Mas quem vê você | quando bate o cansaço?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que carregava cestos | por uma montanha de mil degraus. | No alto, acima das nuvens, | havia um vilarejo.",
+    "Em cada porta alguém a chamava. | Pode levar isto também? | Claro, dizia ela. | Não pesa."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Farinha, azeite, uma carta, um sino. | O cesto crescia, | e ela nunca parava para descansar.",
+    "Você está cansada? perguntou um menino. | Não pesa, disse ela. | E subiu mais depressa, | para ele não ver o seu rosto."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Então veio uma noite de neve. | No degrau novecentos | os joelhos cederam. | Ela se sentou, | e não conseguiu se levantar.",
+    "O vilarejo estava ali, | logo acima dela. | Era só chamar. | E ela não sabia como."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "A neve cobria as suas mãos. | Então, bem baixinho, | ela disse. | Pesa.",
+    "Uma porta se abriu. Depois outra. | Pelos degraus desceu uma lanterna, | depois dez, depois cem.",
+    "Cada um pegou alguma coisa: | a farinha, o azeite, o sino. | E o menino | pegou a mão dela."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Capricórnio | é um signo de terra, | domicílio de Saturno.",
+    "A paciência, o dever, | o que resiste ao tempo.",
+    "E a Lua é emoção, instinto, | a necessidade de se sentir em segurança."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os velhos astrólogos dizem exílio: | a Lua está fora de casa. | Mesmo assim, de noite, | ela governa os signos de terra.",
+    "Na Índia os clássicos dizem: | dedicada a quem ama, | querida por todos, | sensível ao frio."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê serenidade, | um afeto provado pelo tempo.",
+    "E uma sombra: | esconder a necessidade, | confundir amor com dever.",
+    "A tradição esotérica | olha a Lua cheia | depois do solstício de junho, | na Índia dedicada aos mestres:",
+    "debaixo da rocha, | a água."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua em Capricórnio | não pede mais força.",
+    "Pede que chame antes de cair."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ela ainda sobe todos os dias. | Mas no meio do caminho há um banco, | e sempre tem alguém à espera.",
+    "E quando perguntam: | pesa? | há dias em que ela diz que sim.",
+    "Ternura | não é fraqueza."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | em Capricórnio?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ]
+}

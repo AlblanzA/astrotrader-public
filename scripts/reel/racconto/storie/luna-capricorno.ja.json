@@ -1,0 +1,272 @@
+{
+ "id": "luna-capricorno",
+ "lang": "ja",
+ "planet": "luna",
+ "sign": "capricorno",
+ "accent": [
+  150,
+  196,
+  255
+ ],
+ "title": [
+  "月",
+  "山羊座"
+ ],
+ "labels": {
+  "place": "山羊座",
+  "placeKeys": "忍耐 · 責任 · 時間",
+  "planet": "月",
+  "planetKeys": "感情 · 直感 · 安心",
+  "t1": "ヘレニズム",
+  "t1Text": "家は遠く、声はある",
+  "t2": "ジョーティシュ",
+  "t2Text": "皆に好かれ、寒さに弱い",
+  "psy": "心理",
+  "psyText": "支える感情",
+  "eso": "秘教",
+  "esoText": "岩の下には、水",
+  "cta1": "あなたの月は山羊座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.1,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 2.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0,
+   "n": 2,
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.9
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder; the last sentence is light and proud, as if it were nothing.",
+  "p2": "Here she tells lightly, with energy, climbing; then the boy's question is simple, her answer is too quick, and the last sentence is lower.",
+  "p3": "Here she is quiet and worried, in the snow; the last sentence is slow and sad.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper when the woman speaks, then a wonder that grows as the lanterns appear, warm until the last word.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は山羊座にありますか。",
+    "きっと言われたでしょう。 | 強い人だと。",
+    "でも、疲れたとき、 | 誰が気づいてくれますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、ひとりの女が、 | かごを背負って、 | 千段の山を登っていました。 | 雲の上の頂に、 | 村がありました。",
+    "どの家からも声がかかります。 | これも頼めるかい。 | もちろん、と女は言いました。 | 重くないから。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "小麦粉、油、手紙、そして鐘。 | かごは大きくなり、 | 女は一度も休みません。",
+    "疲れた？と男の子が聞きました。 | 重くないよ、と女は言いました。 | そして足を速めました。 | 顔を見られないように。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "やがて、雪の夜が来ました。 | 九百段めで、 | ひざが折れました。 | 女は座りこみ、 | もう立てません。",
+    "村は、すぐ上に見えます。 | ひと声、呼べばいい。 | でも、呼び方を、 | 知りませんでした。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "雪が手をおおっていきます。 | そのとき、とても小さな声で、 | 女は言いました。 | 重い。",
+    "戸がひとつ開きました。またひとつ。 | 石段を、灯りがひとつ降りてきます。 | それが十に、そして百に。",
+    "みんなが荷物を分け合いました。 | 小麦粉を、油を、鐘を。 | そして男の子は、 | 女の手を取りました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で山羊座は、 | 地のサイン。 | 土星のドミサイルです。",
+    "忍耐、責任、 | 時がたっても残るもの。",
+    "そして月は、感情と直感、 | 安心を求める心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "昔の占星術師は、 | デトリメントと呼びました。 | 月は、家から遠いのです。 | でも夜は、地のサインを治めます。",
+    "インドの古典は言います。 | 愛する人に尽くし、 | 皆に好かれ、 | 寒さに弱いと。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、落ち着きと、 | 時が証す愛情です。",
+    "そして影。 | 助けがいることを隠し、 | 愛を義務と取り違えること。",
+    "秘教の伝統は、 | 六月の夏至のあとの、 | 満月を見つめます。 | インドでは、師にささげる満月。",
+    "岩の下には、 | 水。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "山羊座の月は、 | 強さを求めません。",
+    "倒れる前に、呼んで。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "女は今も毎日登ります。 | でも、途中にベンチができて、 | いつも誰かが待っています。",
+    "重い？と聞かれると、 | うん、と答える日も、 | あるのです。",
+    "優しさは、 | 弱さではありません。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 山羊座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ]
+}

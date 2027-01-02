@@ -1,0 +1,272 @@
+{
+ "id": "luna-capricorno",
+ "lang": "ru",
+ "planet": "luna",
+ "sign": "capricorno",
+ "accent": [
+  150,
+  196,
+  255
+ ],
+ "title": [
+  "Луна",
+  "в Козероге"
+ ],
+ "labels": {
+  "place": "Козерог",
+  "placeKeys": "терпение · долг · время",
+  "planet": "Луна",
+  "planetKeys": "чувства · инстинкт · покой",
+  "t1": "Эллинистическая",
+  "t1Text": "вдали от дома, с голосом",
+  "t2": "Джйотиш",
+  "t2Text": "мила всем, боится холода",
+  "psy": "Психологическая",
+  "psyText": "чувства, которые держат",
+  "eso": "Эзотерическая",
+  "esoText": "под скалой — вода",
+  "cta1": "Ваша Луна в Козероге?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.1,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 2.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0,
+   "n": 2,
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.9
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder; the last sentence is light and proud, as if it were nothing.",
+  "p2": "Here she tells lightly, with energy, climbing; then the boy's question is simple, her answer is too quick, and the last sentence is lower.",
+  "p3": "Here she is quiet and worried, in the snow; the last sentence is slow and sad.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper when the woman speaks, then a wonder that grows as the lanterns appear, warm until the last word.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в Козероге?",
+    "Вам наверняка говорили, | что вы сильный человек.",
+    "Но кто видит вас, | когда вы устали?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина, | которая носила корзины | на гору в тысячу ступеней. | На вершине, выше облаков, | стояла деревня.",
+    "У каждой двери её окликали. | Возьмёшь и это? | Конечно, говорила она. | Мне не тяжело."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Мука, масло, письмо, колокол. | Корзина росла, | а она никогда не отдыхала.",
+    "Ты устала? спросил мальчик. | Мне не тяжело, сказала она. | И пошла быстрее, | чтобы он не увидел её лица."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "И вот настала снежная ночь. | На девятисотой ступени | у неё подкосились колени. | Она села | и не смогла подняться.",
+    "Деревня была совсем рядом, | чуть выше. | Нужно было только позвать. | А она не умела."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Снег укрывал её руки. | И тогда, совсем тихо, | она сказала. | Мне тяжело.",
+    "Открылась дверь. За ней другая. | По ступеням спустился фонарь, | потом десять, потом сто.",
+    "Каждый взял что-нибудь: | муку, масло, колокол. | А мальчик | взял её за руку."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Козерог — | знак земли, | обитель Сатурна.",
+    "Терпение, долг, | то, что выдерживает время.",
+    "А Луна — это чувства, инстинкт, | потребность в безопасности."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Старые астрологи говорят: изгнание. | Луна далеко от дома. | И всё же ночью | она управляет знаками земли.",
+    "В Индии классики говорят: | предана близким, | мила всем, | чувствительна к холоду."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит сдержанность, | привязанность, проверенную временем.",
+    "И тень: | скрывать, что вам нужно, | принимать любовь за долг.",
+    "Эзотерическая традиция | смотрит на полнолуние | после июньского солнцестояния, | в Индии это праздник учителей:",
+    "под скалой — | вода."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в Козероге | не просит быть сильнее.",
+    "Она просит позвать, пока вы не упали."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Она и теперь поднимается каждый день. | Но на полпути стоит скамейка, | и там её всегда кто-то ждёт.",
+    "И когда её спрашивают: | тяжело? | иногда она говорит: да.",
+    "Нежность — | это не слабость."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в Козероге?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "id": "luna-capricorno",
+ "lang": "en",
+ "planet": "luna",
+ "sign": "capricorno",
+ "accent": [
+  150,
+  196,
+  255
+ ],
+ "title": [
+  "The Moon",
+  "in Capricorn"
+ ],
+ "labels": {
+  "place": "Capricorn",
+  "placeKeys": "patience · duty · time",
+  "planet": "Moon",
+  "planetKeys": "feelings · instinct · safety",
+  "t1": "Hellenistic",
+  "t1Text": "far from home, not voiceless",
+  "t2": "Jyotish",
+  "t2Text": "dear to all, feels the cold",
+  "psy": "Psychological",
+  "psyText": "feelings that hold",
+  "eso": "Esoteric",
+  "esoText": "under the rock, water",
+  "cta1": "Is your Moon in Capricorn?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.1,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 2.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0,
+   "n": 2,
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.9
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder; the last sentence is light and proud, as if it were nothing.",
+  "p2": "Here she tells lightly, with energy, climbing; then the boy's question is simple, her answer is too quick, and the last sentence is lower.",
+  "p3": "Here she is quiet and worried, in the snow; the last sentence is slow and sad.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper when the woman speaks, then a wonder that grows as the lanterns appear, warm until the last word.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in Capricorn?",
+    "You were probably told | that you are strong.",
+    "But who sees you | when you are tired?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who carried baskets | up a mountain of a thousand steps. | At the top, above the clouds, | was a village.",
+    "At every door someone called her. | Can you take this too? | Of course, she said. | It isn't heavy."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Flour, oil, a letter, a bell. | The basket grew, | and she never stopped to rest.",
+    "Are you tired? asked a boy. | It isn't heavy, she said. | And she climbed faster, | so he would not see her face."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Then came a night of snow. | At step nine hundred | her knees gave way. | She sat down, | and could not get up.",
+    "She could see the village | just above her. | She only had to call. | And she did not know how."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "The snow was covering her hands. | Then, very softly, | she said it. | It is heavy.",
+    "A door opened. Then another. | Down the steps came a lantern, | then ten, then a hundred.",
+    "Everyone took something: | the flour, the oil, the bell. | And the boy | took her hand."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Capricorn | is an earth sign, | domicile of Saturn.",
+    "Patience, duty, | what holds over time.",
+    "And the Moon is feeling, instinct, | the need to be safe."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The old astrologers call it exile: | the Moon is far from home. | Yet by night | it governs the earth signs.",
+    "In India the classics say: | devoted to loved ones, | dear to everyone, | sensitive to the cold."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees composure, | affection proved by time.",
+    "And a shadow: | hiding what you need, | mistaking love for duty.",
+    "The esoteric tradition | watches the full Moon | after the June solstice, | in India sacred to the teachers:",
+    "under the rock, | water."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in Capricorn | does not ask you to be stronger.",
+    "It asks you to call before you fall."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She still climbs every day. | But halfway up there is a bench, | and someone always waits there.",
+    "And when they ask her, | is it heavy? | some days she says yes.",
+    "Tenderness | is not weakness."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in Capricorn?",
+    "Write its house in the comments."
+   ]
+  }
+ ]
+}

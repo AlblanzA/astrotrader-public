@@ -1,0 +1,272 @@
+{
+ "id": "luna-capricorno",
+ "lang": "zh",
+ "planet": "luna",
+ "sign": "capricorno",
+ "accent": [
+  150,
+  196,
+  255
+ ],
+ "title": [
+  "月亮",
+  "在摩羯座"
+ ],
+ "labels": {
+  "place": "摩羯座",
+  "placeKeys": "耐心 · 責任 · 時間",
+  "planet": "月亮",
+  "planetKeys": "情感 · 直覺 · 安全感",
+  "t1": "希臘化",
+  "t1Text": "遠離家，並非無聲",
+  "t2": "吠陀占星",
+  "t2Text": "人緣好，怕冷",
+  "psy": "心理",
+  "psyText": "撐得住的情感",
+  "eso": "秘傳",
+  "esoText": "岩石之下，是水",
+  "cta1": "你的月亮在摩羯座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.4,
+   "n": 8,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.1,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.3,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 2.2,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.7
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.5,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0,
+   "n": 2,
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.9
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "p5",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder; the last sentence is light and proud, as if it were nothing.",
+  "p2": "Here she tells lightly, with energy, climbing; then the boy's question is simple, her answer is too quick, and the last sentence is lower.",
+  "p3": "Here she is quiet and worried, in the snow; the last sentence is slow and sad.",
+  "p4": "Here she tells the most moving moment of the tale: almost a whisper when the woman speaks, then a wonder that grows as the lanterns appear, warm until the last word.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在摩羯座嗎？",
+    "人們常說， | 你很堅強。",
+    "可是你累的時候， | 有誰看見？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人， | 背著竹簍， | 走上一千級台階的高山。 | 山頂，在雲的上面， | 有一個村子。",
+    "每扇門前都有人叫她。 | 這個也能帶上嗎？ | 當然，她說。 | 不重。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "麵粉、油、一封信、一口鐘。 | 竹簍越來越滿， | 她從不停下來休息。",
+    "你累嗎？一個男孩問。 | 不重，她說。 | 她走得更快了， | 不讓他看見自己的臉。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "後來，下雪的夜晚來了。 | 走到第九百級， | 她膝蓋一軟。 | 她坐下來， | 再也站不起來。",
+    "村子就在眼前， | 就在上面一點。 | 只要喊一聲就好。 | 可是她不知道怎麼喊。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "雪蓋住了她的手。 | 這時，很輕很輕地， | 她說出來了。 | 好重。",
+    "一扇門開了。又一扇。 | 台階上下來一盞燈籠， | 然後十盞，然後一百盞。",
+    "每個人都拿走一樣： | 麵粉、油、那口鐘。 | 而那個男孩， | 牽起了她的手。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，摩羯座 | 是土象星座， | 是土星的廟。",
+    "耐心、責任、 | 經得起時間的東西。",
+    "而月亮是情感，是直覺， | 是對安全感的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古老的占星師稱它為落陷： | 月亮離家很遠。 | 然而到了夜裡， | 它主管土象星座。",
+    "在印度，經典說： | 鍾愛家人， | 人緣好， | 怕冷。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到沉著， | 和經得起時間的情意。",
+    "也有陰影： | 隱藏自己的需要， | 把愛當成義務。",
+    "秘傳的傳統 | 望著六月夏至後的滿月， | 在印度，那是獻給導師的：",
+    "岩石之下， | 是水。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "摩羯座的月亮 | 並不要求你更堅強。",
+    "它請你在倒下之前開口。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她依然每天上山。 | 可是半路上有了一張長凳， | 總有人在那裡等她。",
+    "當人們問她： | 重嗎？ | 有些日子，她說，重。",
+    "溫柔， | 並不是軟弱。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在摩羯座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ]
+}
