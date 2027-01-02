@@ -1188,10 +1188,16 @@
    }
   },
   {
-   "id": "sole-vergine"
+   "id": "sole-vergine",
+   "stato": {
+    "in_lavorazione": "2027-01-02 14:48 UTC"
+   }
   },
   {
-   "id": "sole-bilancia"
+   "id": "sole-bilancia",
+   "stato": {
+    "in_lavorazione": "2027-01-02 14:48 UTC"
+   }
   },
   {
    "id": "sole-scorpione"
