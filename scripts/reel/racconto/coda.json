@@ -828,10 +828,16 @@
    }
   },
   {
-   "id": "luna-capricorno"
+   "id": "luna-capricorno",
+   "stato": {
+    "in_lavorazione": "2027-01-02 04:47 UTC"
+   }
   },
   {
-   "id": "luna-acquario"
+   "id": "luna-acquario",
+   "stato": {
+    "in_lavorazione": "2027-01-02 04:47 UTC"
+   }
   },
   {
    "id": "luna-pesci"
