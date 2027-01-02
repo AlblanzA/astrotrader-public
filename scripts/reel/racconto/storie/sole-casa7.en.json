@@ -1,0 +1,294 @@
+{
+ "id": "sole-casa7",
+ "lang": "en",
+ "planet": "sole",
+ "house": 7,
+ "accent": [
+  206,
+  122,
+  255
+ ],
+ "title": [
+  "The Sun",
+  "in the 7th house"
+ ],
+ "labels": {
+  "place": "7th house",
+  "placeKeys": "love · partners · agreements",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "one light sets, another rises",
+  "t2": "Jyotish",
+  "t2Text": "two sovereigns, one house",
+  "psy": "Psychological",
+  "psyText": "who keeps your light?",
+  "eso": "Esoteric",
+  "esoText": "the hour we seek company",
+  "cta1": "Is your Sun in the 7th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "g": 0.8
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 7.0,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.4,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.1,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a love tale, tender and golden, enchanted by the singer, lingering on each detail.",
+  "p2": "Here the singer's question is light and affectionate, the man's answer modest; the last sentence is quiet, with a small sadness.",
+  "p3": "Here the voice empties: slow, lonely, almost toneless on the last words.",
+  "p4": "Here she tells the most intense moment of the tale: a whisper in the dark, curious, then holding her breath, then moved, with wonder and relief.",
+  "p5": "Here she is luminous and close, like the last light of the evening; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in the seventh house?",
+    "You were probably told | that you cannot be alone.",
+    "But when you look at someone, | can you still see yourself?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a photographer | who loved a singer. | Every evening, before sunset, | he took her portrait.",
+    "On the walls there was only her. | Her hat, | her smile, | her hands."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "And where are you? | she asked him one day. | I hold the lamp, | he said.",
+    "In all those pictures | he did not appear | even once."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Then she left, | to sing beyond the sea. | The studio went dark.",
+    "He sat down in her chair. | Without her, he thought, | I am no one."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "One night, in the red light, | he printed an old portrait. | Large. Larger still.",
+    "And there, inside her eyes, | he saw a small figure | with a lamp in its hand. | It was him.",
+    "He looked at all the others. | He was in every one. | He had always been there."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, the seventh house | lies in the west, | where the stars go down.",
+    "Marriage, partners, agreements, | and open rivals, too.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient texts are severe: | they speak of strain. | But if the Moon is rising, | everything turns.",
+    "In India they say: | the Sun does not like to share. | Two sovereigns, | one house."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology says: | who you are takes shape | when you meet | someone else.",
+    "The risk | is giving another person | your own light to keep.",
+    "The esoteric tradition | remembers the hour. | With the Sun here | you are born | just before sunset:",
+    "the hour | when we seek company."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in the seventh house | does not ask you to disappear.",
+    "It asks you to shine side by side."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "When she came back, | no one stood behind the camera. | They sat down side by side, | in the last light of the sun.",
+    "In that picture | there are two faces, | and neither hides the other.",
+    "Two lights, | not one shadow."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in the seventh house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ]
+}

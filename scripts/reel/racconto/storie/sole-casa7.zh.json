@@ -1,0 +1,294 @@
+{
+ "id": "sole-casa7",
+ "lang": "zh",
+ "planet": "sole",
+ "house": 7,
+ "accent": [
+  206,
+  122,
+  255
+ ],
+ "title": [
+  "太陽",
+  "在第7宮"
+ ],
+ "labels": {
+  "place": "第7宮",
+  "placeKeys": "愛情 · 夥伴 · 契約",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "一盞落下，一盞升起",
+  "t2": "吠陀占星",
+  "t2Text": "兩位君主，同一座宮",
+  "psy": "心理",
+  "psyText": "誰在保管你的光？",
+  "eso": "秘傳",
+  "esoText": "人尋找陪伴的時刻",
+  "cta1": "你的太陽在第7宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "g": 0.8
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 7.0,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.4,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.1,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a love tale, tender and golden, enchanted by the singer, lingering on each detail.",
+  "p2": "Here the singer's question is light and affectionate, the man's answer modest; the last sentence is quiet, with a small sadness.",
+  "p3": "Here the voice empties: slow, lonely, almost toneless on the last words.",
+  "p4": "Here she tells the most intense moment of the tale: a whisper in the dark, curious, then holding her breath, then moved, with wonder and relief.",
+  "p5": "Here she is luminous and close, like the last light of the evening; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在第七宮嗎？",
+    "人們常說， | 你不會一個人生活。",
+    "可是，當你看著別人， | 你還看得見自己嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一位攝影師， | 他愛著一位歌手。 | 每天傍晚，日落之前， | 他都為她拍一張照片。",
+    "牆上只有她。 | 她的帽子， | 她的笑容， | 她的雙手。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "那你在哪裡呢？ | 有一天，她問他。 | 我拿著燈， | 他說。",
+    "在所有的照片裡， | 他從來沒有出現過， | 一次也沒有。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "後來她走了， | 到大海的另一邊去唱歌。 | 照相館暗了下來。",
+    "他坐進她的椅子裡。 | 沒有她，他想， | 我誰也不是。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "一天夜裡，在紅色的燈光下， | 他沖洗一張舊照片。 | 放大。再放大。",
+    "就在那裡，在她的眼睛裡， | 他看見一個小小的人影， | 手裡拿著一盞燈。 | 那就是他。",
+    "他去看其他的照片。 | 每一張裡都有他。 | 他一直都在那裡。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第七宮 | 在西方， | 星辰落下的地方。",
+    "婚姻、夥伴、契約， | 也有公開的對手。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古老的典籍很嚴厲： | 它們說到壓力。 | 但若月亮正在升起， | 局面就會翻轉。",
+    "在印度，人們說： | 太陽不喜歡分享。 | 兩位君主， | 同一座宮。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學說： | 你是誰，會漸漸成形， | 就在你遇見 | 另一個人的時候。",
+    "風險在於， | 你把自己的光， | 交給別人保管。",
+    "秘傳的傳統 | 記得那個時辰。 | 太陽在此的人， | 出生在 | 日落前不久：",
+    "那個時刻， | 人們尋找陪伴。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第七宮的太陽 | 並不要你消失。",
+    "它請你並肩發光。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "她回來的時候， | 相機後面沒有人。 | 他們並肩坐下， | 坐在最後一縷陽光裡。",
+    "在那張照片裡， | 有兩張臉， | 誰也沒有遮住誰。",
+    "兩盞光， | 而非一個影子。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在第七宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ]
+}

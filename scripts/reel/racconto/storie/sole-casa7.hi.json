@@ -1,0 +1,294 @@
+{
+ "id": "sole-casa7",
+ "lang": "hi",
+ "planet": "sole",
+ "house": 7,
+ "accent": [
+  206,
+  122,
+  255
+ ],
+ "title": [
+  "सूर्य",
+  "सप्तम भाव में"
+ ],
+ "labels": {
+  "place": "सातवाँ भाव",
+  "placeKeys": "प्रेम · साझेदार · समझौते",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "एक डूबे, दूसरी उगे",
+  "t2": "ज्योतिष",
+  "t2Text": "दो राजा, एक घर",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "आपका प्रकाश किसके पास है?",
+  "eso": "गूढ़",
+  "esoText": "जब हम साथ खोजते हैं",
+  "cta1": "क्या आपका सूर्य सातवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "g": 0.8
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 7.0,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.4,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.1,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a love tale, tender and golden, enchanted by the singer, lingering on each detail.",
+  "p2": "Here the singer's question is light and affectionate, the man's answer modest; the last sentence is quiet, with a small sadness.",
+  "p3": "Here the voice empties: slow, lonely, almost toneless on the last words.",
+  "p4": "Here she tells the most intense moment of the tale: a whisper in the dark, curious, then holding her breath, then moved, with wonder and relief.",
+  "p5": "Here she is luminous and close, like the last light of the evening; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य सातवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप अकेले नहीं रह सकते।",
+    "पर जब आप किसी को देखते हैं, | तो क्या खुद को भी देख पाते हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक फ़ोटोग्राफ़र था, | जो एक गायिका से प्रेम करता था। | हर शाम, सूर्यास्त से पहले, | वह उसकी तस्वीर लेता था।",
+    "दीवारों पर बस वही थी। | उसकी टोपी, | उसकी मुस्कान, | उसके हाथ।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "और तुम कहाँ हो? | एक दिन गायिका ने पूछा। | मैं दीया थामता हूँ, | उसने कहा।",
+    "उन सारी तस्वीरों में | वह खुद कहीं नहीं था, | एक बार भी नहीं।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "फिर वह चली गई, | समुद्र पार गाने के लिए। | स्टूडियो में अँधेरा हो गया।",
+    "वह उसकी कुर्सी पर बैठ गया। | उसके बिना, उसने सोचा, | मैं कोई नहीं हूँ।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "एक रात, लाल रोशनी में, | उसने एक पुरानी तस्वीर छापी। | बड़ी। और भी बड़ी।",
+    "और वहाँ, उसकी आँखों के भीतर, | उसे एक छोटी आकृति दिखी, | हाथ में दीया लिए हुए। | वह खुद था।",
+    "उसने बाकी सब तस्वीरें देखीं। | वह हर एक में था। | वह हमेशा से वहीं था।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में सातवाँ भाव | पश्चिम में है, | जहाँ तारे अस्त होते हैं।",
+    "विवाह, साझेदार, समझौते, | और खुले प्रतिद्वंद्वी भी।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम साथ लाते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ग्रंथ कठोर हैं: | वे तनाव की बात करते हैं। | पर यदि चंद्रमा उग रहा हो, | तो सब पलट जाता है।",
+    "भारत में कहते हैं: | सूर्य को बाँटना पसंद नहीं। | दो राजा, | एक घर।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान कहता है: | आपकी पहचान आकार लेती है | जब आप मिलते हैं | किसी और से।",
+    "जोखिम यह है | कि आप किसी और को सौंप दें | अपना ही प्रकाश।",
+    "गूढ़ परंपरा | उस घड़ी को याद रखती है। | सूर्य यहाँ हो | तो जन्म होता है | सूर्यास्त से कुछ पहले:",
+    "वह घड़ी | जब हम साथ खोजते हैं।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "सातवें भाव का सूर्य | मिट जाने को नहीं कहता।",
+    "वह कहता है: मिलकर चमकिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "जब वह लौटी, | तो कैमरे के पीछे कोई नहीं था। | वे साथ-साथ बैठ गए, | सूरज की आख़िरी रोशनी में।",
+    "उस तस्वीर में | दो चेहरे हैं, | और कोई दूसरे को नहीं छिपाता।",
+    "दो प्रकाश, | एक छाया नहीं।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | सातवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ]
+}

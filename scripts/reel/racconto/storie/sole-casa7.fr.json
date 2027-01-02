@@ -1,0 +1,294 @@
+{
+ "id": "sole-casa7",
+ "lang": "fr",
+ "planet": "sole",
+ "house": 7,
+ "accent": [
+  206,
+  122,
+  255
+ ],
+ "title": [
+  "Soleil",
+  "en maison 7"
+ ],
+ "labels": {
+  "place": "Maison 7",
+  "placeKeys": "amour · associés · accords",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "l'une se couche, l'autre naît",
+  "t2": "Jyotish",
+  "t2Text": "deux souverains, une maison",
+  "psy": "Psychologique",
+  "psyText": "qui garde ta lumière ?",
+  "eso": "Ésotérique",
+  "esoText": "l'heure où l'on cherche l'autre",
+  "cta1": "As-tu le Soleil en maison 7 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "g": 0.8
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 7.0,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.4,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.1,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a love tale, tender and golden, enchanted by the singer, lingering on each detail.",
+  "p2": "Here the singer's question is light and affectionate, the man's answer modest; the last sentence is quiet, with a small sadness.",
+  "p3": "Here the voice empties: slow, lonely, almost toneless on the last words.",
+  "p4": "Here she tells the most intense moment of the tale: a whisper in the dark, curious, then holding her breath, then moved, with wonder and relief.",
+  "p5": "Here she is luminous and close, like the last light of the evening; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en maison sept ?",
+    "On t'a sans doute dit | que la solitude te fait peur.",
+    "Mais quand tu regardes quelqu'un, | te vois-tu encore, toi ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois un photographe | qui aimait une chanteuse. | Chaque soir, avant le couchant, | il faisait son portrait.",
+    "Sur les murs, il n'y avait qu'elle. | Son chapeau, | son sourire, | ses mains."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Et toi, où es-tu ? | lui demanda-t-elle un jour. | Moi, je tiens la lampe, | dit-il.",
+    "Sur toutes ces photographies, | il n'apparaissait | pas une seule fois."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Puis elle partit | chanter au-delà de la mer. | L'atelier devint sombre.",
+    "Il s'assit dans son fauteuil à elle. | Sans elle, pensa-t-il, | je ne suis personne."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Une nuit, sous la lumière rouge, | il tira un vieux portrait. | En grand. Encore plus grand.",
+    "Et là, au fond de ses yeux à elle, | il vit une petite silhouette | avec une lampe à la main. | C'était lui.",
+    "Il regarda toutes les autres. | Il était dans chacune. | Il avait toujours été là."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison sept | est à l'ouest, | là où les astres se couchent.",
+    "Le mariage, les associés, les accords, | et aussi les rivaux déclarés.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les textes anciens sont sévères : | ils parlent de tensions. | Mais si la Lune se lève, | tout s'inverse.",
+    "En Inde, on dit : | le Soleil n'aime pas partager. | Deux souverains, | une seule maison."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie dit : | qui tu es prend forme | quand tu rencontres | quelqu'un d'autre.",
+    "Le risque, | c'est de confier à un autre | ta propre lumière.",
+    "La tradition ésotérique | se souvient de l'heure. | Avec le Soleil ici, | on naît | peu avant le coucher du soleil :",
+    "l'heure | où l'on cherche une compagnie."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en maison sept | ne te demande pas de t'effacer.",
+    "Il te demande de briller à côté."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Quand elle revint, | il n'y avait personne derrière l'appareil. | Ils s'assirent côte à côte, | dans la dernière lumière du soleil.",
+    "Sur cette photographie, | il y a deux visages, | et aucun ne cache l'autre.",
+    "Deux lumières, | pas une ombre."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en maison sept ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ]
+}

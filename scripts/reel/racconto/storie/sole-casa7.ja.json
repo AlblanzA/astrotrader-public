@@ -1,0 +1,294 @@
+{
+ "id": "sole-casa7",
+ "lang": "ja",
+ "planet": "sole",
+ "house": 7,
+ "accent": [
+  206,
+  122,
+  255
+ ],
+ "title": [
+  "太陽",
+  "第7ハウス"
+ ],
+ "labels": {
+  "place": "第7ハウス",
+  "placeKeys": "愛 · 仲間 · 約束",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "ひとつ沈み、ひとつ昇る",
+  "t2": "ジョーティシュ",
+  "t2Text": "ひとつの家に、ふたりの王",
+  "psy": "心理",
+  "psyText": "あなたの光は、誰の手に？",
+  "eso": "秘教",
+  "esoText": "人が誰かを求める時刻",
+  "cta1": "あなたの太陽は第7ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "g": 0.8
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 7.0,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.4,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.1,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a love tale, tender and golden, enchanted by the singer, lingering on each detail.",
+  "p2": "Here the singer's question is light and affectionate, the man's answer modest; the last sentence is quiet, with a small sadness.",
+  "p3": "Here the voice empties: slow, lonely, almost toneless on the last words.",
+  "p4": "Here she tells the most intense moment of the tale: a whisper in the dark, curious, then holding her breath, then moved, with wonder and relief.",
+  "p5": "Here she is luminous and close, like the last light of the evening; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は第七ハウスにありますか。",
+    "きっと言われたでしょう。 | ひとりではいられない人だ、と。",
+    "でも、誰かを見つめるとき、 | 自分の姿も見えていますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、ひとりの写真家が、 | 歌い手を愛していました。 | 毎日、日が沈む前に、 | 彼女の写真を撮りました。",
+    "壁には、彼女だけ。 | 彼女の帽子、 | 彼女のほほえみ、 | 彼女の手。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "あなたは、どこにいるの？ | ある日、彼女がたずねました。 | 僕は明かりを持つ係だよ、 | と彼は答えました。",
+    "あれほどの写真の中に、 | 彼の姿は、 | 一度もありませんでした。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "やがて彼女は旅立ちました。 | 海の向こうで歌うために。 | 写真館は、暗くなりました。",
+    "彼は、彼女のいすに座りました。 | 彼女がいなければ、 | 僕は誰でもない。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "ある夜、赤い明かりの中で、 | 古い写真を焼きました。 | 大きく。もっと大きく。",
+    "すると、彼女の瞳の中に、 | 小さな人影が見えました。 | 手に明かりを持っています。 | それは、彼でした。",
+    "ほかの写真も、全部見ました。 | どの一枚にも、彼がいました。 | ずっと、そこにいたのです。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第七ハウスは、 | 西の空。 | 星が沈むところです。",
+    "結婚、仲間、約束、 | そして、表立ったライバル。",
+    "そして太陽は、自分らしさと意志、 | 私たちが持つ光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の文献は、厳しい。 | 緊張を語ります。 | でも、月が昇っていれば、 | すべてが逆になります。",
+    "インドでは、こう言います。 | 太陽は、分け合うのが苦手。 | ひとつの家に、 | ふたりの王がいる、と。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学は言います。 | 自分というものは、 | 誰かと出会うとき、 | 形になるのだと。",
+    "危ういのは、 | 自分の光を、 | 誰かに預けてしまうこと。",
+    "秘教の伝統は、 | その時刻を覚えています。 | ここに太陽がある人は、 | 日没の少し前に | 生まれています。",
+    "それは、 | 人が誰かを求める時刻。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第七ハウスの太陽は、 | 消えてとは言いません。",
+    "並んで、輝いて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "彼女が帰ってきたとき、 | カメラの後ろには誰もいません。 | ふたりは並んで座りました。 | 最後の日の光の中に。",
+    "その写真には、 | ふたつの顔があります。 | どちらも、相手を隠していません。",
+    "ふたつの光。 | ひとつの影ではなく。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 第七ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ]
+}

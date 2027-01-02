@@ -1,0 +1,294 @@
+{
+ "id": "sole-casa7",
+ "lang": "it",
+ "planet": "sole",
+ "house": 7,
+ "accent": [
+  206,
+  122,
+  255
+ ],
+ "title": [
+  "Sole",
+  "in casa 7"
+ ],
+ "labels": {
+  "place": "Casa 7",
+  "placeKeys": "amore · soci · accordi",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "una tramonta, l'altra sorge",
+  "t2": "Jyotish",
+  "t2Text": "due sovrani, una sola casa",
+  "psy": "Psicologica",
+  "psyText": "chi custodisce la tua luce?",
+  "eso": "Esoterica",
+  "esoText": "l'ora in cui si cerca compagnia",
+  "cta1": "Hai il Sole in casa 7?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "g": 0.8
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 7.0,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.4,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.1,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a love tale, tender and golden, enchanted by the singer, lingering on each detail.",
+  "p2": "Here the singer's question is light and affectionate, the man's answer modest; the last sentence is quiet, with a small sadness.",
+  "p3": "Here the voice empties: slow, lonely, almost toneless on the last words.",
+  "p4": "Here she tells the most intense moment of the tale: a whisper in the dark, curious, then holding her breath, then moved, with wonder and relief.",
+  "p5": "Here she is luminous and close, like the last light of the evening; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in casa sette?",
+    "Ti avranno detto | che la solitudine ti fa paura.",
+    "Ma quando guardi qualcuno, | riesci ancora a vedere te?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta un fotografo | che amava una cantante. | Ogni sera, prima del tramonto, | le faceva un ritratto.",
+    "Sulle pareti c'era solo lei. | Il suo cappello, | il suo sorriso, | le sue mani."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "E tu, dove sei? | gli chiese lei un giorno. | Io tengo la lampada, | disse lui.",
+    "In tutte quelle fotografie | lui non compariva | nemmeno una volta."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Poi lei partì, | per cantare oltre il mare. | Lo studio si fece buio.",
+    "Lui si sedette sulla poltrona di lei. | Senza di lei, pensò, | non sono nessuno."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Una notte, nella luce rossa, | stampò un vecchio ritratto. | Grande. Ancora più grande.",
+    "E lì, dentro gli occhi di lei, | vide una piccola figura | con una lampada in mano. | Era lui.",
+    "Guardò tutte le altre. | Lui era in ognuna. | C'era sempre stato."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa sette | sta a occidente, | dove gli astri tramontano.",
+    "Matrimonio, soci, accordi, | e anche i rivali dichiarati.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "I testi antichi sono severi: | parlano di tensioni. | Ma se la Luna sta sorgendo, | tutto si capovolge.",
+    "In India dicono: | il Sole non ama dividere. | Due sovrani, | una sola casa."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia dice: | chi sei prende forma | quando incontri | qualcun altro.",
+    "Il rischio | è affidare a un altro | la tua propria luce.",
+    "La tradizione esoterica | ricorda l'ora. | Con il Sole qui | si nasce | poco prima del tramonto:",
+    "l'ora | in cui si cerca compagnia."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in casa sette | non ti chiede di sparire.",
+    "Ti chiede di splendere accanto."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Quando lei tornò, | dietro la macchina non c'era nessuno. | Si sedettero vicini, | nell'ultima luce del sole.",
+    "In quella fotografia | ci sono due volti, | e nessuno nasconde l'altro.",
+    "Due luci, | non un'ombra."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in casa sette?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ]
+}

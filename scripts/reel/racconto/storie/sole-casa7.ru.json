@@ -1,0 +1,294 @@
+{
+ "id": "sole-casa7",
+ "lang": "ru",
+ "planet": "sole",
+ "house": 7,
+ "accent": [
+  206,
+  122,
+  255
+ ],
+ "title": [
+  "Солнце",
+  "в 7-м доме"
+ ],
+ "labels": {
+  "place": "7-й дом",
+  "placeKeys": "любовь · партнёры · союзы",
+  "planet": "Солнце",
+  "planetKeys": "личность · воля · свет",
+  "t1": "Эллинистическая",
+  "t1Text": "один зашёл, другой взошёл",
+  "t2": "Джйотиш",
+  "t2Text": "два правителя, один дом",
+  "psy": "Психологическая",
+  "psyText": "кто хранит ваш свет?",
+  "eso": "Эзотерическая",
+  "esoText": "час, когда ищут общества",
+  "cta1": "Ваше Солнце в 7-м доме?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "g": 0.8
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 7.0,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.4,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.1,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a love tale, tender and golden, enchanted by the singer, lingering on each detail.",
+  "p2": "Here the singer's question is light and affectionate, the man's answer modest; the last sentence is quiet, with a small sadness.",
+  "p3": "Here the voice empties: slow, lonely, almost toneless on the last words.",
+  "p4": "Here she tells the most intense moment of the tale: a whisper in the dark, curious, then holding her breath, then moved, with wonder and relief.",
+  "p5": "Here she is luminous and close, like the last light of the evening; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Солнце в седьмом доме?",
+    "Вам наверняка говорили, | что вы не умеете быть одни.",
+    "Но когда вы смотрите на другого, | видите ли вы ещё себя?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жил-был фотограф, | который любил певицу. | Каждый вечер, перед закатом, | он снимал её портрет.",
+    "На стенах была только она. | Её шляпа, | её улыбка, | её руки."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "А где же ты? | спросила она однажды. | Я держу лампу, | ответил он.",
+    "На всех этих снимках | его не было | ни разу."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Потом она уехала | петь за море. | В мастерской стало темно.",
+    "Он сел в её кресло. | Без неё, подумал он, | я никто."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Однажды ночью, при красном свете, | он печатал старый портрет. | Крупно. Ещё крупнее.",
+    "И там, в её глазах, | он увидел маленькую фигурку | с лампой в руке. | Это был он.",
+    "Он посмотрел на все остальные. | Он был на каждом. | Он был там всегда."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии седьмой дом | лежит на западе, | там, где заходят светила.",
+    "Брак, партнёры, соглашения, | а ещё открытые соперники.",
+    "А Солнце — это личность, воля, | свет, который мы несём."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Древние тексты суровы: | они говорят о напряжении. | Но если восходит Луна, | всё меняется.",
+    "В Индии говорят: | Солнце не любит делиться. | Два правителя, | один дом."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология говорит: | личность складывается, | когда вы встречаете | другого человека.",
+    "Риск в том, | чтобы отдать другому | свой собственный свет.",
+    "Эзотерическая традиция | помнит час. | С Солнцем здесь | рождаются | незадолго до заката:",
+    "в тот час, | когда ищут общества."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Солнце в седьмом доме | не просит исчезнуть.",
+    "Оно просит сиять рядом."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Когда она вернулась, | за камерой никто не стоял. | Они сели рядом, | в последнем свете солнца.",
+    "На том снимке | два лица, | и ни одно не заслоняет другое.",
+    "Два света, | а не одна тень."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваше Солнце | в седьмом доме?",
+    "Напишите его знак в комментариях."
+   ]
+  }
+ ]
+}

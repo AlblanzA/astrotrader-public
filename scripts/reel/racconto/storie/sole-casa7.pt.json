@@ -1,0 +1,294 @@
+{
+ "id": "sole-casa7",
+ "lang": "pt",
+ "planet": "sole",
+ "house": 7,
+ "accent": [
+  206,
+  122,
+  255
+ ],
+ "title": [
+  "Sol",
+  "na casa 7"
+ ],
+ "labels": {
+  "place": "Casa 7",
+  "placeKeys": "amor · sócios · acordos",
+  "planet": "Sol",
+  "planetKeys": "identidade · vontade · luz",
+  "t1": "Helenística",
+  "t1Text": "uma se põe, a outra nasce",
+  "t2": "Jyotish",
+  "t2Text": "dois soberanos, uma só casa",
+  "psy": "Psicológica",
+  "psyText": "quem guarda a sua luz?",
+  "eso": "Esotérica",
+  "esoText": "a hora de buscar companhia",
+  "cta1": "Você tem o Sol na casa 7?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 2.4,
+   "g": 0.8
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 7.0,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    1
+   ],
+   "delay": 0.4,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "water",
+   "from": [
+    "p4",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 5,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.1,
+   "n": 1,
+   "g": 0.5
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 1.0,
+   "g": 0.7
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a love tale, tender and golden, enchanted by the singer, lingering on each detail.",
+  "p2": "Here the singer's question is light and affectionate, the man's answer modest; the last sentence is quiet, with a small sadness.",
+  "p3": "Here the voice empties: slow, lonely, almost toneless on the last words.",
+  "p4": "Here she tells the most intense moment of the tale: a whisper in the dark, curious, then holding her breath, then moved, with wonder and relief.",
+  "p5": "Here she is luminous and close, like the last light of the evening; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem o Sol na casa sete?",
+    "Devem ter lhe dito | que você não sabe ficar só.",
+    "Mas quando olha para alguém, | você ainda se vê?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez um fotógrafo | que amava uma cantora. | Toda tarde, antes do pôr do sol, | ele fazia um retrato dela.",
+    "Nas paredes só havia ela. | O chapéu, | o sorriso, | as mãos."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "E você, onde está? | ela perguntou um dia. | Eu seguro a lâmpada, | disse ele.",
+    "Em todas aquelas fotografias | ele não aparecia | nem uma única vez."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Depois ela partiu, | para cantar além do mar. | O estúdio ficou escuro.",
+    "Ele se sentou na poltrona dela. | Sem ela, pensou, | eu não sou ninguém."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Uma noite, na luz vermelha, | ele revelou um velho retrato. | Grande. Maior ainda.",
+    "E ali, dentro dos olhos dela, | viu uma pequena figura | com uma lâmpada na mão. | Era ele.",
+    "Olhou todas as outras. | Ele estava em cada uma. | Sempre tinha estado ali."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa sete | fica a oeste, | onde os astros se põem.",
+    "Casamento, sócios, acordos, | e também rivais declarados.",
+    "E o Sol é identidade, vontade, | a luz que levamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os textos antigos são severos: | falam de tensões. | Mas, se a Lua está nascendo, | tudo se inverte.",
+    "Na Índia dizem: | o Sol não gosta de dividir. | Dois soberanos, | uma só casa."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia diz: | quem você é ganha forma | quando encontra | outra pessoa.",
+    "O risco | é entregar a alguém | a sua própria luz.",
+    "A tradição esotérica | lembra a hora. | Com o Sol aqui, | nasce-se | pouco antes do pôr do sol:",
+    "a hora | em que se busca companhia."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "O Sol na casa sete | não pede que você desapareça.",
+    "Ele pede que brilhem juntos."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Quando ela voltou, | não havia ninguém atrás da câmera. | Sentaram-se lado a lado, | na última luz do sol.",
+    "Naquela fotografia | há dois rostos, | e nenhum esconde o outro.",
+    "Duas luzes, | não uma sombra."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem o Sol | na casa sete?",
+    "Escreva o signo dele nos comentários."
+   ]
+  }
+ ]
+}
