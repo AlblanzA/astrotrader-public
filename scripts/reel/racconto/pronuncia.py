@@ -30,14 +30,15 @@ for sc in story['scenes']:
     attesa = ta.info(guida).num_frames / ta.info(guida).sample_rate if ref == guida else None   # la guida dice quanto deve durare la scena
     alto = 1.7 if attesa is None or attesa < 8 else 1.35   # oltre: il lettore ha aggiunto una coda inventata o si è incantato (il massimo del modello è 40 s)
     scelta = None
-    for giro in range(4):   # una lettura troncata o che non finisce più si riconosce dalla durata: si riprova con un altro seme
+    for giro in range(6):   # una lettura troncata o che non finisce più si riconosce dalla durata: si riprova con un altro seme
         torch.manual_seed(seme + 17 * giro)
         w = m.generate(text, language_id=story['lang'], audio_prompt_path=ref, exaggeration=p['ex'], cfg_weight=p['cfg'], temperature=p['temp'])
         d = w.shape[-1] / m.sr
-        if attesa is None or 0.55 * attesa <= d <= alto * attesa: scelta = (0, w); break
-        scarto = abs(math.log(max(d, 0.1) / attesa))
+        incantata = d >= 39.5   # 40 s è il massimo del modello: la lettura non si è fermata da sola, qualunque sia la guida
+        if not incantata and (attesa is None or 0.55 * attesa <= d <= alto * attesa): scelta = (0, w); break
+        scarto = abs(math.log(max(d, 0.1) / (attesa or 20))) + incantata
         if scelta is None or scarto < scelta[0]: scelta = (scarto, w)   # se non riesce mai si tiene la lettura più vicina alla guida, non l'ultima
-        print('pronuncia', sc['id'], f'durata {d:.1f} fuori misura (guida {attesa:.1f}): riprovo', flush=True)
+        print('pronuncia', sc['id'], f'durata {d:.1f} fuori misura (guida {attesa or 0:.1f}): riprovo', flush=True)
     w = scelta[1]
     ta.save(out + '.tmp.wav', w, m.sr); os.replace(out + '.tmp.wav', out)
     print('pronuncia', sc['id'], 'durata', round(w.shape[-1] / m.sr, 1), 'calcolo', round(time.time() - t0), 'guida' if ref == guida else 'timbro', flush=True)
