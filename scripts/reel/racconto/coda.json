@@ -864,10 +864,16 @@
    }
   },
   {
-   "id": "luna-pesci"
+   "id": "luna-pesci",
+   "stato": {
+    "in_lavorazione": "2027-01-02 05:47 UTC"
+   }
   },
   {
-   "id": "sole-casa1"
+   "id": "sole-casa1",
+   "stato": {
+    "in_lavorazione": "2027-01-02 05:47 UTC"
+   }
   },
   {
    "id": "sole-casa2"
