@@ -1,0 +1,279 @@
+{
+ "id": "sole-toro",
+ "lang": "es",
+ "planet": "sole",
+ "sign": "toro",
+ "accent": [
+  128,
+  224,
+  88
+ ],
+ "title": [
+  "Sol",
+  "en Tauro"
+ ],
+ "labels": {
+  "place": "Tauro",
+  "placeKeys": "constancia · sentidos · materia",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "huésped de Venus",
+  "t2": "Jyotish",
+  "t2Text": "la luz aprende el gusto",
+  "psy": "Psicológica",
+  "psyText": "ser es durar",
+  "eso": "Esotérica",
+  "esoText": "aquí la luz se hace materia",
+  "cta1": "¿Tienes el Sol en Tauro?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 4.6,
+   "n": 4,
+   "gap": 0.7,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.2,
+   "n": 3,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "gap": 0.8,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a mountain tale, bright and unhurried; the man's words are proud and a little stubborn.",
+  "p2": "Here the years go round at an even pace; the girl's question is light, the man's answer heavy and sure of itself.",
+  "p3": "Here the voice grows dry and quiet; the last question is almost whispered, with real fear.",
+  "p4": "Here she tells the heart of the tale: slow as the steps of the ox, patient, then wide open with wonder above the clouds.",
+  "p5": "Here she is serene and warm, like someone coming home; the last sentence is slow and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en Tauro?",
+    "Te habrán dicho | que no hay quien te mueva.",
+    "Pero ¿te mantienes firme, | o solo te quedas quieto?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "En un valle verde vivía un hombre | con el prado más hermoso de todos. | Cada primavera, los demás | llevaban sus rebaños al monte.",
+    "Él no. | Aquí lo tengo todo, decía. | Y se sentaba | junto a su buey blanco."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "El mismo prado alimentaba al rebaño, | un año tras otro. | Él arreglaba la cerca, | contaba sus vacas.",
+    "¿Tú no subes? | le preguntó una muchacha. | Yo soy como la montaña, dijo. | No me muevo."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Hasta que una primavera | la hierba no creció. | Solo había tierra, | y las campanas callaron.",
+    "Si dejo mi prado, pensó, | ¿quién soy yo?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Una mañana, el buey se levantó. | Salió por el portón | y tomó el sendero, | despacio.",
+    "Él lo siguió, para traerlo de vuelta. | Un paso, luego otro. | El buey no tenía prisa. | Y no se detenía.",
+    "Al atardecer salieron | por encima de las nubes. | Hierba hasta las rodillas, | y flores por todas partes."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Tauro | es el segundo signo: | tierra, domicilio de Venus.",
+    "La constancia, los sentidos, | lo que perdura.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | el Sol es aquí un huésped, | en casa de Venus. | Hablan de gente laboriosa, | que ama la música.",
+    "También en la India es casa de Venus, | que no es amiga del Sol. | Los clásicos hablan de perfumes, | y de talento para el canto."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve | el talento de hacer reales las cosas: | constancia, | confianza en los sentidos.",
+    "La sombra: confundir | lo que eres con lo que tienes.",
+    "La tradición esotérica | mira la primavera. | Ya no cambia: | se asienta, y madura.",
+    "Aquí la luz | se hace materia."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en Tauro | no te pide soltarlo todo.",
+    "Te pide firmeza, no quietud."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Volvió a casa en otoño. | Allá abajo, | el prado estaba verde otra vez. | Solo necesitaba descanso.",
+    "Ahora cada primavera sube, | y cada otoño regresa. | Y sigue siendo | el hombre del valle.",
+    "Las raíces también se mueven, | despacio."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en Tauro?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ]
+}

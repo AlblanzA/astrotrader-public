@@ -1,0 +1,279 @@
+{
+ "id": "sole-toro",
+ "lang": "en",
+ "planet": "sole",
+ "sign": "toro",
+ "accent": [
+  128,
+  224,
+  88
+ ],
+ "title": [
+  "The Sun",
+  "in Taurus"
+ ],
+ "labels": {
+  "place": "Taurus",
+  "placeKeys": "constancy · senses · matter",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "a guest of Venus",
+  "t2": "Jyotish",
+  "t2Text": "light learns taste",
+  "psy": "Psychological",
+  "psyText": "to be is to last",
+  "eso": "Esoteric",
+  "esoText": "here light becomes matter",
+  "cta1": "Is your Sun in Taurus?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 4.6,
+   "n": 4,
+   "gap": 0.7,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.2,
+   "n": 3,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "gap": 0.8,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a mountain tale, bright and unhurried; the man's words are proud and a little stubborn.",
+  "p2": "Here the years go round at an even pace; the girl's question is light, the man's answer heavy and sure of itself.",
+  "p3": "Here the voice grows dry and quiet; the last question is almost whispered, with real fear.",
+  "p4": "Here she tells the heart of the tale: slow as the steps of the ox, patient, then wide open with wonder above the clouds.",
+  "p5": "Here she is serene and warm, like someone coming home; the last sentence is slow and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in Taurus?",
+    "You were probably told | that nobody can move you.",
+    "But are you standing firm, | or standing still?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "In a green valley lived a man | with the finest meadow of all. | Every spring, the others | led their herds up the mountain.",
+    "Not him. | All I need is here, he said. | And he sat down | beside his white ox."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "The same meadow fed the herd, | year after year. | He mended the fence, | he counted his cows.",
+    "Aren't you coming up? | a girl asked him. | I am like the mountain, he said. | I do not move."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Then one spring | the grass did not grow. | Only bare earth, | and the bells fell silent.",
+    "If I leave my meadow, he thought, | who am I?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "One morning the ox stood up. | It went out of the gate | and up the path, | slowly.",
+    "He followed, to bring it back. | One step, then another. | The ox did not hurry. | It did not stop.",
+    "At evening they came out | above the clouds. | Grass to the knees, | and flowers everywhere."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Taurus | is the second sign: | earth, the domicile of Venus.",
+    "Constancy, the senses, | things that last.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | the Sun is a guest here, | in the house of Venus. | They speak of hard work, | and a love of music.",
+    "In India too, Venus is the host, | though no friend of the Sun. | The classics speak of perfumes, | and of skill in song."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees | a gift for making things real: | constancy, | trust in the senses.",
+    "The shadow: confusing | who you are with what you own.",
+    "The esoteric tradition | watches the spring. | It no longer changes: | it settles, and ripens.",
+    "Here light | becomes matter."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in Taurus | does not ask you to let go.",
+    "It asks you to stay firm, not still."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "He came home in autumn. | Down below, | the meadow was green again. | It only needed rest.",
+    "Now every spring he goes up, | and every autumn he returns. | He is still | the man of the valley.",
+    "Roots also move, | slowly."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in Taurus?",
+    "Write its house in the comments."
+   ]
+  }
+ ]
+}

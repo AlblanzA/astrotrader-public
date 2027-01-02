@@ -1,0 +1,279 @@
+{
+ "id": "sole-toro",
+ "lang": "fr",
+ "planet": "sole",
+ "sign": "toro",
+ "accent": [
+  128,
+  224,
+  88
+ ],
+ "title": [
+  "Soleil",
+  "en Taureau"
+ ],
+ "labels": {
+  "place": "Taureau",
+  "placeKeys": "constance · sens · matière",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "l'invité de Vénus",
+  "t2": "Jyotish",
+  "t2Text": "la lumière apprend le goût",
+  "psy": "Psychologique",
+  "psyText": "être, c'est durer",
+  "eso": "Ésotérique",
+  "esoText": "ici la lumière devient matière",
+  "cta1": "As-tu le Soleil en Taureau ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 4.6,
+   "n": 4,
+   "gap": 0.7,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.2,
+   "n": 3,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "gap": 0.8,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a mountain tale, bright and unhurried; the man's words are proud and a little stubborn.",
+  "p2": "Here the years go round at an even pace; the girl's question is light, the man's answer heavy and sure of itself.",
+  "p3": "Here the voice grows dry and quiet; the last question is almost whispered, with real fear.",
+  "p4": "Here she tells the heart of the tale: slow as the steps of the ox, patient, then wide open with wonder above the clouds.",
+  "p5": "Here she is serene and warm, like someone coming home; the last sentence is slow and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en Taureau ?",
+    "On t'a sans doute dit | que rien ne te fait bouger.",
+    "Mais es-tu solide, | ou seulement immobile ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Dans une vallée verte vivait un homme | qui avait le plus beau pré de tous. | Chaque printemps, les autres | menaient leurs troupeaux là-haut.",
+    "Pas lui. | J'ai tout ici, disait-il. | Et il s'asseyait | près de son bœuf blanc."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Le même pré nourrissait le troupeau, | année après année. | Il réparait la clôture, | il comptait ses vaches.",
+    "Tu ne montes pas ? | lui demanda une jeune fille. | Je suis comme la montagne, dit-il. | Je ne bouge pas."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Puis, un printemps, | l'herbe ne poussa pas. | Il n'y avait que la terre, | et les cloches se turent.",
+    "Si je quitte mon pré, pensa-t-il, | qui suis-je ?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Un matin, le bœuf se leva. | Il passa la barrière | et prit le sentier, | lentement.",
+    "Il le suivit, pour le ramener. | Un pas, puis un autre. | Le bœuf n'était pas pressé. | Et il ne s'arrêtait pas.",
+    "Le soir, ils arrivèrent | au-dessus des nuages. | De l'herbe jusqu'aux genoux, | et des fleurs partout."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Taureau | est le deuxième signe : | terre, domicile de Vénus.",
+    "La constance, les sens, | ce qui dure.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | le Soleil est ici un invité, | chez Vénus. | Ils parlent de gens travailleurs, | qui aiment la musique.",
+    "En Inde aussi, on est chez Vénus, | qui n'est pas l'amie du Soleil. | Les classiques parlent de parfums, | et d'un don pour le chant."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit | le don de rendre les choses réelles : | la constance, | la confiance dans les sens.",
+    "L'ombre : confondre | ce que tu es et ce que tu as.",
+    "La tradition ésotérique | regarde le printemps. | Il ne change plus : | il s'installe, et mûrit.",
+    "Ici, la lumière | devient matière."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en Taureau | ne te demande pas de tout lâcher.",
+    "Il te veut solide, pas figé."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Il rentra à l'automne. | Tout en bas, | le pré était vert de nouveau. | Il avait seulement besoin de repos.",
+    "Maintenant, chaque printemps, il monte, | et chaque automne, il revient. | Il est toujours | l'homme de la vallée.",
+    "Les racines aussi bougent, | lentement."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en Taureau ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ]
+}

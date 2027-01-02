@@ -1,0 +1,279 @@
+{
+ "id": "sole-toro",
+ "lang": "ja",
+ "planet": "sole",
+ "sign": "toro",
+ "accent": [
+  128,
+  224,
+  88
+ ],
+ "title": [
+  "太陽",
+  "牡牛座"
+ ],
+ "labels": {
+  "place": "牡牛座",
+  "placeKeys": "粘り強さ · 五感 · 物質",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "金星の客",
+  "t2": "ジョーティシュ",
+  "t2Text": "光が味わいを学ぶ",
+  "psy": "心理",
+  "psyText": "在ることは続くこと",
+  "eso": "秘教",
+  "esoText": "ここで光は物質になる",
+  "cta1": "あなたの太陽は牡牛座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 4.6,
+   "n": 4,
+   "gap": 0.7,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.2,
+   "n": 3,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "gap": 0.8,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a mountain tale, bright and unhurried; the man's words are proud and a little stubborn.",
+  "p2": "Here the years go round at an even pace; the girl's question is light, the man's answer heavy and sure of itself.",
+  "p3": "Here the voice grows dry and quiet; the last question is almost whispered, with real fear.",
+  "p4": "Here she tells the heart of the tale: slow as the steps of the ox, patient, then wide open with wonder above the clouds.",
+  "p5": "Here she is serene and warm, like someone coming home; the last sentence is slow and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は牡牛座にありますか。",
+    "きっと言われたでしょう。 | 決して動かない人だと。",
+    "でも、揺るがないことと、 | 止まることは、同じですか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "緑の谷に、男がいました。 | 誰よりも美しい草地の持ち主です。 | 春になると、ほかの人は、 | 牛と山へ登ります。",
+    "彼は行きません。 | 全部ここにある、と言って、 | 座りました。 | 白い牛のそばに。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "同じ草地が、牛たちを養いました。 | 来る年も、来る年も。 | 彼は柵を直し、 | 牛の数をかぞえました。",
+    "登らないの？ | と、娘が聞きました。 | 僕はあの山と同じだ。 | 動かないよ。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ところが、ある春、 | 草が生えませんでした。 | 土だけが残り、 | 鈴も鳴りません。",
+    "この草地を離れたら、 | 僕は誰なんだろう。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "ある朝、牛が立ち上がりました。 | 門を出て、 | 山の道を登ります。 | ゆっくりと。",
+    "連れ戻そうと、彼は追いました。 | 一歩、また一歩。 | 牛は急ぎません。 | そして、止まりません。",
+    "夕方、着いたのは、 | 雲の上でした。 | 草は膝まで届き、 | どこまでも花でした。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で牡牛座は、 | 二番目のサイン。 | 地のサインで、金星のドミサイルです。",
+    "粘り強さ、五感、 | 長く続くもの。",
+    "そして太陽は、自分らしさと意志、 | 私たちの光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、 | 太陽はここでは客人。 | 金星の家にいます。 | 語られるのは、勤勉さと、 | 音楽への愛。",
+    "インドでも、ここは金星の家。 | 太陽とは友ではありません。 | 古典が語るのは、香りと、 | 歌の才能です。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、 | 物事を形にする才能。 | 粘り強さと、 | 五感への信頼。",
+    "影は、自分と、 | 持ち物を混同すること。",
+    "秘教の伝統は、 | 春を見つめます。 | もう変わらず、 | 落ち着いて、熟していく。",
+    "ここで光は、 | 物質になります。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "牡牛座の太陽は、 | 手放せとは言いません。",
+    "揺るがず、でも止まらずに。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "秋に、彼は帰ってきました。 | 見おろすと、 | 草地はまた緑です。 | 休みが必要だったのです。",
+    "今では、春に山へ登り、 | 秋に帰ってきます。 | 彼はやっぱり、 | 谷の男です。",
+    "根も動きます。 | ゆっくりと。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 牡牛座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "id": "sole-toro",
+ "lang": "hi",
+ "planet": "sole",
+ "sign": "toro",
+ "accent": [
+  128,
+  224,
+  88
+ ],
+ "title": [
+  "सूर्य",
+  "वृषभ राशि में"
+ ],
+ "labels": {
+  "place": "वृषभ",
+  "placeKeys": "स्थिरता · इंद्रियाँ · पदार्थ",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "शुक्र का अतिथि",
+  "t2": "ज्योतिष",
+  "t2Text": "प्रकाश स्वाद सीखता है",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "होना यानी टिकना",
+  "eso": "गूढ़",
+  "esoText": "यहाँ प्रकाश पदार्थ बनता है",
+  "cta1": "क्या आपका सूर्य वृषभ में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 4.6,
+   "n": 4,
+   "gap": 0.7,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.2,
+   "n": 3,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "gap": 0.8,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a mountain tale, bright and unhurried; the man's words are proud and a little stubborn.",
+  "p2": "Here the years go round at an even pace; the girl's question is light, the man's answer heavy and sure of itself.",
+  "p3": "Here the voice grows dry and quiet; the last question is almost whispered, with real fear.",
+  "p4": "Here she tells the heart of the tale: slow as the steps of the ox, patient, then wide open with wonder above the clouds.",
+  "p5": "Here she is serene and warm, like someone coming home; the last sentence is slow and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य वृषभ में है?",
+    "आपसे शायद कहा गया होगा | कि आपको कोई हिला नहीं सकता।",
+    "पर क्या आप दृढ़ हैं, | या बस ठहरे हुए हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक हरी घाटी में एक आदमी रहता था, | जिसका मैदान सबसे सुंदर था। | हर वसंत में बाक़ी लोग | अपने पशु पहाड़ पर ले जाते।",
+    "पर वह नहीं। | मेरा सब कुछ यहीं है, वह कहता। | और बैठ जाता | अपने सफ़ेद बैल के पास।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "वही मैदान पशुओं को पालता रहा, | साल दर साल। | वह बाड़ ठीक करता, | अपनी गायें गिनता।",
+    "तुम ऊपर नहीं चलोगे? | एक लड़की ने पूछा। | मैं पहाड़ जैसा हूँ, उसने कहा। | मैं नहीं हिलता।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "फिर एक वसंत में | घास उगी ही नहीं। | बस मिट्टी थी, | और घंटियाँ चुप हो गईं।",
+    "अगर मैं अपना मैदान छोड़ दूँ, उसने सोचा, | तो मैं कौन हूँ?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "एक सुबह बैल उठ खड़ा हुआ। | वह फाटक से निकला | और पगडंडी पर चल पड़ा, | धीरे-धीरे।",
+    "उसे लौटाने के लिए वह पीछे चला। | एक क़दम, फिर एक और। | बैल को कोई जल्दी नहीं थी। | और वह रुकता भी नहीं था।",
+    "शाम को वे पहुँचे | बादलों के ऊपर। | घुटनों तक घास, | और हर तरफ़ फूल।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में वृषभ | दूसरी राशि है: | पृथ्वी तत्व, शुक्र की स्वराशि।",
+    "स्थिरता, इंद्रियाँ, | वे चीज़ें जो टिकती हैं।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम लिए चलते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | सूर्य यहाँ अतिथि है, | शुक्र के घर में। | वे मेहनती लोगों की बात करते हैं, | जिन्हें संगीत से प्रेम है।",
+    "भारत में भी यह शुक्र का घर है, | जो सूर्य का मित्र नहीं। | शास्त्र सुगंध की बात करते हैं, | और गायन की कुशलता की।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान यहाँ देखता है | चीज़ों को साकार करने की प्रतिभा: | स्थिरता, | और इंद्रियों पर भरोसा।",
+    "छाया: जो आप हैं और जो आपके पास है, | उन्हें एक समझ लेना।",
+    "गूढ़ परंपरा | वसंत को देखती है। | ऋतु अब बदलती नहीं: | वह जमती है, और पकती है।",
+    "यहाँ प्रकाश | पदार्थ बनता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "वृषभ का सूर्य | सब छोड़ने को नहीं कहता।",
+    "वह कहता है: दृढ़ रहिए, पर ठहरिए नहीं।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "पतझड़ में वह घर लौटा। | नीचे, | मैदान फिर हरा हो गया था। | उसे बस आराम चाहिए था।",
+    "अब हर वसंत में वह ऊपर जाता है, | और हर पतझड़ में लौट आता है। | वह आज भी | घाटी का ही आदमी है।",
+    "जड़ें भी चलती हैं, | धीरे-धीरे।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | वृषभ में है?",
+    "टिप्पणी में उसका भाव लिखिए।"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "id": "sole-toro",
+ "lang": "it",
+ "planet": "sole",
+ "sign": "toro",
+ "accent": [
+  128,
+  224,
+  88
+ ],
+ "title": [
+  "Sole",
+  "in Toro"
+ ],
+ "labels": {
+  "place": "Toro",
+  "placeKeys": "costanza · sensi · materia",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "ospite di Venere",
+  "t2": "Jyotish",
+  "t2Text": "la luce impara il gusto",
+  "psy": "Psicologica",
+  "psyText": "essere è durare",
+  "eso": "Esoterica",
+  "esoText": "qui la luce diventa materia",
+  "cta1": "Hai il Sole in Toro?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 4.6,
+   "n": 4,
+   "gap": 0.7,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.2,
+   "n": 3,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "gap": 0.8,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a mountain tale, bright and unhurried; the man's words are proud and a little stubborn.",
+  "p2": "Here the years go round at an even pace; the girl's question is light, the man's answer heavy and sure of itself.",
+  "p3": "Here the voice grows dry and quiet; the last question is almost whispered, with real fear.",
+  "p4": "Here she tells the heart of the tale: slow as the steps of the ox, patient, then wide open with wonder above the clouds.",
+  "p5": "Here she is serene and warm, like someone coming home; the last sentence is slow and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in Toro?",
+    "Ti avranno detto | che nessuno riesce a smuoverti.",
+    "Ma sei una persona salda, | o soltanto ferma?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "In una valle verde viveva un uomo | con il prato più bello di tutti. | Ogni primavera gli altri | portavano le mandrie sul monte.",
+    "Lui no. | Ho tutto qui, diceva. | E si sedeva | accanto al suo bue bianco."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Lo stesso prato nutriva la mandria, | un anno dopo l'altro. | Lui riparava lo steccato, | contava le sue mucche.",
+    "Tu non sali? | gli chiese una ragazza. | Io sono come la montagna, disse. | Non mi muovo."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Poi, una primavera, | l'erba non crebbe. | C'era solo terra, | e le campane tacquero.",
+    "Se lascio il mio prato, pensò, | io chi sono?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Una mattina il bue si alzò. | Uscì dal cancello | e prese il sentiero, | piano.",
+    "Lui lo seguì, per riportarlo a casa. | Un passo, poi un altro. | Il bue non aveva fretta. | E non si fermava.",
+    "A sera sbucarono | sopra le nuvole. | Erba fino alle ginocchia, | e fiori dappertutto."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia il Toro | è il secondo segno: | terra, domicilio di Venere.",
+    "La costanza, i sensi, | le cose che durano.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | qui il Sole è ospite, | in casa di Venere. | Parlano di gente laboriosa, | che ama la musica.",
+    "Anche in India la casa è di Venere, | che del Sole non è amica. | I classici parlano di profumi, | e di talento nel canto."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede | il talento di dare forma alle cose: | costanza, | fiducia nei sensi.",
+    "L'ombra: confondere | ciò che sei con ciò che hai.",
+    "La tradizione esoterica | guarda la primavera. | Non cambia più: | si assesta, e matura.",
+    "Qui la luce | diventa materia."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in Toro | non ti chiede di lasciare tutto.",
+    "Ti chiede di restare saldo, non fermo."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Tornò a casa in autunno. | Laggiù, | il prato era di nuovo verde. | Aveva solo bisogno di riposo.",
+    "Ora ogni primavera sale, | e ogni autunno ritorna. | Ed è sempre | l'uomo della valle.",
+    "Anche le radici si muovono, | piano."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in Toro?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ]
+}

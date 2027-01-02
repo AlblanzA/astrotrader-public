@@ -1,0 +1,279 @@
+{
+ "id": "sole-toro",
+ "lang": "pt",
+ "planet": "sole",
+ "sign": "toro",
+ "accent": [
+  128,
+  224,
+  88
+ ],
+ "title": [
+  "Sol",
+  "em Touro"
+ ],
+ "labels": {
+  "place": "Touro",
+  "placeKeys": "constância · sentidos · matéria",
+  "planet": "Sol",
+  "planetKeys": "identidade · vontade · luz",
+  "t1": "Helenística",
+  "t1Text": "hóspede de Vênus",
+  "t2": "Jyotish",
+  "t2Text": "a luz aprende o gosto",
+  "psy": "Psicológica",
+  "psyText": "ser é durar",
+  "eso": "Esotérica",
+  "esoText": "aqui a luz vira matéria",
+  "cta1": "Você tem o Sol em Touro?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 4.6,
+   "n": 4,
+   "gap": 0.7,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.2,
+   "n": 3,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "gap": 0.8,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a mountain tale, bright and unhurried; the man's words are proud and a little stubborn.",
+  "p2": "Here the years go round at an even pace; the girl's question is light, the man's answer heavy and sure of itself.",
+  "p3": "Here the voice grows dry and quiet; the last question is almost whispered, with real fear.",
+  "p4": "Here she tells the heart of the tale: slow as the steps of the ox, patient, then wide open with wonder above the clouds.",
+  "p5": "Here she is serene and warm, like someone coming home; the last sentence is slow and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem o Sol em Touro?",
+    "Devem ter lhe dito | que ninguém consegue mover você.",
+    "Mas você se mantém firme, | ou só está parado?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Em um vale verde vivia um homem | com o prado mais bonito de todos. | A cada primavera, os outros | levavam os rebanhos para a montanha.",
+    "Ele, não. | Tenho tudo aqui, dizia. | E se sentava | ao lado do seu boi branco."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "O mesmo prado alimentava o rebanho, | ano após ano. | Ele consertava a cerca, | contava as suas vacas.",
+    "Você não vai subir? | perguntou uma moça. | Eu sou como a montanha, disse ele. | Não saio do lugar."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Até que, numa primavera, | o capim não cresceu. | Só havia terra, | e os sinos se calaram.",
+    "Se eu deixar o meu prado, pensou, | quem sou eu?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Certa manhã, o boi se levantou. | Passou pela porteira | e tomou a trilha, | devagar.",
+    "Ele foi atrás, para trazê-lo de volta. | Um passo, depois outro. | O boi não tinha pressa. | E não parava.",
+    "Ao entardecer, chegaram | acima das nuvens. | Capim até os joelhos, | e flores por toda parte."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Touro | é o segundo signo: | terra, domicílio de Vênus.",
+    "A constância, os sentidos, | as coisas que duram.",
+    "E o Sol é identidade, vontade, | a luz que levamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos | o Sol aqui é hóspede, | na casa de Vênus. | Falam de gente trabalhadora, | que ama a música.",
+    "Também na Índia a casa é de Vênus, | que não é amiga do Sol. | Os clássicos falam de perfumes, | e de talento para o canto."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê | o talento de tornar reais as coisas: | constância, | confiança nos sentidos.",
+    "A sombra: confundir | o que você é com o que você tem.",
+    "A tradição esotérica | olha a primavera. | Ela já não muda: | assenta, e amadurece.",
+    "Aqui a luz | vira matéria."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "O Sol em Touro | não pede que você largue tudo.",
+    "Pede firmeza, sem ficar parado."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ele voltou para casa no outono. | Lá embaixo, | o prado estava verde de novo. | Só precisava de descanso.",
+    "Agora, a cada primavera, ele sobe, | e a cada outono ele volta. | E continua sendo | o homem do vale.",
+    "As raízes também se movem, | devagar."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem o Sol | em Touro?",
+    "Escreva a casa dele nos comentários."
+   ]
+  }
+ ]
+}

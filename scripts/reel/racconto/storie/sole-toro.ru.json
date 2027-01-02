@@ -1,0 +1,279 @@
+{
+ "id": "sole-toro",
+ "lang": "ru",
+ "planet": "sole",
+ "sign": "toro",
+ "accent": [
+  128,
+  224,
+  88
+ ],
+ "title": [
+  "Солнце",
+  "в Тельце"
+ ],
+ "labels": {
+  "place": "Телец",
+  "placeKeys": "постоянство · чувства · материя",
+  "planet": "Солнце",
+  "planetKeys": "личность · воля · свет",
+  "t1": "Эллинистическая",
+  "t1Text": "гость Венеры",
+  "t2": "Джйотиш",
+  "t2Text": "свет учится вкусу",
+  "psy": "Психологическая",
+  "psyText": "быть — значит длиться",
+  "eso": "Эзотерическая",
+  "esoText": "свет становится материей",
+  "cta1": "Ваше Солнце в Тельце?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 4.6,
+   "n": 4,
+   "gap": 0.7,
+   "g": 0.25
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 3.2,
+   "n": 3,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.4,
+   "n": 9,
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "gap": 0.8,
+   "g": 0.25
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 3.0,
+   "g": 0.6
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.4,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a mountain tale, bright and unhurried; the man's words are proud and a little stubborn.",
+  "p2": "Here the years go round at an even pace; the girl's question is light, the man's answer heavy and sure of itself.",
+  "p3": "Here the voice grows dry and quiet; the last question is almost whispered, with real fear.",
+  "p4": "Here she tells the heart of the tale: slow as the steps of the ox, patient, then wide open with wonder above the clouds.",
+  "p5": "Here she is serene and warm, like someone coming home; the last sentence is slow and smiling."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Солнце в Тельце?",
+    "Вам наверняка говорили, | что вас не сдвинуть с места.",
+    "Но вы стоите твёрдо | или просто стоите?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "В зелёной долине жил человек, | и луг у него был лучше всех. | Каждую весну другие | уводили стада в горы.",
+    "А он — нет. | У меня всё здесь, говорил он. | И садился | рядом со своим белым волом."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Один и тот же луг кормил стадо, | год за годом. | Он чинил ограду, | он считал своих коров.",
+    "А ты не идёшь наверх? | спросила его девушка. | Я как гора, ответил он. | Я с места не сойду."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Но однажды весной | трава не выросла. | Была одна земля, | и колокольчики умолкли.",
+    "Если я оставлю свой луг, подумал он, | то кто же я?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Как-то утром вол поднялся. | Он вышел за ворота | и пошёл по тропе, | медленно.",
+    "Человек пошёл следом, чтобы вернуть его. | Шаг, потом ещё один. | Вол не спешил. | И не останавливался.",
+    "К вечеру они вышли | выше облаков. | Трава до колен, | и повсюду цветы."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Телец — | второй знак: | земля, обитель Венеры.",
+    "Постоянство, чувства, | то, что остаётся надолго.",
+    "А Солнце — это личность, воля, | свет, который мы несём."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Солнце здесь гость | в доме Венеры. | Они говорят о людях трудолюбивых, | что любят музыку.",
+    "И в Индии это дом Венеры, | а она Солнцу не подруга. | Классики говорят об ароматах | и о даре к пению."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит | дар воплощать задуманное: | постоянство, | доверие к чувствам.",
+    "Тень: путать | себя с тем, что у вас есть.",
+    "Эзотерическая традиция | смотрит на весну. | Она уже не меняется: | крепнет и зреет.",
+    "Здесь свет | становится материей."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Солнце в Тельце | не просит всё бросить.",
+    "Оно просит твёрдости в пути."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Осенью он вернулся домой. | Внизу | луг снова был зелёным. | Ему просто нужен был отдых.",
+    "Теперь каждую весну он уходит в горы | и каждую осень возвращается. | И он всё тот же | человек из долины.",
+    "Корни тоже движутся, | только медленно."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваше Солнце | в Тельце?",
+    "Напишите его дом в комментариях."
+   ]
+  }
+ ]
+}
