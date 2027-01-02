@@ -1,0 +1,255 @@
+{
+ "id": "luna-acquario",
+ "lang": "it",
+ "planet": "luna",
+ "sign": "acquario",
+ "accent": [
+  104,
+  122,
+  255
+ ],
+ "title": [
+  "Luna",
+  "in Acquario"
+ ],
+ "labels": {
+  "place": "Acquario",
+  "placeKeys": "amicizia · idee · aria",
+  "planet": "Luna",
+  "planetKeys": "emozioni · istinto · sicurezza",
+  "t1": "Ellenistica",
+  "t1Text": "ospite di Saturno, stabile",
+  "t2": "Jyotish",
+  "t2Text": "legata agli amici",
+  "psy": "Psicologica",
+  "psyText": "sentire con aria intorno",
+  "eso": "Esoterica",
+  "esoText": "un filo, non una catena",
+  "cta1": "Hai la Luna in Acquario?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 5.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder, looking far away; the last sentence is lower.",
+  "p2": "Here the friend's call is bright and cheerful, the answer is polite and far away; then the evenings are tender, and the note in the notebook is dry.",
+  "p3": "Here she is quiet and uneasy, slower and slower; the last sentence is simple and sad.",
+  "p4": "Here she tells the most moving moment of the tale: quick and breathless as the woman runs, a smile for the friend, then very close and simple for the last words.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai la Luna in Acquario?",
+    "Ti avranno detto | che sembri distante.",
+    "Ma quando qualcuno ti manca, | glielo dici?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta una donna | che viveva in una torre | con un grande telescopio. | Di notte guardava le stelle. | Di giorno, il paese.",
+    "Sapeva chi era malato, | chi aspettava una lettera. | Mandava giù zuppa e consigli. | Ma non scendeva mai."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Vieni a cena da noi! | la chiamava un'amica. | Vi vedo meglio da qui, | rispondeva lei.",
+    "Così ogni sera | l'amica muoveva un lume, | tre volte. | Buonanotte.",
+    "E lei scriveva sul quaderno: | lume, tre volte."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una sera il lume restò spento. | E la sera dopo. | E quella dopo ancora.",
+    "Aprì il quaderno. | Forse il vento. | Forse la nebbia. | Forse è andata via.",
+    "Aveva tre spiegazioni, | e le mani fredde."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Allora chiuse il quaderno. | Corse giù per le scale, | attraverso la pianura, | e bussò.",
+    "Ho solo finito l'olio, | disse l'amica. | Perché sei venuta?",
+    "Aveva pronte cento ragioni. | Mi mancavi, disse. | E nient'altro."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia l'Acquario | è un segno d'aria, | domicilio di Saturno.",
+    "L'amicizia, le idee, | lo spazio per respirare.",
+    "E la Luna è emozione, istinto, | il bisogno di sentirsi al sicuro."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | la Luna è ospite di Saturno. | L'anima è ferma, giusta, | difficile da persuadere.",
+    "I classici indiani dicono: | legata agli amici, | amante dei fiori, | camminatrice instancabile."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede l'amicizia, | la mente lucida.",
+    "E un'ombra: | raffreddarsi, | guardare invece di esserci.",
+    "La tradizione esoterica | guarda questa Luna piena. | In India è spesso il giorno | in cui un filo unisce | fratelli e sorelle:",
+    "un filo, | non una catena."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna in Acquario | non ti chiede meno libertà.",
+    "Ti chiede di dire: mi manchi."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ora la porta della torre è aperta, | e il paese sale | a guardare la luna.",
+    "E quando qualcuno le manca, | lei scende. | Senza spiegare.",
+    "Anche la libertà | vuole un abbraccio."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai la Luna | in Acquario?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ]
+}

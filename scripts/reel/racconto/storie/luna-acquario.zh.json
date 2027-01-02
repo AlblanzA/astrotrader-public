@@ -1,0 +1,255 @@
+{
+ "id": "luna-acquario",
+ "lang": "zh",
+ "planet": "luna",
+ "sign": "acquario",
+ "accent": [
+  104,
+  122,
+  255
+ ],
+ "title": [
+  "月亮",
+  "在水瓶座"
+ ],
+ "labels": {
+  "place": "水瓶座",
+  "placeKeys": "友誼 · 想法 · 空氣",
+  "planet": "月亮",
+  "planetKeys": "情感 · 直覺 · 安全感",
+  "t1": "希臘化",
+  "t1Text": "土星的客人，穩定",
+  "t2": "吠陀占星",
+  "t2Text": "重視朋友",
+  "psy": "心理",
+  "psyText": "感受也需要空氣",
+  "eso": "秘傳",
+  "esoText": "是線，不是鎖鏈",
+  "cta1": "你的月亮在水瓶座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 5.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder, looking far away; the last sentence is lower.",
+  "p2": "Here the friend's call is bright and cheerful, the answer is polite and far away; then the evenings are tender, and the note in the notebook is dry.",
+  "p3": "Here she is quiet and uneasy, slower and slower; the last sentence is simple and sad.",
+  "p4": "Here she tells the most moving moment of the tale: quick and breathless as the woman runs, a smile for the friend, then very close and simple for the last words.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的月亮在水瓶座嗎？",
+    "人們常說， | 你好像離得很遠。",
+    "可是當你想念一個人， | 你會告訴他嗎？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個女人， | 住在一座高塔裡， | 有一架大望遠鏡。 | 夜裡她看星星。 | 白天，她看村子。",
+    "她知道誰生病了， | 誰在等一封信。 | 她送下熱湯和建議。 | 可是她從不下來。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "來和我們一起吃飯吧！ | 朋友喊她。 | 我從這裡看得更清楚， | 她回答。",
+    "於是每天晚上， | 朋友把一盞燈 | 搖三下。 | 晚安。",
+    "她就在本子上寫： | 燈，三下。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "有一晚，燈沒有亮。 | 第二晚也沒有。 | 第三晚也沒有。",
+    "她打開本子。 | 也許是風。 | 也許是霧。 | 也許她走了。",
+    "她有三個解釋， | 和一雙冰冷的手。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "這時她合上了本子。 | 她跑下樓梯， | 穿過平原， | 敲了門。",
+    "我只是沒有燈油了， | 朋友說。 | 你怎麼來了？",
+    "她準備了一百個理由。 | 我想你了，她說。 | 別的什麼都沒說。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，水瓶座 | 是風象星座， | 是土星的廟。",
+    "友誼、想法、 | 可以呼吸的空間。",
+    "而月亮是情感，是直覺， | 是對安全感的需要。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中， | 月亮是土星的客人。 | 靈魂堅定、公正， | 不易被說服。",
+    "印度的經典說： | 重視朋友， | 喜愛花， | 行路不知疲倦。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到友誼， | 和清醒的頭腦。",
+    "也有陰影： | 變冷， | 只旁觀，不參與。",
+    "秘傳的傳統 | 望著這輪滿月。 | 在印度，這一天常有一根線， | 繫住兄弟姐妹：",
+    "是線， | 不是鎖鏈。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "水瓶座的月亮 | 並不要求你少些自由。",
+    "它請你說出：我想你。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "如今塔門開著， | 村裡的人走上來， | 一起看月亮。",
+    "當她想念一個人， | 她就走下去。 | 不做解釋。",
+    "自由， | 也需要擁抱。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的月亮 | 在水瓶座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ]
+}

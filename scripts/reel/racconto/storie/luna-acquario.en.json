@@ -1,0 +1,255 @@
+{
+ "id": "luna-acquario",
+ "lang": "en",
+ "planet": "luna",
+ "sign": "acquario",
+ "accent": [
+  104,
+  122,
+  255
+ ],
+ "title": [
+  "The Moon",
+  "in Aquarius"
+ ],
+ "labels": {
+  "place": "Aquarius",
+  "placeKeys": "friendship · ideas · air",
+  "planet": "Moon",
+  "planetKeys": "feelings · instinct · safety",
+  "t1": "Hellenistic",
+  "t1Text": "a guest of Saturn, steady",
+  "t2": "Jyotish",
+  "t2Text": "attached to friends",
+  "psy": "Psychological",
+  "psyText": "feeling with some air around",
+  "eso": "Esoteric",
+  "esoText": "a thread, not a chain",
+  "cta1": "Is your Moon in Aquarius?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 5.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder, looking far away; the last sentence is lower.",
+  "p2": "Here the friend's call is bright and cheerful, the answer is polite and far away; then the evenings are tender, and the note in the notebook is dry.",
+  "p3": "Here she is quiet and uneasy, slower and slower; the last sentence is simple and sad.",
+  "p4": "Here she tells the most moving moment of the tale: quick and breathless as the woman runs, a smile for the friend, then very close and simple for the last words.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Moon in Aquarius?",
+    "You were probably told | that you seem far away.",
+    "But when you miss someone, | do you tell them?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a woman | who lived in a tower | with a great telescope. | By night she watched the stars. | By day, the village.",
+    "She knew who was ill, | who was waiting for a letter. | She sent down soup and advice. | But she never came down."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Come and eat with us! | her friend would call. | I can see you better from here, | she answered.",
+    "So every evening | her friend moved a lamp, | three times. | Good night.",
+    "And she wrote in her notebook: | lamp, three times."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One evening the lamp stayed dark. | And the next. | And the next.",
+    "She opened the notebook. | Perhaps the wind. | Perhaps the fog. | Perhaps she has gone away.",
+    "She had three explanations, | and her hands were cold."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Then she closed the notebook. | She ran down the stairs, | across the plain, | and knocked.",
+    "I only ran out of oil, | said her friend. | Why did you come?",
+    "She had a hundred reasons ready. | I missed you, she said. | And nothing else."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Aquarius | is an air sign, | domicile of Saturn.",
+    "Friendship, ideas, | room to breathe.",
+    "And the Moon is feeling, instinct, | the need to be safe."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | the Moon is a guest of Saturn. | The soul is firm, just, | hard to persuade.",
+    "The Indian classics say: | attached to friends, | fond of flowers, | a tireless walker."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees friendship, | a clear mind.",
+    "And a shadow: | going cold, | watching instead of taking part.",
+    "The esoteric tradition | watches this full Moon. | In India it is often the day | when a thread joins | brothers and sisters:",
+    "a thread, | not a chain."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Moon in Aquarius | does not ask you to be less free.",
+    "It asks you to say: I miss you."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Now the tower door is open, | and the village climbs up | to look at the moon.",
+    "And when she misses someone, | she goes down. | She does not explain.",
+    "Freedom, too, | needs a hug."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Moon | in Aquarius?",
+    "Write its house in the comments."
+   ]
+  }
+ ]
+}

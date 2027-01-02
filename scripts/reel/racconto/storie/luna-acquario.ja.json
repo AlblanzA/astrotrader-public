@@ -1,0 +1,255 @@
+{
+ "id": "luna-acquario",
+ "lang": "ja",
+ "planet": "luna",
+ "sign": "acquario",
+ "accent": [
+  104,
+  122,
+  255
+ ],
+ "title": [
+  "月",
+  "水瓶座"
+ ],
+ "labels": {
+  "place": "水瓶座",
+  "placeKeys": "友情 · 考え · 風",
+  "planet": "月",
+  "planetKeys": "感情 · 直感 · 安心",
+  "t1": "ヘレニズム",
+  "t1Text": "土星の客、揺るがない",
+  "t2": "ジョーティシュ",
+  "t2Text": "友を大切にする",
+  "psy": "心理",
+  "psyText": "風通しのよい感情",
+  "eso": "秘教",
+  "esoText": "鎖ではなく、糸",
+  "cta1": "あなたの月は水瓶座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 5.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder, looking far away; the last sentence is lower.",
+  "p2": "Here the friend's call is bright and cheerful, the answer is polite and far away; then the evenings are tender, and the note in the notebook is dry.",
+  "p3": "Here she is quiet and uneasy, slower and slower; the last sentence is simple and sad.",
+  "p4": "Here she tells the most moving moment of the tale: quick and breathless as the woman runs, a smile for the friend, then very close and simple for the last words.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの月は水瓶座にありますか。",
+    "きっと言われたでしょう。 | どこか遠い人だと。",
+    "でも、誰かに会いたいとき、 | そう伝えていますか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、ひとりの女が、 | 塔に住んでいました。 | 大きな望遠鏡がありました。 | 夜は星を見て、 | 昼は村を見ていました。",
+    "誰が病気か、 | 誰が手紙を待つかも知っています。 | スープと助言を下ろします。 | でも、自分は降りません。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "一緒にごはんを食べようよ！ | 友が呼びます。 | ここからのほうがよく見えるの、 | と女は答えました。",
+    "だから毎晩、 | 友は灯りを揺らしました。 | 三回。 | おやすみ。",
+    "女はノートに書きました。 | 灯り、三回。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある晩、灯りがつきません。 | 次の晩も。 | その次の晩も。",
+    "女はノートを開きました。 | 風のせいかも。 | 霧のせいかも。 | 遠くへ行ったのかも。",
+    "説明は三つ。 | でも、手は冷たいままでした。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "女はノートを閉じました。 | 階段を駆け降り、 | 野原を走り、 | 戸をたたきました。",
+    "油が切れただけよ、 | と友は言いました。 | どうして来てくれたの？",
+    "理由なら、百も用意していました。 | 会いたかった、と女は言いました。 | ただ、それだけ。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で水瓶座は、 | 風のサイン。 | 土星のドミサイルです。",
+    "友情、考え、 | 息のできる広さ。",
+    "そして月は、感情と直感、 | 安心を求める心です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、 | 月は土星の客。 | 魂は堅く、公正で、 | たやすく説得されません。",
+    "インドの古典は言います。 | 友を大切にし、 | 花を愛し、 | 疲れを知らずに歩くと。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、友情と、 | 澄んだ頭です。",
+    "そして影。 | 冷めてしまい、 | 加わらずに眺めること。",
+    "秘教の伝統は、 | この満月を見つめます。 | インドではよく、この日に、 | 糸がきょうだいを結びます。",
+    "鎖ではなく、 | 糸。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "水瓶座の月は、 | 自由を止めません。",
+    "会いたいと、言ってみて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "今、塔の扉は開いていて、 | 村の人たちが登ってきます。 | 月を見に。",
+    "誰かに会いたくなると、 | 女は降りていきます。 | 説明はしません。",
+    "自由にも、 | 抱擁がいるのです。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの月は | 水瓶座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ]
+}

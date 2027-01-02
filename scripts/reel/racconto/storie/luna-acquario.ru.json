@@ -1,0 +1,255 @@
+{
+ "id": "luna-acquario",
+ "lang": "ru",
+ "planet": "luna",
+ "sign": "acquario",
+ "accent": [
+  104,
+  122,
+  255
+ ],
+ "title": [
+  "Луна",
+  "в Водолее"
+ ],
+ "labels": {
+  "place": "Водолей",
+  "placeKeys": "дружба · идеи · воздух",
+  "planet": "Луна",
+  "planetKeys": "чувства · инстинкт · покой",
+  "t1": "Эллинистическая",
+  "t1Text": "гостья Сатурна, стойкая",
+  "t2": "Джйотиш",
+  "t2Text": "привязана к друзьям",
+  "psy": "Психологическая",
+  "psyText": "чувства, где есть воздух",
+  "eso": "Эзотерическая",
+  "esoText": "нить, а не цепь",
+  "cta1": "Ваша Луна в Водолее?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 5.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder, looking far away; the last sentence is lower.",
+  "p2": "Here the friend's call is bright and cheerful, the answer is polite and far away; then the evenings are tender, and the note in the notebook is dry.",
+  "p3": "Here she is quiet and uneasy, slower and slower; the last sentence is simple and sad.",
+  "p4": "Here she tells the most moving moment of the tale: quick and breathless as the woman runs, a smile for the friend, then very close and simple for the last words.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Луна в Водолее?",
+    "Вам наверняка говорили, | что вы будто далеко.",
+    "Но когда вы по кому-то скучаете, | вы говорите об этом?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Жила-была женщина | в высокой башне | с большим телескопом. | Ночью она смотрела на звёзды. | Днём — на деревню.",
+    "Она знала, кто болен, | кто ждёт письма. | Спускала им суп и советы. | Но сама не спускалась никогда."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Приходи к нам ужинать! | звала её подруга. | Отсюда я вижу вас лучше, | отвечала она.",
+    "И каждый вечер | подруга качала лампой | три раза. | Спокойной ночи.",
+    "А она писала в тетради: | лампа, три раза."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Однажды лампа не зажглась. | И на другой вечер. | И на третий.",
+    "Она открыла тетрадь. | Может быть, ветер. | Может быть, туман. | Может быть, она уехала.",
+    "У неё было три объяснения | и холодные руки."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "И тогда она закрыла тетрадь. | Сбежала вниз по лестнице, | через всю равнину, | и постучала.",
+    "У меня просто кончилось масло, | сказала подруга. | А ты почему пришла?",
+    "У неё была сотня причин. | Я соскучилась, сказала она. | И больше ничего."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Водолей — | знак воздуха, | обитель Сатурна.",
+    "Дружба, идеи, | простор, чтобы дышать.",
+    "А Луна — это чувства, инстинкт, | потребность в безопасности."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Луна — гостья Сатурна. | Душа стойка, справедлива, | её трудно переубедить.",
+    "Индийские классики говорят: | привязана к друзьям, | любит цветы, | ходит без устали."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит дружбу, | ясный ум.",
+    "И тень: | холодность, | наблюдать, а не участвовать.",
+    "Эзотерическая традиция | смотрит на это полнолуние. | В Индии это часто день, | когда нить соединяет | братьев и сестёр:",
+    "нить, | а не цепь."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Луна в Водолее | не просит меньше свободы.",
+    "Она просит сказать: я скучаю."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Теперь дверь башни открыта, | и деревня поднимается | посмотреть на луну.",
+    "А когда она по кому-то скучает, | она спускается. | И ничего не объясняет.",
+    "Свободе тоже | нужны объятия."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваша Луна | в Водолее?",
+    "Напишите её дом в комментариях."
+   ]
+  }
+ ]
+}

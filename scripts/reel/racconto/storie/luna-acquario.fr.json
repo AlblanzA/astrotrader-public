@@ -1,0 +1,255 @@
+{
+ "id": "luna-acquario",
+ "lang": "fr",
+ "planet": "luna",
+ "sign": "acquario",
+ "accent": [
+  104,
+  122,
+  255
+ ],
+ "title": [
+  "Lune",
+  "en Verseau"
+ ],
+ "labels": {
+  "place": "Verseau",
+  "placeKeys": "amitié · idées · air",
+  "planet": "Lune",
+  "planetKeys": "émotions · instinct · sécurité",
+  "t1": "Hellénistique",
+  "t1Text": "l'invitée de Saturne, stable",
+  "t2": "Jyotish",
+  "t2Text": "attachée à ses amis",
+  "psy": "Psychologique",
+  "psyText": "sentir avec de l'air autour",
+  "eso": "Ésotérique",
+  "esoText": "un fil, pas une chaîne",
+  "cta1": "As-tu la Lune en Verseau ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 5.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder, looking far away; the last sentence is lower.",
+  "p2": "Here the friend's call is bright and cheerful, the answer is polite and far away; then the evenings are tender, and the note in the notebook is dry.",
+  "p3": "Here she is quiet and uneasy, slower and slower; the last sentence is simple and sad.",
+  "p4": "Here she tells the most moving moment of the tale: quick and breathless as the woman runs, a smile for the friend, then very close and simple for the last words.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu la Lune en Verseau ?",
+    "On t'a sans doute dit | que tu sembles loin.",
+    "Mais quand quelqu'un te manque, | tu le lui dis ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois une femme | qui vivait dans une tour | avec un grand télescope. | La nuit, elle regardait les étoiles. | Le jour, le village.",
+    "Elle savait qui était malade, | qui attendait une lettre. | Elle envoyait de la soupe, des conseils. | Mais elle ne descendait jamais."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Viens dîner avec nous ! | lui criait une amie. | Je vous vois mieux d'ici, | répondait-elle.",
+    "Alors, chaque soir, | son amie bougeait une lampe, | trois fois. | Bonne nuit.",
+    "Et elle notait dans son cahier : | lampe, trois fois."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un soir, la lampe resta éteinte. | Le lendemain aussi. | Et le soir d'après.",
+    "Elle ouvrit le cahier. | Peut-être le vent. | Peut-être le brouillard. | Peut-être qu'elle est partie.",
+    "Elle avait trois explications, | et les mains froides."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Alors elle ferma le cahier. | Elle dévala l'escalier, | traversa la plaine, | et frappa.",
+    "Je n'avais plus d'huile, | dit son amie. | Pourquoi es-tu venue ?",
+    "Elle avait cent raisons prêtes. | Tu me manquais, dit-elle. | Et rien d'autre."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Verseau | est un signe d'air, | domicile de Saturne.",
+    "L'amitié, les idées, | de la place pour respirer.",
+    "Et la Lune, c'est l'émotion, l'instinct, | le besoin d'être en sécurité."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | la Lune est l'invitée de Saturne. | L'âme est ferme, juste, | difficile à persuader.",
+    "Les classiques indiens disent : | attachée à ses amis, | amie des fleurs, | marcheuse infatigable."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit l'amitié, | l'esprit clair.",
+    "Et une ombre : | se refroidir, | regarder au lieu de participer.",
+    "La tradition ésotérique | regarde cette pleine Lune. | En Inde, c'est souvent le jour | où un fil unit | les frères et les sœurs :",
+    "un fil, | pas une chaîne."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Lune en Verseau | ne te veut pas moins libre.",
+    "Elle te demande de dire : tu me manques."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "La porte de la tour est ouverte, | et le village monte | regarder la lune.",
+    "Et quand quelqu'un lui manque, | elle descend. | Elle n'explique rien.",
+    "La liberté aussi | veut une étreinte."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu la Lune | en Verseau ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ]
+}

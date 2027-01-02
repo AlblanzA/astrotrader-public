@@ -1,0 +1,255 @@
+{
+ "id": "luna-acquario",
+ "lang": "hi",
+ "planet": "luna",
+ "sign": "acquario",
+ "accent": [
+  104,
+  122,
+  255
+ ],
+ "title": [
+  "चंद्रमा",
+  "कुंभ में"
+ ],
+ "labels": {
+  "place": "कुंभ",
+  "placeKeys": "मित्रता · विचार · वायु",
+  "planet": "चंद्रमा",
+  "planetKeys": "भावनाएँ · सहज-बोध · सुरक्षा",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "शनि का अतिथि, स्थिर",
+  "t2": "ज्योतिष",
+  "t2Text": "मित्रों से जुड़ा",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "खुली हवा में महसूस करना",
+  "eso": "गूढ़",
+  "esoText": "धागा, ज़ंजीर नहीं",
+  "cta1": "क्या आपका चंद्रमा कुंभ में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 5.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder, looking far away; the last sentence is lower.",
+  "p2": "Here the friend's call is bright and cheerful, the answer is polite and far away; then the evenings are tender, and the note in the notebook is dry.",
+  "p3": "Here she is quiet and uneasy, slower and slower; the last sentence is simple and sad.",
+  "p4": "Here she tells the most moving moment of the tale: quick and breathless as the woman runs, a smile for the friend, then very close and simple for the last words.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका चंद्रमा कुंभ में है?",
+    "आपसे शायद कहा गया होगा | कि आप दूर-दूर लगते हैं।",
+    "पर जब किसी की याद आती है, | तो क्या आप उसे बताते हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक औरत थी | जो एक मीनार में रहती थी, | एक बड़ी दूरबीन के साथ। | रात में वह तारे देखती। | दिन में, गाँव।",
+    "वह जानती थी कौन बीमार है, | किसे चिट्ठी का इंतज़ार है। | वह शोरबा और सलाह भेजती। | पर ख़ुद कभी नीचे नहीं आती।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "आओ, हमारे साथ खाना खाओ! | उसकी सहेली पुकारती। | यहाँ से तुम सब बेहतर दिखते हो, | वह जवाब देती।",
+    "इसलिए हर शाम | सहेली एक दीया हिलाती, | तीन बार। | शुभ रात्रि।",
+    "और वह अपनी कॉपी में लिखती: | दीया, तीन बार।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक शाम दीया नहीं जला। | अगली शाम भी नहीं। | उसके बाद भी नहीं।",
+    "उसने कॉपी खोली। | शायद हवा थी। | शायद कोहरा। | शायद वह चली गई है।",
+    "उसके पास तीन कारण थे, | और हाथ ठंडे थे।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "तब उसने कॉपी बंद कर दी। | वह सीढ़ियाँ उतरती दौड़ी, | पूरा मैदान पार किया, | और दरवाज़ा खटखटाया।",
+    "बस तेल ख़त्म हो गया था, | सहेली ने कहा। | तुम क्यों आई हो?",
+    "उसके पास सौ कारण तैयार थे। | तुम्हारी याद आई, उसने कहा। | और कुछ नहीं।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में कुंभ | वायु तत्व की राशि है, | शनि की स्वराशि।",
+    "मित्रता, विचार, | साँस लेने की जगह।",
+    "और चंद्रमा है भावना, सहज-बोध, | और सुरक्षा की ज़रूरत।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | चंद्रमा यहाँ शनि का अतिथि है। | आत्मा दृढ़ है, न्यायप्रिय, | जिसे मनाना कठिन है।",
+    "भारत के शास्त्र कहते हैं: | मित्रों से जुड़ा, | फूलों का प्रेमी, | अथक पथिक।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान मित्रता देखता है, | और साफ़ सोच।",
+    "और एक छाया: | ठंडा पड़ जाना, | शामिल होने के बजाय देखते रहना।",
+    "गूढ़ परंपरा | इस पूर्णिमा को देखती है। | भारत में अक्सर इसी दिन | एक धागा जोड़ता है | भाई और बहन को:",
+    "धागा, | ज़ंजीर नहीं।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "कुंभ का चंद्रमा | कम आज़ाद होने को नहीं कहता।",
+    "वह कहता है, बताइए: याद आती है।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "अब मीनार का दरवाज़ा खुला है, | और गाँव ऊपर आता है, | चाँद देखने।",
+    "और जब किसी की याद आती है, | तो वह नीचे उतर जाती है। | कुछ समझाती नहीं।",
+    "आज़ादी को भी | आलिंगन चाहिए।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका चंद्रमा | कुंभ में है?",
+    "टिप्पणी में उसका भाव लिखें।"
+   ]
+  }
+ ]
+}

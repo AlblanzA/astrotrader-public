@@ -1,0 +1,255 @@
+{
+ "id": "luna-acquario",
+ "lang": "es",
+ "planet": "luna",
+ "sign": "acquario",
+ "accent": [
+  104,
+  122,
+  255
+ ],
+ "title": [
+  "Luna",
+  "en Acuario"
+ ],
+ "labels": {
+  "place": "Acuario",
+  "placeKeys": "amistad · ideas · aire",
+  "planet": "Luna",
+  "planetKeys": "emociones · instinto · seguridad",
+  "t1": "Helenística",
+  "t1Text": "huésped de Saturno, estable",
+  "t2": "Jyotish",
+  "t2Text": "apegada a los amigos",
+  "psy": "Psicológica",
+  "psyText": "sentir con aire alrededor",
+  "eso": "Esotérica",
+  "esoText": "un hilo, no una cadena",
+  "cta1": "¿Tienes la Luna en Acuario?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 5.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder, looking far away; the last sentence is lower.",
+  "p2": "Here the friend's call is bright and cheerful, the answer is polite and far away; then the evenings are tender, and the note in the notebook is dry.",
+  "p3": "Here she is quiet and uneasy, slower and slower; the last sentence is simple and sad.",
+  "p4": "Here she tells the most moving moment of the tale: quick and breathless as the woman runs, a smile for the friend, then very close and simple for the last words.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes la Luna en Acuario?",
+    "Te habrán dicho | que pareces distante.",
+    "Pero cuando echas de menos a alguien, | ¿se lo dices?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez una mujer | que vivía en una torre | con un gran telescopio. | De noche miraba las estrellas. | De día, el pueblo.",
+    "Sabía quién estaba enfermo, | quién esperaba una carta. | Les bajaba sopa y consejos. | Pero ella nunca bajaba."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "¡Ven a cenar con nosotros! | la llamaba una amiga. | Desde aquí os veo mejor, | respondía ella.",
+    "Así que cada noche | su amiga movía una lámpara, | tres veces. | Buenas noches.",
+    "Y ella anotaba en su cuaderno: | lámpara, tres veces."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una noche la lámpara no se encendió. | Ni la siguiente. | Ni la otra.",
+    "Abrió el cuaderno. | Quizá el viento. | Quizá la niebla. | Quizá se ha marchado.",
+    "Tenía tres explicaciones, | y las manos frías."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Entonces cerró el cuaderno. | Bajó corriendo las escaleras, | cruzó la llanura, | y llamó a la puerta.",
+    "Solo me quedé sin aceite, | dijo su amiga. | ¿Por qué has venido?",
+    "Tenía cien razones preparadas. | Te echaba de menos, dijo. | Y nada más."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Acuario | es un signo de aire, | domicilio de Saturno.",
+    "La amistad, las ideas, | espacio para respirar.",
+    "Y la Luna es emoción, instinto, | la necesidad de sentirse a salvo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | la Luna es huésped de Saturno. | El alma es firme, justa, | difícil de persuadir.",
+    "Los clásicos de la India dicen: | apegada a los amigos, | amante de las flores, | caminante incansable."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve amistad, | una mente lúcida.",
+    "Y una sombra: | enfriarse, | mirar en vez de participar.",
+    "La tradición esotérica | mira esta Luna llena. | En la India suele ser el día | en que un hilo une | a hermanos y hermanas:",
+    "un hilo, | no una cadena."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "La Luna en Acuario | no te pide ser menos libre.",
+    "Te pide decir: te echo de menos."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ahora la torre tiene la puerta abierta, | y el pueblo sube | a mirar la luna.",
+    "Y cuando echa de menos a alguien, | ella baja. | Sin explicaciones.",
+    "También la libertad | quiere un abrazo."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes la Luna | en Acuario?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ]
+}

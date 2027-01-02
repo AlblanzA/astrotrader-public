@@ -1,0 +1,255 @@
+{
+ "id": "luna-acquario",
+ "lang": "pt",
+ "planet": "luna",
+ "sign": "acquario",
+ "accent": [
+  104,
+  122,
+  255
+ ],
+ "title": [
+  "Lua",
+  "em Aquário"
+ ],
+ "labels": {
+  "place": "Aquário",
+  "placeKeys": "amizade · ideias · ar",
+  "planet": "Lua",
+  "planetKeys": "emoções · instinto · segurança",
+  "t1": "Helenística",
+  "t1Text": "hóspede de Saturno, estável",
+  "t2": "Jyotish",
+  "t2Text": "apegada aos amigos",
+  "psy": "Psicológica",
+  "psyText": "sentir com ar em volta",
+  "eso": "Esotérica",
+  "esoText": "um fio, não uma corrente",
+  "cta1": "Sua Lua está em Aquário?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "crickets",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "g": 0.5
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 1.2,
+   "n": 12,
+   "g": 0.4
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 5.2,
+   "n": 3,
+   "g": 0.5
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.6
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 1.6,
+   "n": 8,
+   "g": 0.3
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and full of wonder, looking far away; the last sentence is lower.",
+  "p2": "Here the friend's call is bright and cheerful, the answer is polite and far away; then the evenings are tender, and the note in the notebook is dry.",
+  "p3": "Here she is quiet and uneasy, slower and slower; the last sentence is simple and sad.",
+  "p4": "Here she tells the most moving moment of the tale: quick and breathless as the woman runs, a smile for the friend, then very close and simple for the last words.",
+  "p5": "Here she is serene and affectionate, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem a Lua em Aquário?",
+    "Devem ter lhe dito | que você parece distante.",
+    "Mas quando sente falta de alguém, | você diz?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez uma mulher | que morava numa torre | com um grande telescópio. | De noite olhava as estrelas. | De dia, o vilarejo.",
+    "Sabia quem estava doente, | quem esperava uma carta. | Mandava sopa e conselhos. | Mas ela nunca descia."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Venha jantar com a gente! | chamava uma amiga. | Vejo vocês melhor daqui, | respondia ela.",
+    "Então, toda noite, | a amiga movia uma lamparina, | três vezes. | Boa noite.",
+    "E ela anotava no caderno: | lamparina, três vezes."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma noite a luz não se acendeu. | Nem na seguinte. | Nem na outra.",
+    "Ela abriu o caderno. | Talvez o vento. | Talvez a neblina. | Talvez ela tenha ido embora.",
+    "Tinha três explicações, | e as mãos frias."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Então ela fechou o caderno. | Desceu correndo as escadas, | atravessou a planície, | e bateu à porta.",
+    "É só que acabou o óleo, | disse a amiga. | Por que você veio?",
+    "Tinha cem razões prontas. | Senti sua falta, disse ela. | E mais nada."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Aquário | é um signo de ar, | domicílio de Saturno.",
+    "A amizade, as ideias, | espaço para respirar.",
+    "E a Lua é emoção, instinto, | a necessidade de se sentir em segurança."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos, | a Lua é hóspede de Saturno. | A alma é firme, justa, | difícil de persuadir.",
+    "Os clássicos da Índia dizem: | apegada aos amigos, | amante das flores, | caminhante incansável."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê a amizade, | a mente clara.",
+    "E uma sombra: | esfriar, | olhar em vez de participar.",
+    "A tradição esotérica | olha esta Lua cheia. | Na Índia costuma ser o dia | em que um fio une | irmãos e irmãs:",
+    "um fio, | não uma corrente."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "A Lua em Aquário | não pede menos liberdade.",
+    "Pede que diga: sinto sua falta."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Agora a porta da torre está aberta, | e o vilarejo sobe | para olhar a lua.",
+    "E quando sente falta de alguém, | ela desce. | Não explica nada.",
+    "A liberdade também | quer um abraço."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem a Lua | em Aquário?",
+    "Escreva a casa dela nos comentários."
+   ]
+  }
+ ]
+}
