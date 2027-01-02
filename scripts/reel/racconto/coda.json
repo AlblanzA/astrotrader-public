@@ -720,10 +720,16 @@
    }
   },
   {
-   "id": "luna-cancro"
+   "id": "luna-cancro",
+   "stato": {
+    "in_lavorazione": "2027-01-02 00:47 UTC"
+   }
   },
   {
-   "id": "luna-leone"
+   "id": "luna-leone",
+   "stato": {
+    "in_lavorazione": "2027-01-02 00:47 UTC"
+   }
   },
   {
    "id": "luna-vergine"
