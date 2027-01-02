@@ -1,0 +1,262 @@
+{
+ "id": "sole-casa3",
+ "lang": "es",
+ "planet": "sole",
+ "house": 3,
+ "accent": [
+  72,
+  226,
+  128
+ ],
+ "title": [
+  "Sol",
+  "en casa 3"
+ ],
+ "labels": {
+  "place": "Casa 3",
+  "placeKeys": "hermanos · vecinos · palabras",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "personas de buen consejo",
+  "t2": "Jyotish",
+  "t2Text": "el valor que se entrena",
+  "psy": "Psicológica",
+  "psyText": "la voz como luz",
+  "eso": "Esotérica",
+  "esoText": "el Sol de visita en la Luna",
+  "cta1": "¿Tienes el Sol en casa 3?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "g": 0.9
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 2.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.4,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 2.0
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.8,
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, airy and full of wonder, as if looking from peak to peak; proud of the elder brother, tender for the boy.",
+  "p2": "Here the three messages are bright and quick, like calls from afar; the grandmother's question is gentle, the last words are small.",
+  "p3": "Here she is tense and hushed, slower and slower; the last words are almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: breathless, failing, trying again, then one clear word; after it, slow relief and deep emotion.",
+  "p5": "Here she is radiant and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en la casa tres?",
+    "Te habrán dicho | que siempre tienes | algo que decir.",
+    "Pero ¿es tuyo, | o lo estás repitiendo?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "En una isla de montañas empinadas | la gente se hablaba silbando, | de una cumbre a otra.",
+    "El mejor de todos | era el hermano mayor de un muchacho. | El muchacho estaba en la cumbre vecina, | y repetía cada palabra."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "El pan está listo. | Ha nacido un niño. | La barca ha vuelto.",
+    "Siempre las palabras de su hermano. | ¿Y tú? le preguntó su abuela. | ¿Tú qué dices? | El muchacho | no supo responder."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una mañana vio | lo que nadie más había visto. | El sendero del acantilado | se había caído al mar.",
+    "Y su hermano | iba caminando por él, | en la niebla."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "No había a quién repetir. | Se llevó los dedos a los labios. | Solo salió aire.",
+    "Lo intentó otra vez. | Y otra. | Entonces su voz | cruzó el valle: | ¡para!",
+    "Su hermano se detuvo. | Luego se volvió hacia las montañas, | y repitió | cada palabra."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa tres | está bajo el horizonte, | junto al punto más profundo | del cielo.",
+    "Hermanos, vecinos, palabras, | viajes cerca de casa.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos veían | personas de buen consejo, | a quienes se confían | los asuntos de las ciudades.",
+    "Los clásicos de la India hablan | de mente aguda, gran fuerza, | y de una casa | que mejora con la práctica."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología dice: brillas | cuando hablas, | cuando aprendes, | cuando unes a la gente.",
+    "Y quien creció a tu lado | ayudó a formar quién eres.",
+    "La tradición esotérica | recuerda la hora. | Con el Sol aquí | se nace | poco después de medianoche:",
+    "el Sol | está de visita en casa de la Luna."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en la casa tres | no te pide hablar más alto.",
+    "Te pide usar tu propia voz."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ahora, cada mañana, | es el muchacho | quien silba primero: | ya salió el sol.",
+    "Su hermano responde. | Luego la cumbre de al lado. | Y la siguiente.",
+    "La luz pasa | de voz en voz."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en la casa tres?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ]
+}

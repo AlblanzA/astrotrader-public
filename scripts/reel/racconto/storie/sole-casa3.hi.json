@@ -1,0 +1,262 @@
+{
+ "id": "sole-casa3",
+ "lang": "hi",
+ "planet": "sole",
+ "house": 3,
+ "accent": [
+  72,
+  226,
+  128
+ ],
+ "title": [
+  "सूर्य",
+  "तृतीय भाव में"
+ ],
+ "labels": {
+  "place": "तीसरा भाव",
+  "placeKeys": "भाई-बहन · पड़ोसी · शब्द",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "अच्छी सलाह देने वाले",
+  "t2": "ज्योतिष",
+  "t2Text": "साहस अभ्यास से आता है",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "स्वर ही प्रकाश है",
+  "eso": "गूढ़",
+  "esoText": "सूर्य चंद्रमा का अतिथि",
+  "cta1": "क्या आपका सूर्य तीसरे भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "g": 0.9
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 2.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.4,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 2.0
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.8,
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, airy and full of wonder, as if looking from peak to peak; proud of the elder brother, tender for the boy.",
+  "p2": "Here the three messages are bright and quick, like calls from afar; the grandmother's question is gentle, the last words are small.",
+  "p3": "Here she is tense and hushed, slower and slower; the last words are almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: breathless, failing, trying again, then one clear word; after it, slow relief and deep emotion.",
+  "p5": "Here she is radiant and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य तीसरे भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आपके पास हमेशा | कहने को कुछ होता है।",
+    "पर क्या वह बात आपकी है, | या आप उसे दोहरा रहे हैं?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "खड़े पहाड़ों वाले एक द्वीप पर | लोग सीटी बजाकर बातें करते थे, | एक चोटी से दूसरी चोटी तक।",
+    "उनमें सबसे अच्छा था | एक लड़के का बड़ा भाई। | लड़का पास की चोटी पर खड़ा होकर | हर शब्द दोहराता था।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "रोटी तैयार है। | एक बच्चा हुआ है। | नाव लौट आई है।",
+    "हमेशा भाई के शब्द। | और तुम? दादी ने पूछा। | तुम क्या कहते हो? | लड़के के पास | कोई जवाब नहीं था।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक सुबह उसने वह देखा | जो किसी और ने नहीं देखा था। | चट्टान वाला रास्ता | टूटकर समुद्र में गिर गया था।",
+    "और उसका भाई | उसी पर चल रहा था, | कोहरे में।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "दोहराने के लिए कोई नहीं था। | उसने उँगलियाँ होंठों पर रखीं। | सिर्फ़ हवा निकली।",
+    "उसने फिर कोशिश की। | और फिर। | तब उसकी आवाज़ | घाटी के पार गई: | रुको!",
+    "उसका भाई रुक गया। | फिर वह पहाड़ों की ओर मुड़ा, | और उसने दोहराया | हर एक शब्द।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में तीसरा भाव | क्षितिज के नीचे है, | आकाश के सबसे गहरे | बिंदु के पास।",
+    "भाई-बहन, पड़ोसी, शब्द, | और छोटी यात्राएँ।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम साथ लाते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों ने देखे | अच्छी सलाह देने वाले लोग, | जिन्हें सौंपे जाते थे | नगरों के काम।",
+    "भारत के शास्त्र बताते हैं | तीव्र बुद्धि, बड़ा बल, | और एक ऐसा भाव | जो अभ्यास से बेहतर होता है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान कहता है: आप चमकते हैं | जब आप बोलते हैं, | जब आप सीखते हैं, | जब आप लोगों को जोड़ते हैं।",
+    "और जो आपके साथ पले-बढ़े, | उन्होंने आपको गढ़ने में मदद की।",
+    "गूढ़ परंपरा | उस घड़ी को याद रखती है। | सूर्य यहाँ हो | तो जन्म होता है | आधी रात के कुछ बाद:",
+    "सूर्य | चंद्रमा के घर अतिथि है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "तीसरे भाव का सूर्य | ऊँचा बोलने को नहीं कहता।",
+    "वह कहता है: अपनी आवाज़ में बोलिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "अब हर सुबह | वही लड़का | सबसे पहले सीटी बजाता है: | सूरज निकल आया।",
+    "उसका भाई जवाब देता है। | फिर पास की चोटी। | और फिर अगली।",
+    "प्रकाश | एक स्वर से दूसरे तक जाता है।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | तीसरे भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ]
+}

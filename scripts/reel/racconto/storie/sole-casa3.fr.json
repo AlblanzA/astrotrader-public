@@ -1,0 +1,262 @@
+{
+ "id": "sole-casa3",
+ "lang": "fr",
+ "planet": "sole",
+ "house": 3,
+ "accent": [
+  72,
+  226,
+  128
+ ],
+ "title": [
+  "Soleil",
+  "en maison 3"
+ ],
+ "labels": {
+  "place": "Maison 3",
+  "placeKeys": "fratrie · voisins · mots",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "des gens de bon conseil",
+  "t2": "Jyotish",
+  "t2Text": "le courage qui s'exerce",
+  "psy": "Psychologique",
+  "psyText": "la voix comme lumière",
+  "eso": "Ésotérique",
+  "esoText": "le Soleil en visite",
+  "cta1": "As-tu le Soleil en maison 3 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "g": 0.9
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 2.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.4,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 2.0
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.8,
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, airy and full of wonder, as if looking from peak to peak; proud of the elder brother, tender for the boy.",
+  "p2": "Here the three messages are bright and quick, like calls from afar; the grandmother's question is gentle, the last words are small.",
+  "p3": "Here she is tense and hushed, slower and slower; the last words are almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: breathless, failing, trying again, then one clear word; after it, slow relief and deep emotion.",
+  "p5": "Here she is radiant and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en maison trois ?",
+    "On t'a sans doute dit | que tu as toujours | quelque chose à dire.",
+    "Mais est-ce à toi, | ou est-ce que tu répètes ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Sur une île aux montagnes abruptes, | les gens se parlaient en sifflant, | d'un sommet à l'autre.",
+    "Le meilleur de tous | était le grand frère d'un garçon. | Le garçon se tenait sur le sommet voisin | et répétait chaque mot."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Le pain est prêt. | Un enfant est né. | Le bateau est rentré.",
+    "Toujours les mots de son frère. | Et toi ? demanda sa grand-mère. | Toi, que dis-tu ? | Le garçon | ne sut que répondre."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Un matin, il vit | ce que personne n'avait vu. | Le sentier de la falaise | était tombé dans la mer.",
+    "Et son frère | marchait dessus, | dans le brouillard."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Il n'y avait personne à répéter. | Il porta ses doigts à ses lèvres. | Il n'en sortit que de l'air.",
+    "Il essaya encore. | Et encore. | Puis sa voix | traversa la vallée : | arrête !",
+    "Son frère s'arrêta. | Puis il se tourna vers les montagnes | et répéta | chaque mot."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison trois | est sous l'horizon, | près du point le plus profond | du ciel.",
+    "La fratrie, les voisins, les mots, | les voyages tout proches.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens voyaient | des gens de bon conseil, | à qui l'on confie | les affaires des cités.",
+    "Les classiques indiens parlent | d'esprit vif, de grande force, | et d'une maison | qui s'améliore avec la pratique."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie dit : tu brilles | quand tu parles, | quand tu apprends, | quand tu relies les gens.",
+    "Et ceux qui ont grandi près de toi | t'ont aidé à devenir toi.",
+    "La tradition ésotérique | se souvient de l'heure. | Avec le Soleil ici, | on naît | peu après minuit :",
+    "le Soleil | est en visite chez la Lune."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en maison trois | ne te demande pas de crier.",
+    "Il te demande ta propre voix."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Maintenant, chaque matin, | c'est le garçon | qui siffle en premier : | le soleil est levé.",
+    "Son frère répond. | Puis le sommet voisin. | Puis le suivant.",
+    "La lumière passe | de voix en voix."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en maison trois ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ]
+}

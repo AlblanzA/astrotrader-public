@@ -1,0 +1,262 @@
+{
+ "id": "sole-casa3",
+ "lang": "ja",
+ "planet": "sole",
+ "house": 3,
+ "accent": [
+  72,
+  226,
+  128
+ ],
+ "title": [
+  "太陽",
+  "第3ハウス"
+ ],
+ "labels": {
+  "place": "第3ハウス",
+  "placeKeys": "きょうだい · 隣人 · 言葉",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "よき助言をする人",
+  "t2": "ジョーティシュ",
+  "t2Text": "勇気は鍛えられる",
+  "psy": "心理",
+  "psyText": "声という光",
+  "eso": "秘教",
+  "esoText": "太陽が月を訪ねる",
+  "cta1": "あなたの太陽は第3ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "g": 0.9
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 2.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.4,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 2.0
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.8,
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, airy and full of wonder, as if looking from peak to peak; proud of the elder brother, tender for the boy.",
+  "p2": "Here the three messages are bright and quick, like calls from afar; the grandmother's question is gentle, the last words are small.",
+  "p3": "Here she is tense and hushed, slower and slower; the last words are almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: breathless, failing, trying again, then one clear word; after it, slow relief and deep emotion.",
+  "p5": "Here she is radiant and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は第三ハウスにありますか。",
+    "きっと言われたでしょう。 | いつも何か | 話している人だ、と。",
+    "でも、それはあなたの言葉ですか。 | それとも、くり返しですか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "けわしい山ばかりの島で、 | 人々は口笛で話していました。 | 山の上から、次の山の上へ。",
+    "一番上手なのは、 | ある少年のお兄さんでした。 | 少年は隣の山に立ち、 | 言葉をすべてくり返しました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "パンが焼けたよ。 | 赤ちゃんが生まれたよ。 | 船が帰ってきたよ。",
+    "いつも、兄の言葉です。 | おまえは？と祖母が聞きました。 | おまえは何を言うの？ | 少年は、 | 答えられませんでした。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある朝、少年は見ました。 | まだ誰も気づいていません。 | 崖の道が、 | 海に崩れ落ちていたのです。",
+    "その道を、 | 兄が歩いていました。 | 霧の中を。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "くり返す言葉は、ありません。 | 少年は指を唇に当てました。 | 出たのは、息だけでした。",
+    "もう一度。 | もう一度。 | すると少年の声が、 | 谷を越えました。 | 止まって！",
+    "兄は、立ち止まりました。 | そして山々のほうを向き、 | くり返しました。 | 弟の言葉を、すべて。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第三ハウスは、 | 地平線の下、 | 空のいちばん深い点の | 隣にあります。",
+    "きょうだい、隣人、言葉、 | 近くへの旅。",
+    "そして太陽は、自分らしさと意志、 | 私たちが持つ光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師が見たのは、 | よき助言をする人。 | 町の大切な仕事を、 | 任される人です。",
+    "インドの古典が語るのは、 | 鋭い知性と、大きな力。 | そしてここは、 | 鍛えるほど良くなる場所だと。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学は言います。 | 話すとき、学ぶとき、 | 人と人をつなぐとき、 | あなたは輝くと。",
+    "そばで育った人も、 | 今のあなたを形づくりました。",
+    "秘教の伝統は、 | その時刻を覚えています。 | ここに太陽がある人は、 | 真夜中を過ぎたころに | 生まれています。",
+    "太陽が、 | 月を訪ねています。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第三ハウスの太陽は、 | 大声を求めません。",
+    "自分の声で、話して。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "今では毎朝、 | 最初に口笛を吹くのは、 | あの少年です。 | 日が昇ったよ、と。",
+    "兄がこたえます。 | それから、隣の山。 | そして、次の山。",
+    "光は、 | 声から声へ伝わる。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 第三ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ]
+}

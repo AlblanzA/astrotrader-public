@@ -1,0 +1,262 @@
+{
+ "id": "sole-casa3",
+ "lang": "it",
+ "planet": "sole",
+ "house": 3,
+ "accent": [
+  72,
+  226,
+  128
+ ],
+ "title": [
+  "Sole",
+  "in casa 3"
+ ],
+ "labels": {
+  "place": "Casa 3",
+  "placeKeys": "fratelli · vicini · parole",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "persone di buon consiglio",
+  "t2": "Jyotish",
+  "t2Text": "il coraggio che si allena",
+  "psy": "Psicologica",
+  "psyText": "la voce come luce",
+  "eso": "Esoterica",
+  "esoText": "il Sole in visita dalla Luna",
+  "cta1": "Hai il Sole in casa 3?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "g": 0.9
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 2.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.4,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 2.0
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.8,
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, airy and full of wonder, as if looking from peak to peak; proud of the elder brother, tender for the boy.",
+  "p2": "Here the three messages are bright and quick, like calls from afar; the grandmother's question is gentle, the last words are small.",
+  "p3": "Here she is tense and hushed, slower and slower; the last words are almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: breathless, failing, trying again, then one clear word; after it, slow relief and deep emotion.",
+  "p5": "Here she is radiant and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in casa tre?",
+    "Ti avranno detto | che hai sempre | qualcosa da dire.",
+    "Ma è tuo, | o lo stai ripetendo?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Su un'isola di montagne ripide | la gente si parlava fischiando, | da una cima all'altra.",
+    "Il più bravo di tutti | era il fratello maggiore di un ragazzo. | Il ragazzo stava sulla cima accanto, | e ripeteva ogni parola."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Il pane è pronto. | È nato un bambino. | La barca è tornata.",
+    "Sempre le parole di suo fratello. | E tu? gli chiese la nonna. | Tu che cosa dici? | Il ragazzo | non seppe rispondere."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una mattina vide | quello che nessuno aveva visto. | Il sentiero sulla scogliera | era crollato in mare.",
+    "E suo fratello | ci stava camminando, | nella nebbia."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Non c'era nessuno da ripetere. | Si portò le dita alle labbra. | Uscì soltanto aria.",
+    "Provò ancora. | E ancora. | Poi la sua voce | attraversò la valle: | fermati!",
+    "Suo fratello si fermò. | Poi si voltò verso i monti, | e ripeté | ogni parola."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa tre | sta sotto l'orizzonte, | accanto al punto più profondo | del cielo.",
+    "Fratelli, vicini, parole, | viaggi vicino a casa.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi vedevano | persone di buon consiglio, | a cui si affidano | gli affari delle città.",
+    "I classici indiani parlano | di mente acuta, grande forza, | e di una casa | che migliora con l'esercizio."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia dice: splendi | quando parli, | quando impari, | quando unisci le persone.",
+    "E chi è cresciuto accanto a te | ha contribuito a formarti.",
+    "La tradizione esoterica | ricorda l'ora. | Con il Sole qui | si nasce | poco dopo la mezzanotte:",
+    "il Sole | è in visita dalla Luna."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in casa tre | non ti chiede di parlare più forte.",
+    "Ti chiede di usare la tua voce."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ora, ogni mattina, | è il ragazzo | a fischiare per primo: | il sole è sorto.",
+    "Suo fratello risponde. | Poi la cima accanto. | E quella dopo.",
+    "La luce passa | di voce in voce."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in casa tre?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "id": "sole-casa3",
+ "lang": "zh",
+ "planet": "sole",
+ "house": 3,
+ "accent": [
+  72,
+  226,
+  128
+ ],
+ "title": [
+  "太陽",
+  "在第3宮"
+ ],
+ "labels": {
+  "place": "第3宮",
+  "placeKeys": "手足 · 鄰里 · 言語",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "善出良策的人",
+  "t2": "吠陀占星",
+  "t2Text": "勇氣可以練就",
+  "psy": "心理",
+  "psyText": "聲音如光",
+  "eso": "秘傳",
+  "esoText": "太陽到月亮家做客",
+  "cta1": "你的太陽在第3宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "g": 0.9
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 2.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.4,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 2.0
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.8,
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, airy and full of wonder, as if looking from peak to peak; proud of the elder brother, tender for the boy.",
+  "p2": "Here the three messages are bright and quick, like calls from afar; the grandmother's question is gentle, the last words are small.",
+  "p3": "Here she is tense and hushed, slower and slower; the last words are almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: breathless, failing, trying again, then one clear word; after it, slow relief and deep emotion.",
+  "p5": "Here she is radiant and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在第三宮嗎？",
+    "人們常說， | 你總是 | 有話要說。",
+    "可是那是你自己的話， | 還是你在重複別人？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "在一座高山聳立的島上， | 人們用口哨說話， | 從一座山頂傳到另一座。",
+    "吹得最好的， | 是一個男孩的哥哥。 | 男孩站在旁邊的山頂上， | 重複每一句話。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "麵包烤好了。 | 有個孩子出生了。 | 船回來了。",
+    "永遠是哥哥的話。 | 那你呢？奶奶問他。 | 你想說什麼？ | 男孩 | 答不上來。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天早晨，他看見了 | 別人都沒看見的事。 | 懸崖邊的小路 | 塌進了海裡。",
+    "而他的哥哥 | 正走在那條路上， | 在大霧裡。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "這一次，沒有話可以重複。 | 他把手指放到嘴邊。 | 只吹出了一口氣。",
+    "他又試了一次。 | 再試一次。 | 然後，他的聲音 | 穿過了山谷： | 停下！",
+    "哥哥停住了。 | 然後他轉向群山， | 重複了 | 弟弟的每一句話。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第三宮 | 在地平線之下， | 緊鄰天空的 | 最深處。",
+    "兄弟姐妹、鄰里、言語， | 還有近處的旅途。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代占星師看到的是 | 善出良策的人， | 城邦的大事 | 都託付給他們。",
+    "印度的經典說到 | 敏銳的頭腦、強大的力量， | 還有一個 | 越練越好的宮位。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學說：你會發光， | 當你說話， | 當你學習， | 當你把人們連在一起。",
+    "和你一起長大的人， | 也塑造了今天的你。",
+    "秘傳的傳統 | 記得那個時辰。 | 太陽在此的人， | 出生在 | 午夜過後不久：",
+    "太陽 | 正在月亮家做客。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第三宮的太陽 | 並不要求你更大聲。",
+    "請用你自己的聲音說話。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "如今，每天早晨， | 都是那個男孩 | 第一個吹響口哨： | 太陽出來了。",
+    "哥哥回應他。 | 然後是旁邊的山頂。 | 然後是下一座。",
+    "光， | 在聲音之間傳遞。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在第三宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ]
+}

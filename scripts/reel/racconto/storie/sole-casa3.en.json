@@ -1,0 +1,262 @@
+{
+ "id": "sole-casa3",
+ "lang": "en",
+ "planet": "sole",
+ "house": 3,
+ "accent": [
+  72,
+  226,
+  128
+ ],
+ "title": [
+  "The Sun",
+  "in the 3rd house"
+ ],
+ "labels": {
+  "place": "3rd house",
+  "placeKeys": "siblings · neighbours · words",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "people of good counsel",
+  "t2": "Jyotish",
+  "t2Text": "courage grows with practice",
+  "psy": "Psychological",
+  "psyText": "the voice as light",
+  "eso": "Esoteric",
+  "esoText": "the Sun visits the Moon",
+  "cta1": "Is your Sun in the 3rd house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.6,
+   "g": 0.9
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 2.6,
+   "g": 0.6
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 3.4,
+   "n": 5,
+   "gap": 0.5,
+   "g": 0.45
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.3,
+   "n": 6,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 2.0
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 1.8,
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "reply",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.3,
+   "g": 0.8
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, airy and full of wonder, as if looking from peak to peak; proud of the elder brother, tender for the boy.",
+  "p2": "Here the three messages are bright and quick, like calls from afar; the grandmother's question is gentle, the last words are small.",
+  "p3": "Here she is tense and hushed, slower and slower; the last words are almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: breathless, failing, trying again, then one clear word; after it, slow relief and deep emotion.",
+  "p5": "Here she is radiant and calm, with a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in the third house?",
+    "You were probably told | that you always have | something to say.",
+    "But is it yours, | or are you repeating it?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "On an island of steep mountains | people talked by whistling, | from one peak to the next.",
+    "The best of them all | was a boy's big brother. | The boy stood on the next peak, | and repeated every word."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "The bread is ready. | A child is born. | The boat is back.",
+    "Always his brother's words. | And you? asked his grandmother. | What do you say? | The boy | had no answer."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One morning he saw | what no one else had seen. | The path along the cliff | had fallen into the sea.",
+    "And his brother | was walking on it, | in the fog."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "There was no one to repeat. | He put his fingers to his lips. | Only air came out.",
+    "He tried again. | And again. | Then his voice | crossed the valley: | stop!",
+    "His brother stopped. | Then he turned to the mountains, | and repeated | every word."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, the third house | lies below the horizon, | next to the deepest point | of the sky.",
+    "Siblings, neighbours, words, | journeys close to home.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers saw | people of good counsel, | trusted with the affairs | of whole cities.",
+    "The Indian classics speak | of a keen mind, great strength, | and a house | that improves with practice."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology says: you shine | when you speak, | when you learn, | when you bring people together.",
+    "And those who grew up beside you | helped shape who you are.",
+    "The esoteric tradition | remembers the hour. | With the Sun here | you are born | soon after midnight:",
+    "the Sun | is visiting the Moon."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in the third house | does not ask you to speak louder.",
+    "It asks you to use your own voice."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Now, every morning, | it is the boy | who whistles first: | the sun is up.",
+    "His brother answers. | Then the next peak. | And the next.",
+    "Light travels | from one voice to another."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in the third house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ]
+}
