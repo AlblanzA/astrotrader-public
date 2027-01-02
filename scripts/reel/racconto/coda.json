@@ -936,10 +936,16 @@
    }
   },
   {
-   "id": "sole-casa4"
+   "id": "sole-casa4",
+   "stato": {
+    "in_lavorazione": "2027-01-02 07:50 UTC"
+   }
   },
   {
-   "id": "sole-casa5"
+   "id": "sole-casa5",
+   "stato": {
+    "in_lavorazione": "2027-01-02 07:50 UTC"
+   }
   },
   {
    "id": "sole-casa6"
