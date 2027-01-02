@@ -1044,10 +1044,16 @@
    }
   },
   {
-   "id": "sole-casa10"
+   "id": "sole-casa10",
+   "stato": {
+    "in_lavorazione": "2027-01-02T10:50Z"
+   }
   },
   {
-   "id": "sole-casa11"
+   "id": "sole-casa11",
+   "stato": {
+    "in_lavorazione": "2027-01-02T10:50Z"
+   }
   },
   {
    "id": "sole-casa12"
