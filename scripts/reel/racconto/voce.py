@@ -71,12 +71,15 @@ while i < len(quiet):
     else: i += 1
 # --- parole riconosciute
 model = ['--model', 'base.en'] if story['lang'] == 'en' else ['--model', 'small', '--language', story['lang']]
-p = subprocess.run(['npx', '--yes', 'hyperframes@0.10.81', 'transcribe', od + '/vo.wav', *model, '--json'], capture_output=True, text=True); ws = []
-for line in (p.stderr + '\n' + p.stdout).splitlines():
-    line = line.strip()
-    if line.startswith('{') and '"words"' in line:
-        try: ws += json.loads(line).get('words', [])
-        except Exception: pass
+def trascrivi(f):
+    p = subprocess.run(['npx', '--yes', 'hyperframes@0.10.81', 'transcribe', f, *model, '--json'], capture_output=True, text=True); r = []
+    for line in (p.stderr + '\n' + p.stdout).splitlines():
+        line = line.strip()
+        if line.startswith('{') and '"words"' in line:
+            try: r += json.loads(line).get('words', [])
+            except Exception: pass
+    return list({(w['start'], w['text']): w for w in r}.values())
+ws = trascrivi(od + '/vo.wav')
 seen = set(); ws = sorted([w for w in ws if not ((w['start'], w['text']) in seen or seen.add((w['start'], w['text'])))], key=lambda w: w['start'])
 norm = lambda s: re.sub(r"[^\w']", '', s.lower())
 allc = [c for s in scenes for c in s['caps']]
@@ -119,6 +122,17 @@ for s, t_ in zip(scenes, TS_):
     s['n'] = n; s['cop'] = round(min(len(mb) / max(1, n), len(mb) / max(1, detto)), 3) if len(B_) > 20 else 1.0
     if mb: fin = mb[-1]
     i0 += n
+# whisper su un testo lungo a volte salta l'ultima frase o un pezzo in mezzo anche se la voce c'è: una scena che sembra letta male si riascolta da sola.
+# Vale la misura migliore fra le due; una coda inventata resta visibile, perché anche qui contano le parole dette in più.
+if story['lang'] != 'hi' and len(B_) > 20:
+    for s, t_ in zip(scenes, TS_):
+        if s['n'] < 6 or s['cop'] >= 0.78: continue
+        try:
+            f = f"{od}/sola.wav"; sf.write(f, np.concatenate([np.zeros(SR // 2, np.float32), a[int(s['v0'] * SR): int(s['v1'] * SR)], np.zeros(SR, np.float32)]), SR)
+            D_ = tok(('' if CJK else ' ').join(w['text'] for w in sorted(trascrivi(f), key=lambda w: w['start'])))
+            m_ = sum(b.size for b in difflib.SequenceMatcher(None, t_, D_, autojunk=False).get_matching_blocks()); c_ = round(min(m_ / len(t_), m_ / max(1, len(D_))), 3)
+            if c_ > s['cop']: print(f"SCENE riascoltata da sola: {s['id']} {s['cop']:.2f} -> {c_:.2f}"); s['cop'] = c_
+        except Exception as e: print('riascolto non riuscito', s['id'], e)
 print('SCENE', ' '.join(f"{s['id']}:{s['cop']:.2f}" for s in scenes))
 ci = 0; snapped = 0
 def voiced_time(v0, v1, frac):
