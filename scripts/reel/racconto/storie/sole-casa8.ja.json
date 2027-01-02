@@ -1,0 +1,278 @@
+{
+ "id": "sole-casa8",
+ "lang": "ja",
+ "planet": "sole",
+ "house": 8,
+ "accent": [
+  178,
+  226,
+  74
+ ],
+ "title": [
+  "太陽",
+  "第8ハウス"
+ ],
+ "labels": {
+  "place": "第8ハウス",
+  "placeKeys": "喪失 · 相続 · 変化",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "父の光は、遠くから",
+  "t2": "ジョーティシュ",
+  "t2Text": "裂け目のなかの太陽",
+  "psy": "心理",
+  "psyText": "ひとつ終わり、ひとつ始まる",
+  "eso": "秘教",
+  "esoText": "傾くのは、また戻るため",
+  "cta1": "あなたの太陽は第8ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.5,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 3.4,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.15
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm respect, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of giant trees, in a voice full of wonder and affection, unhurried.",
+  "p2": "Here the memory is tender: the boy's question is small and curious, the father's answer calm and kind.",
+  "p3": "Here the voice darkens: first hushed alarm, then emptiness; the last question is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: holding her breath, then discovering, moved, with wonder growing at every line.",
+  "p5": "Here she is luminous and at peace, with the little girl's question light as a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は第八ハウスにありますか。",
+    "きっと言われたでしょう。 | 危機から危機へと、 | 渡り歩く人だ、と。",
+    "でも、何かが終わるたびに、 | 何が始まりましたか。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "昔、ひとりの男が、 | 森を守っていました。 | 巨大な木々の森です。 | その前は、 | 父が守っていました。",
+    "どの木も知っていました。 | この森は、 | わたしだ、と彼は言いました。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "ポケットに、松ぼっくりがひとつ。 | 父の最後の贈り物です。 | 固く閉じて、 | 石のようでした。",
+    "いつ開くの？ | 子どもの頃、聞きました。 | その時が来たらね、 | と父は言いました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夏の夜、 | 火が来ました。 | 木から木へ、飛びうつります。 | 朝には、 | 灰だけが残りました。",
+    "彼は座りこみました。 | 黒い幹のあいだに。 | 森がないなら、 | わたしは、誰なのだろう。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "ポケットに手を入れました。 | 松ぼっくりが、開いています。 | 火が、開いたのです。",
+    "手のひらに、種がありました。 | 息のように軽い種。 | 火のあとにだけ | 生まれる木があるのです。",
+    "見わたすと、灰のなかで、 | ほかの実も開いていました。 | 彼はひざをつき、 | 植えはじめました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第八ハウスは、 | 西の空。 | 下っていく空です。",
+    "失うこと、受け継ぐこと、 | 分かち合うもの、 | 私たちを作り直す変化。",
+    "そして太陽は、自分らしさと意志、 | 私たちの光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の文献が読みとるのは、 | 父との | 早い別れ。 | その光は、かすかに届きます。 | 遠くからのように。",
+    "インドでは、 | 裂け目と呼ばれます。 | 秘密、突然の転機。 | ここで太陽は、 | 華やかさを脱ぎます。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学は言います。 | 自分は、危機から生まれる。 | ひとつ終わり、 | ひとつ始まる、と。",
+    "そして、隠れたものに | 心をひかれます。",
+    "秘教の伝統は、 | 時刻を覚えています。 | ここに太陽がある人は、 | 午後の半ばに | 生まれます。",
+    "光が傾くのは、 | また戻るため。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第八ハウスの太陽は、 | 離すなとは言いません。",
+    "もう一度、始めて。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "何年もたって、 | 森は、若い森でした。 | これは、同じ森？ | 女の子が聞きました。",
+    "彼はほほえみ、 | その手にのせました。 | 閉じた松ぼっくりを。",
+    "終わりがすべて | 喪失とは限らない。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 第八ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ]
+}

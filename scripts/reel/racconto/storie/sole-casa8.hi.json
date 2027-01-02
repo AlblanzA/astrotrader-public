@@ -1,0 +1,278 @@
+{
+ "id": "sole-casa8",
+ "lang": "hi",
+ "planet": "sole",
+ "house": 8,
+ "accent": [
+  178,
+  226,
+  74
+ ],
+ "title": [
+  "सूर्य",
+  "अष्टम भाव में"
+ ],
+ "labels": {
+  "place": "आठवाँ भाव",
+  "placeKeys": "हानि · विरासत · बदलाव",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "पिता का प्रकाश, दूर से",
+  "t2": "ज्योतिष",
+  "t2Text": "दरार में सूर्य",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "एक समाप्त, दूसरी शुरू",
+  "eso": "गूढ़",
+  "esoText": "ढलता है ताकि लौट सके",
+  "cta1": "क्या आपका सूर्य आठवें भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.5,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 3.4,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.15
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm respect, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of giant trees, in a voice full of wonder and affection, unhurried.",
+  "p2": "Here the memory is tender: the boy's question is small and curious, the father's answer calm and kind.",
+  "p3": "Here the voice darkens: first hushed alarm, then emptiness; the last question is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: holding her breath, then discovering, moved, with wonder growing at every line.",
+  "p5": "Here she is luminous and at peace, with the little girl's question light as a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य आठवें भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप चलते हैं | एक संकट से दूसरे संकट तक।",
+    "पर जब भी कुछ समाप्त हुआ, | आपके भीतर क्या शुरू हुआ?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक आदमी था | जो एक जंगल की रखवाली करता था, | विशाल पेड़ों का जंगल। | उससे पहले | उसके पिता रखवाली करते थे।",
+    "वह हर पेड़ को जानता था। | यह जंगल, वह कहता, | मैं ही हूँ।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "उसकी जेब में एक शंकुफल था, | पिता का आख़िरी उपहार। | वह बंद था, | पत्थर जैसा कठोर।",
+    "यह कब खुलेगा? | उसने बचपन में पूछा था। | जब समय आएगा, | पिता ने कहा था।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "फिर, गर्मी की एक रात, | आग आई। | वह पेड़ से पेड़ पर कूदती रही। | सुबह तक | बस राख बची थी।",
+    "वह बैठ गया | काले तनों के बीच। | जंगल नहीं रहा, उसने सोचा, | तो मैं कौन हूँ?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "उसने जेब में हाथ डाला। | शंकुफल खुला हुआ था। | उसे आग ने खोला था।",
+    "हथेली पर बीज थे, | साँस जैसे हल्के। | कुछ पेड़ | आग के बाद ही जन्म लेते हैं।",
+    "चारों ओर, राख में, | और शंकुफल भी खुल गए थे। | वह घुटनों के बल बैठा | और बीज बोने लगा।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में आठवाँ भाव | पश्चिम का आकाश है, | जो नीचे उतरता है।",
+    "हानि, विरासत, | जो हम बाँटते हैं, | और वे बदलाव जो हमें नया बनाते हैं।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम साथ लाते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ग्रंथ यहाँ पढ़ते हैं | पिता से | जल्दी दूरी। | उनका प्रकाश मंद पहुँचता है, | जैसे बहुत दूर से।",
+    "भारत में | इसे दरार कहते हैं: | रहस्य, अचानक मोड़। | यहाँ सूर्य | अपना वैभव उतार देता है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान कहता है: | पहचान संकट से जन्म लेती है। | एक समाप्त होती है, | दूसरी शुरू होती है।",
+    "और जो छिपा है, | वह हमें खींचता है।",
+    "गूढ़ परंपरा | उस घड़ी को याद रखती है। | सूर्य यहाँ हो | तो जन्म होता है | दोपहर और शाम के बीच:",
+    "प्रकाश ढलता है | ताकि लौट सके।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "आठवें भाव का सूर्य | थामे रहने को नहीं कहता।",
+    "वह कहता है: फिर से शुरू कीजिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "बरसों बाद, | जंगल फिर से जवान था। | क्या यह वही जंगल है? | एक छोटी बच्ची ने पूछा।",
+    "वह मुस्कुराया, | और उसके हाथ पर रख दिया | एक बंद शंकुफल।",
+    "हर अंत | हानि नहीं होता।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | आठवें भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ]
+}

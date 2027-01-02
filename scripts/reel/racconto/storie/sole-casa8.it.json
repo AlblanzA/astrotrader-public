@@ -1,0 +1,278 @@
+{
+ "id": "sole-casa8",
+ "lang": "it",
+ "planet": "sole",
+ "house": 8,
+ "accent": [
+  178,
+  226,
+  74
+ ],
+ "title": [
+  "Sole",
+  "in casa 8"
+ ],
+ "labels": {
+  "place": "Casa 8",
+  "placeKeys": "perdite · eredità · mutamenti",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "la luce del padre, da lontano",
+  "t2": "Jyotish",
+  "t2Text": "il Sole nella fessura",
+  "psy": "Psicologica",
+  "psyText": "una finisce, un'altra comincia",
+  "eso": "Esoterica",
+  "esoText": "declina per poter tornare",
+  "cta1": "Hai il Sole in casa 8?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.5,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 3.4,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.15
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm respect, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of giant trees, in a voice full of wonder and affection, unhurried.",
+  "p2": "Here the memory is tender: the boy's question is small and curious, the father's answer calm and kind.",
+  "p3": "Here the voice darkens: first hushed alarm, then emptiness; the last question is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: holding her breath, then discovering, moved, with wonder growing at every line.",
+  "p5": "Here she is luminous and at peace, with the little girl's question light as a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in casa otto?",
+    "Ti avranno detto | che passi | da una crisi all'altra.",
+    "Ma ogni volta che qualcosa è finito, | che cosa è cominciato in te?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta un uomo | che custodiva un bosco | di alberi giganti. | Prima di lui | lo custodiva suo padre.",
+    "Li conosceva uno per uno. | Questo bosco, diceva, | sono io."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "In tasca portava una pigna, | l'ultimo dono del padre. | Era chiusa, | dura come pietra.",
+    "Quando si aprirà? | aveva chiesto da bambino. | Quando sarà il momento, | aveva detto il padre."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Poi, una notte d'estate, | arrivò il fuoco. | Saltava da un albero all'altro. | Al mattino | c'era solo cenere.",
+    "Si sedette | fra i tronchi neri. | Se il bosco non c'è più, pensò, | io chi sono?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Mise la mano in tasca. | La pigna era aperta. | L'aveva aperta il fuoco.",
+    "Nel palmo aveva dei semi | leggeri come un respiro. | Certi alberi | nascono solo dopo il fuoco.",
+    "Tutto intorno, nella cenere, | altre pigne si erano aperte. | Si inginocchiò | e cominciò a piantare."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa otto | è il cielo a occidente, | quello che scende.",
+    "Le perdite, le eredità, | ciò che si condivide, | i cambiamenti che ci rifanno nuovi.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "I testi antichi leggono qui | un distacco precoce | dal padre. | La sua luce arriva attenuata, | come da lontano.",
+    "In India | la chiamano la fessura: | segreti, svolte improvvise. | Qui il Sole | mette da parte lo sfarzo."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia dice: | l'identità nasce dalla crisi. | Una finisce, | un'altra comincia.",
+    "E ci attira | ciò che è nascosto.",
+    "La tradizione esoterica | ricorda l'ora. | Con il Sole qui | si nasce | a metà del pomeriggio:",
+    "la luce declina | per poter tornare."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in casa otto | non ti chiede di trattenere.",
+    "Ti chiede di ricominciare."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Anni dopo, | il bosco era giovane. | È sempre lo stesso? | gli chiese una bambina.",
+    "Lui sorrise, | e le posò in mano | una pigna chiusa.",
+    "Non ogni fine | è una perdita."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in casa otto?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ]
+}

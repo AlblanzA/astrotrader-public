@@ -1,0 +1,278 @@
+{
+ "id": "sole-casa8",
+ "lang": "pt",
+ "planet": "sole",
+ "house": 8,
+ "accent": [
+  178,
+  226,
+  74
+ ],
+ "title": [
+  "Sol",
+  "na casa 8"
+ ],
+ "labels": {
+  "place": "Casa 8",
+  "placeKeys": "perdas · heranças · mudanças",
+  "planet": "Sol",
+  "planetKeys": "identidade · vontade · luz",
+  "t1": "Helenística",
+  "t1Text": "a luz do pai, de longe",
+  "t2": "Jyotish",
+  "t2Text": "o Sol na fenda",
+  "psy": "Psicológica",
+  "psyText": "uma termina, outra começa",
+  "eso": "Esotérica",
+  "esoText": "declina para poder voltar",
+  "cta1": "Você tem o Sol na casa 8?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.5,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 3.4,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.15
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm respect, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of giant trees, in a voice full of wonder and affection, unhurried.",
+  "p2": "Here the memory is tender: the boy's question is small and curious, the father's answer calm and kind.",
+  "p3": "Here the voice darkens: first hushed alarm, then emptiness; the last question is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: holding her breath, then discovering, moved, with wonder growing at every line.",
+  "p5": "Here she is luminous and at peace, with the little girl's question light as a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem o Sol na casa oito?",
+    "Devem ter lhe dito | que você vai | de uma crise a outra.",
+    "Mas cada vez que algo terminou, | o que começou em você?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Era uma vez um homem | que cuidava de uma floresta | de árvores gigantes. | Antes dele, | quem cuidava era o pai.",
+    "Ele conhecia uma por uma. | Esta floresta, dizia, | sou eu."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "No bolso ele levava uma pinha, | o último presente do pai. | Estava fechada, | dura como pedra.",
+    "Quando ela vai se abrir? | ele perguntou, ainda menino. | Quando chegar a hora, | o pai respondeu."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Então, numa noite de verão, | veio o fogo. | Saltava de árvore em árvore. | De manhã | só havia cinza.",
+    "Ele se sentou | entre os troncos negros. | Se a floresta acabou, pensou, | quem sou eu?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Pôs a mão no bolso. | A pinha estava aberta. | O fogo a tinha aberto.",
+    "Na palma havia sementes | leves como um sopro. | Certas árvores | só nascem depois do fogo.",
+    "Em volta, na cinza, | outras pinhas tinham se aberto. | Ele se ajoelhou | e começou a plantar."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa oito | é o céu do oeste, | aquele que desce.",
+    "As perdas, as heranças, | o que se partilha, | as mudanças que nos refazem.",
+    "E o Sol é identidade, vontade, | a luz que levamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os textos antigos leem aqui | uma separação precoce | do pai. | A luz dele chega atenuada, | como de longe.",
+    "Na Índia | ela é chamada de fenda: | segredos, viradas repentinas. | Aqui o Sol | deixa de lado o esplendor."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia diz: | a identidade nasce da crise. | Uma termina, | outra começa.",
+    "E nos atrai | o que está escondido.",
+    "A tradição esotérica | lembra a hora. | Com o Sol aqui, | nasce-se | no meio da tarde:",
+    "a luz declina | para poder voltar."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "O Sol na casa oito | não pede que você segure.",
+    "Ele pede que você recomece."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Anos depois, | a floresta era jovem. | É a mesma de antes? | perguntou uma menina.",
+    "Ele sorriu, | e pôs na mão dela | uma pinha fechada.",
+    "Nem todo fim | é uma perda."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem o Sol | na casa oito?",
+    "Escreva o signo dele nos comentários."
+   ]
+  }
+ ]
+}

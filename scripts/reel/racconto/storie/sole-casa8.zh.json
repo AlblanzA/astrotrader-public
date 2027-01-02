@@ -1,0 +1,278 @@
+{
+ "id": "sole-casa8",
+ "lang": "zh",
+ "planet": "sole",
+ "house": 8,
+ "accent": [
+  178,
+  226,
+  74
+ ],
+ "title": [
+  "太陽",
+  "在第8宮"
+ ],
+ "labels": {
+  "place": "第8宮",
+  "placeKeys": "失去 · 遺產 · 轉變",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "父親的光，來自遠方",
+  "t2": "吠陀占星",
+  "t2Text": "裂隙中的太陽",
+  "psy": "心理",
+  "psyText": "一個結束，另一個開始",
+  "eso": "秘傳",
+  "esoText": "低落，是為了歸來",
+  "cta1": "你的太陽在第8宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.5,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 3.4,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.15
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm respect, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of giant trees, in a voice full of wonder and affection, unhurried.",
+  "p2": "Here the memory is tender: the boy's question is small and curious, the father's answer calm and kind.",
+  "p3": "Here the voice darkens: first hushed alarm, then emptiness; the last question is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: holding her breath, then discovering, moved, with wonder growing at every line.",
+  "p5": "Here she is luminous and at peace, with the little girl's question light as a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在第八宮嗎？",
+    "人們常說， | 你總是 | 從一場危機走向另一場。",
+    "可是，每當一件事結束， | 你心裡又開始了什麼？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "從前有一個人， | 守著一片森林， | 林中都是參天巨樹。 | 在他之前， | 守林的是他的父親。",
+    "每一棵樹他都認得。 | 這片森林， | 就是我，他說。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "他口袋裡有一顆松果， | 是父親最後的禮物。 | 它緊緊閉著， | 硬得像石頭。",
+    "它什麼時候會打開？ | 小時候他問過。 | 時候到了就會打開， | 父親說。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "後來，一個夏夜， | 大火來了。 | 火從一棵樹跳到另一棵樹。 | 到了早晨， | 只剩下灰燼。",
+    "他坐下來， | 四周是焦黑的樹幹。 | 森林沒有了，他想， | 那我是誰？"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "他把手伸進口袋。 | 松果打開了。 | 是火把它打開的。",
+    "掌心裡是一粒粒種子， | 輕得像呼吸。 | 有些樹， | 只在大火之後才會誕生。",
+    "四周的灰燼裡， | 別的松果也打開了。 | 他跪下來， | 開始栽種。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第八宮 | 是西方的天空， | 漸漸下沉的地方。",
+    "失去、遺產、 | 與人共有的一切， | 還有讓我們重生的轉變。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古老的典籍在這裡讀到 | 與父親 | 早早的分別。 | 他的光變得微弱， | 彷彿來自遠方。",
+    "在印度， | 人們叫它裂隙： | 祕密，突來的轉折。 | 太陽在這裡， | 放下了它的華麗。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學說： | 自我從危機中誕生。 | 一個結束， | 另一個開始。",
+    "隱藏的事物， | 也吸引著我們。",
+    "秘傳的傳統 | 記得那個時辰。 | 太陽在此的人， | 出生在 | 下午過半的時候：",
+    "光漸漸低落， | 是為了歸來。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第八宮的太陽 | 並不要你緊抓不放。",
+    "它請你重新開始。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "多年以後， | 森林還很年輕。 | 這還是原來的森林嗎？ | 一個小女孩問他。",
+    "他笑了， | 在她的手心裡， | 放了一顆閉著的松果。",
+    "並非每個結束， | 都是失去。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在第八宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ]
+}

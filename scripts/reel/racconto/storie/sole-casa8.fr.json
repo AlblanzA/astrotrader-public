@@ -1,0 +1,278 @@
+{
+ "id": "sole-casa8",
+ "lang": "fr",
+ "planet": "sole",
+ "house": 8,
+ "accent": [
+  178,
+  226,
+  74
+ ],
+ "title": [
+  "Soleil",
+  "en maison 8"
+ ],
+ "labels": {
+  "place": "Maison 8",
+  "placeKeys": "pertes · héritages · mutations",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "la lumière du père, de loin",
+  "t2": "Jyotish",
+  "t2Text": "le Soleil dans la fissure",
+  "psy": "Psychologique",
+  "psyText": "l'une finit, l'autre commence",
+  "eso": "Ésotérique",
+  "esoText": "elle décline pour revenir",
+  "cta1": "As-tu le Soleil en maison 8 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.5,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 3.4,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.15
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm respect, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of giant trees, in a voice full of wonder and affection, unhurried.",
+  "p2": "Here the memory is tender: the boy's question is small and curious, the father's answer calm and kind.",
+  "p3": "Here the voice darkens: first hushed alarm, then emptiness; the last question is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: holding her breath, then discovering, moved, with wonder growing at every line.",
+  "p5": "Here she is luminous and at peace, with the little girl's question light as a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en maison huit ?",
+    "On t'a sans doute dit | que tu vas | de crise en crise.",
+    "Mais chaque fois qu'une chose a fini, | qu'est-ce qui a commencé en toi ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois un homme | qui gardait une forêt | d'arbres géants. | Avant lui, | c'était son père.",
+    "Il les connaissait un par un. | Cette forêt, disait-il, | c'est moi."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Dans sa poche, une pomme de pin, | le dernier cadeau de son père. | Elle était fermée, | dure comme la pierre.",
+    "Quand va-t-elle s'ouvrir ? | avait-il demandé, enfant. | Quand ce sera l'heure, | avait dit son père."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Puis, une nuit d'été, | le feu est venu. | Il sautait d'arbre en arbre. | Au matin, | il n'y avait que des cendres.",
+    "Il s'est assis | parmi les troncs noirs. | Si la forêt n'est plus, pensa-t-il, | qui suis-je ?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Il a mis la main dans sa poche. | La pomme de pin était ouverte. | Le feu l'avait ouverte.",
+    "Dans sa paume, des graines | légères comme un souffle. | Certains arbres | ne naissent qu'après le feu.",
+    "Tout autour, dans la cendre, | d'autres s'étaient ouvertes. | Il s'est agenouillé | et s'est mis à planter."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison huit, | c'est le ciel de l'ouest, | celui qui descend.",
+    "Les pertes, les héritages, | ce que l'on partage, | les changements qui nous refont.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les textes anciens lisent ici | une séparation précoce | du père. | Sa lumière arrive voilée, | comme de loin.",
+    "En Inde, | on l'appelle la fissure : | secrets, tournants soudains. | Ici, le Soleil | laisse de côté sa splendeur."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie dit : | l'identité naît de la crise. | L'une finit, | une autre commence.",
+    "Et ce qui est caché | nous attire.",
+    "La tradition ésotérique | se souvient de l'heure. | Avec le Soleil ici, | on naît | au milieu de l'après-midi :",
+    "la lumière décline | pour pouvoir revenir."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en maison huit | ne te demande pas de retenir.",
+    "Il te demande de recommencer."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Des années plus tard, | la forêt était jeune. | Est-ce la même ? | demanda une petite fille.",
+    "Il a souri, | et lui a mis dans la main | une pomme de pin fermée.",
+    "Toute fin | n'est pas une perte."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en maison huit ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ]
+}

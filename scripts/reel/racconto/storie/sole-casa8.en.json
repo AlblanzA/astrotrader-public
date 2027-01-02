@@ -1,0 +1,278 @@
+{
+ "id": "sole-casa8",
+ "lang": "en",
+ "planet": "sole",
+ "house": 8,
+ "accent": [
+  178,
+  226,
+  74
+ ],
+ "title": [
+  "The Sun",
+  "in the 8th house"
+ ],
+ "labels": {
+  "place": "8th house",
+  "placeKeys": "endings · inheritance · change",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "a father's light, from afar",
+  "t2": "Jyotish",
+  "t2Text": "the Sun in the fissure",
+  "psy": "Psychological",
+  "psyText": "one ends, another begins",
+  "eso": "Esoteric",
+  "esoText": "it declines so it can return",
+  "cta1": "Is your Sun in the 8th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.5,
+   "n": 2,
+   "g": 0.35
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p3",
+    1
+   ],
+   "g": 1.0
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 3,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 3.4,
+   "n": 2,
+   "g": 0.25
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p5",
+    2
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.15
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm respect, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of giant trees, in a voice full of wonder and affection, unhurried.",
+  "p2": "Here the memory is tender: the boy's question is small and curious, the father's answer calm and kind.",
+  "p3": "Here the voice darkens: first hushed alarm, then emptiness; the last question is almost a whisper.",
+  "p4": "Here she tells the most intense moment of the tale: holding her breath, then discovering, moved, with wonder growing at every line.",
+  "p5": "Here she is luminous and at peace, with the little girl's question light as a smile; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in the eighth house?",
+    "You were probably told | that you go | from one crisis to the next.",
+    "But each time something ended, | what began in you?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a man | who kept a forest | of giant trees. | His father had kept it | before him.",
+    "He knew them one by one. | This forest, he said, | is who I am."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "In his pocket he carried a cone, | his father's last gift. | It was closed, | hard as stone.",
+    "When will it open? | he had asked as a boy. | When it is time, | his father had said."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Then, one summer night, | the fire came. | It leapt from tree to tree. | By morning | there was only ash.",
+    "He sat down | among the black trunks. | If the forest is gone, he thought, | who am I?"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "He put his hand in his pocket. | The cone was open. | The fire had opened it.",
+    "In his palm lay seeds | as light as breath. | Some trees | are born only after fire.",
+    "All around, in the ash, | other cones had opened. | He knelt down | and began to plant."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, the eighth house | is the western sky, | on its way down.",
+    "Loss, inheritance, | what we share, | the changes that remake us.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient texts read here | an early distance | from the father. | His light arrives dimmed, | as if from afar.",
+    "In India | they call it the fissure: | secrets, sudden turns. | Here the Sun | sets its splendour aside."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology says: | identity is born from crisis. | One ends, | another begins.",
+    "And it is drawn | to what is hidden.",
+    "The esoteric tradition | remembers the hour. | With the Sun here | you are born | in the middle of the afternoon:",
+    "the light declines | so that it can return."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in the eighth house | does not ask you to hold on.",
+    "It asks you to begin again."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Years later, | the forest was young. | Is it the same one? | a little girl asked him.",
+    "He smiled, | and placed in her hand | a closed cone.",
+    "Not every ending | is a loss."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in the eighth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ]
+}
