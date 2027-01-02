@@ -1116,10 +1116,16 @@
    }
   },
   {
-   "id": "sole-toro"
+   "id": "sole-toro",
+   "stato": {
+    "in_lavorazione": "2027-01-02 12:47 UTC"
+   }
   },
   {
-   "id": "sole-gemelli"
+   "id": "sole-gemelli",
+   "stato": {
+    "in_lavorazione": "2027-01-02 12:47 UTC"
+   }
   },
   {
    "id": "sole-cancro"
