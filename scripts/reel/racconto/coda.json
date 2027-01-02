@@ -1080,10 +1080,16 @@
    }
   },
   {
-   "id": "sole-casa12"
+   "id": "sole-casa12",
+   "stato": {
+    "in_lavorazione": "2027-01-02T11:46Z"
+   }
   },
   {
-   "id": "sole-ariete"
+   "id": "sole-ariete",
+   "stato": {
+    "in_lavorazione": "2027-01-02T11:46Z"
+   }
   },
   {
    "id": "sole-toro"
