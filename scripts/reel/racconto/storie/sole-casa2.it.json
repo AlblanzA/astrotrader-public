@@ -1,0 +1,266 @@
+{
+ "id": "sole-casa2",
+ "lang": "it",
+ "planet": "sole",
+ "house": 2,
+ "accent": [
+  56,
+  164,
+  255
+ ],
+ "title": [
+  "Sole",
+  "in casa 2"
+ ],
+ "labels": {
+  "place": "Casa 2",
+  "placeKeys": "beni · risorse · valore",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "guadagnarsi da vivere da soli",
+  "t2": "Jyotish",
+  "t2Text": "beni che il re può togliere",
+  "psy": "Psicologica",
+  "psyText": "ciò che hai, chi sei",
+  "eso": "Esoterica",
+  "esoText": "una luce dietro la porta",
+  "cta1": "Hai il Sole in casa 2?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.0,
+   "n": 4,
+   "gap": 1.2,
+   "g": 0.14
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.16
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 9,
+   "g": 0.55
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.25
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.3,
+   "n": 4,
+   "gap": 0.8,
+   "g": 0.16
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 2.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and admiring, a little amused by the man who never starts.",
+  "p2": "Here the child's question is light and curious, the man's answer is certain; then the seasons pass slowly and the last sentence falls.",
+  "p3": "Here she starts firm and fast, like boots on stone, then everything stops: slow, bare, very quiet.",
+  "p4": "Here she tells the most moving moment of the tale: the child is shy and hopeful, then wonder grows, slow and close, until the light arrives.",
+  "p5": "Here she is joyful and calm, with a smile; the king is solemn, the child's laugh is in her voice; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in casa due?",
+    "Ti avranno detto | che ti misuri | con quello che hai.",
+    "Ma se domani sparisse tutto, | che cosa ti resterebbe?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "C'era una volta un uomo | che faceva mosaici. | Il suo paese gli aveva dato | una grande parete nuda, | e lui le aveva promesso un sole.",
+    "Ma prima voleva | abbastanza oro. | Lo teneva in un forziere, | e tutti ammiravano il forziere."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Quando cominci? | gli chiese una bambina. | Quando ne avrò abbastanza, | disse lui.",
+    "Passarono le stagioni. | Il forziere era pieno. | La parete era ancora grigia."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Poi arrivarono gli uomini del re. | Il re voleva l'oro. | Presero il forziere.",
+    "Lui si sedette per terra. | Adesso non sono nessuno, | pensò."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "La bambina entrò | con il grembiule pieno | di piatti rotti. | Questi vanno bene?",
+    "Lui prese un coccio. | E le sue mani | sapevano dove andava.",
+    "Lavorò tutta la notte. | Poi il mattino | entrò dalla finestra, | e la parete si accese."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa due | è la fascia di cielo | che sorge subito dopo la prima.",
+    "Ciò che ci sostiene: | i beni, le risorse, | le cose a cui diamo valore.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi vedevano | persone miti, | che si guadagnano da vivere da sole. | La strada è lenta | e piena di ostacoli.",
+    "I classici indiani parlano | di grandi beni, | che il re | può portare via."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede uno specchio: | quello che hai | diventa chi sei.",
+    "E un modo di crescere: | scoprire i talenti | che nessuno può contare.",
+    "La tradizione esoterica | ricorda l'ora. | Con il Sole qui | si nasce | nella seconda parte della notte:",
+    "una luce | dietro la porta."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in casa due | non ti chiede di avere meno.",
+    "Ti chiede che cosa nessuno può toglierti."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ora la gente viene da lontano | a vedere il sole | di piatti rotti.",
+    "Venne anche il re. | Quanto vale? | chiese. | La bambina si mise a ridere.",
+    "Anche l'oro | ha bisogno di luce per essere visto."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in casa due?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ]
+}

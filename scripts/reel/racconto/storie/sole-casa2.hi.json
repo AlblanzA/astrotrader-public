@@ -1,0 +1,266 @@
+{
+ "id": "sole-casa2",
+ "lang": "hi",
+ "planet": "sole",
+ "house": 2,
+ "accent": [
+  56,
+  164,
+  255
+ ],
+ "title": [
+  "सूर्य",
+  "द्वितीय भाव में"
+ ],
+ "labels": {
+  "place": "दूसरा भाव",
+  "placeKeys": "संपत्ति · संसाधन · मूल्य",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "अपनी जीविका स्वयं कमाना",
+  "t2": "ज्योतिष",
+  "t2Text": "धन जो राजा ले सकता है",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "जो है, वही पहचान",
+  "eso": "गूढ़",
+  "esoText": "द्वार के पीछे प्रकाश",
+  "cta1": "क्या आपका सूर्य दूसरे भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.0,
+   "n": 4,
+   "gap": 1.2,
+   "g": 0.14
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.16
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 9,
+   "g": 0.55
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.25
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.3,
+   "n": 4,
+   "gap": 0.8,
+   "g": 0.16
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 2.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and admiring, a little amused by the man who never starts.",
+  "p2": "Here the child's question is light and curious, the man's answer is certain; then the seasons pass slowly and the last sentence falls.",
+  "p3": "Here she starts firm and fast, like boots on stone, then everything stops: slow, bare, very quiet.",
+  "p4": "Here she tells the most moving moment of the tale: the child is shy and hopeful, then wonder grows, slow and close, until the light arrives.",
+  "p5": "Here she is joyful and calm, with a smile; the king is solemn, the child's laugh is in her voice; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य दूसरे भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप ख़ुद को | अपनी चीज़ों से नापते हैं।",
+    "पर अगर कल सब चला जाए, | तो आपके पास क्या बचेगा?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक आदमी था | जो पच्चीकारी करता था। | नगर ने उसे दी थी | एक बड़ी, सूनी दीवार, | और उसने उस पर सूरज बनाने का वादा किया था।",
+    "पर पहले उसे चाहिए था | पर्याप्त सोना। | वह उसे एक संदूक में रखता, | और सब उस संदूक को सराहते।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "तुम कब शुरू करोगे? | एक छोटी लड़की ने पूछा। | जब मेरे पास काफ़ी होगा, | उसने कहा।",
+    "मौसम बीतते गए। | संदूक भर गया। | दीवार अब भी सूनी थी।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "फिर राजा के सिपाही आए। | राजा को सोना चाहिए था। | वे संदूक ले गए।",
+    "वह ज़मीन पर बैठ गया। | अब मैं कुछ भी नहीं, | उसने सोचा।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "लड़की अंदर आई, | उसके आँचल में थीं | टूटी हुई थालियाँ। | क्या ये चलेंगी?",
+    "उसने एक टुकड़ा उठाया। | और उसके हाथ | उसकी जगह जानते थे।",
+    "उसने सारी रात काम किया। | फिर सुबह | खिड़की से अंदर आई, | और दीवार जगमगा उठी।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में दूसरा भाव | आकाश की वह पट्टी है | जो पहले भाव के ठीक बाद उगती है।",
+    "जो हमें सहारा देता है: | संपत्ति, संसाधन, | वे चीज़ें जिन्हें हम मूल्य देते हैं।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम साथ लाते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों ने देखे | सौम्य लोग, | जो अपनी जीविका स्वयं कमाते हैं। | राह धीमी है, | और बाधाओं से भरी।",
+    "भारत के शास्त्र बताते हैं | बड़ी संपत्ति, | जिसे राजा | छीन सकता है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान एक दर्पण देखता है: | जो आपके पास है, | वही आपकी पहचान बन जाता है।",
+    "और बढ़ने का एक रास्ता: | वे गुण खोजना | जिन्हें कोई गिन न सके।",
+    "गूढ़ परंपरा | उस घड़ी को याद रखती है। | सूर्य यहाँ हो | तो जन्म होता है | रात के दूसरे हिस्से में:",
+    "द्वार के पीछे | एक प्रकाश।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "दूसरे भाव का सूर्य | कम रखने को नहीं कहता।",
+    "वह पूछता है: आपसे क्या छीना नहीं जा सकता?"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "अब लोग दूर-दूर से आते हैं | टूटी थालियों का | सूरज देखने।",
+    "राजा भी आया। | इसका मोल क्या है? | उसने पूछा। | लड़की बस हँस पड़ी।",
+    "सोने को भी | दिखने के लिए प्रकाश चाहिए।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | दूसरे भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ]
+}

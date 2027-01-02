@@ -1,0 +1,266 @@
+{
+ "id": "sole-casa2",
+ "lang": "en",
+ "planet": "sole",
+ "house": 2,
+ "accent": [
+  56,
+  164,
+  255
+ ],
+ "title": [
+  "The Sun",
+  "in the 2nd house"
+ ],
+ "labels": {
+  "place": "2nd house",
+  "placeKeys": "goods · resources · worth",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "a living earned alone",
+  "t2": "Jyotish",
+  "t2Text": "goods the king may take",
+  "psy": "Psychological",
+  "psyText": "what you have, who you are",
+  "eso": "Esoteric",
+  "esoText": "a light behind the door",
+  "cta1": "Is your Sun in the 2nd house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.0,
+   "n": 4,
+   "gap": 1.2,
+   "g": 0.14
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.16
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 9,
+   "g": 0.55
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.25
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.3,
+   "n": 4,
+   "gap": 0.8,
+   "g": 0.16
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 2.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and admiring, a little amused by the man who never starts.",
+  "p2": "Here the child's question is light and curious, the man's answer is certain; then the seasons pass slowly and the last sentence falls.",
+  "p3": "Here she starts firm and fast, like boots on stone, then everything stops: slow, bare, very quiet.",
+  "p4": "Here she tells the most moving moment of the tale: the child is shy and hopeful, then wonder grows, slow and close, until the light arrives.",
+  "p5": "Here she is joyful and calm, with a smile; the king is solemn, the child's laugh is in her voice; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in the second house?",
+    "You were probably told | that you measure yourself | by what you have.",
+    "But if it were all gone tomorrow, | what would you still have?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "There was once a man | who made mosaics. | His town had given him | a great bare wall, | and he had promised it a sun.",
+    "But first he wanted | enough gold. | He kept it in a chest, | and everyone admired the chest."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "When will you begin? | asked a little girl. | When I have enough, | he said.",
+    "Seasons went by. | The chest was full. | The wall was still grey."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Then the king's men came. | The king wanted gold. | They took the chest.",
+    "He sat down on the floor. | Now I am nobody, | he thought."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "The girl came in | with her apron full | of broken plates. | Will these do?",
+    "He picked up a piece. | And his hands | knew where it went.",
+    "He worked all night. | Then morning | came through the window, | and the wall lit up."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, the second house | is the strip of sky | that rises right after the first.",
+    "What sustains us: | goods, resources, | the things we value.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers saw | gentle people | who earn their own living. | The road is slow, | and full of obstacles.",
+    "The Indian classics speak | of great possessions, | which the king | may take away."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees a mirror: | what you have | becomes who you are.",
+    "And a way to grow: | finding the talents | no one can count.",
+    "The esoteric tradition | remembers the hour. | With the Sun here | you are born | in the second half of the night:",
+    "a light | behind the door."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in the second house | does not ask you to own less.",
+    "It asks you what no one can take away."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Now people come from far away | to see the sun | of broken plates.",
+    "The king came too. | How much is it worth? | he asked. | The girl just laughed.",
+    "Even gold | needs light to be seen."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in the second house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ]
+}

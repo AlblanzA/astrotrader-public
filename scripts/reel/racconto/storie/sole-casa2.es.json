@@ -1,0 +1,266 @@
+{
+ "id": "sole-casa2",
+ "lang": "es",
+ "planet": "sole",
+ "house": 2,
+ "accent": [
+  56,
+  164,
+  255
+ ],
+ "title": [
+  "Sol",
+  "en casa 2"
+ ],
+ "labels": {
+  "place": "Casa 2",
+  "placeKeys": "bienes · recursos · valor",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "ganarse la vida por sí mismo",
+  "t2": "Jyotish",
+  "t2Text": "bienes que el rey puede quitar",
+  "psy": "Psicológica",
+  "psyText": "lo que tienes, quién eres",
+  "eso": "Esotérica",
+  "esoText": "una luz tras la puerta",
+  "cta1": "¿Tienes el Sol en casa 2?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.0,
+   "n": 4,
+   "gap": 1.2,
+   "g": 0.14
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.16
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 9,
+   "g": 0.55
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.25
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.3,
+   "n": 4,
+   "gap": 0.8,
+   "g": 0.16
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 2.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and admiring, a little amused by the man who never starts.",
+  "p2": "Here the child's question is light and curious, the man's answer is certain; then the seasons pass slowly and the last sentence falls.",
+  "p3": "Here she starts firm and fast, like boots on stone, then everything stops: slow, bare, very quiet.",
+  "p4": "Here she tells the most moving moment of the tale: the child is shy and hopeful, then wonder grows, slow and close, until the light arrives.",
+  "p5": "Here she is joyful and calm, with a smile; the king is solemn, the child's laugh is in her voice; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en la casa dos?",
+    "Te habrán dicho | que te mides | por lo que tienes.",
+    "Pero si mañana desapareciera todo, | ¿qué te quedaría?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Había una vez un hombre | que hacía mosaicos. | Su pueblo le había dado | una gran pared desnuda, | y él le había prometido un sol.",
+    "Pero antes quería | suficiente oro. | Lo guardaba en un cofre, | y todos admiraban el cofre."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "¿Cuándo vas a empezar? | le preguntó una niña. | Cuando tenga suficiente, | dijo él.",
+    "Pasaron las estaciones. | El cofre estaba lleno. | La pared seguía gris."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Entonces llegaron los hombres del rey. | El rey quería oro. | Se llevaron el cofre.",
+    "Él se sentó en el suelo. | Ahora no soy nadie, | pensó."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "La niña entró | con el delantal lleno | de platos rotos. | ¿Estos sirven?",
+    "Él tomó un pedazo. | Y sus manos | supieron dónde iba.",
+    "Trabajó toda la noche. | Luego la mañana | entró por la ventana, | y la pared se encendió."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, la casa dos | es la franja de cielo | que sale justo después de la primera.",
+    "Lo que nos sostiene: | los bienes, los recursos, | las cosas que valoramos.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Los astrólogos antiguos veían | personas apacibles, | que se ganan el sustento solas. | El camino es lento | y está lleno de obstáculos.",
+    "Los clásicos de la India hablan | de grandes bienes, | que el rey | puede quitar."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve un espejo: | lo que tienes | se vuelve quien eres.",
+    "Y una forma de crecer: | descubrir los talentos | que nadie puede contar.",
+    "La tradición esotérica | recuerda la hora. | Con el Sol aquí | se nace | en la segunda mitad de la noche:",
+    "una luz | tras la puerta."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en la casa dos | no te pide tener menos.",
+    "Te pregunta qué no te pueden quitar."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ahora la gente viene de lejos | a ver el sol | de platos rotos.",
+    "También vino el rey. | ¿Cuánto vale? | preguntó. | La niña se echó a reír.",
+    "También el oro | necesita luz para verse."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en la casa dos?",
+    "Escribe su signo en los comentarios."
+   ]
+  }
+ ]
+}

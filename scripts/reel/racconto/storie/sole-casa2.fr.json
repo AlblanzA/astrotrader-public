@@ -1,0 +1,266 @@
+{
+ "id": "sole-casa2",
+ "lang": "fr",
+ "planet": "sole",
+ "house": 2,
+ "accent": [
+  56,
+  164,
+  255
+ ],
+ "title": [
+  "Soleil",
+  "en maison 2"
+ ],
+ "labels": {
+  "place": "Maison 2",
+  "placeKeys": "biens · ressources · valeur",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "gagner seul de quoi vivre",
+  "t2": "Jyotish",
+  "t2Text": "des biens que le roi peut ôter",
+  "psy": "Psychologique",
+  "psyText": "ce que tu as, qui tu es",
+  "eso": "Ésotérique",
+  "esoText": "une lumière derrière la porte",
+  "cta1": "As-tu le Soleil en maison 2 ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "birds",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p1",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 1.0,
+   "n": 4,
+   "gap": 1.2,
+   "g": 0.14
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 0.4,
+   "n": 5,
+   "g": 0.16
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p2",
+    1
+   ],
+   "to": [
+    "p3",
+    0
+   ],
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 9,
+   "g": 0.55
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.22
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.3,
+   "n": 4,
+   "g": 0.25
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 1.3,
+   "n": 4,
+   "gap": 0.8,
+   "g": 0.16
+  },
+  {
+   "k": "crickets",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "p4",
+    2
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    2
+   ],
+   "delay": 2.2
+  },
+  {
+   "k": "birds",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.3,
+   "g": 0.6
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale, warm and admiring, a little amused by the man who never starts.",
+  "p2": "Here the child's question is light and curious, the man's answer is certain; then the seasons pass slowly and the last sentence falls.",
+  "p3": "Here she starts firm and fast, like boots on stone, then everything stops: slow, bare, very quiet.",
+  "p4": "Here she tells the most moving moment of the tale: the child is shy and hopeful, then wonder grows, slow and close, until the light arrives.",
+  "p5": "Here she is joyful and calm, with a smile; the king is solemn, the child's laugh is in her voice; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en maison deux ?",
+    "On t'a sans doute dit | que tu te mesures | à ce que tu as.",
+    "Mais si demain tout disparaissait, | que te resterait-il ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il était une fois un homme | qui faisait des mosaïques. | Sa ville lui avait donné | un grand mur nu, | et il lui avait promis un soleil.",
+    "Mais d'abord il voulait | assez d'or. | Il le gardait dans un coffre, | et tous admiraient le coffre."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Quand vas-tu commencer ? | demanda une petite fille. | Quand j'en aurai assez, | dit-il.",
+    "Les saisons passèrent. | Le coffre était plein. | Le mur était toujours gris."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Puis vinrent les hommes du roi. | Le roi voulait de l'or. | Ils prirent le coffre.",
+    "Il s'assit par terre. | Maintenant je ne suis personne, | pensa-t-il."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "La petite fille entra, | le tablier plein | d'assiettes cassées. | Ça peut aller ?",
+    "Il prit un morceau. | Et ses mains | savaient où il allait.",
+    "Il travailla toute la nuit. | Puis le matin | entra par la fenêtre, | et le mur s'illumina."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, la maison deux | est la bande de ciel | qui se lève juste après la première.",
+    "Ce qui nous soutient : | les biens, les ressources, | ce à quoi nous tenons.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Les astrologues anciens voyaient | des gens doux, | qui gagnent seuls leur vie. | La route est lente | et pleine d'obstacles.",
+    "Les classiques indiens parlent | de grands biens, | que le roi | peut reprendre."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit un miroir : | ce que tu as | devient qui tu es.",
+    "Et une façon de grandir : | découvrir les talents | que nul ne peut compter.",
+    "La tradition ésotérique | se souvient de l'heure. | Avec le Soleil ici, | on naît | dans la seconde moitié de la nuit :",
+    "une lumière | derrière la porte."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en maison deux | ne te demande pas d'avoir moins.",
+    "Il te demande ce que nul ne peut ôter."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Maintenant on vient de loin | voir le soleil | d'assiettes cassées.",
+    "Le roi vint aussi. | Combien vaut-il ? | demanda-t-il. | La petite fille éclata de rire.",
+    "Même l'or | a besoin de lumière pour être vu."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en maison deux ?",
+    "Écris son signe en commentaire."
+   ]
+  }
+ ]
+}
