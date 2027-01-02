@@ -1,0 +1,255 @@
+{
+ "id": "sole-ariete",
+ "lang": "zh",
+ "planet": "sole",
+ "sign": "ariete",
+ "accent": [
+  255,
+  92,
+  44
+ ],
+ "title": [
+  "太陽",
+  "在白羊座"
+ ],
+ "labels": {
+  "place": "白羊座",
+  "placeKeys": "開端 · 衝勁 · 勇氣",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "光從這裡開始增長",
+  "t2": "吠陀占星",
+  "t2Text": "喜歡移動的力量",
+  "psy": "心理",
+  "psyText": "開始的意志",
+  "eso": "秘傳",
+  "esoText": "黃道從這裡開始",
+  "cta1": "你的太陽在白羊座嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of an ancient spring rite, hushed and wondering, then bright when the girl is chosen.",
+  "p2": "Here she is quick and lively, out of breath with the running; the cry of the girl is proud and joyful.",
+  "p3": "Here the voice drops, still and surprised; the old woman speaks kindly, without any reproach.",
+  "p4": "Here she tells the most intense moment of the tale: tired at first, then very low, slow and close, as if blowing on an ember.",
+  "p5": "Here she is moved and full of light, like a dawn that spreads from house to house; the last sentence is warm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在白羊座嗎？",
+    "人們常說， | 你總是第一個 | 開始的人。",
+    "可是，你點燃的火， | 是誰讓它一直亮著？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "春天的第一天， | 在一片黑色岩石的土地上， | 人們熄滅了所有的火。",
+    "然後，有人要跑到火山， | 把新的火帶回家。 | 那一年，大家選了她， | 跑得最快的女孩。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "她把一塊火炭放進陶罐， | 跑了起來。 | 跑過青苔，越過溪流， | 比風還快。",
+    "我是第一！她喊道。 | 從來沒有人 | 這麼快就回來。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "老婆婆掀開了蓋子。 | 裡面 | 只有灰。",
+    "你跑得很好，她說。 | 可是火炭需要呼吸。 | 它也需要柴。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "於是她又往山上走， | 在黑暗裡， | 拖著疲倦的雙腿。",
+    "這一次，每走一百步， | 她就停下來。 | 她輕輕地吹一吹火炭， | 再給它一根小樹枝。",
+    "她好想跑。 | 她停下來，又吹了吹。 | 而那塊火炭， | 一直醒著。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，白羊座 | 是第一個星座： | 屬火，是火星的廟。",
+    "開端、衝勁、 | 勇氣。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "在古代占星師眼中， | 太陽在這裡入旺： | 從這一點開始， | 白晝越來越長， | 溫暖也隨之增長。",
+    "在印度，它同樣入旺， | 在好幾個地區， | 新年就從這裡開始。 | 經典說到才幹， | 也說到對遠行的喜愛。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學看到的是 | 開始的意志： | 勇氣、主動， | 直率地做自己。",
+    "陰影面：把一切 | 都當成比賽。",
+    "秘傳的傳統 | 注視著春分。 | 白天和黑夜 | 一樣長：",
+    "然後，光 | 開始增長。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "白羊座的太陽 | 並不要你搶第一。",
+    "它請你做完你點燃的事。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "天亮時，她回到了家。 | 全村的人 | 都在黑暗中等著。",
+    "她掀開了蓋子。 | 就從那一塊火炭， | 家家戶戶都點亮了燈火。",
+    "火花 | 需要柴薪。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在白羊座嗎？",
+    "在評論裡寫下它的宮位。"
+   ]
+  }
+ ]
+}

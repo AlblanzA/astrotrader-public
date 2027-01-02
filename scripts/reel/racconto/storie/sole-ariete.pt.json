@@ -1,0 +1,255 @@
+{
+ "id": "sole-ariete",
+ "lang": "pt",
+ "planet": "sole",
+ "sign": "ariete",
+ "accent": [
+  255,
+  92,
+  44
+ ],
+ "title": [
+  "Sol",
+  "em Áries"
+ ],
+ "labels": {
+  "place": "Áries",
+  "placeKeys": "início · impulso · coragem",
+  "planet": "Sol",
+  "planetKeys": "identidade · vontade · luz",
+  "t1": "Helenística",
+  "t1Text": "a luz começa a crescer",
+  "t2": "Jyotish",
+  "t2Text": "força que gosta de se mover",
+  "psy": "Psicológica",
+  "psyText": "a vontade de começar",
+  "eso": "Esotérica",
+  "esoText": "o zodíaco começa aqui",
+  "cta1": "Você tem o Sol em Áries?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of an ancient spring rite, hushed and wondering, then bright when the girl is chosen.",
+  "p2": "Here she is quick and lively, out of breath with the running; the cry of the girl is proud and joyful.",
+  "p3": "Here the voice drops, still and surprised; the old woman speaks kindly, without any reproach.",
+  "p4": "Here she tells the most intense moment of the tale: tired at first, then very low, slow and close, as if blowing on an ember.",
+  "p5": "Here she is moved and full of light, like a dawn that spreads from house to house; the last sentence is warm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem o Sol em Áries?",
+    "Devem ter lhe dito | que você sempre começa | antes de todo mundo.",
+    "Mas quem mantém aceso | o que você acendeu?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "No primeiro dia da primavera, | em uma terra de pedra negra, | todos os fogos eram apagados.",
+    "Depois alguém corria ao vulcão | para buscar o fogo novo. | Naquele ano escolheram a ela, | a mais rápida de todos."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Ela pôs uma brasa em um pote de barro | e correu. | Pelo musgo, sobre os riachos, | mais rápida que o vento.",
+    "Sou a primeira! gritou. | Ninguém | jamais tinha voltado tão cedo."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "A velha levantou a tampa. | Dentro | só havia cinza.",
+    "Você correu bem, disse ela. | Mas uma brasa precisa de sopro. | E precisa de lenha."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Então ela subiu de novo, | no escuro, | com as pernas cansadas.",
+    "Desta vez, a cada cem passos, | ela parava. | Soprava a brasa, devagar. | Dava a ela um graveto.",
+    "Tinha vontade de correr. | Parava, e soprava outra vez. | E a brasa | continuava acordada."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, Áries | é o primeiro signo: | fogo, domicílio de Marte.",
+    "Início, impulso, | coragem.",
+    "E o Sol é identidade, vontade, | a luz que levamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para os astrólogos antigos | o Sol aqui se exalta: | a partir deste ponto | os dias se alongam, | e o calor cresce com eles.",
+    "Também na Índia ele se exalta, | e em várias regiões | aqui começa o ano novo. | Os clássicos falam de habilidade, | e de amor pelas viagens."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia vê | a vontade de começar: | coragem, iniciativa, | um jeito direto de ser quem se é.",
+    "A sombra: viver tudo | como uma disputa.",
+    "A tradição esotérica | olha o equinócio. | O dia e a noite | são iguais:",
+    "depois a luz | começa a crescer."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "O Sol em Áries | não pede que você vença.",
+    "Pede que termine o que acende."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ela voltou para casa ao amanhecer. | A vila inteira | esperava no escuro.",
+    "Ela levantou a tampa. | E daquela única brasa | cada casa tirou a sua luz.",
+    "Uma faísca | pede lenha."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem o Sol | em Áries?",
+    "Escreva a casa dele nos comentários."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "sole-ariete",
+ "lang": "hi",
+ "planet": "sole",
+ "sign": "ariete",
+ "accent": [
+  255,
+  92,
+  44
+ ],
+ "title": [
+  "सूर्य",
+  "मेष राशि में"
+ ],
+ "labels": {
+  "place": "मेष",
+  "placeKeys": "आरंभ · आवेग · साहस",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "प्रकाश बढ़ने लगता है",
+  "t2": "ज्योतिष",
+  "t2Text": "शक्ति जो चलना चाहती है",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "शुरू करने की इच्छाशक्ति",
+  "eso": "गूढ़",
+  "esoText": "राशिचक्र यहीं से शुरू",
+  "cta1": "क्या आपका सूर्य मेष में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of an ancient spring rite, hushed and wondering, then bright when the girl is chosen.",
+  "p2": "Here she is quick and lively, out of breath with the running; the cry of the girl is proud and joyful.",
+  "p3": "Here the voice drops, still and surprised; the old woman speaks kindly, without any reproach.",
+  "p4": "Here she tells the most intense moment of the tale: tired at first, then very low, slow and close, as if blowing on an ember.",
+  "p5": "Here she is moved and full of light, like a dawn that spreads from house to house; the last sentence is warm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य मेष में है?",
+    "आपसे शायद कहा गया होगा | कि शुरुआत में | आप हमेशा सबसे आगे रहते हैं।",
+    "पर जो आग आपने जलाई, | उसे जलाए कौन रखता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "वसंत के पहले दिन, | काले पत्थरों के देश में, | सारी आग बुझा दी जाती थी।",
+    "फिर कोई ज्वालामुखी तक दौड़ता | और नई आग घर लाता। | उस साल उसे चुना गया, | जो सबसे तेज़ दौड़ती थी।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "उसने मिट्टी की हाँडी में एक अंगारा रखा | और दौड़ पड़ी। | काई पर, झरनों के पार, | हवा से भी तेज़।",
+    "मैं सबसे पहले आई! वह चिल्लाई। | इतनी जल्दी | कभी कोई नहीं लौटा था।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "बूढ़ी अम्मा ने ढक्कन उठाया। | अंदर | सिर्फ़ राख थी।",
+    "तुम अच्छा दौड़ीं, उन्होंने कहा। | पर अंगारे को साँस चाहिए। | और उसे लकड़ी भी चाहिए।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "तो वह फिर ऊपर चढ़ी, | अँधेरे में, | थके हुए पैरों से।",
+    "इस बार, हर सौ क़दम पर, | वह रुकती थी। | अंगारे पर धीरे से फूँकती, | और उसे एक टहनी देती।",
+    "उसका मन दौड़ने को करता था। | वह रुकती, और फिर फूँकती। | और अंगारा | जागता रहा।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में मेष | पहली राशि है: | अग्नि तत्व, मंगल की स्वराशि।",
+    "आरंभ, आवेग, | साहस।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम लिए चलते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों के लिए | सूर्य यहाँ उच्च का है: | इसी बिंदु से | दिन बड़े होने लगते हैं, | और गर्माहट भी बढ़ती है।",
+    "भारत में भी सूर्य यहाँ उच्च है, | और कई प्रदेशों में | नया साल यहीं से शुरू होता है। | शास्त्र योग्यता की बात करते हैं, | और यात्रा से प्रेम की।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान यहाँ देखता है | शुरू करने की इच्छाशक्ति: | साहस, पहल, | सीधे ढंग से स्वयं होना।",
+    "छाया: हर बात को | होड़ बना देना।",
+    "गूढ़ परंपरा | विषुव को देखती है। | दिन और रात | बराबर होते हैं:",
+    "फिर प्रकाश | बढ़ने लगता है।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "मेष का सूर्य | पहला आने को नहीं कहता।",
+    "वह कहता है: जो जलाया, उसे पूरा कीजिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह भोर में घर लौटी। | पूरा गाँव | अँधेरे में इंतज़ार कर रहा था।",
+    "उसने ढक्कन उठाया। | और उस एक अंगारे से | हर घर ने अपनी रोशनी ली।",
+    "चिंगारी को | लकड़ी चाहिए।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | मेष में है?",
+    "टिप्पणी में उसका भाव लिखिए।"
+   ]
+  }
+ ]
+}

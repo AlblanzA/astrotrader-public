@@ -1,0 +1,255 @@
+{
+ "id": "sole-ariete",
+ "lang": "it",
+ "planet": "sole",
+ "sign": "ariete",
+ "accent": [
+  255,
+  92,
+  44
+ ],
+ "title": [
+  "Sole",
+  "in Ariete"
+ ],
+ "labels": {
+  "place": "Ariete",
+  "placeKeys": "inizio · slancio · coraggio",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "la luce comincia a crescere",
+  "t2": "Jyotish",
+  "t2Text": "una forza che ama muoversi",
+  "psy": "Psicologica",
+  "psyText": "la volontà di cominciare",
+  "eso": "Esoterica",
+  "esoText": "lo zodiaco comincia qui",
+  "cta1": "Hai il Sole in Ariete?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of an ancient spring rite, hushed and wondering, then bright when the girl is chosen.",
+  "p2": "Here she is quick and lively, out of breath with the running; the cry of the girl is proud and joyful.",
+  "p3": "Here the voice drops, still and surprised; the old woman speaks kindly, without any reproach.",
+  "p4": "Here she tells the most intense moment of the tale: tired at first, then very low, slow and close, as if blowing on an ember.",
+  "p5": "Here she is moved and full of light, like a dawn that spreads from house to house; the last sentence is warm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in Ariete?",
+    "Ti avranno detto | che cominci sempre tu, | prima di tutti.",
+    "Ma chi tiene acceso | ciò che hai acceso tu?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Il primo giorno di primavera, | in una terra di pietra nera, | si spegnevano tutti i fuochi.",
+    "Poi qualcuno correva al vulcano | a prendere il fuoco nuovo. | Quell'anno scelsero lei, | la più veloce di tutti."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Mise una brace in un vaso d'argilla | e corse. | Sul muschio, sopra i ruscelli, | più veloce del vento.",
+    "Sono la prima! gridò. | Nessuno | era mai tornato così presto."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "La vecchia alzò il coperchio. | Dentro | c'era soltanto cenere.",
+    "Hai corso bene, le disse. | Ma una brace ha bisogno di respiro. | E ha bisogno di legna."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Così risalì, | nel buio, | con le gambe stanche.",
+    "Stavolta, ogni cento passi, | si fermava. | Soffiava sulla brace, piano. | Le dava un rametto.",
+    "Aveva voglia di correre. | Si fermava, e soffiava ancora. | E la brace | restava sveglia."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia l'Ariete | è il primo segno: | fuoco, domicilio di Marte.",
+    "Inizio, slancio, | coraggio.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Per gli astrologi antichi | qui il Sole è esaltato: | da questo punto in poi | le giornate si allungano, | e il calore cresce con loro.",
+    "Anche in India è esaltato, | e in varie regioni | qui comincia l'anno nuovo. | I classici parlano di abilità, | e di amore per i viaggi."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia vede | la volontà di cominciare: | coraggio, iniziativa, | un modo diretto di essere sé stessi.",
+    "L'ombra: vivere tutto | come una gara.",
+    "La tradizione esoterica | guarda l'equinozio. | Il giorno e la notte | sono uguali:",
+    "poi la luce | comincia a crescere."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in Ariete | non ti chiede di vincere la gara.",
+    "Ti chiede di finire ciò che accendi."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Tornò a casa all'alba. | Tutto il villaggio | aspettava al buio.",
+    "Lei alzò il coperchio. | E da quella sola brace | ogni casa prese la sua luce.",
+    "Una scintilla | chiede legna."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in Ariete?",
+    "Scrivi la sua casa nei commenti."
+   ]
+  }
+ ]
+}

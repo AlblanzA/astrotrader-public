@@ -1,0 +1,255 @@
+{
+ "id": "sole-ariete",
+ "lang": "es",
+ "planet": "sole",
+ "sign": "ariete",
+ "accent": [
+  255,
+  92,
+  44
+ ],
+ "title": [
+  "Sol",
+  "en Aries"
+ ],
+ "labels": {
+  "place": "Aries",
+  "placeKeys": "inicio · impulso · valor",
+  "planet": "Sol",
+  "planetKeys": "identidad · voluntad · luz",
+  "t1": "Helenística",
+  "t1Text": "la luz empieza a crecer",
+  "t2": "Jyotish",
+  "t2Text": "una fuerza que ama moverse",
+  "psy": "Psicológica",
+  "psyText": "la voluntad de empezar",
+  "eso": "Esotérica",
+  "esoText": "el zodíaco empieza aquí",
+  "cta1": "¿Tienes el Sol en Aries?",
+  "cta2": "Carta natal gratis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Spanish woman in her forties, native Spanish speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of an ancient spring rite, hushed and wondering, then bright when the girl is chosen.",
+  "p2": "Here she is quick and lively, out of breath with the running; the cry of the girl is proud and joyful.",
+  "p3": "Here the voice drops, still and surprised; the old woman speaks kindly, without any reproach.",
+  "p4": "Here she tells the most intense moment of the tale: tired at first, then very low, slow and close, as if blowing on an ember.",
+  "p5": "Here she is moved and full of light, like a dawn that spreads from house to house; the last sentence is warm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "¿Tienes el Sol en Aries?",
+    "Te habrán dicho | que siempre empiezas tú, | antes que nadie.",
+    "Pero ¿quién mantiene encendido | lo que tú encendiste?",
+    "Te cuento una historia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "El primer día de primavera, | en una tierra de piedra negra, | se apagaban todos los fuegos.",
+    "Luego alguien corría al volcán | a buscar el fuego nuevo. | Aquel año la eligieron a ella, | la más rápida de todos."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Puso una brasa en una vasija de barro | y corrió. | Por el musgo, sobre los arroyos, | más rápida que el viento.",
+    "¡Soy la primera! gritó. | Nadie | había vuelto nunca tan pronto."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "La anciana levantó la tapa. | Dentro | solo había ceniza.",
+    "Has corrido bien, le dijo. | Pero una brasa necesita aliento. | Y necesita leña."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Así que volvió a subir, | en la oscuridad, | con las piernas cansadas.",
+    "Esta vez, cada cien pasos, | se detenía. | Soplaba la brasa, despacio. | Le daba una ramita.",
+    "Tenía ganas de correr. | Se detenía, y volvía a soplar. | Y la brasa | seguía despierta."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrología, Aries | es el primer signo: | fuego, domicilio de Marte.",
+    "Inicio, impulso, | valor.",
+    "Y el Sol es identidad, voluntad, | la luz que llevamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Para los astrólogos antiguos | el Sol está aquí exaltado: | desde este punto | los días se alargan, | y el calor crece con ellos.",
+    "También en la India está exaltado, | y en varias regiones | aquí empieza el año nuevo. | Los clásicos hablan de habilidad, | y de amor por los viajes."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicología ve | la voluntad de empezar: | valentía, iniciativa, | una forma directa de ser uno mismo.",
+    "La sombra: vivirlo todo | como una carrera.",
+    "La tradición esotérica | mira el equinoccio. | El día y la noche | son iguales:",
+    "luego la luz | empieza a crecer."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "El Sol en Aries | no te pide ganar la carrera.",
+    "Te pide terminar lo que enciendes."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Volvió a casa al amanecer. | Todo el pueblo | esperaba a oscuras.",
+    "Ella levantó la tapa. | Y de aquella única brasa | cada casa tomó su luz.",
+    "Una chispa | pide leña."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "¿Tienes el Sol | en Aries?",
+    "Escribe su casa en los comentarios."
+   ]
+  }
+ ]
+}

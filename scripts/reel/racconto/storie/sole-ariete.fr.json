@@ -1,0 +1,255 @@
+{
+ "id": "sole-ariete",
+ "lang": "fr",
+ "planet": "sole",
+ "sign": "ariete",
+ "accent": [
+  255,
+  92,
+  44
+ ],
+ "title": [
+  "Soleil",
+  "en Bélier"
+ ],
+ "labels": {
+  "place": "Bélier",
+  "placeKeys": "début · élan · courage",
+  "planet": "Soleil",
+  "planetKeys": "identité · volonté · lumière",
+  "t1": "Hellénistique",
+  "t1Text": "la lumière commence à croître",
+  "t2": "Jyotish",
+  "t2Text": "une force qui aime bouger",
+  "psy": "Psychologique",
+  "psyText": "la volonté de commencer",
+  "eso": "Ésotérique",
+  "esoText": "le zodiaque commence ici",
+  "cta1": "As-tu le Soleil en Bélier ?",
+  "cta2": "Thème natal gratuit",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature French woman in her forties, native French speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of an ancient spring rite, hushed and wondering, then bright when the girl is chosen.",
+  "p2": "Here she is quick and lively, out of breath with the running; the cry of the girl is proud and joyful.",
+  "p3": "Here the voice drops, still and surprised; the old woman speaks kindly, without any reproach.",
+  "p4": "Here she tells the most intense moment of the tale: tired at first, then very low, slow and close, as if blowing on an ember.",
+  "p5": "Here she is moved and full of light, like a dawn that spreads from house to house; the last sentence is warm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "As-tu le Soleil en Bélier ?",
+    "On t'a sans doute dit | que tu commences toujours | avant tout le monde.",
+    "Mais qui garde allumé | ce que tu as allumé ?",
+    "Je te raconte une histoire."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Le premier jour du printemps, | sur une terre de pierre noire, | on éteignait tous les feux.",
+    "Puis quelqu'un courait au volcan | chercher le feu nouveau. | Cette année-là, on la choisit, elle, | la plus rapide de tous."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Elle mit une braise dans un pot d'argile | et courut. | Sur la mousse, sur les ruisseaux, | plus vite que le vent.",
+    "Je suis la première ! cria-t-elle. | Personne | n'était jamais revenu si tôt."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "La vieille femme leva le couvercle. | Dedans, | il n'y avait que de la cendre.",
+    "Tu as bien couru, dit-elle. | Mais une braise a besoin de souffle. | Et elle a besoin de bois."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Alors elle remonta, | dans le noir, | les jambes lourdes.",
+    "Cette fois, tous les cent pas, | elle s'arrêtait. | Elle soufflait dessus, doucement. | Elle lui donnait une brindille.",
+    "Elle avait envie de courir. | Elle s'arrêtait, et soufflait encore. | Et la braise | restait éveillée."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "En astrologie, le Bélier | est le premier signe : | feu, domicile de Mars.",
+    "Début, élan, | courage.",
+    "Et le Soleil, c'est l'identité, la volonté, | la lumière que l'on porte."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Pour les astrologues anciens, | le Soleil est ici exalté : | à partir de ce point, | les jours s'allongent, | et la chaleur grandit avec eux.",
+    "En Inde aussi, il est exalté, | et dans plusieurs régions, | la nouvelle année commence ici. | Les classiques parlent d'habileté, | et du goût du voyage."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psychologie voit | la volonté de commencer : | courage, initiative, | une façon directe d'être soi.",
+    "L'ombre : tout vivre | comme une compétition.",
+    "La tradition ésotérique | regarde l'équinoxe. | Le jour et la nuit | sont égaux :",
+    "puis la lumière | commence à grandir."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Le Soleil en Bélier | ne te demande pas de gagner.",
+    "Il te demande d'aller au bout."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Elle rentra à l'aube. | Tout le village | attendait dans le noir.",
+    "Elle leva le couvercle. | Et de cette seule braise, | chaque maison prit sa lumière.",
+    "Une étincelle | demande du bois."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "As-tu le Soleil | en Bélier ?",
+    "Écris sa maison en commentaire."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "sole-ariete",
+ "lang": "ja",
+ "planet": "sole",
+ "sign": "ariete",
+ "accent": [
+  255,
+  92,
+  44
+ ],
+ "title": [
+  "太陽",
+  "牡羊座"
+ ],
+ "labels": {
+  "place": "牡羊座",
+  "placeKeys": "始まり · 勢い · 勇気",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "ここから光が増す",
+  "t2": "ジョーティシュ",
+  "t2Text": "動くことを好む力",
+  "psy": "心理",
+  "psyText": "始める意志",
+  "eso": "秘教",
+  "esoText": "黄道はここから始まる",
+  "cta1": "あなたの太陽は牡羊座？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of an ancient spring rite, hushed and wondering, then bright when the girl is chosen.",
+  "p2": "Here she is quick and lively, out of breath with the running; the cry of the girl is proud and joyful.",
+  "p3": "Here the voice drops, still and surprised; the old woman speaks kindly, without any reproach.",
+  "p4": "Here she tells the most intense moment of the tale: tired at first, then very low, slow and close, as if blowing on an ember.",
+  "p5": "Here she is moved and full of light, like a dawn that spreads from house to house; the last sentence is warm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は牡羊座にありますか。",
+    "きっと言われたでしょう。 | いつも、いちばん先に | 始める人だと。",
+    "でも、あなたがつけた火を、 | 誰が守っているのでしょう。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "春の最初の日、 | 黒い岩の国では、 | すべての火を消しました。",
+    "そして誰かが火山へ走り、 | 新しい火を持ち帰るのです。 | その年に選ばれたのは、 | いちばん足の速い娘でした。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "娘は、火の種を土の壺に入れて、 | 走りました。 | 苔の上を、小川を越えて、 | 風よりも速く。",
+    "いちばんよ、と娘は叫びました。 | こんなに早く戻った人は、 | 今まで誰もいませんでした。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "おばあさんが、ふたを開けました。 | 中にあったのは、 | 灰だけでした。",
+    "よく走ったね、と言いました。 | でも、火の種には息がいる。 | それから、薪もいるんだよ。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "娘は、もう一度登りました。 | 暗い道を、 | 疲れた足で。",
+    "今度は、百歩ごとに、 | 立ち止まりました。 | そっと、息を吹きかけて、 | 小枝を一本、あげました。",
+    "走りたくなります。 | でも止まって、また息を吹きます。 | 火の種は、 | ずっと起きていました。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で牡羊座は、 | 最初のサイン。 | 火のサインで、火星のドミサイルです。",
+    "始まり、勢い、 | 勇気。",
+    "そして太陽は、自分らしさと意志、 | 私たちの光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師にとって、 | 太陽はここで高揚します。 | この場所から、 | 昼が長くなり、 | 暖かさも増していくのです。",
+    "インドでも太陽は高揚し、 | いくつもの地方で、 | ここから新しい年が始まります。 | 古典が語るのは、有能さと、 | 旅を好む心。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学が見るのは、 | 始める意志。 | 勇気と、自分から動く力、 | まっすぐに自分であること。",
+    "影は、すべてを | 競争にしてしまうこと。",
+    "秘教の伝統は、 | 春分を見つめます。 | 昼と夜の長さが、 | 同じになる日。",
+    "そこから、光が | 増していきます。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "牡羊座の太陽は、 | 一番を求めません。",
+    "つけた火を、最後まで。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "夜明けに、娘は帰りました。 | 村のみんなが、 | 暗闇の中で待っていました。",
+    "娘が、ふたを開けました。 | そのたったひとつの火の種から、 | どの家にも明かりがともりました。",
+    "火花には、 | 薪がいります。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 牡羊座ですか。",
+    "コメントにハウスを書いてください。"
+   ]
+  }
+ ]
+}

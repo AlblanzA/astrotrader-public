@@ -1,0 +1,255 @@
+{
+ "id": "sole-ariete",
+ "lang": "en",
+ "planet": "sole",
+ "sign": "ariete",
+ "accent": [
+  255,
+  92,
+  44
+ ],
+ "title": [
+  "The Sun",
+  "in Aries"
+ ],
+ "labels": {
+  "place": "Aries",
+  "placeKeys": "beginning · impulse · courage",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "the light begins to grow",
+  "t2": "Jyotish",
+  "t2Text": "strength that loves to move",
+  "psy": "Psychological",
+  "psyText": "the will to begin",
+  "eso": "Esoteric",
+  "esoText": "the zodiac starts here",
+  "cta1": "Is your Sun in Aries?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of an ancient spring rite, hushed and wondering, then bright when the girl is chosen.",
+  "p2": "Here she is quick and lively, out of breath with the running; the cry of the girl is proud and joyful.",
+  "p3": "Here the voice drops, still and surprised; the old woman speaks kindly, without any reproach.",
+  "p4": "Here she tells the most intense moment of the tale: tired at first, then very low, slow and close, as if blowing on an ember.",
+  "p5": "Here she is moved and full of light, like a dawn that spreads from house to house; the last sentence is warm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in Aries?",
+    "You were probably told | that you are always the first | to begin.",
+    "But who keeps alight | what you have lit?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "On the first day of spring, | in a land of black stone, | they put out every fire.",
+    "Then someone ran to the volcano | to bring home the new one. | That year they chose her, | the fastest of all."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "She laid an ember in a clay pot, | and ran. | Over the moss, over the streams, | faster than the wind.",
+    "I am the first! she cried. | No one | had ever come back so soon."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "The old woman lifted the lid. | Inside | there was only ash.",
+    "You ran well, she said. | But an ember needs breath. | And it needs wood."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "So she climbed back up, | in the dark, | on tired legs.",
+    "This time, every hundred steps, | she stopped. | She blew on it, softly. | She gave it a twig.",
+    "She wanted to run. | She stopped, and blew again. | And the ember | stayed awake."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, Aries | is the first sign: | fire, the domicile of Mars.",
+    "Beginnings, impulse, | courage.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "For the ancient astrologers | the Sun is exalted here: | from this point on | the days grow longer, | and the warmth grows with them.",
+    "In India too it is exalted, | and in several regions | the new year begins here. | The classics speak of skill, | and a love of travel."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology sees | the will to begin: | courage, initiative, | a direct way of being yourself.",
+    "The shadow: living everything | as a race.",
+    "The esoteric tradition | watches the equinox. | Day and night | are equal:",
+    "then the light | begins to gain."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in Aries | does not ask you to be first.",
+    "It asks you to finish what you light."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "She came home at dawn. | The whole village | was waiting in the dark.",
+    "She lifted the lid. | And from that one ember | every house took its light.",
+    "A spark | needs wood."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in Aries?",
+    "Write its house in the comments."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "sole-ariete",
+ "lang": "ru",
+ "planet": "sole",
+ "sign": "ariete",
+ "accent": [
+  255,
+  92,
+  44
+ ],
+ "title": [
+  "Солнце",
+  "в Овне"
+ ],
+ "labels": {
+  "place": "Овен",
+  "placeKeys": "начало · порыв · смелость",
+  "planet": "Солнце",
+  "planetKeys": "личность · воля · свет",
+  "t1": "Эллинистическая",
+  "t1Text": "свет начинает расти",
+  "t2": "Джйотиш",
+  "t2Text": "сила, что любит движение",
+  "psy": "Психологическая",
+  "psyText": "воля начинать",
+  "eso": "Эзотерическая",
+  "esoText": "отсюда начинается зодиак",
+  "cta1": "Ваше Солнце в Овне?",
+  "cta2": "Натальная карта бесплатно",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "wind",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 1.6,
+   "n": 10,
+   "g": 0.5
+  },
+  {
+   "k": "water",
+   "from": [
+    "p2",
+    0
+   ],
+   "to": [
+    "p2",
+    1
+   ],
+   "g": 0.3
+  },
+  {
+   "k": "stones",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 0.3,
+   "n": 1,
+   "g": 0.3
+  },
+  {
+   "k": "wind",
+   "from": [
+    "p3",
+    0
+   ],
+   "to": [
+    "p4",
+    1
+   ],
+   "g": 0.35
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    0
+   ],
+   "delay": 0.2,
+   "n": 6,
+   "g": 0.35
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    1
+   ],
+   "to": [
+    "place",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.3
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p5",
+    1
+   ],
+   "delay": 0.6,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p5",
+    1
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    2
+   ],
+   "delay": 0.2,
+   "g": 0.4
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.9,
+ "voce_desc": "A mature Russian woman in her forties, native Russian speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady, with a quiet joy.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale of an ancient spring rite, hushed and wondering, then bright when the girl is chosen.",
+  "p2": "Here she is quick and lively, out of breath with the running; the cry of the girl is proud and joyful.",
+  "p3": "Here the voice drops, still and surprised; the old woman speaks kindly, without any reproach.",
+  "p4": "Here she tells the most intense moment of the tale: tired at first, then very low, slow and close, as if blowing on an ember.",
+  "p5": "Here she is moved and full of light, like a dawn that spreads from house to house; the last sentence is warm and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "У вас Солнце в Овне?",
+    "Вам наверняка говорили, | что вы всегда начинаете | раньше всех.",
+    "Но кто хранит огонь, | который вы зажгли?",
+    "Я расскажу вам одну историю."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "В первый день весны, | в краю чёрного камня, | гасили все огни.",
+    "Потом кто-то бежал к вулкану | за новым огнём. | В тот год выбрали её, | самую быструю из всех."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Она положила уголёк в глиняный горшок | и побежала. | По мху, через ручьи, | быстрее ветра.",
+    "Я первая! крикнула она. | Никто | ещё не возвращался так скоро."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Старая женщина подняла крышку. | Внутри | была только зола.",
+    "Ты хорошо бежала, сказала она. | Но угольку нужно дыхание. | И ещё ему нужны дрова."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "И она снова пошла наверх, | в темноте, | на усталых ногах.",
+    "Теперь через каждые сто шагов | она останавливалась. | Тихо дула на уголёк. | Давала ему веточку.",
+    "Ей хотелось бежать. | Она останавливалась и снова дула. | И уголёк | не засыпал."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "В астрологии Овен — | первый знак: | огонь, обитель Марса.",
+    "Начало, порыв, | смелость.",
+    "А Солнце — это личность, воля, | свет, который мы несём."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Для древних астрологов | Солнце здесь в экзальтации: | с этой точки | дни становятся длиннее, | и тепло растёт вместе с ними.",
+    "И в Индии оно в экзальтации, | а в ряде областей | здесь начинается новый год. | Классики говорят об умении | и о любви к странствиям."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Психология видит | волю начинать: | смелость, инициативу, | прямоту в том, чтобы быть собой.",
+    "Тень: вся жизнь | как состязание.",
+    "Эзотерическая традиция | смотрит на равноденствие. | День и ночь | равны:",
+    "а потом свет | начинает расти."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Солнце в Овне | не просит быть первым.",
+    "Оно просит довести огонь до дома."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Она вернулась на рассвете. | Вся деревня | ждала в темноте.",
+    "Она подняла крышку. | И от одного этого уголька | каждый дом взял свой свет.",
+    "Искре | нужны дрова."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Ваше Солнце | в Овне?",
+    "Напишите его дом в комментариях."
+   ]
+  }
+ ]
+}
