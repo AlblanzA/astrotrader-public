@@ -1,0 +1,272 @@
+{
+ "id": "sole-casa6",
+ "lang": "en",
+ "planet": "sole",
+ "house": 6,
+ "accent": [
+  255,
+  132,
+  48
+ ],
+ "title": [
+  "The Sun",
+  "in the 6th house"
+ ],
+ "labels": {
+  "place": "6th house",
+  "placeKeys": "work · health · habits",
+  "planet": "Sun",
+  "planetKeys": "identity · will · light",
+  "t1": "Hellenistic",
+  "t1Text": "toil, or fullness",
+  "t2": "Jyotish",
+  "t2Text": "victory over rivals",
+  "psy": "Psychological",
+  "psyText": "rest is part of the task",
+  "eso": "Esoteric",
+  "esoText": "when the lamps are lit",
+  "cta1": "Is your Sun in the 6th house?",
+  "cta2": "Free birth chart",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.2,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 2.0,
+   "n": 5,
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.8,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 1,
+   "g": 0.8
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.2,
+   "n": 9,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.0,
+   "g": 0.7
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.85,
+ "voce_desc": "A mature woman in her forties, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale with wonder, festive and bright; then her voice goes down, closer and lower, with respect for the man below.",
+  "p2": "Here the cook is kind and simple, the man's answer quick and dry; the last sentence is quiet and a little sad.",
+  "p3": "Here the tension grows: low and worried, a little faster; then the last words fall slowly, one after the other.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper in the dark, then surprise, then deep warmth; the captain speaks gently.",
+  "p5": "Here she is luminous and rested, slow and full of wonder; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Is your Sun in the sixth house?",
+    "You were probably told | that you live to work.",
+    "But who looks after you, | while you look after everything?",
+    "Let me tell you a story."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "A great white ship | was crossing the ocean. | On deck, a thousand lights. | People were dancing.",
+    "Far below, under the water, | one man fed the fire. | Every light | came from his hands."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Rest a little, | the cook told him. | If I stop, | he said, everything stops.",
+    "She left the bowl beside him. | And the soup | went cold."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "One night his hands began to shake. | He told no one. | He worked faster.",
+    "Then the shovel fell. | And one by one | the lights went out."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "In the dark, the music stopped. | Now they will send me away, | he thought.",
+    "But someone was coming down the stairs. | The cook. The musicians. | The captain. | And each one took a shovel.",
+    "Go and rest, | said the captain. | We will keep the fire."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrology, the sixth house | lies just below the horizon, | where the light has gone out.",
+    "Work, service, health, | the habits of every day.",
+    "And the Sun is identity, will, | the light we carry."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "The ancient astrologers saw | hard work here. | But with a planet in the tenth place, | everything changes.",
+    "In India it is the house of enemies. | And an old commentary | concludes: | here the Sun does well."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "Psychology says: | who you are shows in your work, | in being useful, | in being reliable.",
+    "But here the body is the teacher, | and rest | is part of the task.",
+    "The esoteric tradition | remembers the hour. | With the Sun here | you are born | soon after sunset:",
+    "when the lamps | are lit."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "The Sun in the sixth house | does not ask you to burn out.",
+    "It asks you to rest, too."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "He slept a whole day. | At sunset he went up on deck, | and saw the lights come on. | One, ten, a thousand.",
+    "Now the fire has many hands. | And the soup, | he drinks it hot.",
+    "Care is made | of small gestures."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Is your Sun | in the sixth house?",
+    "Write its sign in the comments."
+   ]
+  }
+ ]
+}

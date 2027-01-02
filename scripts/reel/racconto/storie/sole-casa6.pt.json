@@ -1,0 +1,272 @@
+{
+ "id": "sole-casa6",
+ "lang": "pt",
+ "planet": "sole",
+ "house": 6,
+ "accent": [
+  255,
+  132,
+  48
+ ],
+ "title": [
+  "Sol",
+  "na casa 6"
+ ],
+ "labels": {
+  "place": "Casa 6",
+  "placeKeys": "trabalho · saúde · hábitos",
+  "planet": "Sol",
+  "planetKeys": "identidade · vontade · luz",
+  "t1": "Helenística",
+  "t1Text": "fadiga, ou plenitude",
+  "t2": "Jyotish",
+  "t2Text": "vitória sobre os rivais",
+  "psy": "Psicológica",
+  "psyText": "descansar faz parte da tarefa",
+  "eso": "Esotérica",
+  "esoText": "quando se acendem as luzes",
+  "cta1": "Você tem o Sol na casa 6?",
+  "cta2": "Mapa natal grátis",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.2,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 2.0,
+   "n": 5,
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.8,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 1,
+   "g": 0.8
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.2,
+   "n": 9,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.0,
+   "g": 0.7
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Brazilian Portuguese woman in her forties, native Brazilian Portuguese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale with wonder, festive and bright; then her voice goes down, closer and lower, with respect for the man below.",
+  "p2": "Here the cook is kind and simple, the man's answer quick and dry; the last sentence is quiet and a little sad.",
+  "p3": "Here the tension grows: low and worried, a little faster; then the last words fall slowly, one after the other.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper in the dark, then surprise, then deep warmth; the captain speaks gently.",
+  "p5": "Here she is luminous and rested, slow and full of wonder; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Você tem o Sol na casa seis?",
+    "Devem ter lhe dito | que você vive para trabalhar.",
+    "Mas quem cuida de você, | enquanto você cuida de tudo?",
+    "Vou lhe contar uma história."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Um grande navio branco | atravessava o oceano. | No convés, mil luzes. | As pessoas dançavam.",
+    "Lá embaixo, sob a água, | um homem alimentava o fogo. | Cada luz | vinha das suas mãos."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Descanse um pouco, | disse-lhe a cozinheira. | Se eu parar, | disse ele, tudo para.",
+    "Ela deixou a tigela ao lado dele. | E a sopa | esfriou."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Uma noite, as mãos dele começaram a tremer. | Ele não contou a ninguém. | Trabalhou mais depressa.",
+    "Então a pá caiu. | E uma a uma | as luzes se apagaram."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "No escuro, a música parou. | Agora vão me mandar embora, | pensou ele.",
+    "Mas alguém descia a escada. | A cozinheira. Os músicos. | O capitão. | E cada um pegou uma pá.",
+    "Vá descansar, | disse o capitão. | Nós cuidamos do fogo."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "Na astrologia, a casa seis | fica logo abaixo do horizonte, | onde a luz se foi.",
+    "Trabalho, serviço, saúde, | os hábitos de cada dia.",
+    "E o Sol é identidade, vontade, | a luz que levamos."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Os astrólogos antigos viam | aqui a fadiga. | Mas, com um planeta no décimo lugar, | tudo muda.",
+    "Na Índia é a casa dos inimigos. | E um antigo comentário | conclui: | aqui o Sol está bem."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "A psicologia diz: | quem você é aparece no trabalho, | em ser útil, | em ser confiável.",
+    "Mas aqui o corpo é o mestre, | e o descanso | faz parte da tarefa.",
+    "A tradição esotérica | lembra a hora. | Com o Sol aqui, | nasce-se | pouco depois do pôr do sol:",
+    "quando se acendem | as lâmpadas."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "O Sol na casa seis | não pede que você se esgote.",
+    "Ele também pede descanso."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Ele dormiu um dia inteiro. | Ao pôr do sol subiu ao convés, | e viu as luzes se acenderem. | Uma, dez, mil.",
+    "Agora o fogo tem muitas mãos. | E a sopa, | ele toma bem quente.",
+    "O cuidado é feito | de pequenos gestos."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Você tem o Sol | na casa seis?",
+    "Escreva o signo dele nos comentários."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "id": "sole-casa6",
+ "lang": "zh",
+ "planet": "sole",
+ "house": 6,
+ "accent": [
+  255,
+  132,
+  48
+ ],
+ "title": [
+  "太陽",
+  "在第6宮"
+ ],
+ "labels": {
+  "place": "第6宮",
+  "placeKeys": "工作 · 健康 · 習慣",
+  "planet": "太陽",
+  "planetKeys": "自我 · 意志 · 光",
+  "t1": "希臘化",
+  "t1Text": "勞苦，或充實",
+  "t2": "吠陀占星",
+  "t2Text": "戰勝對手",
+  "psy": "心理",
+  "psyText": "休息，也是功課",
+  "eso": "秘傳",
+  "esoText": "點起燈火的時候",
+  "cta1": "你的太陽在第6宮嗎？",
+  "cta2": "免費本命盤",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.2,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 2.0,
+   "n": 5,
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.8,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 1,
+   "g": 0.8
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.2,
+   "n": 9,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.0,
+   "g": 0.7
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Chinese woman in her forties, native Chinese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale with wonder, festive and bright; then her voice goes down, closer and lower, with respect for the man below.",
+  "p2": "Here the cook is kind and simple, the man's answer quick and dry; the last sentence is quiet and a little sad.",
+  "p3": "Here the tension grows: low and worried, a little faster; then the last words fall slowly, one after the other.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper in the dark, then surprise, then deep warmth; the captain speaks gently.",
+  "p5": "Here she is luminous and rested, slow and full of wonder; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "你的太陽在第六宮嗎？",
+    "人們常說， | 你活著就是為了工作。",
+    "可是，你照顧著一切， | 又有誰來照顧你？",
+    "讓我給你講一個故事。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "一艘白色的大船， | 正在橫渡大海。 | 甲板上，千盞燈火。 | 人們在跳舞。",
+    "在很深的船底，水面之下， | 有個男人在給爐火添煤。 | 每一盞燈， | 都來自他的雙手。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "歇一會兒吧， | 廚娘對他說。 | 我一停， | 他說，一切都會停。",
+    "她把碗放在他身邊。 | 那碗湯， | 慢慢涼了。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "一天夜裡，他的手開始發抖。 | 他沒有告訴任何人。 | 他做得更快了。",
+    "後來，鏟子掉了。 | 一盞接一盞， | 燈都滅了。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "黑暗中，音樂停了。 | 他們會趕我走的， | 他想。",
+    "可是，有人走下了樓梯。 | 廚娘。樂手們。 | 還有船長。 | 每個人都拿起了一把鏟子。",
+    "去休息吧， | 船長說。 | 爐火，有我們看著。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "在占星學裡，第六宮 | 就在地平線之下， | 光剛剛隱去的地方。",
+    "工作、服務、健康， | 每一天的習慣。",
+    "而太陽是自我，是意志， | 是我們帶著的光。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代占星師在這裡 | 看到的是勞苦。 | 但若第十位有行星， | 一切就不同了。",
+    "在印度，這是敵人之宮。 | 而一部古老的註釋 | 斷言： | 太陽在這裡很好。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理學說： | 你是誰，工作裡看得見， | 在於有用， | 在於可靠。",
+    "但在這裡，身體是老師， | 而休息， | 也是功課的一部分。",
+    "秘傳的傳統 | 記得那個時辰。 | 太陽在此的人， | 出生在 | 日落後不久：",
+    "那是點起 | 燈火的時候。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第六宮的太陽 | 並不要你耗盡自己。",
+    "它也請你休息。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "他睡了整整一天。 | 日落時，他走上甲板， | 看見燈亮了起來。 | 一盞，十盞，一千盞。",
+    "如今，爐火有許多雙手。 | 那碗湯， | 他趁熱喝。",
+    "照料， | 由細小的舉動構成。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "你的太陽 | 在第六宮嗎？",
+    "在評論裡寫下它的星座。"
+   ]
+  }
+ ]
+}

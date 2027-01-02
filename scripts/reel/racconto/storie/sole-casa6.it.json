@@ -1,0 +1,272 @@
+{
+ "id": "sole-casa6",
+ "lang": "it",
+ "planet": "sole",
+ "house": 6,
+ "accent": [
+  255,
+  132,
+  48
+ ],
+ "title": [
+  "Sole",
+  "in casa 6"
+ ],
+ "labels": {
+  "place": "Casa 6",
+  "placeKeys": "lavoro · salute · abitudini",
+  "planet": "Sole",
+  "planetKeys": "identità · volontà · luce",
+  "t1": "Ellenistica",
+  "t1Text": "fatica, o pienezza",
+  "t2": "Jyotish",
+  "t2Text": "vittoria sui rivali",
+  "psy": "Psicologica",
+  "psyText": "il riposo è parte del compito",
+  "eso": "Esoterica",
+  "esoText": "quando si accendono i lumi",
+  "cta1": "Hai il Sole in casa 6?",
+  "cta2": "Tema natale gratuito",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.2,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 2.0,
+   "n": 5,
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.8,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 1,
+   "g": 0.8
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.2,
+   "n": 9,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.0,
+   "g": 0.7
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Italian woman in her forties, native Italian accent, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale with wonder, festive and bright; then her voice goes down, closer and lower, with respect for the man below.",
+  "p2": "Here the cook is kind and simple, the man's answer quick and dry; the last sentence is quiet and a little sad.",
+  "p3": "Here the tension grows: low and worried, a little faster; then the last words fall slowly, one after the other.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper in the dark, then surprise, then deep warmth; the captain speaks gently.",
+  "p5": "Here she is luminous and rested, slow and full of wonder; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "Hai il Sole in casa sei?",
+    "Ti avranno detto | che vivi per lavorare.",
+    "Ma chi si prende cura di te, | mentre tu pensi a tutto?",
+    "Ti racconto una storia."
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "Una grande nave bianca | attraversava l'oceano. | Sul ponte, mille luci. | La gente ballava.",
+    "Giù in fondo, sotto il mare, | un uomo nutriva il fuoco. | Ogni luce | veniva dalle sue mani."
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "Riposati un po', | gli disse la cuoca. | Se mi fermo io, | disse lui, si ferma tutto.",
+    "Lei gli lasciò accanto la ciotola. | E la zuppa | si raffreddò."
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "Una notte le mani cominciarono a tremare. | Non lo disse a nessuno. | Lavorò più in fretta.",
+    "Poi la pala cadde. | E a una a una | le luci si spensero."
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "Nel buio, la musica tacque. | Adesso mi manderanno via, | pensò.",
+    "Ma qualcuno scendeva le scale. | La cuoca. I musicisti. | Il capitano. | E ognuno prese una pala.",
+    "Va' a riposare, | disse il capitano. | Il fuoco lo teniamo noi."
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "In astrologia la casa sei | sta appena sotto l'orizzonte, | dove la luce è scomparsa.",
+    "Lavoro, servizio, salute, | le abitudini di ogni giorno.",
+    "E il Sole è identità, volontà, | la luce che portiamo."
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "Gli astrologi antichi vedevano | qui la fatica. | Ma con un pianeta nel decimo luogo | tutto cambia.",
+    "In India è la casa dei nemici. | E un antico commento | conclude: | qui il Sole sta bene."
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "La psicologia dice: | chi sei si vede nel lavoro, | nell'essere utile, | nell'essere affidabile.",
+    "Ma qui il corpo è il maestro, | e il riposo | fa parte del compito.",
+    "La tradizione esoterica | ricorda l'ora. | Con il Sole qui | si nasce | poco dopo il tramonto:",
+    "quando si accendono | le lampade."
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "Il Sole in casa sei | non ti chiede di consumarti.",
+    "Ti chiede anche di riposare."
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "Dormì un giorno intero. | Al tramonto salì sul ponte, | e vide accendersi le luci. | Una, dieci, mille.",
+    "Ora il fuoco ha molte mani. | E la zuppa, | lui la beve calda.",
+    "La cura è fatta | di gesti piccoli."
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "Hai il Sole | in casa sei?",
+    "Scrivi il suo segno nei commenti."
+   ]
+  }
+ ]
+}

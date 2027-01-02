@@ -1,0 +1,272 @@
+{
+ "id": "sole-casa6",
+ "lang": "ja",
+ "planet": "sole",
+ "house": 6,
+ "accent": [
+  255,
+  132,
+  48
+ ],
+ "title": [
+  "太陽",
+  "第6ハウス"
+ ],
+ "labels": {
+  "place": "第6ハウス",
+  "placeKeys": "仕事 · 健康 · 習慣",
+  "planet": "太陽",
+  "planetKeys": "自分 · 意志 · 光",
+  "t1": "ヘレニズム",
+  "t1Text": "労苦、あるいは充実",
+  "t2": "ジョーティシュ",
+  "t2Text": "競争相手への勝利",
+  "psy": "心理",
+  "psyText": "休むことも、仕事のうち",
+  "eso": "秘教",
+  "esoText": "灯がともるころ",
+  "cta1": "あなたの太陽は第6ハウス？",
+  "cta2": "無料ネイタルチャート",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.2,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 2.0,
+   "n": 5,
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.8,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 1,
+   "g": 0.8
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.2,
+   "n": 9,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.0,
+   "g": 0.7
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 0.8,
+ "voce_desc": "A mature Japanese woman in her forties, native Japanese speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale with wonder, festive and bright; then her voice goes down, closer and lower, with respect for the man below.",
+  "p2": "Here the cook is kind and simple, the man's answer quick and dry; the last sentence is quiet and a little sad.",
+  "p3": "Here the tension grows: low and worried, a little faster; then the last words fall slowly, one after the other.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper in the dark, then surprise, then deep warmth; the captain speaks gently.",
+  "p5": "Here she is luminous and rested, slow and full of wonder; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "あなたの太陽は第六ハウスにありますか。",
+    "きっと言われたでしょう。 | 仕事のために生きている、と。",
+    "でも、すべてを気づかうあなたを、 | 誰が気づかうのでしょう。",
+    "ひとつ、物語をお話しします。"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "大きな白い船が、 | 海を渡っていました。 | 甲板には、千の明かり。 | 人々が踊っています。",
+    "ずっと下、水面の下で、 | ひとりの男が火を守っていました。 | どの明かりも、 | 彼の手から生まれたのです。"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "少し休んで、 | と料理番の女が言いました。 | 俺が止まれば、 | 全部止まる、と男は答えました。",
+    "女は、お椀をそばに置きました。 | そしてスープは、 | 冷めていきました。"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "ある夜、男の手が震えだしました。 | 誰にも言いませんでした。 | もっと急いで働きました。",
+    "そして、シャベルが落ちました。 | ひとつ、またひとつと、 | 明かりが消えました。"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "暗闇の中、音楽が止まりました。 | きっと追い出される、 | と男は思いました。",
+    "すると、誰かが階段を下りてきます。 | 料理番。楽師たち。 | そして船長。 | みんなが、シャベルを取りました。",
+    "休んでおいで、 | と船長が言いました。 | 火は、私たちが守る。"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "占星術で第六ハウスは、 | 地平線のすぐ下。 | 光が消えたところです。",
+    "仕事、奉仕、健康、 | 毎日の習慣。",
+    "そして太陽は、自分らしさと意志、 | 私たちが持つ光です。"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "古代の占星術師は、 | ここに労苦を見ました。 | でも、第十の場所に惑星があれば、 | すべてが変わります。",
+    "インドでは、敵のハウス。 | それでも古い注釈は、 | こう結びます。 | ここの太陽は、よい、と。"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "心理学は言います。 | あなたらしさは、仕事に表れる。 | 役に立つこと、 | 頼れることに。",
+    "でも、ここでは体が先生です。 | 休むことも、 | 仕事のうちなのです。",
+    "秘教の伝統は、 | その時刻を覚えています。 | ここに太陽がある人は、 | 日没の少しあとに | 生まれています。",
+    "ちょうど、 | 灯がともるころに。"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "第六ハウスの太陽は、 | 無理を求めません。",
+    "あなたも、休んで。"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "男は丸一日、眠りました。 | 日暮れに、甲板へ上がると、 | 明かりがともりはじめました。 | ひとつ、十、そして千。",
+    "今、火を守る手は、たくさんあります。 | そしてスープは、 | 温かいうちに飲みます。",
+    "思いやりは、 | 小さな行いからできている。"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "あなたの太陽は | 第六ハウスですか。",
+    "コメントにサインを書いてください。"
+   ]
+  }
+ ]
+}

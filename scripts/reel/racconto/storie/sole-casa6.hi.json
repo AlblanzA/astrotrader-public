@@ -1,0 +1,272 @@
+{
+ "id": "sole-casa6",
+ "lang": "hi",
+ "planet": "sole",
+ "house": 6,
+ "accent": [
+  255,
+  132,
+  48
+ ],
+ "title": [
+  "सूर्य",
+  "षष्ठ भाव में"
+ ],
+ "labels": {
+  "place": "छठा भाव",
+  "placeKeys": "काम · स्वास्थ्य · आदतें",
+  "planet": "सूर्य",
+  "planetKeys": "पहचान · इच्छाशक्ति · प्रकाश",
+  "t1": "हेलेनिस्टिक",
+  "t1Text": "श्रम, या भरपूरता",
+  "t2": "ज्योतिष",
+  "t2Text": "विरोधियों पर विजय",
+  "psy": "मनोवैज्ञानिक",
+  "psyText": "विश्राम भी काम का हिस्सा है",
+  "eso": "गूढ़",
+  "esoText": "जब दीप जलते हैं",
+  "cta1": "क्या आपका सूर्य छठे भाव में है?",
+  "cta2": "मुफ़्त जन्म कुंडली",
+  "link": "astrotraderpro.com",
+  "brand": "AstroTrader Pro"
+ },
+ "sfx": [
+  {
+   "k": "water",
+   "from": [
+    "p1",
+    0
+   ],
+   "to": [
+    "p2",
+    0
+   ],
+   "g": 0.45
+  },
+  {
+   "k": "song",
+   "at": [
+    "p1",
+    0
+   ],
+   "delay": 3.2,
+   "g": 0.6
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p1",
+    1
+   ],
+   "to": [
+    "p3",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p1",
+    1
+   ],
+   "delay": 2.0,
+   "n": 5,
+   "g": 0.25
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p2",
+    0
+   ],
+   "delay": 0.2,
+   "n": 4,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    0
+   ],
+   "delay": 1.8,
+   "n": 7,
+   "g": 0.35
+  },
+  {
+   "k": "knock",
+   "at": [
+    "p3",
+    1
+   ],
+   "delay": 0.2,
+   "n": 1,
+   "g": 0.8
+  },
+  {
+   "k": "water",
+   "from": [
+    "p3",
+    1
+   ],
+   "to": [
+    "p4",
+    0
+   ],
+   "g": 0.5
+  },
+  {
+   "k": "steps",
+   "at": [
+    "p4",
+    1
+   ],
+   "delay": 0.2,
+   "n": 9,
+   "g": 0.45
+  },
+  {
+   "k": "rise",
+   "at": [
+    "p4",
+    1
+   ]
+  },
+  {
+   "k": "fire",
+   "from": [
+    "p4",
+    2
+   ],
+   "to": [
+    "p4",
+    -1
+   ],
+   "g": 0.9
+  },
+  {
+   "k": "water",
+   "from": [
+    "p5",
+    0
+   ],
+   "to": [
+    "cta",
+    -1
+   ],
+   "g": 0.4
+  },
+  {
+   "k": "song",
+   "at": [
+    "p5",
+    0
+   ],
+   "delay": 4.0,
+   "g": 0.7
+  }
+ ],
+ "engine": "recita",
+ "pause_max": 1.0,
+ "voce_desc": "A mature Hindi woman in her forties, native Hindi speaker, warm, soft, slightly low and velvety voice. An intimate storyteller speaking close to the microphone, unhurried, with real tenderness and empathy.",
+ "regia": {
+  "hook": "Here she is curious and confiding, asking a gentle question to a friend, with a smile in her voice.",
+  "place": "Here she explains like a wise friend: clear, warm and steady, at a natural pace.",
+  "trad": "Here she explains with calm admiration, warm and steady.",
+  "inner": "Here she is thoughtful and compassionate, intimate, as if speaking about someone she loves.",
+  "lesson": "Here she speaks very slowly, soft but sure, like a caress, with a full pause between the two sentences.",
+  "cta": "Here she is warm, light and inviting, with a smile, at a natural pace.",
+  "p1": "Here she begins a tale with wonder, festive and bright; then her voice goes down, closer and lower, with respect for the man below.",
+  "p2": "Here the cook is kind and simple, the man's answer quick and dry; the last sentence is quiet and a little sad.",
+  "p3": "Here the tension grows: low and worried, a little faster; then the last words fall slowly, one after the other.",
+  "p4": "Here she tells the most intense moment of the tale: almost a whisper in the dark, then surprise, then deep warmth; the captain speaks gently.",
+  "p5": "Here she is luminous and rested, slow and full of wonder; the last sentence is tender and sure."
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    "क्या आपका सूर्य छठे भाव में है?",
+    "आपसे शायद कहा गया होगा | कि आप काम के लिए ही जीते हैं।",
+    "पर जब आप सबका ध्यान रखते हैं, | तब आपका ध्यान कौन रखता है?",
+    "आइए, एक कहानी सुनाती हूँ।"
+   ]
+  },
+  {
+   "id": "p1",
+   "lines": [
+    "एक बड़ा सफ़ेद जहाज़ | महासागर पार कर रहा था। | डेक पर हज़ार बत्तियाँ थीं। | लोग नाच रहे थे।",
+    "बहुत नीचे, पानी के भीतर, | एक आदमी आग को जलाए रखता था। | हर रोशनी | उसके हाथों से आती थी।"
+   ]
+  },
+  {
+   "id": "p2",
+   "lines": [
+    "थोड़ा आराम कर लो, | रसोइन ने उससे कहा। | मैं रुका, | तो सब रुक जाएगा, वह बोला।",
+    "उसने कटोरा पास में रख दिया। | और सूप | ठंडा हो गया।"
+   ]
+  },
+  {
+   "id": "p3",
+   "lines": [
+    "एक रात उसके हाथ काँपने लगे। | उसने किसी को नहीं बताया। | वह और तेज़ काम करने लगा।",
+    "फिर बेलचा गिर गया। | और एक-एक करके | बत्तियाँ बुझ गईं।"
+   ]
+  },
+  {
+   "id": "p4",
+   "lines": [
+    "अँधेरे में संगीत रुक गया। | अब ये मुझे निकाल देंगे, | उसने सोचा।",
+    "पर कोई सीढ़ियाँ उतर रहा था। | रसोइन। संगीतकार। | और कप्तान। | और हर एक ने बेलचा उठा लिया।",
+    "जाओ, आराम करो, | कप्तान ने कहा। | आग को हम सँभालेंगे।"
+   ]
+  },
+  {
+   "id": "place",
+   "lines": [
+    "ज्योतिष में छठा भाव | क्षितिज के ठीक नीचे है, | जहाँ प्रकाश डूब चुका है।",
+    "काम, सेवा, स्वास्थ्य, | और हर दिन की आदतें।",
+    "और सूर्य है पहचान, इच्छाशक्ति, | वह प्रकाश जो हम साथ लाते हैं।"
+   ]
+  },
+  {
+   "id": "trad",
+   "lines": [
+    "प्राचीन ज्योतिषियों ने यहाँ | कठिन श्रम देखा। | पर दसवें स्थान में कोई ग्रह हो, | तो सब बदल जाता है।",
+    "भारत में यह शत्रुओं का भाव है। | और एक पुरानी टीका | कहती है: | यहाँ सूर्य शुभ है।"
+   ]
+  },
+  {
+   "id": "inner",
+   "lines": [
+    "मनोविज्ञान कहता है: | आपकी पहचान काम में दिखती है, | उपयोगी होने में, | भरोसेमंद होने में।",
+    "पर यहाँ शरीर गुरु है, | और विश्राम | भी काम का हिस्सा है।",
+    "गूढ़ परंपरा | उस घड़ी को याद रखती है। | सूर्य यहाँ हो | तो जन्म होता है | सूर्यास्त के कुछ बाद:",
+    "जब दीप | जलते हैं।"
+   ]
+  },
+  {
+   "id": "lesson",
+   "lines": [
+    "छठे भाव का सूर्य | खुद को जलाने को नहीं कहता।",
+    "वह कहता है: आराम भी कीजिए।"
+   ]
+  },
+  {
+   "id": "p5",
+   "lines": [
+    "वह पूरा दिन सोया। | सूर्यास्त पर वह डेक पर आया, | और बत्तियाँ जलती देखीं। | एक, दस, हज़ार।",
+    "अब आग के पास बहुत से हाथ हैं। | और सूप, | वह गरम ही पीता है।",
+    "देखभाल बनती है | छोटे-छोटे कामों से।"
+   ]
+  },
+  {
+   "id": "cta",
+   "lines": [
+    "क्या आपका सूर्य | छठे भाव में है?",
+    "टिप्पणी में उसकी राशि लिखें।"
+   ]
+  }
+ ]
+}
